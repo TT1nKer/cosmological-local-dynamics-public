@@ -28,7 +28,8 @@ class Background:
 
     def clock(self, A):
         if self.rolling:
-            return self.clock_solution(np.asarray(A)**1.5)[0]
+            u = np.asarray(A)**1.5
+            return self.clock_solution(u.ravel())[0].reshape(u.shape)
         return 2*np.arcsinh(np.sqrt((1-self.omega)/self.omega)*np.asarray(A)**1.5)/(3*np.sqrt(1-self.omega))
 
     def reference(self, A):

@@ -96,15 +96,8 @@ def shoot(center,M,B,resolved,q0,target,grid,start,separation=1.,alternate_grid=
     raise ArithmeticError(f"Growing-mode shooting residual {error.max()} Mpc")
 
 
-def run(resolved,inputs,masses,distances,environments):
-    from itertools import product
-    M,D,B = np.array(list(product(masses, distances, environments))).T
-    n,east,north = precise_basis()
-    center = inputs['center']
-    target = D[:,None]*n-center
-    bg=Background()
-    start = .002
-    grid=clock(bg,-PERTURB,start,94)
+def outer_guess(center,M,B,resolved,target,grid,start):
+    masses=np.unique(M)
     # Invert the monotonically ordered outer radial branch before moving
     # the two centers apart and increasing the three neighboring forces.
     launches=np.linspace(.45,4.6,260)
@@ -126,6 +119,19 @@ def run(resolved,inputs,masses,distances,environments):
             q0,_=shoot(center,M,B*0.,True,q0,target,grid,start,sep)
     for weight in (.3,.65,1.):
         q0,_=shoot(center,M,B*weight,resolved,q0,target,grid,start)
+    return q0
+
+
+def run(resolved,inputs,masses,distances,environments):
+    from itertools import product
+    M,D,B = np.array(list(product(masses, distances, environments))).T
+    n,east,north = precise_basis()
+    center = inputs['center']
+    target = D[:,None]*n-center
+    bg=Background()
+    start = .002
+    grid=clock(bg,-PERTURB,start,94)
+    q0=outer_guess(center,M,B,resolved,target,grid,start)
     fam = Family(center,M,B,resolved)
     last=None
     for start,num in ((.002,320),(.001,640)):

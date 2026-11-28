@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "7638578e8be3d5f7f3d54a325fd73e8913625da95a8eccaf3b32de5197bb186c",
-    "bytes": 32022
+    "sha256": "3a0ffc3df9336bdfb37257aa1ff1250a04c9eaea23b3b0e96e332d8b725b5fd0",
+    "bytes": 32352
   },
   "docs/classical_comparison.md": {
     "sha256": "7a40f4d432f9f050f3388f8b733559188d10cc5fee028a51956de8d5adbe9cf2",
@@ -100,8 +100,8 @@
     "bytes": 22946
   },
   "docs/observed_escape_edge.md": {
-    "sha256": "6648b77d370a5f8de01019e32d487cc8e510886e9e2081cff23d0d99a5e76b32",
-    "bytes": 23508
+    "sha256": "744b2a68d999b110d61411ec728774274d2c16bfba1cea34a3bcb0f51488189d",
+    "bytes": 24051
   },
   "docs/observed_group_flow.md": {
     "sha256": "5c32fe8c6e57bae6ec4e5f246df8b1350353a945959eabfefe31d6a6af28d412",
@@ -127,6 +127,10 @@
     "sha256": "856c15faf7fc1bb78e95e60a283741bdd394bb6c4096500e4acdc15e00d0e1fc",
     "bytes": 16256
   },
+  "docs/physical_history_audit.md": {
+    "sha256": "1de7af204c157e1ab48350435c27c47c2354da5f8db9f44fb5d690c845a88091",
+    "bytes": 22467
+  },
   "docs/profile_evolution.md": {
     "sha256": "c842b0d8e57972f94fea80791522a40a1988615f04d8024eaa4a1a82477787ac",
     "bytes": 18835
@@ -144,8 +148,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "2df66897e86efd6668c579aa65b67b7e1a7f575bdef7ee22b1f80d8707d47c21",
-    "bytes": 115187
+    "sha256": "5689d977a923a3041eaf261dac99a37d462e136d2b34957921ea88f04a87a963",
+    "bytes": 117046
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -287,6 +291,10 @@
     "sha256": "bab3de775c47357b10dcb62b11d872d844202de1f5cde709c9f14573181c4cea",
     "bytes": 90663
   },
+  "figures/local_velocity_scales.png": {
+    "sha256": "a1e9209e72f952342904060107994c1e420b6cfe7f8d83bb670cdf1c19fe266e",
+    "bytes": 67117
+  },
   "figures/local_work.png": {
     "sha256": "68687fd6438bd2f8508d8aa30d92e20286a76f0d0cb30b89d021b49d1d6c9a9f",
     "bytes": 221877
@@ -334,6 +342,10 @@
   "figures/phase_space.png": {
     "sha256": "8da2650080a66e6ff1726dc826bd0c0088861baffb8177342e29e4e25c9b489c",
     "bytes": 105032
+  },
+  "figures/physical_history_audit.png": {
+    "sha256": "fbd9a71c87c7b7a4987574d35097e35d82733f18b8f526d4520003d9b12b2e24",
+    "bytes": 211872
   },
   "figures/prior_art_benchmark.pdf": {
     "sha256": "344d7c26fff4aefb083f55f2adf26e543a865f2b3e22428d5201f2a73c31cd3b",
@@ -2523,6 +2535,10 @@
     "sha256": "16c28a676b31b50c4208bcd1149fa3253bf43d9d36c7997ef9a306c384e1facb",
     "bytes": 252301
   },
+  "results/physical_history_audit/astrometry_forecast.json": {
+    "sha256": "211f69114c0d05935510f9d87e7486aff6f81505e791fbf2d3f5710fe3e09656",
+    "bytes": 275273
+  },
   "results/physical_history_audit/astrometry_protocol.json": {
     "sha256": "d9d8425c2d5455f3d246ffddc1a9a2a702eddb504e1ea6b36e7cf6baa6ff6d55",
     "bytes": 2295
@@ -3208,8 +3224,8 @@
     "bytes": 8433
   },
   "scripts/audit_expansion_history.py": {
-    "sha256": "9179a8e2e2adf5e25d40a6c75cf1bdfb01c9a4ba81b27aa2a31c99f63d09d8b5",
-    "bytes": 5389
+    "sha256": "b78ce28e76e68375e1da8eb350168eee023e9b8517b7c1e5d319080ad79c1afe",
+    "bytes": 5432
   },
   "scripts/audit_kinetic_artifacts.py": {
     "sha256": "fd3e17d2c0f9e85b5280bce4ac7e623bf65570e132e2fcb03355a6a475d922c5",
@@ -3302,6 +3318,10 @@
   "scripts/check_group_history_kernel.py": {
     "sha256": "6fe753e73325115707e708797852a049d565ce13b6dc0d892ccd3f234f262d8f",
     "bytes": 8027
+  },
+  "scripts/check_growing_astrometry.py": {
+    "sha256": "0fba349db8311b17a9bb94d6654f9d16d4909e1a7a437f3d3408eb5ec409c780",
+    "bytes": 8184
   },
   "scripts/check_kottler_curvature.py": {
     "sha256": "d160510182a0892750945d0c57d0599cbd50f4a0171ba2c744d57ea234bbe7c3",
@@ -3462,6 +3482,10 @@
   "scripts/plot_periodic_escape.py": {
     "sha256": "086f82392a249bc2971f509aa94547bb5ce584e2eb49049e75757ebd902b5494",
     "bytes": 3498
+  },
+  "scripts/plot_physical_history_audit.py": {
+    "sha256": "f0d680f7642618ae18cdfa5350a1041a7878a3962a4eec6a6bbb97c9a4e113ac",
+    "bytes": 5594
   },
   "scripts/plot_recession.py": {
     "sha256": "b12b15577d2154352e6a7205eb9aec5dad96fc673c5c81861df8ae539faaafc0",
@@ -3660,8 +3684,8 @@
     "bytes": 9829
   },
   "scripts/screen_growing_and18.py": {
-    "sha256": "83fa0cd1480b16307bf3c8402cf21cf7510867a33e9a6d186a63ad32b5307e78",
-    "bytes": 10695
+    "sha256": "bfb031df3faa8df2c0d68af0eb892dc4db162642eeb7293b6a6b226aa161459e",
+    "bytes": 10849
   },
   "scripts/simulate_escape_counts.cpp": {
     "sha256": "71b8bdd2211314e7dce913a478c491bc99cf518580b3a17fb9cc77dba6ea41b0",
@@ -3892,8 +3916,8 @@
     "bytes": 3615
   },
   "tests/test_physical_history_audit.py": {
-    "sha256": "e84aaf40a413da9e2a97874e1fcc310200a0bcd7632e805799a6fa27ae3de2e4",
-    "bytes": 3812
+    "sha256": "983d76dee9ca3f32f687e6f1b79d8d95932e085c228709ddb1b6b458eb2646a6",
+    "bytes": 5055
   },
   "tests/test_physics.py": {
     "sha256": "8ec46d1f86d5b30b7a205ae77fd9e5510c62ded34d74b7db17ee0a9cedb7a801",

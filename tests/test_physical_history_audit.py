@@ -86,3 +86,29 @@ def test_regular_launch_in_constant_force_has_an_exact_first_integral():
     np.testing.assert_allclose(p[0],force*bg.clock(1.),rtol=3e-9)
     shift=quad(lambda a:bg.clock(a)/(a**3*bg.reference(a)[0]),0.,1.)[0]
     np.testing.assert_allclose(q[0],q0[0]+force*shift,atol=1e-9)
+
+
+def test_rolling_clock_handles_batched_nodes_in_scale_factor():
+    bg=Background(rolling=.02)
+    a=np.array([[.25,.30,.4],[.71,.87,1.]])
+    t=bg.clock(a)
+    expected=np.array([quad(lambda u:1/(u*bg.reference(u)[0]),0.,v)[0] for v in a.flat]).reshape(a.shape)
+    np.testing.assert_allclose(t,expected,rtol=5e-13)
+    for term in bg.shape(a):
+        assert term.shape==a.shape
+    assert bg.shape(a)[0][1,2]==0.
+
+
+def test_refitting_the_observer_excludes_the_target_velocity():
+    from check_growing_astrometry import observer_check
+    from read_escape_edge_astrometry import equatorial_basis_galactic
+    basis=np.stack([equatorial_basis_galactic(a,d) for a,d in ((0,5),(90,-30),(210,60),(120,0),(305,-70))])
+    offset=np.array([12.,-25.,7.])
+    residuals=-basis[:,1:,:]@offset
+    residuals[-1]+=[45.,18.]
+    rows=[dict(observation_cov_muasyr_squared=np.diag([10.,15.]),D_mpc=1.2,
+               models={'fixed':dict(residual_kms=r.tolist())}) for r in residuals]
+    observer_check(rows,basis)
+    held=rows[-1]['models']['fixed']['exploratory_observer_leave_one_out']
+    np.testing.assert_allclose(held['observer_delta_galactic_kms'],offset,atol=1e-12)
+    np.testing.assert_allclose(held['residual_kms'],[45.,18.],atol=1e-12)

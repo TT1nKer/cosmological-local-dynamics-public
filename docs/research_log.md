@@ -1684,3 +1684,32 @@ a falsifiable sensitivity example, alongside the negative population result.
 Independent physical-coordinate integration verified the single and split
 host examples. Astrometry source regeneration and all 179 tests passed.
 [Measurements, model choices, controls and reproduction](observed_escape_edge.md).
+
+## 2026-11-28 — Reassessing the Andromeda XVIII escape interpretation
+
+Registered the decision rules in 3ed8e22 before the new fits. The original
+±0.003 pulses need a negative dark enthalpy for part of their history at the
+assumed 30% dust abundance. The two saved orbits cannot satisfy regular early
+momentum under the archived softened forces. The upper bound on all earlier
+impulse already excludes this at a=0.02. A positive-kinetic-energy matched
+control loses the original flip in both geometries without refitting. A
+separate 600-point regular-branch scan missed the two observed centroids
+even when the mean endpoint was fitted. The early radial-bracket initialization
+replaced a failed direct shooting attempt, and the split-host grid was refined
+until an independent adaptive integration satisfied the accuracy test.
+
+The joint DESI DR2 BAO and Pantheon+ fit gives a one-parameter 95% profile
+interval of [−0.00579, +0.00090] for the original signed pulse. The negative
+branch and zero lie inside. The positive branch is outside. Both public
+input revisions and the four SHA-256 hashes are saved.
+
+In 2ca1788 we registered a new check with transverse velocities before
+calculating them. At fixed observed positions the maximum history-dependent
+motion on the admitted regular grid is 0.00413 µas/yr. Against nine published
+proper motions the gravitational model improves the individual score in only
+two cases and does not improve the aggregate. The largest standardized miss
+is Tucana, about 219 to 227 km/s. A free observer correction estimated from the
+other eight systems does not resolve it. Retire the claim of astrophysical
+support for the fate switch. Keep the sensitivity limit and actual velocity
+residuals as tests for future mass assembly models.
+[Derivation, data, numerical results and reproduction](physical_history_audit.md).
