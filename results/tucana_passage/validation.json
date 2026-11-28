@@ -1,0 +1,347 @@
+{
+  "six_cartesian": {
+    "Aquarius": {
+      "max_projection_error_kms": 2.1316282072803006e-13,
+      "table3_max_xyz_error_kpc": 2.2524287240978538,
+      "table3_max_vxyz_error_kms": 0.44343734624075637,
+      "from_sky_M31_separation_kpc": 1137.4824070460306,
+      "table2_M31_separation_kpc": 1137.0
+    },
+    "Cetus": {
+      "max_projection_error_kms": 2.6290081223123707e-13,
+      "table3_max_xyz_error_kpc": 2.085932367565185,
+      "table3_max_vxyz_error_kms": 0.3237877834720564,
+      "from_sky_M31_separation_kpc": 674.0452747242393,
+      "table2_M31_separation_kpc": 754.0
+    },
+    "Leo T": {
+      "max_projection_error_kms": 1.9895196601282805e-13,
+      "table3_max_xyz_error_kpc": 0.9341174777662218,
+      "table3_max_vxyz_error_kms": 0.13484515198619107,
+      "from_sky_M31_separation_kpc": 978.9533258246994,
+      "table2_M31_separation_kpc": 979.0
+    },
+    "Pegasus": {
+      "max_projection_error_kms": 1.7053025658242404e-13,
+      "table3_max_xyz_error_kpc": 1.3457537900553476,
+      "table3_max_vxyz_error_kms": 0.7180859599239398,
+      "from_sky_M31_separation_kpc": 457.309805932575,
+      "table2_M31_separation_kpc": 457.0
+    },
+    "Pisces": {
+      "max_projection_error_kms": 1.9895196601282805e-13,
+      "table3_max_xyz_error_kpc": 0.6169539322125956,
+      "table3_max_vxyz_error_kms": 0.421223667448416,
+      "from_sky_M31_separation_kpc": 292.56447264851676,
+      "table2_M31_separation_kpc": 293.0
+    },
+    "Tucana": {
+      "max_projection_error_kms": 2.8421709430404007e-13,
+      "table3_max_xyz_error_kpc": 1.7816458197225415,
+      "table3_max_vxyz_error_kms": 0.13361937963554738,
+      "from_sky_M31_separation_kpc": 1323.2498010806614,
+      "table2_M31_separation_kpc": 1323.0
+    }
+  },
+  "historical_tables": {
+    "source": "https://arxiv.org/html/2207.02229",
+    "from_table1_xyz_kpc": [
+      470.9050726717514,
+      -362.2937227625135,
+      -652.598146468402
+    ],
+    "as_printed_table2_xyz_kpc": [
+      470.99,
+      -652.71,
+      -362.36
+    ],
+    "from_table1_separation_kpc": 1345.1046156022778,
+    "printed_separation_kpc": 1526.3824202240469,
+    "from_table1_plane_offset_deg": 6.6579030077191925,
+    "printed_plane_offset_deg": 7.881399317527555,
+    "comoving_predicted_pm_uasyr": [
+      20.619441676599166,
+      -75.38378072829295
+    ]
+  },
+  "comparison_trajectories": {
+    "HST": {
+      "apocenter_to_pericenter_kpc": 299.9999999998308,
+      "with_one_percent_less_mass_kpc": 303.7258492228788,
+      "radial_drop_to_aperture_gyr": 11.981543311309132,
+      "returning": {
+        "6.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 40704407108021.38,
+            "pericenter_kpc": 173.291015625,
+            "apocenter_kpc": 1382.679300296149,
+            "elapsed_gyr": 5.999999999999992,
+            "endpoint_radius_error_kpc": 2.5756889954209328e-09,
+            "endpoint_radial_kms": -93.71639491578462,
+            "orientation_range_kms": [
+              -33.609331010129395,
+              181.6468557591977
+            ],
+            "independent_optimized_projection_kms": 181.64685580234794
+          }
+        },
+        "11.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 22494320174850.973,
+            "pericenter_kpc": 196.875,
+            "apocenter_kpc": 1530.3689668336901,
+            "elapsed_gyr": 10.999999999999947,
+            "endpoint_radius_error_kpc": 3.7953213904984295e-09,
+            "endpoint_radial_kms": -122.16999015655755,
+            "orientation_range_kms": [
+              11.336955895442955,
+              181.6468113274322
+            ],
+            "independent_optimized_projection_kms": 181.6468330523249
+          }
+        },
+        "13.8": {
+          "independent_cap_at_four_trillion_kms": 31.11955248881656,
+          "mass_endpoint_orbit": {
+            "mass_msun": 18721812822174.695,
+            "pericenter_kpc": 208.59374999999997,
+            "apocenter_kpc": 1618.7196946181382,
+            "elapsed_gyr": 13.79999999999997,
+            "endpoint_radius_error_kpc": 4.22164703195449e-09,
+            "endpoint_radial_kms": -128.7501724168642,
+            "orientation_range_kms": [
+              21.73124098875401,
+              181.64680031059282
+            ],
+            "independent_optimized_projection_kms": 181.64683117838527
+          }
+        }
+      }
+    },
+    "new_spectroscopy": {
+      "apocenter_to_pericenter_kpc": 299.99999999983305,
+      "with_one_percent_less_mass_kpc": 303.7258492228792,
+      "radial_drop_to_aperture_gyr": 11.981543311309132,
+      "returning": {
+        "6.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 41590859425602.56,
+            "pericenter_kpc": 174.0234375,
+            "apocenter_kpc": 1386.474468153539,
+            "elapsed_gyr": 5.999999999999959,
+            "endpoint_radius_error_kpc": 2.6282123144483194e-09,
+            "endpoint_radial_kms": -97.5364075678884,
+            "orientation_range_kms": [
+              -31.97855918868558,
+              186.0503025825891
+            ],
+            "independent_optimized_projection_kms": 186.050302700447
+          }
+        },
+        "11.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 23123028567405.656,
+            "pericenter_kpc": 198.04687499999997,
+            "apocenter_kpc": 1538.726100591132,
+            "elapsed_gyr": 10.999999999999963,
+            "endpoint_radius_error_kpc": 3.848299456876703e-09,
+            "endpoint_radial_kms": -125.9271428994176,
+            "orientation_range_kms": [
+              12.868432174405967,
+              186.05025809642666
+            ],
+            "independent_optimized_projection_kms": 186.05027965432396
+          }
+        },
+        "13.8": {
+          "independent_cap_at_four_trillion_kms": 31.11955248881656,
+          "mass_endpoint_orbit": {
+            "mass_msun": 19285567450451.55,
+            "pericenter_kpc": 210.35156249999997,
+            "apocenter_kpc": 1629.0258956416988,
+            "elapsed_gyr": 13.799999999999931,
+            "endpoint_radius_error_kpc": 4.322828317526728e-09,
+            "endpoint_radial_kms": -132.39256948566265,
+            "orientation_range_kms": [
+              23.081445477835274,
+              186.05024700178512
+            ],
+            "independent_optimized_projection_kms": 186.05025359804952
+          }
+        }
+      }
+    },
+    "long_distance": {
+      "apocenter_to_pericenter_kpc": 299.99999999980673,
+      "with_one_percent_less_mass_kpc": 303.7120624341132,
+      "radial_drop_to_aperture_gyr": 12.36592103669856,
+      "returning": {
+        "6.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 41856854516853.97,
+            "pericenter_kpc": 179.736328125,
+            "apocenter_kpc": 1402.9893574506282,
+            "elapsed_gyr": 5.999999999999963,
+            "endpoint_radius_error_kpc": 2.5618192012188956e-09,
+            "endpoint_radial_kms": -88.02360070356431,
+            "orientation_range_kms": [
+              -41.85590518803676,
+              179.46358824736942
+            ],
+            "independent_optimized_projection_kms": 179.46358991727703
+          }
+        },
+        "11.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 22984605834425.793,
+            "pericenter_kpc": 203.90624999999997,
+            "apocenter_kpc": 1546.0613012607866,
+            "elapsed_gyr": 10.999999999999927,
+            "endpoint_radius_error_kpc": 3.596824171836488e-09,
+            "endpoint_radial_kms": -118.04176775859767,
+            "orientation_range_kms": [
+              5.071673211119759,
+              179.46354274978242
+            ],
+            "independent_optimized_projection_kms": 179.46356049729104
+          }
+        },
+        "13.8": {
+          "independent_cap_at_four_trillion_kms": 28.07088430085144,
+          "mass_endpoint_orbit": {
+            "mass_msun": 19086496052736.613,
+            "pericenter_kpc": 216.2109375,
+            "apocenter_kpc": 1632.5038203108832,
+            "elapsed_gyr": 13.8,
+            "endpoint_radius_error_kpc": 4.841240297537297e-09,
+            "endpoint_radial_kms": -124.94382512286496,
+            "orientation_range_kms": [
+              15.861700818257603,
+              179.4635318500725
+            ],
+            "independent_optimized_projection_kms": 179.46353405686108
+          }
+        }
+      }
+    },
+    "both_updates": {
+      "apocenter_to_pericenter_kpc": 299.999999999811,
+      "with_one_percent_less_mass_kpc": 303.71206243411365,
+      "radial_drop_to_aperture_gyr": 12.36592103669856,
+      "returning": {
+        "6.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 42768571951625.05,
+            "pericenter_kpc": 180.615234375,
+            "apocenter_kpc": 1406.602418808177,
+            "elapsed_gyr": 5.999999999999972,
+            "endpoint_radius_error_kpc": 2.636852514115162e-09,
+            "endpoint_radial_kms": -91.79291410251301,
+            "orientation_range_kms": [
+              -40.36676693982977,
+              183.86703425393065
+            ],
+            "independent_optimized_projection_kms": 183.86703724272843
+          }
+        },
+        "11.0": {
+          "independent_cap_at_four_trillion_kms": null,
+          "mass_endpoint_orbit": {
+            "mass_msun": 23629046859301.098,
+            "pericenter_kpc": 205.078125,
+            "apocenter_kpc": 1554.3622132390597,
+            "elapsed_gyr": 10.999999999999941,
+            "endpoint_radius_error_kpc": 3.654804459074512e-09,
+            "endpoint_radial_kms": -121.80015901124428,
+            "orientation_range_kms": [
+              6.543736054591477,
+              183.86698952161117
+            ],
+            "independent_optimized_projection_kms": 183.86701463223386
+          }
+        },
+        "13.8": {
+          "independent_cap_at_four_trillion_kms": 28.07088430085144,
+          "mass_endpoint_orbit": {
+            "mass_msun": 19663615387967.062,
+            "pericenter_kpc": 217.38281249999997,
+            "apocenter_kpc": 1643.1732843044867,
+            "elapsed_gyr": 13.79999999999992,
+            "endpoint_radius_error_kpc": 4.947878551320173e-09,
+            "endpoint_radial_kms": -128.7125676318473,
+            "orientation_range_kms": [
+              17.349945925362476,
+              183.86697852293452
+            ],
+            "independent_optimized_projection_kms": 183.8669845860099
+          }
+        }
+      }
+    }
+  },
+  "conditional_gaussian": {
+    "HST": {
+      "-1.0": {
+        "p05_kms": 156.70515109973582,
+        "quadrature_minus_sobol_kms": 0.00630566646222519
+      },
+      "0.0": {
+        "p05_kms": 134.36362677041765,
+        "quadrature_minus_sobol_kms": -0.04216786862309618
+      },
+      "1.0": {
+        "p05_kms": 119.62667782718117,
+        "quadrature_minus_sobol_kms": -0.08485913425485592
+      }
+    },
+    "new_spectroscopy": {
+      "-1.0": {
+        "p05_kms": 161.18498333196877,
+        "quadrature_minus_sobol_kms": -0.016116272171984747
+      },
+      "0.0": {
+        "p05_kms": 138.80745328959023,
+        "quadrature_minus_sobol_kms": 0.005854337755323513
+      },
+      "1.0": {
+        "p05_kms": 124.06093134323939,
+        "quadrature_minus_sobol_kms": 0.004261012733309144
+      }
+    },
+    "long_distance": {
+      "-1.0": {
+        "p05_kms": 153.22042278933333,
+        "quadrature_minus_sobol_kms": -0.010934073436970948
+      },
+      "0.0": {
+        "p05_kms": 130.13424397449594,
+        "quadrature_minus_sobol_kms": 0.006186139008860891
+      },
+      "1.0": {
+        "p05_kms": 114.86652945115769,
+        "quadrature_minus_sobol_kms": 0.005382990409515287
+      }
+    },
+    "both_updates": {
+      "-1.0": {
+        "p05_kms": 157.69611118000486,
+        "quadrature_minus_sobol_kms": 0.028030924637306498
+      },
+      "0.0": {
+        "p05_kms": 134.57629214290523,
+        "quadrature_minus_sobol_kms": -0.0010239250255210663
+      },
+      "1.0": {
+        "p05_kms": 119.29949464117458,
+        "quadrature_minus_sobol_kms": 0.0024102811112243216
+      }
+    }
+  }
+}

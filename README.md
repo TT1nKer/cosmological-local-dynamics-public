@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[Could Tucana have passed close to Andromeda?](docs/tucana_passage.md)** uses Hubble measurements to test the published near-rest forecast, derive a lower bound on the relative speed and constrain a past passage in spherical and moving-host models.
 - **[Physical and observational audit of Andromeda XVIII](docs/physical_history_audit.md)** withdraws the astrophysical interpretation of the tuned fate switch. It reconstructs the required dark energy, tests the early orbit, fits DESI DR2 and Pantheon+, and checks transverse-velocity predictions against nine measured galaxies.
 - **[Galaxies near the escape boundary](docs/observed_escape_edge.md)** examines Andromeda XVIII and Aquarius with observed distances, spectroscopy, proper motions where available and nearby gravitational forces.
 - **[Past expansion and the observed local galaxy flow](docs/observed_group_flow.md)** compares the velocity response to a temporary change in expansion with the effects of nearby groups, using real distances, radial velocities and sky directions.
@@ -75,6 +76,10 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 - [Verified related work](references/related_work.md).
 
 ## Latest result
+
+The measured Tucana–M31 relative velocity has a **181.65 km/s component** along our sightline to M31. Unknown M31 transverse motion and the common solar velocity cancel. Independent quoted errors give a one-sided 95% lower bound of **134.4 km/s**. At the measured central geometry the extended halos in the 2023 ejection forecast allow at most **43.6 km/s** on this component after an outward crossing of 300 kpc in the last 11 Gyr, including a possible return. Past 6 Gyr moving-host integrations across 72 settings give a minimum sampled M31 separation of 772 kpc. Older multiple-host encounters and the cause of star-formation shutdown remain open. [Derivation, HST sources, uncertainty tests and reproducible results](docs/tucana_passage.md)
+
+## Kinetic confinement result
 
 An exact periodic Kurth source now provides a **validated escape counterexample**:
 the same initial tracer is confined in every frozen source snapshot, but a

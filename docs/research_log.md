@@ -1713,3 +1713,32 @@ other eight systems does not resolve it. Retire the claim of astrophysical
 support for the fate switch. Keep the sensitivity limit and actual velocity
 residuals as tests for future mass assembly models.
 [Derivation, data, numerical results and reproduction](physical_history_audit.md).
+
+## 2026-11-28 — A direct orbital test for Tucana
+
+Public main recorded the projection, error treatment and primary passage test in
+10dcdae before calculating them. The 72 moving-host configurations and paired
+expansion-history tests were specified in 27bbd46 before the integrations.
+The HST measurement and the 2023 forecast were already known.
+
+The present Tucana–M31 relative velocity projects to 181.65 km/s along the
+M31 sightline. The projection removes both the solar velocity and M31's
+transverse velocity. At the central observables a spherical flight emerging
+from 300 kpc needs an enclosed-mass ceiling of at least 18.7 trillion solar
+masses over 13.8 Gyr. A finite-time returning-orbit bound and independent
+integrations of its limiting trajectories strengthened the registered
+radial-time comparison. The two untruncated NFW profiles of the historical
+forecast also fail for an 11 Gyr passage in each registered measurement box.
+Using an older, higher spectroscopic speed and a long distance breaks the
+energy-only error-box exclusion. Bounding the outgoing travel time directly
+recovers the 11 Gyr conclusion. Parts of the extended-halo 13.8 Gyr
+measurement boxes remain unresolved.
+
+Across 72 moving-host settings no sampled orbit entered 300 kpc of M31 in
+6 Gyr. Some high-MW-mass four-host realizations did enter the same aperture
+around the Milky Way. The earlier two physical expansion histories moved the
+predicted M31 separation 6 Gyr ago by about 1 kpc with unchanged encounter
+classification. The 2025 HST study already found no recent M31 passage.
+Our direct observation test, mass and timing dependence and source-table
+checks quantify what can be concluded across these additional model choices.
+[Measurements, proofs, limitations and reproduction](tucana_passage.md).

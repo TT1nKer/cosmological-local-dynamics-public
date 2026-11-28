@@ -1,0 +1,4866 @@
+{
+  "n_draws": 1024,
+  "H0_kms_per_kpc": 0.07,
+  "interval_gyr": 6.0,
+  "sun_x_kpc": [
+    -8.122,
+    0.0,
+    0.0208
+  ],
+  "sun_v_kms": [
+    12.9,
+    245.6,
+    7.78
+  ],
+  "M31_PM_masyr": {
+    "Santos2023": [
+      0.049,
+      0.011,
+      -0.038,
+      0.011
+    ],
+    "supergiants2025": [
+      0.0459,
+      0.0081,
+      -0.0205,
+      0.0066
+    ]
+  },
+  "sources": {
+    "M31_legacy_and_M33_VLBI": "https://arxiv.org/html/2207.02229",
+    "M31_new": "https://doi.org/10.1051/0004-6361/202555477",
+    "LMC": "https://doi.org/10.1093/mnras/stw2616",
+    "extended_components_and_M33_distance": "https://arxiv.org/html/2509.11299v1",
+    "solar_frame": "https://docs.astropy.org/en/stable/api/astropy.coordinates.galactocentric_frame_defaults.html"
+  },
+  "runs": [
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 658.3768078144817,
+          "direct_time_of_min_gyr": 3.4243258530117413,
+          "direct_at_six_gyr_kpc": 776.318440100316,
+          "sampled_min_kpc": {
+            "minimum": 184.67193780536837,
+            "p05": 491.18761485373517,
+            "median": 661.2357437152073,
+            "p95": 754.638650778733,
+            "maximum": 825.2628855724674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 184.67193780536837,
+            "p05": 496.4087172984883,
+            "median": 798.0882480229199,
+            "p95": 1096.7912937356623,
+            "maximum": 1430.1338756123018
+          },
+          "under_300_count": 3,
+          "under_300_draw_index": [
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0008061100580789571,
+          "refinement_max_final_separation_change_kpc": 0.0008061100580789571
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2137.9694071802105,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1575.0176373703243,
+            "p05": 1859.0836853688043,
+            "median": 2177.3052415095613,
+            "p95": 2513.1755714997425,
+            "maximum": 2899.6313636347954
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.000601995376882769
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 672.0492872140201,
+          "direct_time_of_min_gyr": 3.1542017983922914,
+          "direct_at_six_gyr_kpc": 830.0027655246541,
+          "sampled_min_kpc": {
+            "minimum": 244.06941182407263,
+            "p05": 526.7625863352631,
+            "median": 673.1769447972872,
+            "p95": 762.6275619871154,
+            "maximum": 829.5852645798649
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 244.06941182407263,
+            "p05": 549.545340232,
+            "median": 850.5511506431288,
+            "p95": 1151.6148052830226,
+            "maximum": 1477.8046979640526
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0006601409220365895,
+          "refinement_max_final_separation_change_kpc": 0.0006601409220365895
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2107.1695102258554,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1542.098759282063,
+            "p05": 1824.658507396297,
+            "median": 2146.647507580932,
+            "p95": 2486.2829671963455,
+            "maximum": 2873.7146835593016
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.000321891929161211
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 693.6560334048993,
+          "direct_time_of_min_gyr": 2.723140785353603,
+          "direct_at_six_gyr_kpc": 950.8732210683748,
+          "sampled_min_kpc": {
+            "minimum": 374.1869568236803,
+            "p05": 578.9182482972855,
+            "median": 694.7581275895141,
+            "p95": 774.2771306394596,
+            "maximum": 840.656088332548
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 374.1869568236803,
+            "p05": 662.4422818975596,
+            "median": 963.4724225348953,
+            "p95": 1266.1381130524096,
+            "maximum": 1583.634923942706
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0007247299089385706,
+          "refinement_max_final_separation_change_kpc": 0.0007247299089385706
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2044.170304242574,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1472.0092414460275,
+            "p05": 1751.4801527684856,
+            "median": 2084.2814760030788,
+            "p95": 2431.585533995282,
+            "maximum": 2821.1720198997873
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00013933178797742585
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 647.8193085442635,
+          "direct_time_of_min_gyr": 3.568424384154179,
+          "direct_at_six_gyr_kpc": 751.7529048453896,
+          "sampled_min_kpc": {
+            "minimum": 129.51797217799603,
+            "p05": 463.1962515952992,
+            "median": 651.6619036658265,
+            "p95": 750.2450119572038,
+            "maximum": 823.118136711708
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 129.51797217799603,
+            "p05": 465.581131674628,
+            "median": 773.6462421883122,
+            "p95": 1076.9945767434383,
+            "maximum": 1412.348639882446
+          },
+          "under_300_count": 5,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            870,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0018962864540412738,
+          "refinement_max_final_separation_change_kpc": 0.0018962864540412738
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2086.675276636973,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1481.0505158884318,
+            "p05": 1801.6481691527451,
+            "median": 2124.1345542879926,
+            "p95": 2471.4315960305353,
+            "maximum": 2858.761415231156
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0015779705879594985
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 663.1638784894292,
+          "direct_time_of_min_gyr": 3.2750796433057303,
+          "direct_at_six_gyr_kpc": 806.3199954050882,
+          "sampled_min_kpc": {
+            "minimum": 195.39445420082217,
+            "p05": 503.5744915541425,
+            "median": 665.0963097744466,
+            "p95": 757.4211855918576,
+            "maximum": 826.6711558411249
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 195.39445420082217,
+            "p05": 519.2598489357064,
+            "median": 826.7128092496588,
+            "p95": 1131.5706743988394,
+            "maximum": 1460.3731169694988
+          },
+          "under_300_count": 3,
+          "under_300_draw_index": [
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.00114381280576481,
+          "refinement_max_final_separation_change_kpc": 0.00114381280576481
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2056.0920327297786,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1457.424238678798,
+            "p05": 1767.989323737227,
+            "median": 2094.2558152279944,
+            "p95": 2444.031656995854,
+            "maximum": 2832.736196060463
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0007607826669300266
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 687.1259802672074,
+          "direct_time_of_min_gyr": 2.8084396361639583,
+          "direct_at_six_gyr_kpc": 929.1369117226295,
+          "sampled_min_kpc": {
+            "minimum": 334.8361610100928,
+            "p05": 562.7313419063811,
+            "median": 688.2850814173082,
+            "p95": 771.3283200331887,
+            "maximum": 838.4068365726281
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 334.8361610100928,
+            "p05": 634.4243124789538,
+            "median": 941.1650349845045,
+            "p95": 1248.1283340233178,
+            "maximum": 1567.0977639734665
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0009024817541671837,
+          "refinement_max_final_separation_change_kpc": 0.0009024817541671837
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1993.2287791724382,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1396.8372831165948,
+            "p05": 1698.1959303166934,
+            "median": 2032.8719598409727,
+            "p95": 2386.3017647248626,
+            "maximum": 2779.843470169691
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00022518567016049928
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 595.773107664132,
+          "direct_time_of_min_gyr": 4.1979952413834125,
+          "direct_at_six_gyr_kpc": 652.6457172536761,
+          "sampled_min_kpc": {
+            "minimum": 69.82265145081557,
+            "p05": 340.1852895062135,
+            "median": 604.1137623686168,
+            "p95": 733.9961554939625,
+            "maximum": 813.3608196787221
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 96.55789063535144,
+            "p05": 343.69409037223767,
+            "median": 673.6275115565628,
+            "p95": 997.5341733982227,
+            "maximum": 1340.6563527980625
+          },
+          "under_300_count": 31,
+          "under_300_draw_index": [
+            24,
+            62,
+            68,
+            106,
+            113,
+            141,
+            167,
+            192,
+            194,
+            236,
+            267,
+            328,
+            366,
+            402,
+            444,
+            496,
+            503,
+            544,
+            566,
+            588,
+            633,
+            645,
+            714,
+            740,
+            809,
+            818,
+            848,
+            870,
+            948,
+            1000,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.002353392762273643,
+          "refinement_max_final_separation_change_kpc": 0.0017641112627870825
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1867.4861713968348,
+          "sampled_min_kpc": {
+            "minimum": 1042.060444190249,
+            "p05": 1265.3165249951019,
+            "median": 1322.7353465554904,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1042.060444190249,
+            "p05": 1531.0424147470662,
+            "median": 1911.2401380278768,
+            "p95": 2286.892820756228,
+            "maximum": 2690.7789988315226
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0016113121396301722,
+          "refinement_max_final_separation_change_kpc": 0.0016113121396301722
+        }
+      },
+      "refined_n": 71,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 620.0848348407009,
+          "direct_time_of_min_gyr": 3.805917142728762,
+          "direct_at_six_gyr_kpc": 710.5611580156714,
+          "sampled_min_kpc": {
+            "minimum": 100.75595527407506,
+            "p05": 397.86264930123025,
+            "median": 626.2647675714327,
+            "p95": 738.8453729885377,
+            "maximum": 816.4333414399622
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 135.57816557730197,
+            "p05": 400.1621232758836,
+            "median": 729.93323226916,
+            "p95": 1054.0082023592113,
+            "maximum": 1390.1148526434267
+          },
+          "under_300_count": 18,
+          "under_300_draw_index": [
+            62,
+            113,
+            167,
+            236,
+            328,
+            366,
+            402,
+            444,
+            544,
+            633,
+            645,
+            714,
+            740,
+            809,
+            848,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.00125145534781268,
+          "refinement_max_final_separation_change_kpc": 0.001515142076129905
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1839.0145334751849,
+          "sampled_min_kpc": {
+            "minimum": 1005.1797767916007,
+            "p05": 1264.6579714562554,
+            "median": 1322.6513862339502,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1005.1797767916007,
+            "p05": 1500.3256018814097,
+            "median": 1883.2399740650515,
+            "p95": 2259.957421446792,
+            "maximum": 2664.389007424717
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0014944472086426686,
+          "refinement_max_final_separation_change_kpc": 0.0014944472086426686
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 656.5627842848058,
+          "direct_time_of_min_gyr": 3.1775677390590107,
+          "direct_at_six_gyr_kpc": 841.0840566247658,
+          "sampled_min_kpc": {
+            "minimum": 198.70418559210353,
+            "p05": 491.16715194202334,
+            "median": 658.5646316955664,
+            "p95": 754.6731386277619,
+            "maximum": 828.5044319385997
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 201.45066242917798,
+            "p05": 522.0360551406728,
+            "median": 852.3114541055518,
+            "p95": 1180.1289517210905,
+            "maximum": 1500.5566963791096
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0010567802599439347,
+          "refinement_max_final_separation_change_kpc": 0.0024839029508427757
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1778.4840204552434,
+          "sampled_min_kpc": {
+            "minimum": 1007.9434370014516,
+            "p05": 1263.4327233694696,
+            "median": 1322.2664088941413,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1007.9434370014516,
+            "p05": 1444.3442592683123,
+            "median": 1822.1493099150719,
+            "p95": 2202.976979313459,
+            "maximum": 2610.1218355030096
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.002032341046174224,
+          "refinement_max_final_separation_change_kpc": 0.002032341046174224
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 656.8397562094038,
+          "direct_time_of_min_gyr": 3.442946725797092,
+          "direct_at_six_gyr_kpc": 774.7048836461304,
+          "sampled_min_kpc": {
+            "minimum": 180.16703116767206,
+            "p05": 488.7440081777394,
+            "median": 659.9390587649682,
+            "p95": 753.8765561954581,
+            "maximum": 824.9895692398946
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 180.16703116767206,
+            "p05": 493.9346409439578,
+            "median": 797.4509695693544,
+            "p95": 1096.1314587279664,
+            "maximum": 1429.9311748531215
+          },
+          "under_300_count": 3,
+          "under_300_draw_index": [
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0008646487715679996,
+          "refinement_max_final_separation_change_kpc": 0.0008646487715679996
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2070.2567700950085,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1498.7972392755241,
+            "p05": 1789.2037533874231,
+            "median": 2090.1432600868266,
+            "p95": 2416.60872412046,
+            "maximum": 2774.938525176519
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0006347573457787803
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 669.3853843648219,
+          "direct_time_of_min_gyr": 3.1878576291896445,
+          "direct_at_six_gyr_kpc": 827.2991725662309,
+          "sampled_min_kpc": {
+            "minimum": 236.963883741259,
+            "p05": 523.6593008443233,
+            "median": 670.7866164759218,
+            "p95": 760.9979289700407,
+            "maximum": 828.4097951907509
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 236.963883741259,
+            "p05": 543.2069894545683,
+            "median": 848.2447152056908,
+            "p95": 1149.8390858749603,
+            "maximum": 1478.006883493728
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0007319454193464026,
+          "refinement_max_final_separation_change_kpc": 0.0007319454193464026
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2038.4271023612896,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1461.4953758010909,
+            "p05": 1753.3200523700177,
+            "median": 2058.2894932892923,
+            "p95": 2387.4525066041483,
+            "maximum": 2748.022356979661
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0003705259912294423
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 689.62089004876,
+          "direct_time_of_min_gyr": 2.77826051034521,
+          "direct_at_six_gyr_kpc": 948.069033607738,
+          "sampled_min_kpc": {
+            "minimum": 365.9127860177418,
+            "p05": 572.3759403617373,
+            "median": 691.3242458366906,
+            "p95": 772.7816041905238,
+            "maximum": 838.8006946229842
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 366.042139075434,
+            "p05": 658.0316685531861,
+            "median": 964.0542439629694,
+            "p95": 1267.1819674180692,
+            "maximum": 1587.178397814496
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.000685144376518565,
+          "refinement_max_final_separation_change_kpc": 0.0008187676630200258
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1973.435038627179,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1384.9523228354462,
+            "p05": 1678.9453514894535,
+            "median": 1993.7022209758024,
+            "p95": 2327.9381829856384,
+            "maximum": 2693.36981814843
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00015483001448046707
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 646.1769124456259,
+          "direct_time_of_min_gyr": 3.586380548410358,
+          "direct_at_six_gyr_kpc": 750.3044268559893,
+          "sampled_min_kpc": {
+            "minimum": 126.65158661688231,
+            "p05": 458.62387514180074,
+            "median": 650.5830989709414,
+            "p95": 749.722866596957,
+            "maximum": 822.8248818329994
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 126.65158661688231,
+            "p05": 463.3156532135252,
+            "median": 772.8726854096055,
+            "p95": 1076.4871405627096,
+            "maximum": 1412.247421164863
+          },
+          "under_300_count": 6,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            645,
+            870,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.001990820905319879,
+          "refinement_max_final_separation_change_kpc": 0.001990820905319879
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2022.9598029861588,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1415.6035709123255,
+            "p05": 1734.7140949002953,
+            "median": 2043.9980821647432,
+            "p95": 2373.5963520012797,
+            "maximum": 2735.8481775395703
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0017712714341087121
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 660.315614227211,
+          "direct_time_of_min_gyr": 3.3079740286001384,
+          "direct_at_six_gyr_kpc": 803.9642643307777,
+          "sampled_min_kpc": {
+            "minimum": 190.38481800972,
+            "p05": 500.07449876476517,
+            "median": 662.52109795272,
+            "p95": 755.8440281652843,
+            "maximum": 825.4479797027983
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 190.38481800972,
+            "p05": 513.4295713330541,
+            "median": 824.8237686394403,
+            "p95": 1130.8827098736379,
+            "maximum": 1460.803006869285
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0012336270607136157,
+          "refinement_max_final_separation_change_kpc": 0.0012336270607136157
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1991.1153049012373,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1385.9290417101436,
+            "p05": 1698.273769943278,
+            "median": 2012.3594611237131,
+            "p95": 2344.2340026746874,
+            "maximum": 2708.700910006511
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0008725435500309686
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 682.827223159244,
+          "direct_time_of_min_gyr": 2.8640708811850786,
+          "direct_at_six_gyr_kpc": 927.1477063110112,
+          "sampled_min_kpc": {
+            "minimum": 329.52926194345736,
+            "p05": 556.2517854424534,
+            "median": 684.2651278071567,
+            "p95": 769.2545039814348,
+            "maximum": 836.4799380630233
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 329.52959229141675,
+            "p05": 631.9412093049987,
+            "median": 942.9028663139051,
+            "p95": 1249.4853603704382,
+            "maximum": 1571.245041109735
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0008195082699558043,
+          "refinement_max_final_separation_change_kpc": 0.000997366639012398
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1925.8346099700113,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1317.2293139223486,
+            "p05": 1624.0979706400726,
+            "median": 1946.6434310239526,
+            "p95": 2286.713657339596,
+            "maximum": 2653.4163915267413
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0003136373211418686
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 593.8347213043556,
+          "direct_time_of_min_gyr": 4.205372585660492,
+          "direct_at_six_gyr_kpc": 652.072395096616,
+          "sampled_min_kpc": {
+            "minimum": 70.62559297211286,
+            "p05": 338.40412188016626,
+            "median": 602.6819679521996,
+            "p95": 733.2016348992506,
+            "maximum": 812.9667196677487
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 98.99056045409499,
+            "p05": 341.837404947102,
+            "median": 673.3348500301968,
+            "p95": 997.3341060393817,
+            "maximum": 1341.0169505624895
+          },
+          "under_300_count": 32,
+          "under_300_draw_index": [
+            24,
+            62,
+            68,
+            106,
+            113,
+            141,
+            167,
+            192,
+            194,
+            236,
+            267,
+            328,
+            366,
+            402,
+            444,
+            477,
+            496,
+            503,
+            544,
+            566,
+            588,
+            633,
+            645,
+            714,
+            740,
+            809,
+            818,
+            848,
+            870,
+            948,
+            1000,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.003724694904050807,
+          "refinement_max_final_separation_change_kpc": 0.001749299828901485
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1821.7638049326545,
+          "sampled_min_kpc": {
+            "minimum": 979.1525814162916,
+            "p05": 1263.7371635826466,
+            "median": 1322.6513862339502,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 979.1525814162916,
+            "p05": 1485.3455948316598,
+            "median": 1847.983136231528,
+            "p95": 2196.8965837588685,
+            "maximum": 2575.2657791404285
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.004647556398595043,
+          "refinement_max_final_separation_change_kpc": 0.004647556398595043
+        }
+      },
+      "refined_n": 70,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 616.5854359162415,
+          "direct_time_of_min_gyr": 3.82662196644153,
+          "direct_at_six_gyr_kpc": 710.0030962381487,
+          "sampled_min_kpc": {
+            "minimum": 103.16664351616923,
+            "p05": 393.8355360313492,
+            "median": 622.7078956276453,
+            "p95": 738.323190551991,
+            "maximum": 815.5805204347918
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 132.363626175322,
+            "p05": 394.8857439547268,
+            "median": 730.2103710371593,
+            "p95": 1055.2381918949625,
+            "maximum": 1391.5837252069289
+          },
+          "under_300_count": 16,
+          "under_300_draw_index": [
+            62,
+            113,
+            167,
+            236,
+            328,
+            366,
+            402,
+            444,
+            633,
+            645,
+            714,
+            809,
+            848,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.0012435544961704181,
+          "refinement_max_final_separation_change_kpc": 0.0015068177613102307
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1790.890195903986,
+          "sampled_min_kpc": {
+            "minimum": 945.4699631747316,
+            "p05": 1263.5968987046394,
+            "median": 1322.4739115958344,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 945.4699631747316,
+            "p05": 1454.888668317893,
+            "median": 1814.5064672266049,
+            "p95": 2168.3270300205327,
+            "maximum": 2547.1830008480433
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.004627919425502114,
+          "refinement_max_final_separation_change_kpc": 0.004627919425502114
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 651.1742826946518,
+          "direct_time_of_min_gyr": 3.227854087572633,
+          "direct_at_six_gyr_kpc": 843.1890894131676,
+          "sampled_min_kpc": {
+            "minimum": 207.00128429992094,
+            "p05": 482.82103358751885,
+            "median": 653.3802658060531,
+            "p95": 751.3944385797445,
+            "maximum": 826.2764921767309
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 211.94595923903992,
+            "p05": 528.9110062966814,
+            "median": 857.7425357072648,
+            "p95": 1178.679263797626,
+            "maximum": 1507.4976432313467
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0006121484544792111,
+          "refinement_max_final_separation_change_kpc": 0.0022875917266560464
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1725.86312794785,
+          "sampled_min_kpc": {
+            "minimum": 961.7639293565493,
+            "p05": 1260.947737462037,
+            "median": 1321.9898533328544,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 961.7639293565493,
+            "p05": 1392.1854769196925,
+            "median": 1748.1436837499184,
+            "p95": 2106.3877289749303,
+            "maximum": 2489.1675378640152
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.002638433104834803,
+          "refinement_max_final_separation_change_kpc": 0.002638433104834803
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 652.2276095417468,
+          "direct_time_of_min_gyr": 2.535394161906049,
+          "direct_at_six_gyr_kpc": 1030.475419038569,
+          "sampled_min_kpc": {
+            "minimum": 374.4741997442796,
+            "p05": 546.1941279672417,
+            "median": 654.2349093597327,
+            "p95": 735.3916236078989,
+            "maximum": 799.9764287386516
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 425.4994973811424,
+            "p05": 732.7183571887557,
+            "median": 1048.835895518477,
+            "p95": 1356.526846659802,
+            "maximum": 1679.6590231105488
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.05380194516646952,
+          "refinement_max_final_separation_change_kpc": 0.09664566832805122
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2044.748560896131,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1439.0360980797336,
+            "p05": 1749.0778804322279,
+            "median": 2083.523172692786,
+            "p95": 2422.2265329389143,
+            "maximum": 2814.2861399395547
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00860797959944648
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 660.9669589669465,
+          "direct_time_of_min_gyr": 2.415698235666379,
+          "direct_at_six_gyr_kpc": 1092.1900328137988,
+          "sampled_min_kpc": {
+            "minimum": 415.20196119682475,
+            "p05": 562.7134146154087,
+            "median": 662.3708859875205,
+            "p95": 741.0063989931867,
+            "maximum": 805.8434675058257
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 485.54251886068687,
+            "p05": 794.0666057789552,
+            "median": 1106.8599010347739,
+            "p95": 1415.753321685237,
+            "maximum": 1730.9659400708933
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.045645806989284665,
+          "refinement_max_final_separation_change_kpc": 0.09890078170769812
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2002.390440546382,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1358.2828429945469,
+            "p05": 1686.665302842827,
+            "median": 2034.8677964918922,
+            "p95": 2383.846803517564,
+            "maximum": 2783.133288156754
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.007164204179389344
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 676.0491316306582,
+          "direct_time_of_min_gyr": 2.207698289020823,
+          "direct_at_six_gyr_kpc": 1226.2502838176524,
+          "sampled_min_kpc": {
+            "minimum": 482.7764710512304,
+            "p05": 589.2372360606001,
+            "median": 676.1769337886569,
+            "p95": 751.4515381544389,
+            "maximum": 815.8912014979218
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 618.7492280918353,
+            "p05": 923.9031044069318,
+            "median": 1236.3506826451335,
+            "p95": 1552.3415112410635,
+            "maximum": 1854.9485128474491
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.03029419489570273,
+          "refinement_max_final_separation_change_kpc": 0.10700085497342116
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1899.6351365356552,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1351.664219782887,
+            "p05": 1615.0147173979476,
+            "median": 1949.2653298277637,
+            "p95": 2300.6375214357463,
+            "maximum": 2710.3721100217617
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.026482396372330186
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 663.2938167772724,
+          "direct_time_of_min_gyr": 2.4022542670558975,
+          "direct_at_six_gyr_kpc": 998.3901244050887,
+          "sampled_min_kpc": {
+            "minimum": 358.2093189001194,
+            "p05": 568.7461686974511,
+            "median": 663.9247847364588,
+            "p95": 743.0791401537348,
+            "maximum": 805.987254830463
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 360.32043148414107,
+            "p05": 697.2325958732754,
+            "median": 1014.4255339302251,
+            "p95": 1328.2150430479128,
+            "maximum": 1657.3045611070158
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06282681109433952,
+          "refinement_max_final_separation_change_kpc": 0.030348972647971095
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1995.8562663649386,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1364.6759671840007,
+            "p05": 1701.1292587320609,
+            "median": 2035.3687678363638,
+            "p95": 2381.8785834978926,
+            "maximum": 2774.82842387995
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0028488636546626367
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 670.7986750647171,
+          "direct_time_of_min_gyr": 2.3025340911708008,
+          "direct_at_six_gyr_kpc": 1068.1454799439339,
+          "sampled_min_kpc": {
+            "minimum": 425.89230075643866,
+            "p05": 580.7256136781235,
+            "median": 671.1498495876413,
+            "p95": 747.5120862251508,
+            "maximum": 811.3257076612856
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 433.85656124318064,
+            "p05": 767.872363023348,
+            "median": 1080.595805311843,
+            "p95": 1392.3983941073868,
+            "maximum": 1715.8029169496103
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.05280036193539672,
+          "refinement_max_final_separation_change_kpc": 0.03210967214977245
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1953.7802866297766,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1286.4704349039541,
+            "p05": 1637.8755935877361,
+            "median": 1986.5689834526863,
+            "p95": 2339.6032846036437,
+            "maximum": 2743.9501733003567
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.004086860284814975,
+          "refinement_max_final_separation_change_kpc": 0.004086860284814975
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 684.006171727819,
+          "direct_time_of_min_gyr": 2.1240380921656095,
+          "direct_at_six_gyr_kpc": 1230.7497505647543,
+          "sampled_min_kpc": {
+            "minimum": 510.8424751285642,
+            "p05": 600.5734077718859,
+            "median": 683.8342936749887,
+            "p95": 757.6229871154986,
+            "maximum": 820.5539925093991
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 598.7071888832323,
+            "p05": 918.1724459476139,
+            "median": 1238.5439677596335,
+            "p95": 1557.509733977853,
+            "maximum": 1864.0173418264558
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06468072029048244,
+          "refinement_max_final_separation_change_kpc": 0.04723662221476843
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1854.8772442549532,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.8516532712006,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1284.921859253118,
+            "p05": 1566.6572729786292,
+            "median": 1903.4932366679345,
+            "p95": 2262.890204640388,
+            "maximum": 2673.3903058820047
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.003390578631979224,
+          "refinement_max_final_separation_change_kpc": 0.006973974458105658
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 638.7627823820951,
+          "direct_time_of_min_gyr": 3.0663540568132985,
+          "direct_at_six_gyr_kpc": 804.380653574817,
+          "sampled_min_kpc": {
+            "minimum": 162.72300586221584,
+            "p05": 451.58264355582486,
+            "median": 643.3704261374203,
+            "p95": 744.8299753484748,
+            "maximum": 819.9422529942859
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 201.1255610343852,
+            "p05": 484.4984687186572,
+            "median": 823.5713797586366,
+            "p95": 1147.8964648325323,
+            "maximum": 1485.9032951633455
+          },
+          "under_300_count": 6,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            645,
+            870,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.025677964717260693,
+          "refinement_max_final_separation_change_kpc": 0.014237819909340033
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1776.9017696599246,
+          "sampled_min_kpc": {
+            "minimum": 905.2034052874079,
+            "p05": 1262.4763107788453,
+            "median": 1322.2101438854352,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 905.2034052874079,
+            "p05": 1443.1729114885059,
+            "median": 1817.3034477740584,
+            "p95": 2199.172692587701,
+            "maximum": 2605.498792021005
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0026510046329804027,
+          "refinement_max_final_separation_change_kpc": 0.0026510046329804027
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 652.8361882857516,
+          "direct_time_of_min_gyr": 2.94,
+          "direct_at_six_gyr_kpc": 872.7854518457459,
+          "sampled_min_kpc": {
+            "minimum": 215.78785127781128,
+            "p05": 497.2958724145195,
+            "median": 656.2604283231987,
+            "p95": 753.1124105970647,
+            "maximum": 828.3107520402341
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 230.67077169849622,
+            "p05": 553.0790422629464,
+            "median": 887.6230116448326,
+            "p95": 1214.2042778412358,
+            "maximum": 1542.292357648199
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.017589935953822078,
+          "refinement_max_final_separation_change_kpc": 0.015326709162764018
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1736.0866514102465,
+          "sampled_min_kpc": {
+            "minimum": 856.2638070980481,
+            "p05": 1260.947737462037,
+            "median": 1321.9093500569452,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 856.2638070980481,
+            "p05": 1376.7284037934753,
+            "median": 1771.6601956560949,
+            "p95": 2159.4870126628043,
+            "maximum": 2573.9552626205477
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0006424741196724426,
+          "refinement_max_final_separation_change_kpc": 0.0013867757638763578
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 678.8081882557814,
+          "direct_time_of_min_gyr": 2.754855740147744,
+          "direct_at_six_gyr_kpc": 1027.7009452710035,
+          "sampled_min_kpc": {
+            "minimum": 343.1775981120718,
+            "p05": 561.9506786218636,
+            "median": 682.0355934683494,
+            "p95": 769.1422104319282,
+            "maximum": 835.6602338600107
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 354.67843092360437,
+            "p05": 697.1245010823524,
+            "median": 1037.594176169388,
+            "p95": 1370.6524262505052,
+            "maximum": 1683.9079612392388
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.01718384942398643,
+          "refinement_max_final_separation_change_kpc": 0.01626061706224391
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1638.2393812642206,
+          "sampled_min_kpc": {
+            "minimum": 925.8163526356412,
+            "p05": 1251.8275724925827,
+            "median": 1321.6494147862572,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 925.8163526356412,
+            "p05": 1319.7469896161444,
+            "median": 1692.7006534262189,
+            "p95": 2077.125711916889,
+            "maximum": 2500.800566306183
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0016793650868294208,
+          "refinement_max_final_separation_change_kpc": 0.004578880062808821
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 651.5448414816843,
+          "direct_time_of_min_gyr": 2.540326773416933,
+          "direct_at_six_gyr_kpc": 1034.3944407394672,
+          "sampled_min_kpc": {
+            "minimum": 374.3048095840283,
+            "p05": 545.3364715195634,
+            "median": 653.5110038831181,
+            "p95": 734.7922479819622,
+            "maximum": 799.5664440450581
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 430.1000833757419,
+            "p05": 735.5992890310005,
+            "median": 1051.1905161181132,
+            "p95": 1361.186165777729,
+            "maximum": 1683.7915418540922
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.053616541479641455,
+          "refinement_max_final_separation_change_kpc": 0.09751294416116707
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1974.1203840686583,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1270.6113407975884,
+            "p05": 1669.4336589216207,
+            "median": 1993.86844092717,
+            "p95": 2316.900215827312,
+            "maximum": 2684.5288034954683
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.008115236046933205,
+          "refinement_max_final_separation_change_kpc": 0.008115236046933205
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 659.7161308301763,
+          "direct_time_of_min_gyr": 2.4249918408242506,
+          "direct_at_six_gyr_kpc": 1101.554704996884,
+          "sampled_min_kpc": {
+            "minimum": 413.833183375402,
+            "p05": 561.2027839486,
+            "median": 661.279427685059,
+            "p95": 740.2657815035247,
+            "maximum": 805.0807324982018
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 496.73754325304446,
+            "p05": 800.7759855035778,
+            "median": 1115.818361736784,
+            "p95": 1423.161243496726,
+            "maximum": 1741.8148445575996
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.045070884391122945,
+          "refinement_max_final_separation_change_kpc": 0.10029571167058293
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1893.7340609245102,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1329.2347477874218,
+            "p05": 1598.5760132159896,
+            "median": 1925.5842291114036,
+            "p95": 2270.216870595643,
+            "maximum": 2646.915442047913
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.007937394280361332
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 673.9279885485764,
+          "direct_time_of_min_gyr": 2.2248691469429773,
+          "direct_at_six_gyr_kpc": 1250.5365258009565,
+          "sampled_min_kpc": {
+            "minimum": 478.3469098922908,
+            "p05": 586.467232821143,
+            "median": 674.488217851313,
+            "p95": 750.3641232437226,
+            "maximum": 814.568337582815
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 643.6432037839386,
+            "p05": 949.6760064010323,
+            "median": 1261.4041047441183,
+            "p95": 1579.6215033714643,
+            "maximum": 1883.3081453217762
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.030401401158428598,
+          "refinement_max_final_separation_change_kpc": 0.11049879280790265
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1859.9197850861508,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.6513862339502,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1272.0266133368875,
+            "p05": 1554.5105271037232,
+            "median": 1879.8347084520644,
+            "p95": 2202.7193352417316,
+            "maximum": 2541.9829135454174
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0035638077770272503,
+          "refinement_max_final_separation_change_kpc": 0.026920639122181456
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 662.6485925921255,
+          "direct_time_of_min_gyr": 2.407751852660101,
+          "direct_at_six_gyr_kpc": 1000.913860398101,
+          "sampled_min_kpc": {
+            "minimum": 360.2278936412127,
+            "p05": 567.7555610344741,
+            "median": 663.3459950580706,
+            "p95": 742.3931439334511,
+            "maximum": 805.584475448659
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 363.8184048782426,
+            "p05": 700.5239947131449,
+            "median": 1018.230123303667,
+            "p95": 1331.268911933907,
+            "maximum": 1660.5595905189598
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06351619871304592,
+          "refinement_max_final_separation_change_kpc": 0.03041335422562952
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1929.025526485685,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.4058812563794,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1206.0774808638055,
+            "p05": 1620.4938332371478,
+            "median": 1948.4469463344585,
+            "p95": 2279.422429885592,
+            "maximum": 2646.714317373068
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0028998480715927144,
+          "refinement_max_final_separation_change_kpc": 0.0028998480715927144
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 669.6114019796678,
+          "direct_time_of_min_gyr": 2.312197679894731,
+          "direct_at_six_gyr_kpc": 1075.8743524741865,
+          "sampled_min_kpc": {
+            "minimum": 427.61739247139406,
+            "p05": 579.2004602957659,
+            "median": 670.0786772978737,
+            "p95": 746.773392340861,
+            "maximum": 810.5779639361565
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 442.54736947101077,
+            "p05": 771.1698656080698,
+            "median": 1089.5170402829901,
+            "p95": 1400.9607378771566,
+            "maximum": 1725.1444331575533
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.05347865330827517,
+          "refinement_max_final_separation_change_kpc": 0.03224455936799586
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1848.4348613528673,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.4058812563794,
+            "median": 1322.7353465554904,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1266.0973171811677,
+            "p05": 1547.9367674248856,
+            "median": 1879.8495000645685,
+            "p95": 2230.4149439780977,
+            "maximum": 2609.3248053570724
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0023613663993273803,
+          "refinement_max_final_separation_change_kpc": 0.005415242800609121
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 681.9815621652517,
+          "direct_time_of_min_gyr": 2.141330809642373,
+          "direct_at_six_gyr_kpc": 1250.7932887665063,
+          "sampled_min_kpc": {
+            "minimum": 505.4012850310331,
+            "p05": 597.9302416372839,
+            "median": 682.0220042944519,
+            "p95": 756.7577333767944,
+            "maximum": 819.2599626891454
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 626.3182720875778,
+            "p05": 939.0395450310486,
+            "median": 1259.4941543641564,
+            "p95": 1579.3139284995527,
+            "maximum": 1896.0262880018631
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06514674393810083,
+          "refinement_max_final_separation_change_kpc": 0.049471851595626504
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1817.1295740077198,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1265.6259966311864,
+            "median": 1322.6004797828723,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1213.0912405732868,
+            "p05": 1508.035116915125,
+            "median": 1836.3919440244142,
+            "p95": 2164.1899927324894,
+            "maximum": 2510.6704334238498
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0029712064094837842,
+          "refinement_max_final_separation_change_kpc": 0.0029712064094837842
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 637.6194667244179,
+          "direct_time_of_min_gyr": 3.0712091338057657,
+          "direct_at_six_gyr_kpc": 806.2921184210901,
+          "sampled_min_kpc": {
+            "minimum": 164.16816937911634,
+            "p05": 450.3203370940855,
+            "median": 642.3563130340294,
+            "p95": 743.918775118644,
+            "maximum": 819.3030788208915
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 203.38309401993078,
+            "p05": 485.7316089788612,
+            "median": 827.4542486756372,
+            "p95": 1150.9376719812826,
+            "maximum": 1488.1715478722151
+          },
+          "under_300_count": 6,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            645,
+            870,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.02508192552153332,
+          "refinement_max_final_separation_change_kpc": 0.014236763189273915
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1729.5939886537765,
+          "sampled_min_kpc": {
+            "minimum": 772.2591841213209,
+            "p05": 1260.947737462037,
+            "median": 1321.9093500569452,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 772.2591841213209,
+            "p05": 1380.1803199489862,
+            "median": 1748.7065033883214,
+            "p95": 2102.668252964673,
+            "maximum": 2484.9248100352193
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.004778637655931561,
+          "refinement_max_final_separation_change_kpc": 0.004778637655931561
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 650.7264789173781,
+          "direct_time_of_min_gyr": 2.94966690652669,
+          "direct_at_six_gyr_kpc": 878.0172625802257,
+          "sampled_min_kpc": {
+            "minimum": 219.60945073198477,
+            "p05": 493.29355404885746,
+            "median": 654.5532010884376,
+            "p95": 752.0713661119885,
+            "maximum": 827.3553294360927
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 244.19299910120597,
+            "p05": 559.894515822055,
+            "median": 890.5032747019956,
+            "p95": 1218.9560329804822,
+            "maximum": 1549.378954075791
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.020130996482350838,
+          "refinement_max_final_separation_change_kpc": 0.015169626897431954
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1647.4346106925557,
+          "sampled_min_kpc": {
+            "minimum": 872.5469143677198,
+            "p05": 1255.4046859612731,
+            "median": 1321.2563830683428,
+            "p95": 1379.661685950621,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 872.5469143677198,
+            "p05": 1314.4302215071264,
+            "median": 1684.2083715075114,
+            "p95": 2050.878816922405,
+            "maximum": 2445.977152256284
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.002052516821777317,
+          "refinement_max_final_separation_change_kpc": 0.0026214931438062195
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 674.9951509934992,
+          "direct_time_of_min_gyr": 2.77,
+          "direct_at_six_gyr_kpc": 1041.9373783728183,
+          "sampled_min_kpc": {
+            "minimum": 343.93105293463185,
+            "p05": 556.2526297446963,
+            "median": 678.692445139757,
+            "p95": 767.4661033309119,
+            "maximum": 834.6055039286948
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 384.1993364802714,
+            "p05": 712.7038469971724,
+            "median": 1050.8811021342954,
+            "p95": 1385.4800131200855,
+            "maximum": 1709.022246076515
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.015280602009511313,
+          "refinement_max_final_separation_change_kpc": 0.01450171018200308
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1615.1214241935318,
+          "sampled_min_kpc": {
+            "minimum": 895.5252544051777,
+            "p05": 1244.9122751585794,
+            "median": 1320.849679911831,
+            "p95": 1379.5576832723784,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 895.5252544051777,
+            "p05": 1273.5670487734635,
+            "median": 1634.2193274487367,
+            "p95": 1980.8664692651287,
+            "maximum": 2344.3338668330243
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0010410133904770191,
+          "refinement_max_final_separation_change_kpc": 0.0023426094837759592
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 716.7586756797091,
+          "direct_time_of_min_gyr": 3.5287028830217597,
+          "direct_at_six_gyr_kpc": 805.5260707704621,
+          "sampled_min_kpc": {
+            "minimum": 302.00665467115846,
+            "p05": 543.9004903160209,
+            "median": 714.7034763322929,
+            "p95": 822.2988908037776,
+            "maximum": 905.0272552329211
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 302.00665467115846,
+            "p05": 544.6099372316711,
+            "median": 826.4627968202462,
+            "p95": 1124.142047030248,
+            "maximum": 1451.4855351641572
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0003227336192708208,
+          "refinement_max_final_separation_change_kpc": 0.0003227336192708208
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2186.8410090939415,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1671.1874877246328,
+            "p05": 1904.3470529713572,
+            "median": 2224.146785213218,
+            "p95": 2561.829509024756,
+            "maximum": 2939.0056100588918
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0001412248057022225
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 730.6624554318595,
+          "direct_time_of_min_gyr": 3.1957306131128793,
+          "direct_at_six_gyr_kpc": 860.1727332202496,
+          "sampled_min_kpc": {
+            "minimum": 345.97804217566323,
+            "p05": 581.8586653865863,
+            "median": 728.1146773778621,
+            "p95": 829.7501413028909,
+            "maximum": 911.5381412988268
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 345.97804217566323,
+            "p05": 593.1255208111913,
+            "median": 878.4882298898126,
+            "p95": 1181.5612632039,
+            "maximum": 1500.3534391158341
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0003637300666810006,
+          "refinement_max_final_separation_change_kpc": 0.0003637300666810006
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2156.6326813732067,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1632.917613105241,
+            "p05": 1868.4380557626534,
+            "median": 2194.694408402679,
+            "p95": 2534.725643961365,
+            "maximum": 2913.4798065789
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 9.086649015443982e-05
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 751.5488344322922,
+          "direct_time_of_min_gyr": 2.695895686739492,
+          "direct_at_six_gyr_kpc": 983.6487045662959,
+          "sampled_min_kpc": {
+            "minimum": 456.744287942502,
+            "p05": 637.712328131094,
+            "median": 749.2165158268149,
+            "p95": 839.4109791447627,
+            "maximum": 921.5951016172108
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 456.744287942502,
+            "p05": 701.9685251340616,
+            "median": 996.6259982127617,
+            "p95": 1299.6828278819528,
+            "maximum": 1608.7539640603513
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.00048231031519208045,
+          "refinement_max_final_separation_change_kpc": 0.0007038679607376253
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2094.9557921553774,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1554.1432351212322,
+            "p05": 1797.5762380709214,
+            "median": 2132.663726851585,
+            "p95": 2480.7610011438674,
+            "maximum": 2861.7356412594786
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00015928052152958116
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 706.4675493930956,
+          "direct_time_of_min_gyr": 3.705227643752152,
+          "direct_at_six_gyr_kpc": 781.5836072083448,
+          "sampled_min_kpc": {
+            "minimum": 252.61696765377175,
+            "p05": 512.6336482560289,
+            "median": 706.0272421552374,
+            "p95": 817.2159612270276,
+            "maximum": 902.1894440297349
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 252.61696765377175,
+            "p05": 513.5766471504307,
+            "median": 802.6812421321616,
+            "p95": 1104.9213579546636,
+            "maximum": 1434.043474752401
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0005694361454970931,
+          "refinement_max_final_separation_change_kpc": 0.0005694361454970931
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2139.375941467225,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1610.747514671546,
+            "p05": 1855.2354876283746,
+            "median": 2176.9210912316184,
+            "p95": 2518.873949409087,
+            "maximum": 2899.4398946879596
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0003395642686427891
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 722.3132564795485,
+          "direct_time_of_min_gyr": 3.335432021916148,
+          "direct_at_six_gyr_kpc": 837.2668175454236,
+          "sampled_min_kpc": {
+            "minimum": 301.32739844964766,
+            "p05": 557.8185625446087,
+            "median": 720.4556432278522,
+            "p95": 824.8350766495771,
+            "maximum": 909.1422333769144
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 301.32739844964766,
+            "p05": 564.4962703964939,
+            "median": 857.0668821072734,
+            "p95": 1163.156789663611,
+            "maximum": 1483.3152426631848
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.000540848048387943,
+          "refinement_max_final_separation_change_kpc": 0.000540848048387943
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2109.162582825549,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1574.075893719902,
+            "p05": 1822.0734600275623,
+            "median": 2147.680139090882,
+            "p95": 2491.9579469774053,
+            "maximum": 2873.7670573167784
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00020438405726963538
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 745.704123035297,
+          "direct_time_of_min_gyr": 2.7881007876533963,
+          "direct_at_six_gyr_kpc": 962.997319118149,
+          "sampled_min_kpc": {
+            "minimum": 420.3609889178575,
+            "p05": 623.1968939612101,
+            "median": 743.635626864122,
+            "p95": 835.9263183358746,
+            "maximum": 919.7920945640043
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 420.3609889178575,
+            "p05": 676.9800389263277,
+            "median": 975.4814372195938,
+            "p95": 1285.286138957264,
+            "maximum": 1592.7155708738553
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0006545606692043293,
+          "refinement_max_final_separation_change_kpc": 0.0007467566090326727
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2047.2243339568456,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1500.2971834491811,
+            "p05": 1748.028732461665,
+            "median": 2085.1527819407834,
+            "p95": 2436.6439613319717,
+            "maximum": 2821.5959759207403
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0001693817855539237
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 653.4898474622837,
+          "direct_time_of_min_gyr": 4.514066143322131,
+          "direct_at_six_gyr_kpc": 683.7332402778238,
+          "sampled_min_kpc": {
+            "minimum": 64.82013299429649,
+            "p05": 378.7507395976136,
+            "median": 659.2286587823243,
+            "p95": 799.6948349850957,
+            "maximum": 889.1835445726119
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 80.55559982329343,
+            "p05": 378.7507395976136,
+            "median": 708.4473514057687,
+            "p95": 1027.7196092884278,
+            "maximum": 1363.6472723018317
+          },
+          "under_300_count": 19,
+          "under_300_draw_index": [
+            62,
+            113,
+            167,
+            194,
+            236,
+            328,
+            366,
+            402,
+            444,
+            503,
+            633,
+            645,
+            714,
+            740,
+            809,
+            848,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.001738070781556189,
+          "refinement_max_final_separation_change_kpc": 0.0042889526179124005
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1938.6411963028036,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.443237257446,
+            "median": 1349.6168542164949,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1239.5228145834549,
+            "p05": 1614.223702366972,
+            "median": 1979.703657478096,
+            "p95": 2346.416824541401,
+            "maximum": 2737.0268357556897
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0013196171146319102,
+          "refinement_max_final_separation_change_kpc": 0.0013196171146319102
+        }
+      },
+      "refined_n": 71,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 680.5863937374344,
+          "direct_time_of_min_gyr": 3.9736653892611065,
+          "direct_at_six_gyr_kpc": 743.8198480334992,
+          "sampled_min_kpc": {
+            "minimum": 105.61720669741875,
+            "p05": 437.7795032415917,
+            "median": 682.2365661205915,
+            "p95": 807.1204027118745,
+            "maximum": 898.3450542522061
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 105.61720669741875,
+            "p05": 437.7795032415917,
+            "median": 764.0086523558193,
+            "p95": 1085.9722998833392,
+            "maximum": 1414.5931915563542
+          },
+          "under_300_count": 9,
+          "under_300_draw_index": [
+            62,
+            113,
+            328,
+            402,
+            645,
+            714,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.004669642112403949,
+          "refinement_max_final_separation_change_kpc": 0.004669642112403949
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1909.1718901331167,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.443237257446,
+            "median": 1349.6168542164949,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1240.3513118126618,
+            "p05": 1584.448949440269,
+            "median": 1950.1917974508447,
+            "p95": 2319.8757169142386,
+            "maximum": 2710.7991991443914
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.003405568158314054,
+          "refinement_max_final_separation_change_kpc": 0.003405568158314054
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 717.9386583819413,
+          "direct_time_of_min_gyr": 3.1944354046956724,
+          "direct_at_six_gyr_kpc": 879.1846599430953,
+          "sampled_min_kpc": {
+            "minimum": 262.77054887228815,
+            "p05": 547.2498259690526,
+            "median": 716.3200586794883,
+            "p95": 823.8007517467954,
+            "maximum": 911.8645922852223
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 262.77054887228815,
+            "p05": 565.1961442685907,
+            "median": 892.0022128370732,
+            "p95": 1221.7996664247653,
+            "maximum": 1535.80859138768
+          },
+          "under_300_count": 3,
+          "under_300_draw_index": [
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0016830490843062762,
+          "refinement_max_final_separation_change_kpc": 0.0016830490843062762
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1847.1799490181736,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.2781885908328,
+            "median": 1349.562966401846,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1210.8942099769645,
+            "p05": 1514.9773787936842,
+            "median": 1887.6951698965972,
+            "p95": 2263.1087431559326,
+            "maximum": 2656.8733826156863
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.000881946376466658,
+          "refinement_max_final_separation_change_kpc": 0.000881946376466658
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 715.0251921514248,
+          "direct_time_of_min_gyr": 3.5565433917868443,
+          "direct_at_six_gyr_kpc": 802.9590986731787,
+          "sampled_min_kpc": {
+            "minimum": 295.1864931550949,
+            "p05": 540.6839048949208,
+            "median": 713.4028210951212,
+            "p95": 821.08387350801,
+            "maximum": 904.3574128821177
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 295.1864931550949,
+            "p05": 540.9353908307523,
+            "median": 824.3862228350652,
+            "p95": 1122.5239137584165,
+            "maximum": 1450.902004354338
+          },
+          "under_300_count": 1,
+          "under_300_draw_index": [
+            402
+          ],
+          "refinement_max_min_change_kpc": 0.00036356045887941946,
+          "refinement_max_final_separation_change_kpc": 0.00036356045887941946
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2100.6543692880127,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1565.1826295927233,
+            "p05": 1822.1129584085154,
+            "median": 2123.485093203476,
+            "p95": 2446.7858092493657,
+            "maximum": 2802.845420616317
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00013012198314754642
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 727.7710739083542,
+          "direct_time_of_min_gyr": 3.2440791088429637,
+          "direct_at_six_gyr_kpc": 855.5881663600986,
+          "sampled_min_kpc": {
+            "minimum": 333.8426630691657,
+            "p05": 576.4351444949257,
+            "median": 725.6244809437023,
+            "p95": 827.0860315115693,
+            "maximum": 910.3854990977408
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 333.8426630691657,
+            "p05": 584.6552738474584,
+            "median": 876.7562484408103,
+            "p95": 1179.436073204856,
+            "maximum": 1499.7918614506343
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0004344233026358779,
+          "refinement_max_final_separation_change_kpc": 0.0004344233026358779
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2069.3029363250503,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1524.710553298799,
+            "p05": 1785.513917816106,
+            "median": 2091.8052160904144,
+            "p95": 2418.877689963952,
+            "maximum": 2776.265022407689
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 9.386012766299245e-05
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 747.4214931529754,
+          "direct_time_of_min_gyr": 2.767558965875698,
+          "direct_at_six_gyr_kpc": 977.1498589218218,
+          "sampled_min_kpc": {
+            "minimum": 432.36210785392603,
+            "p05": 631.7058317398746,
+            "median": 745.4316372686574,
+            "p95": 836.4713653481776,
+            "maximum": 919.8435377629888
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 432.36210785392603,
+            "p05": 694.5378257443734,
+            "median": 992.7564694294026,
+            "p95": 1297.4530984380888,
+            "maximum": 1610.7521099272246
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0005832524793163429,
+          "refinement_max_final_separation_change_kpc": 0.0007286594379820599
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2005.3544532625983,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1443.6938834546202,
+            "p05": 1714.9637540080857,
+            "median": 2028.2179803227796,
+            "p95": 2362.7708279002236,
+            "maximum": 2722.2945554524813
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 9.824126027524471e-05
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 704.5794249061628,
+          "direct_time_of_min_gyr": 3.7329388678358852,
+          "direct_at_six_gyr_kpc": 779.1232650297661,
+          "sampled_min_kpc": {
+            "minimum": 245.59091196619175,
+            "p05": 509.02655510766584,
+            "median": 704.9371347387194,
+            "p95": 816.3385555628473,
+            "maximum": 901.4884555767112
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 245.59091196619175,
+            "p05": 509.95017766735214,
+            "median": 800.896382205588,
+            "p95": 1103.7296529083512,
+            "maximum": 1433.550653873323
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0006283184471556069,
+          "refinement_max_final_separation_change_kpc": 0.0006283184471556069
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2056.404399863153,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1509.512325323561,
+            "p05": 1777.3906293650925,
+            "median": 2078.6668081333673,
+            "p95": 2407.645751969155,
+            "maximum": 2764.7945495816716
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0003237404216633877
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 719.1723165491298,
+          "direct_time_of_min_gyr": 3.3842927724204435,
+          "direct_at_six_gyr_kpc": 832.9216190885705,
+          "sampled_min_kpc": {
+            "minimum": 289.2138173021235,
+            "p05": 553.4256771041918,
+            "median": 717.5443430432501,
+            "p95": 824.2353423156312,
+            "maximum": 907.9377226440337
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 289.2138173021235,
+            "p05": 556.451187277482,
+            "median": 854.403192106533,
+            "p95": 1160.3253170841347,
+            "maximum": 1482.9600976779138
+          },
+          "under_300_count": 1,
+          "under_300_draw_index": [
+            402
+          ],
+          "refinement_max_min_change_kpc": 0.0006306585391939734,
+          "refinement_max_final_separation_change_kpc": 0.0006306585391939734
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2024.8363306494953,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1468.4549134352344,
+            "p05": 1742.688108832531,
+            "median": 2046.9030211949412,
+            "p95": 2379.679605731965,
+            "maximum": 2737.946460716674
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00022834520291326044
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 741.2607601048782,
+          "direct_time_of_min_gyr": 2.8617141350816078,
+          "direct_at_six_gyr_kpc": 957.120068672405,
+          "sampled_min_kpc": {
+            "minimum": 397.12017523090856,
+            "p05": 616.0408513870534,
+            "median": 738.4739171494676,
+            "p95": 833.5984273471945,
+            "maximum": 917.9685916671217
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 397.12017523090856,
+            "p05": 669.9258532714904,
+            "median": 972.7323058589199,
+            "p95": 1282.5675780634315,
+            "maximum": 1595.2754638586655
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0006940441974165878,
+          "refinement_max_final_separation_change_kpc": 0.000771923209185843
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1960.226026186904,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1387.0132144110812,
+            "p05": 1668.7278628237343,
+            "median": 1982.144061529174,
+            "p95": 2321.160695082285,
+            "maximum": 2683.269798085605
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.00011802385097325896
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 651.0763010762334,
+          "direct_time_of_min_gyr": 4.525729335738874,
+          "direct_at_six_gyr_kpc": 681.8562781063243,
+          "sampled_min_kpc": {
+            "minimum": 66.1040950388991,
+            "p05": 377.49040772514377,
+            "median": 657.6115344761938,
+            "p95": 798.5807667722881,
+            "maximum": 888.354280758807
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 75.35985512485738,
+            "p05": 378.64488040175314,
+            "median": 706.9374309200376,
+            "p95": 1027.6044056909716,
+            "maximum": 1363.5696844587455
+          },
+          "under_300_count": 19,
+          "under_300_draw_index": [
+            62,
+            113,
+            167,
+            194,
+            236,
+            328,
+            366,
+            402,
+            444,
+            503,
+            633,
+            645,
+            714,
+            740,
+            809,
+            848,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.002119505134359656,
+          "refinement_max_final_separation_change_kpc": 0.003764650753311116
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1870.0102883990055,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.443237257446,
+            "median": 1349.6168542164949,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1173.7441363976423,
+            "p05": 1565.1383694319804,
+            "median": 1889.4904079347552,
+            "p95": 2240.483384218276,
+            "maximum": 2608.627968705079
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.002984211649391,
+          "refinement_max_final_separation_change_kpc": 0.002984211649391
+        }
+      },
+      "refined_n": 70,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 676.4370808704078,
+          "direct_time_of_min_gyr": 4.012221255692296,
+          "direct_at_six_gyr_kpc": 740.7422576345589,
+          "sampled_min_kpc": {
+            "minimum": 105.1195918262804,
+            "p05": 434.01744735666426,
+            "median": 678.414788268542,
+            "p95": 805.6798094289389,
+            "maximum": 896.9196927056329
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 105.1195918262804,
+            "p05": 434.68719442492306,
+            "median": 762.367693810228,
+            "p95": 1088.1628584136774,
+            "maximum": 1415.1853616390645
+          },
+          "under_300_count": 10,
+          "under_300_draw_index": [
+            62,
+            113,
+            167,
+            328,
+            402,
+            645,
+            714,
+            870,
+            948,
+            1023
+          ],
+          "refinement_max_min_change_kpc": 0.004724246254639297,
+          "refinement_max_final_separation_change_kpc": 0.004724246254639297
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1838.1283668410329,
+          "sampled_min_kpc": {
+            "minimum": 1164.4410067041736,
+            "p05": 1277.1660148610363,
+            "median": 1349.562966401846,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1164.4410067041736,
+            "p05": 1530.5851595227757,
+            "median": 1857.9710624814525,
+            "p95": 2211.7713198643255,
+            "maximum": 2580.6610158156373
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.004106206368987841,
+          "refinement_max_final_separation_change_kpc": 0.004106206368987841
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": false,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 712.0917301630756,
+          "direct_time_of_min_gyr": 3.267734053104066,
+          "direct_at_six_gyr_kpc": 876.4846113803866,
+          "sampled_min_kpc": {
+            "minimum": 247.81490815352262,
+            "p05": 540.8349483396927,
+            "median": 710.9819912598753,
+            "p95": 822.1726089130407,
+            "maximum": 909.7290346715505
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 247.81490815352262,
+            "p05": 564.5267651807269,
+            "median": 892.6661398317387,
+            "p95": 1223.7709469558592,
+            "maximum": 1542.0199766058774
+          },
+          "under_300_count": 3,
+          "under_300_draw_index": [
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.0018594161510918639,
+          "refinement_max_final_separation_change_kpc": 0.0018594161510918639
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1771.4775569956662,
+          "sampled_min_kpc": {
+            "minimum": 1122.1102773708974,
+            "p05": 1273.5808673492131,
+            "median": 1349.039819792043,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1122.1102773708974,
+            "p05": 1456.5359435440682,
+            "median": 1793.0152511166411,
+            "p95": 2151.6310816160167,
+            "maximum": 2522.8805496116006
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0010936089122424164,
+          "refinement_max_final_separation_change_kpc": 0.0010936089122424164
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 703.7579851557465,
+          "direct_time_of_min_gyr": 2.6002326618738767,
+          "direct_at_six_gyr_kpc": 1029.703852544999,
+          "sampled_min_kpc": {
+            "minimum": 413.0965426956816,
+            "p05": 593.1616458996058,
+            "median": 702.6373431387909,
+            "p95": 796.3541279588688,
+            "maximum": 878.1775985819079
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 423.4784914893762,
+            "p05": 728.795850990592,
+            "median": 1050.3901332518185,
+            "p95": 1364.8380314790663,
+            "maximum": 1688.803393371254
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06295228340735548,
+          "refinement_max_final_separation_change_kpc": 0.09628594594471451
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2091.36195833423,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1525.122796482672,
+            "p05": 1794.2843647084626,
+            "median": 2130.809463729829,
+            "p95": 2468.5271307730527,
+            "maximum": 2852.8103003990063
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0039423820596766745
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 712.7660752960222,
+          "direct_time_of_min_gyr": 2.458986870820213,
+          "direct_at_six_gyr_kpc": 1095.5529149957931,
+          "sampled_min_kpc": {
+            "minimum": 464.03531269824487,
+            "p05": 609.5407087430631,
+            "median": 710.6523740033263,
+            "p95": 802.0210527490974,
+            "maximum": 884.0874959618782
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 490.92688675289554,
+            "p05": 793.2722205359923,
+            "median": 1111.2192313296418,
+            "p95": 1425.4552653833446,
+            "maximum": 1742.1302294250145
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.050629935805716286,
+          "refinement_max_final_separation_change_kpc": 0.09889242339204429
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2049.3925987365537,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1443.834580387994,
+            "p05": 1728.1280270556206,
+            "median": 2081.4795817383447,
+            "p95": 2432.197461584422,
+            "maximum": 2821.9886954972353
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.006531886244829366
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 727.9324179469763,
+          "direct_time_of_min_gyr": 2.22,
+          "direct_at_six_gyr_kpc": 1238.4448681635392,
+          "sampled_min_kpc": {
+            "minimum": 542.9778299357004,
+            "p05": 633.85301121199,
+            "median": 726.9939331818886,
+            "p95": 812.6596532428022,
+            "maximum": 894.0212184551201
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 637.6077060135686,
+            "p05": 930.949873247501,
+            "median": 1248.724729161675,
+            "p95": 1573.1520273215872,
+            "maximum": 1870.789750089138
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.029729205826470206,
+          "refinement_max_final_separation_change_kpc": 0.10713529925192233
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1947.2865288277183,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1410.686528142653,
+            "p05": 1664.854661241262,
+            "median": 1999.4822324806166,
+            "p95": 2357.386563173512,
+            "maximum": 2749.6924336165607
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0265294479709155
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 715.7537975133394,
+          "direct_time_of_min_gyr": 2.433093543448057,
+          "direct_at_six_gyr_kpc": 1010.05697516357,
+          "sampled_min_kpc": {
+            "minimum": 387.43344186487957,
+            "p05": 615.3618148789684,
+            "median": 714.7382358693621,
+            "p95": 803.8880169355667,
+            "maximum": 884.5479521279885
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 387.43344186487957,
+            "p05": 708.1973093719118,
+            "median": 1028.909262169931,
+            "p95": 1345.0070235850849,
+            "maximum": 1672.7522285249295
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06819258028701825,
+          "refinement_max_final_separation_change_kpc": 0.035965269074154094
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2045.3877639398083,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1462.1640210454216,
+            "p05": 1747.766548811429,
+            "median": 2085.275321831125,
+            "p95": 2428.8880886757133,
+            "maximum": 2814.5181054251652
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0021071456660592958
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 723.2558811160384,
+          "direct_time_of_min_gyr": 2.32,
+          "direct_at_six_gyr_kpc": 1083.7643782276675,
+          "sampled_min_kpc": {
+            "minimum": 467.15370518896157,
+            "p05": 626.1915221543406,
+            "median": 722.4744072683479,
+            "p95": 809.0073005507256,
+            "maximum": 889.8396270208091
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 467.15370518896157,
+            "p05": 779.687925880095,
+            "median": 1097.5049457066234,
+            "p95": 1412.0196573576889,
+            "maximum": 1733.3323830575505
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.055753669882506074,
+          "refinement_max_final_separation_change_kpc": 0.037610861205962465
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2003.5706222190497,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1381.8694110174984,
+            "p05": 1683.222700828927,
+            "median": 2035.1125644488968,
+            "p95": 2391.5211924217556,
+            "maximum": 2783.9506775677733
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.0030163346618792275
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 736.2279848611628,
+          "direct_time_of_min_gyr": 2.1211588927764464,
+          "direct_at_six_gyr_kpc": 1255.2643296789934,
+          "sampled_min_kpc": {
+            "minimum": 576.9969045262218,
+            "p05": 646.3059340978028,
+            "median": 735.351861155724,
+            "p95": 820.269665636994,
+            "maximum": 898.8415494236478
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 642.6138142118366,
+            "p05": 944.2483782757039,
+            "median": 1262.9106399511702,
+            "p95": 1587.6442090531125,
+            "maximum": 1894.1793869751016
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0680071557728752,
+          "refinement_max_final_separation_change_kpc": 0.05099411885657901
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1905.4784762315007,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1367.6323262839421,
+            "p05": 1615.2437362782086,
+            "median": 1956.190297475655,
+            "p95": 2316.755553751736,
+            "maximum": 2713.8640635314305
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.006974364001962385
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 694.9706667097871,
+          "direct_time_of_min_gyr": 3.131660726775449,
+          "direct_at_six_gyr_kpc": 822.7480483574919,
+          "sampled_min_kpc": {
+            "minimum": 153.87563568834983,
+            "p05": 493.0855213845575,
+            "median": 693.9681237609341,
+            "p95": 808.291429350264,
+            "maximum": 901.6566005711679
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 153.87563568834983,
+            "p05": 501.1375783776977,
+            "median": 844.0000348898863,
+            "p95": 1170.9610878632845,
+            "maximum": 1504.6286473984894
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.02134808108866082,
+          "refinement_max_final_separation_change_kpc": 0.015064457269545528
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1842.543123257911,
+          "sampled_min_kpc": {
+            "minimum": 1093.977493349317,
+            "p05": 1277.1660148610363,
+            "median": 1349.4606301242566,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1093.977493349317,
+            "p05": 1515.3395022275424,
+            "median": 1885.53571063972,
+            "p95": 2256.47128512558,
+            "maximum": 2650.4026599117883
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0013463485979627876,
+          "refinement_max_final_separation_change_kpc": 0.0013463485979627876
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 709.240805584677,
+          "direct_time_of_min_gyr": 2.98,
+          "direct_at_six_gyr_kpc": 895.3344676374746,
+          "sampled_min_kpc": {
+            "minimum": 226.5707368430184,
+            "p05": 542.0073807033777,
+            "median": 709.7169403093237,
+            "p95": 819.6655150112223,
+            "maximum": 908.4046336606298
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 226.5707368430184,
+            "p05": 576.4958707541066,
+            "median": 911.0440166211012,
+            "p95": 1241.740120886065,
+            "maximum": 1563.013220126973
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.023171920774814225,
+          "refinement_max_final_separation_change_kpc": 0.014881032437330077
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1800.747469146891,
+          "sampled_min_kpc": {
+            "minimum": 1050.3501446077294,
+            "p05": 1271.1438292597368,
+            "median": 1349.2654605013017,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1050.3501446077294,
+            "p05": 1451.8235943957964,
+            "median": 1839.2039877766101,
+            "p95": 2216.3135647785134,
+            "maximum": 2618.9705287944125
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0008896938825273537,
+          "refinement_max_final_separation_change_kpc": 0.001479147818599813
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 735.1458358254639,
+          "direct_time_of_min_gyr": 2.774193165032858,
+          "direct_at_six_gyr_kpc": 1059.598165806619,
+          "sampled_min_kpc": {
+            "minimum": 407.20524678415705,
+            "p05": 612.1645586564232,
+            "median": 734.6116508792659,
+            "p95": 832.4976299205356,
+            "maximum": 914.0261887870307
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 407.20524678415705,
+            "p05": 729.9254634002899,
+            "median": 1068.6437465216832,
+            "p95": 1408.1045699826336,
+            "maximum": 1717.5228745851573
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.01251755619978212,
+          "refinement_max_final_separation_change_kpc": 0.015719125646000975
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1701.6414982070835,
+          "sampled_min_kpc": {
+            "minimum": 1085.2332636530996,
+            "p05": 1267.6200676079027,
+            "median": 1348.3552306974632,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1085.2332636530996,
+            "p05": 1384.724446048768,
+            "median": 1757.1324112427194,
+            "p95": 2135.4958794030695,
+            "maximum": 2545.8490999607607
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.00060626591334767,
+          "refinement_max_final_separation_change_kpc": 0.004771097032971738
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 703.0038059882663,
+          "direct_time_of_min_gyr": 2.6068808648576964,
+          "direct_at_six_gyr_kpc": 1032.9250696611814,
+          "sampled_min_kpc": {
+            "minimum": 412.995655622106,
+            "p05": 592.446055208519,
+            "median": 701.859298607088,
+            "p95": 795.6992332945314,
+            "maximum": 877.7444403769955
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 425.84241010027176,
+            "p05": 731.3213017172139,
+            "median": 1053.3905138077012,
+            "p95": 1366.932621706283,
+            "maximum": 1692.6546632301008
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.062329191448043275,
+          "refinement_max_final_separation_change_kpc": 0.09705987487859602
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2001.3859455317663,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1326.463988171706,
+            "p05": 1694.904536259452,
+            "median": 2021.0009037091374,
+            "p95": 2346.54369658703,
+            "maximum": 2711.1382923925603
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0031906478022847296,
+          "refinement_max_final_separation_change_kpc": 0.003612976737031204
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 711.4075970082652,
+          "direct_time_of_min_gyr": 2.4712542731431477,
+          "direct_at_six_gyr_kpc": 1103.5929052057227,
+          "sampled_min_kpc": {
+            "minimum": 462.46403093525896,
+            "p05": 607.5434204320022,
+            "median": 709.5917885864982,
+            "p95": 801.529239152572,
+            "maximum": 883.2917540559362
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 498.24448779573225,
+            "p05": 794.2345171745668,
+            "median": 1119.5221782313838,
+            "p95": 1433.155547007584,
+            "maximum": 1752.4465182062486
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.04961443107828245,
+          "refinement_max_final_separation_change_kpc": 0.09966322842080899
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1920.173482817629,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1364.2333916008681,
+            "p05": 1619.6182214009982,
+            "median": 1954.5235788171626,
+            "p95": 2300.7219050540975,
+            "maximum": 2673.691901056713
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.007869264931741782
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 0.75,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 725.6944606605001,
+          "direct_time_of_min_gyr": 2.2425431925890433,
+          "direct_at_six_gyr_kpc": 1259.7717549121057,
+          "sampled_min_kpc": {
+            "minimum": 537.2710764955121,
+            "p05": 629.9719789328306,
+            "median": 724.9373235466512,
+            "p95": 810.7755957749583,
+            "maximum": 892.6720530510253
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 644.7216599092204,
+            "p05": 947.6722372051538,
+            "median": 1270.8014825856692,
+            "p95": 1596.4968381637068,
+            "maximum": 1911.621338584962
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.03002933284824394,
+          "refinement_max_final_separation_change_kpc": 0.1111938751098478
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1889.3343112992397,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.562966401846,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1326.3334776066793,
+            "p05": 1588.9350854328268,
+            "median": 1909.8439126550825,
+            "p95": 2237.982989614181,
+            "maximum": 2569.241717616436
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0018738054268396809,
+          "refinement_max_final_separation_change_kpc": 0.026620374340609487
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 715.0613330241498,
+          "direct_time_of_min_gyr": 2.44,
+          "direct_at_six_gyr_kpc": 1011.6283804550471,
+          "sampled_min_kpc": {
+            "minimum": 387.60400084863136,
+            "p05": 614.151942721915,
+            "median": 713.998654478816,
+            "p95": 803.5322218253505,
+            "maximum": 884.1289258466364
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 387.60400084863136,
+            "p05": 710.51463744137,
+            "median": 1030.4144249576307,
+            "p95": 1348.3503621821847,
+            "maximum": 1675.633650686809
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.06927487770633434,
+          "refinement_max_final_separation_change_kpc": 0.03607398620397362
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1958.3815552325275,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.443237257446,
+            "median": 1349.872170003814,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1270.2823539726437,
+            "p05": 1649.8834963422005,
+            "median": 1977.9371893407088,
+            "p95": 2308.923479376247,
+            "maximum": 2674.2005931708386
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0018541431941230258,
+          "refinement_max_final_separation_change_kpc": 0.0018541431941230258
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 721.9983383855492,
+          "direct_time_of_min_gyr": 2.3325562174549734,
+          "direct_at_six_gyr_kpc": 1089.7099759311402,
+          "sampled_min_kpc": {
+            "minimum": 469.5761997308639,
+            "p05": 624.928035786983,
+            "median": 720.8187062911825,
+            "p95": 808.0970154585183,
+            "maximum": 889.070975897853
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 469.9701945812645,
+            "p05": 787.0645207764497,
+            "median": 1104.881338846405,
+            "p95": 1422.1071161632142,
+            "maximum": 1741.9354628413373
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.05663078099428276,
+          "refinement_max_final_separation_change_kpc": 0.0378317608431189
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1876.748960381049,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.6064372113806,
+            "median": 1349.562966401846,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1316.6165987541187,
+            "p05": 1577.196193429321,
+            "median": 1912.6890322815304,
+            "p95": 2262.1949790276485,
+            "maximum": 2636.945592299562
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0010999762068877317,
+          "refinement_max_final_separation_change_kpc": 0.005068286152209112
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 734.133271126845,
+          "direct_time_of_min_gyr": 2.1435334368496255,
+          "direct_at_six_gyr_kpc": 1271.1635486975092,
+          "sampled_min_kpc": {
+            "minimum": 570.3745477116473,
+            "p05": 642.8339999515935,
+            "median": 733.5152149539163,
+            "p95": 818.4849487429851,
+            "maximum": 897.5388776198516
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 649.2942694159194,
+            "p05": 958.6802793915361,
+            "median": 1279.1134768881775,
+            "p95": 1606.6805284328082,
+            "maximum": 1932.1223531177698
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0700770397679662,
+          "refinement_max_final_separation_change_kpc": 0.053182212577439714
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1848.3456297925757,
+          "sampled_min_kpc": {
+            "minimum": 1168.4963469064446,
+            "p05": 1277.443237257446,
+            "median": 1349.4606301242566,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1272.5748248703483,
+            "p05": 1541.6993493794064,
+            "median": 1870.3171927526632,
+            "p95": 2201.0461925894233,
+            "maximum": 2538.6982159010695
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0018656182519407594,
+          "refinement_max_final_separation_change_kpc": 0.0027874983361471095
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 1.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 693.6906867271074,
+          "direct_time_of_min_gyr": 3.140195380974551,
+          "direct_at_six_gyr_kpc": 823.4471501001858,
+          "sampled_min_kpc": {
+            "minimum": 157.3158535670201,
+            "p05": 490.5517378812815,
+            "median": 692.7822949563702,
+            "p95": 808.084381708124,
+            "maximum": 900.9618852919485
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 157.31715224386946,
+            "p05": 499.60791904841636,
+            "median": 845.9664154707032,
+            "p95": 1175.6905579099905,
+            "maximum": 1506.4620658530243
+          },
+          "under_300_count": 4,
+          "under_300_draw_index": [
+            113,
+            328,
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.02154402542561229,
+          "refinement_max_final_separation_change_kpc": 0.014439392069903079
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1771.060176260035,
+          "sampled_min_kpc": {
+            "minimum": 939.0532515524757,
+            "p05": 1272.661729721367,
+            "median": 1348.8618882284945,
+            "p95": 1425.2160729294155,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 939.0532515524757,
+            "p05": 1430.23463659283,
+            "median": 1790.2757274512278,
+            "p95": 2144.0177979942637,
+            "maximum": 2516.398093050234
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0014822599597437147,
+          "refinement_max_final_separation_change_kpc": 0.0014822599597437147
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 2.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 706.9218565897439,
+          "direct_time_of_min_gyr": 2.991982052026409,
+          "direct_at_six_gyr_kpc": 898.3297075798873,
+          "sampled_min_kpc": {
+            "minimum": 231.91559599598054,
+            "p05": 537.9316600199247,
+            "median": 707.7964463179926,
+            "p95": 817.8536768773776,
+            "maximum": 907.759751696259
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 231.91559599598054,
+            "p05": 578.1521514628446,
+            "median": 915.340338198356,
+            "p95": 1247.1187475292666,
+            "maximum": 1569.2414815353131
+          },
+          "under_300_count": 2,
+          "under_300_draw_index": [
+            402,
+            948
+          ],
+          "refinement_max_min_change_kpc": 0.021395635558747017,
+          "refinement_max_final_separation_change_kpc": 0.014864902040244488
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1686.2167042208446,
+          "sampled_min_kpc": {
+            "minimum": 1029.6668850888761,
+            "p05": 1267.9841460696643,
+            "median": 1348.2114186667282,
+            "p95": 1424.8220449481094,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1029.6668850888761,
+            "p05": 1375.730241654156,
+            "median": 1723.5745503560452,
+            "p95": 2091.4057662420955,
+            "maximum": 2477.360957540251
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0013754068124853802,
+          "refinement_max_final_separation_change_kpc": 0.002734124458129372
+        }
+      },
+      "refined_n": 68,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "both_updates",
+      "satellites": true,
+      "M31_PM": "supergiants2025",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 731.0357307853214,
+          "direct_time_of_min_gyr": 2.790191363342691,
+          "direct_at_six_gyr_kpc": 1068.7174216235896,
+          "sampled_min_kpc": {
+            "minimum": 410.796109645398,
+            "p05": 608.9589826590625,
+            "median": 730.8740765256234,
+            "p95": 829.7752561560638,
+            "maximum": 913.060303512827
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 412.75728443501225,
+            "p05": 743.322690921402,
+            "median": 1080.2611647366607,
+            "p95": 1418.503587065954,
+            "maximum": 1750.8487800829862
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.018543140422536908,
+          "refinement_max_final_separation_change_kpc": 0.013630371771910177
+        },
+        "M31": {
+          "direct_min_kpc": 1349.9477641638687,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1655.6136084010911,
+          "sampled_min_kpc": {
+            "minimum": 1006.9886502108731,
+            "p05": 1260.6656606510257,
+            "median": 1347.2829746058314,
+            "p95": 1423.4103130951924,
+            "maximum": 1534.336268342964
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1006.9886502108731,
+            "p05": 1327.0021383908704,
+            "median": 1674.7424374386153,
+            "p95": 2021.8274504949477,
+            "maximum": 2375.737326624369
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.000702580345887327,
+          "refinement_max_final_separation_change_kpc": 0.0022929783096969913
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    }
+  ],
+  "cosmology": [
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": -0.0004557530363290545,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 675.3556403762464,
+          "direct_time_of_min_gyr": 2.27,
+          "direct_at_six_gyr_kpc": 1082.4899081945969,
+          "sampled_min_kpc": {
+            "minimum": 438.46102538162637,
+            "p05": 586.9761066833961,
+            "median": 675.4069878390023,
+            "p95": 752.1100811073022,
+            "maximum": 814.5547031825106
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 444.57129819151123,
+            "p05": 780.0789541002051,
+            "median": 1095.4984024415885,
+            "p95": 1408.7820983340835,
+            "maximum": 1735.644990653736
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.050988418423798976,
+          "refinement_max_final_separation_change_kpc": 0.03340548434448465
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2011.1567499098046,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1346.2894298041986,
+            "p05": 1694.6025128748645,
+            "median": 2043.3085162550226,
+            "p95": 2400.290080035095,
+            "maximum": 2803.5118348101682
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.003993201164348648
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": 0.0004557530363290545,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 675.3594332013181,
+          "direct_time_of_min_gyr": 2.27,
+          "direct_at_six_gyr_kpc": 1082.76693477898,
+          "sampled_min_kpc": {
+            "minimum": 438.72131282316224,
+            "p05": 587.0230209250761,
+            "median": 675.4155759085171,
+            "p95": 752.1101809017798,
+            "maximum": 814.5547804693531
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 444.7643108674163,
+            "p05": 780.2854037252505,
+            "median": 1095.8007685337225,
+            "p95": 1409.106467158941,
+            "maximum": 1736.0383735921143
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.050881202180335094,
+          "refinement_max_final_separation_change_kpc": 0.033398303510807636
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 2012.1484908167765,
+          "sampled_min_kpc": {
+            "minimum": 1177.6580268955138,
+            "p05": 1267.6366483677484,
+            "median": 1322.9613863780169,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 1347.2956721632686,
+            "p05": 1695.5676414591735,
+            "median": 2044.3041369591433,
+            "p95": 2401.3570688868044,
+            "maximum": 2804.5770287145356
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0,
+          "refinement_max_final_separation_change_kpc": 0.003989373419244657
+        }
+      },
+      "refined_n": 67,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "paired": true,
+      "final_plus_minus_kpc": {
+        "MW": {
+          "minimum": 0.17156586751025316,
+          "p05": 0.2260051126370854,
+          "median": 0.2837335999620336,
+          "p95": 0.34275842755711206,
+          "maximum": 0.3941288250407524
+        },
+        "M31": {
+          "minimum": 0.8201948571397679,
+          "p05": 0.9089643967918164,
+          "median": 0.9953805661554043,
+          "p95": 1.0721135103553705,
+          "maximum": 1.126822146820814
+        }
+      },
+      "minimum_plus_minus_kpc": {
+        "MW": {
+          "minimum": 0.0,
+          "p05": 2.543792542155643e-05,
+          "median": 0.0032736346485648937,
+          "p95": 0.04039330460744849,
+          "maximum": 0.2978651539220891
+        },
+        "M31": {
+          "minimum": 0.0,
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        }
+      },
+      "any_300kpc_label_changes": 0,
+      "paired_refinement_max_difference_kpc": {
+        "minimum": 0.00010834492434241838,
+        "at_six_gyr": 1.0677603540898417e-05
+      }
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": -0.0004557530363290545,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 685.0665769904507,
+          "direct_time_of_min_gyr": 2.7352716166898046,
+          "direct_at_six_gyr_kpc": 1039.2062432764858,
+          "sampled_min_kpc": {
+            "minimum": 354.16928631743116,
+            "p05": 569.814107984048,
+            "median": 688.357645974488,
+            "p95": 772.363282971617,
+            "maximum": 837.8636471255891
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 361.59951020680205,
+            "p05": 707.0506308134856,
+            "median": 1049.5366368953482,
+            "p95": 1381.9866250292862,
+            "maximum": 1699.754788336027
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.01841515511421221,
+          "refinement_max_final_separation_change_kpc": 0.015742026865837033
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1696.3723227947044,
+          "sampled_min_kpc": {
+            "minimum": 995.0959372193948,
+            "p05": 1259.216641410475,
+            "median": 1321.8821028191664,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 995.0959372193948,
+            "p05": 1379.0039002203393,
+            "median": 1752.3922099592642,
+            "p95": 2137.342894950993,
+            "maximum": 2560.8297235257337
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0009602127408925298,
+          "refinement_max_final_separation_change_kpc": 0.004436320107060965
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": 0.0004557530363290545,
+      "summary": {
+        "MW": {
+          "direct_min_kpc": 685.0870213484318,
+          "direct_time_of_min_gyr": 2.7346308733029656,
+          "direct_at_six_gyr_kpc": 1039.4378223272156,
+          "sampled_min_kpc": {
+            "minimum": 354.39446254554986,
+            "p05": 569.8721385490985,
+            "median": 688.3701412684064,
+            "p95": 772.363282971617,
+            "maximum": 837.8636471255891
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 361.7195981384634,
+            "p05": 707.2791089055017,
+            "median": 1049.725756205295,
+            "p95": 1382.220258703993,
+            "maximum": 1700.0886793572142
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.01845945248106773,
+          "refinement_max_final_separation_change_kpc": 0.015726516227914544
+        },
+        "M31": {
+          "direct_min_kpc": 1323.2498010806614,
+          "direct_time_of_min_gyr": 0.0,
+          "direct_at_six_gyr_kpc": 1697.3787186908628,
+          "sampled_min_kpc": {
+            "minimum": 996.2142879661322,
+            "p05": 1259.216641410475,
+            "median": 1321.8821028191664,
+            "p95": 1379.7302126784778,
+            "maximum": 1463.3928538033674
+          },
+          "sampled_at_six_gyr_kpc": {
+            "minimum": 996.2142879661322,
+            "p05": 1380.007186378265,
+            "median": 1753.4084625637433,
+            "p95": 2138.415287595819,
+            "maximum": 2561.899316529902
+          },
+          "under_300_count": 0,
+          "under_300_draw_index": [],
+          "refinement_max_min_change_kpc": 0.0009615068963739759,
+          "refinement_max_final_separation_change_kpc": 0.004428506259046117
+        }
+      },
+      "refined_n": 66,
+      "refined_threshold_changes": 0
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "paired": true,
+      "final_plus_minus_kpc": {
+        "MW": {
+          "minimum": 0.09314766324575885,
+          "p05": 0.16633015739420784,
+          "median": 0.23859925269925952,
+          "p95": 0.303221253053698,
+          "maximum": 0.35797659846775787
+        },
+        "M31": {
+          "minimum": 0.8186600482092672,
+          "p05": 0.9163860853897973,
+          "median": 1.0091021910750442,
+          "p95": 1.0955616913761672,
+          "maximum": 1.1440812683410968
+        }
+      },
+      "minimum_plus_minus_kpc": {
+        "MW": {
+          "minimum": 0.0,
+          "p05": 0.0,
+          "median": 0.019313833046339823,
+          "p95": 0.10054825186247103,
+          "maximum": 0.3034154191028051
+        },
+        "M31": {
+          "minimum": 0.0,
+          "p05": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 1.1264656319747246
+        }
+      },
+      "any_300kpc_label_changes": 0,
+      "paired_refinement_max_difference_kpc": {
+        "minimum": 0.00014654736889951891,
+        "at_six_gyr": 1.5510637922488968e-05
+      }
+    }
+  ],
+  "adaptive_checks": [
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": null,
+      "index": 0,
+      "max_min_diff_kpc": 0.0011041353542395882,
+      "max_end_diff_kpc": 0.0021375569599513256
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": null,
+      "index": 406,
+      "max_min_diff_kpc": 0.00024019830289034871,
+      "max_end_diff_kpc": 0.0018657509554032004
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": null,
+      "index": 402,
+      "max_min_diff_kpc": 0.0025725262074161037,
+      "max_end_diff_kpc": 0.0013883372440659514
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": 0.0004557530363290545,
+      "index": 0,
+      "max_min_diff_kpc": 0.00102671723561798,
+      "max_end_diff_kpc": 0.0022586895365748205
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": 0.0004557530363290545,
+      "index": 406,
+      "max_min_diff_kpc": 0.00022956037366839155,
+      "max_end_diff_kpc": 0.0019791869669916196
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 1.0,
+      "M31_mass_1e12": 2.0,
+      "delta": 0.0004557530363290545,
+      "index": 402,
+      "max_min_diff_kpc": 0.00259755757866742,
+      "max_end_diff_kpc": 0.0016364895799938495
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": null,
+      "index": 0,
+      "max_min_diff_kpc": 0.00048555508124081825,
+      "max_end_diff_kpc": 0.001055583318702702
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": null,
+      "index": 402,
+      "max_min_diff_kpc": 0.0014545806441788045,
+      "max_end_diff_kpc": 0.0012307531848705366
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": null,
+      "index": 402,
+      "max_min_diff_kpc": 0.0014545806441788045,
+      "max_end_diff_kpc": 0.0012307531848705366
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": 0.0004557530363290545,
+      "index": 0,
+      "max_min_diff_kpc": 0.000597041483160865,
+      "max_end_diff_kpc": 0.0010400514272532746
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": 0.0004557530363290545,
+      "index": 402,
+      "max_min_diff_kpc": 0.0015548667162761376,
+      "max_end_diff_kpc": 0.0012205287055166991
+    },
+    {
+      "tucana": "HST",
+      "satellites": true,
+      "M31_PM": "Santos2023",
+      "MW_mass_1e12": 2.0,
+      "M31_mass_1e12": 4.0,
+      "delta": 0.0004557530363290545,
+      "index": 402,
+      "max_min_diff_kpc": 0.0015548667162761376,
+      "max_end_diff_kpc": 0.0012205287055166991
+    }
+  ]
+}

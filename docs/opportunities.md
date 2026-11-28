@@ -1,5 +1,11 @@
 # Opportunities and next decision
 
+## 2026-11-28 — Testing Tucana's earlier environment
+
+The HST velocity supplies a sharp present-day component. The timed passage calculation now tests the two published M31 halos, including uncertainty in Tucana's radial velocity, without fixing M31's transverse motion. These results have the substance of a short, reproducible methods and application note. The HST team already published the astrometry and their own recent non-encounter result. Journal-level originality of the finite-time comparison requires a focused review of orbital time-of-flight bounds, and independent scientific review remains outstanding. [Derivation, observed inputs and checks](tucana_passage.md) · [Published HST result](https://arxiv.org/html/2509.11299v2#S4.SS6)
+
+The highest-value physical question is whether early torques in an assembling Local Group can produce a Tucana-like galaxy with the measured velocity after a real M31 passage. A cosmological simulation with histories of both primary galaxies and subhalo membership could count matched analogs that crossed 300 kpc. Matching on distance, measured velocity component and host mass before inspecting the crossing label would test how much early companions change the central-force inference. In the present-day sky, an independent determination of the great-circle proper motion can directly retest the 11 Gyr threshold of −51 µas/yr. The cosmological histories tested so far shift the modeled six-Gyr separation by about 1 kpc even as the orbit constraints reject an entire class of central flights. [Moving-host results](../results/tucana_passage/moving_hosts.json) · [Earlier physical-history audit](physical_history_audit.md)
+
 ## Current priorities — 2026-11-17, after the population prediction
 
 The [phase/population extension](escape_population.md) supplies quantitative

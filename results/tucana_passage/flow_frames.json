@@ -1,0 +1,1585 @@
+{
+  "apex_galactic_kms": {
+    "archived": [
+      -12.710789423572677,
+      317.29102922440507,
+      -35.60536489796145
+    ],
+    "Courteau_van_den_Bergh_1999": [
+      -47.75233995500303,
+      301.49640872017807,
+      -21.345480965702343
+    ]
+  },
+  "solar_apex_source": "https://arxiv.org/abs/astro-ph/9903298",
+  "rows": [
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 225.57861456870356,
+      "literature_residual_kms": 207.60662371706013,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.71959049907116,
+        207.4777641676124,
+        238.83676680692315
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 222.81573360984282,
+      "literature_residual_kms": 205.2426400901342,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.32255413194704,
+        205.10752022072776,
+        236.5088357560901
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 220.31757878547623,
+      "literature_residual_kms": 203.10790760719712,
+      "literature_apex_only_residual_percentiles_kms": [
+        172.1528218616163,
+        202.98257623380977,
+        234.41427900416713
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 216.43073132820962,
+      "literature_residual_kms": 199.79525479626287,
+      "literature_apex_only_residual_percentiles_kms": [
+        168.888876825497,
+        199.7315384073877,
+        231.23843493151617
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 230.25036415871037,
+      "literature_residual_kms": 212.8962603970996,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.91280591494694,
+        212.71288893947627,
+        244.1063587353562
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 227.6143316143012,
+      "literature_residual_kms": 210.64837572931992,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.67599469902044,
+        210.48049062991788,
+        241.95390896110823
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 225.2203683739275,
+      "literature_residual_kms": 208.60895874864326,
+      "literature_apex_only_residual_percentiles_kms": [
+        177.62932502429177,
+        208.4729130236271,
+        239.9524667310002
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 221.4803218823757,
+      "literature_residual_kms": 205.43034100012716,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.33667041704655,
+        205.3254842816815,
+        236.85138045444893
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 233.91385994782524,
+      "literature_residual_kms": 217.26642148190942,
+      "literature_apex_only_residual_percentiles_kms": [
+        186.22556501560487,
+        217.05433995509196,
+        248.55363314793067
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 231.47108673901818,
+      "literature_residual_kms": 215.18705188259088,
+      "literature_apex_only_residual_percentiles_kms": [
+        184.0587485256339,
+        215.010413668058,
+        246.4923188686861
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 229.22952546219878,
+      "literature_residual_kms": 213.2806564632445,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.0772826278996,
+        213.12086637297398,
+        244.65341288650188
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 225.69510236296165,
+      "literature_residual_kms": 210.28164118320996,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.04139850641582,
+        210.13680040688718,
+        241.71760666039003
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 221.7434758632012,
+      "literature_residual_kms": 203.65668319970158,
+      "literature_apex_only_residual_percentiles_kms": [
+        172.819804090348,
+        203.5543420895895,
+        234.88403175047983
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 219.21382632208633,
+      "literature_residual_kms": 201.53787528227568,
+      "literature_apex_only_residual_percentiles_kms": [
+        170.64313476505396,
+        201.43451039611531,
+        232.82998385419998
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 216.90707212204916,
+      "literature_residual_kms": 199.60444043064928,
+      "literature_apex_only_residual_percentiles_kms": [
+        168.66660066696895,
+        199.51063137868502,
+        230.9544024741197
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 213.28734956427277,
+      "literature_residual_kms": 196.5729162013083,
+      "literature_apex_only_residual_percentiles_kms": [
+        165.69772704773564,
+        196.54257504366933,
+        228.04686638319893
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 226.7613266216354,
+      "literature_residual_kms": 209.3866872003906,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.43371648652078,
+        209.2330897250664,
+        240.6378100105757
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 224.35642723390336,
+      "literature_residual_kms": 207.37573924807657,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.4276668601282,
+        207.22890256888917,
+        238.70124869388658
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 222.15028289024295,
+      "literature_residual_kms": 205.52904610092074,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.59687395881465,
+        205.4125582266039,
+        236.89846068188325
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 218.66951865781036,
+      "literature_residual_kms": 202.61677578965808,
+      "literature_apex_only_residual_percentiles_kms": [
+        171.55199113228642,
+        202.5314560370826,
+        234.0711140902175
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 230.54517086807851,
+      "literature_residual_kms": 214.00123781432646,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.97593062697834,
+        213.8227942267674,
+        245.30626969434135
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 228.36076721769277,
+      "literature_residual_kms": 212.17566269081198,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.04446168550038,
+        212.03197159230155,
+        243.51456686495843
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 226.32524799617448,
+      "literature_residual_kms": 210.47213874675097,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.3024565043055,
+        210.33397361349535,
+        241.88286274608774
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 223.06971765391577,
+      "literature_residual_kms": 207.74838065841593,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.52350991898734,
+        207.59813498025125,
+        239.23946823649774
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 218.3373693201013,
+      "literature_residual_kms": 200.1433976639732,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.34508818480455,
+        200.0624234035449,
+        231.36441312891074
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 216.00530451858037,
+      "literature_residual_kms": 198.23295685272961,
+      "literature_apex_only_residual_percentiles_kms": [
+        167.389026674266,
+        198.16271101448152,
+        229.54156002986528
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 213.86107597777885,
+      "literature_residual_kms": 196.47100155228475,
+      "literature_apex_only_residual_percentiles_kms": [
+        165.60981800341912,
+        196.41690898295633,
+        227.83044823658227
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 210.4687985072601,
+      "literature_residual_kms": 193.67962860493392,
+      "literature_apex_only_residual_percentiles_kms": [
+        162.85613778125676,
+        193.67912348020334,
+        225.16156121477854
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 223.63380370889962,
+      "literature_residual_kms": 206.23402038377517,
+      "literature_apex_only_residual_percentiles_kms": [
+        175.29855610833866,
+        206.09909712454672,
+        237.5142400998131
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 221.4256407619983,
+      "literature_residual_kms": 204.42518399455565,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.49205596272333,
+        204.30193727519853,
+        235.7673050973725
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 219.37974495024505,
+      "literature_residual_kms": 202.74330977799644,
+      "literature_apex_only_residual_percentiles_kms": [
+        171.81753802876565,
+        202.65946169217426,
+        234.17228925767031
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 216.12084296881108,
+      "literature_residual_kms": 200.05953431961058,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.00917061766867,
+        199.99428741868175,
+        231.5327841581742
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 227.49963917102912,
+      "literature_residual_kms": 211.0374642432144,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.99470489403475,
+        210.8985565953239,
+        242.37202627392816
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 225.53627034373008,
+      "literature_residual_kms": 209.42922847088929,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.28926350725507,
+        209.29586821511168,
+        240.80393808654617
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 223.67743713407833,
+      "literature_residual_kms": 207.89993037372471,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.74131327128268,
+        207.78192207269518,
+        239.30928028867194
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 220.6617870320596,
+      "literature_residual_kms": 205.41340659134005,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.20021138513312,
+        205.28301554387775,
+        236.9218440746379
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 212.33379187577617,
+      "literature_residual_kms": 193.9381797411723,
+      "literature_apex_only_residual_percentiles_kms": [
+        163.16289909433476,
+        193.89777930121642,
+        225.17828210123955
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 210.33333510888446,
+      "literature_residual_kms": 192.379003044052,
+      "literature_apex_only_residual_percentiles_kms": [
+        161.6138146545519,
+        192.3488838062363,
+        223.7252023405252
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 208.46255219620858,
+      "literature_residual_kms": 190.9068367632875,
+      "literature_apex_only_residual_percentiles_kms": [
+        160.10793419364438,
+        190.88909985098906,
+        222.29325222171514
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 205.45404032782858,
+      "literature_residual_kms": 188.5224646049589,
+      "literature_apex_only_residual_percentiles_kms": [
+        157.72286748773521,
+        188.56093219626257,
+        220.0085802413264
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 218.05556934840578,
+      "literature_residual_kms": 200.59555839025282,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.7119998575793,
+        200.50055088936085,
+        231.9155250358619
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 216.1798572637037,
+      "literature_residual_kms": 199.1293657023612,
+      "literature_apex_only_residual_percentiles_kms": [
+        168.22881758853183,
+        199.05102402938655,
+        230.49705526614977
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 214.40540829213396,
+      "literature_residual_kms": 197.72762783984774,
+      "literature_apex_only_residual_percentiles_kms": [
+        166.8349343997671,
+        197.6872451396071,
+        229.1931840348325
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 211.523415009143,
+      "literature_residual_kms": 195.43342027691608,
+      "literature_apex_only_residual_percentiles_kms": [
+        164.42135502150177,
+        195.40160094224228,
+        226.92842909881492
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 222.02134501027578,
+      "literature_residual_kms": 205.68125155494724,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.6142994750822,
+        205.5873534648601,
+        237.0379665310133
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 220.43229339706556,
+      "literature_residual_kms": 204.44181526646972,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.33105920102875,
+        204.33825489827075,
+        235.8754422924261
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 218.8735078577591,
+      "literature_residual_kms": 203.2091222388609,
+      "literature_apex_only_residual_percentiles_kms": [
+        172.0931006080836,
+        203.1370864141437,
+        234.67821721872744
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 216.26660592967215,
+      "literature_residual_kms": 201.12805541970505,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.9435174816945,
+        201.030797631453,
+        232.78427671797795
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 207.03353507313005,
+      "literature_residual_kms": 188.44543417999665,
+      "literature_apex_only_residual_percentiles_kms": [
+        157.76557474762186,
+        188.46570999778805,
+        219.73296300655664
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 205.31186220640924,
+      "literature_residual_kms": 187.18332158825618,
+      "literature_apex_only_residual_percentiles_kms": [
+        156.50264851980413,
+        187.2030468237673,
+        218.55389707092604
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 203.67157293996584,
+      "literature_residual_kms": 185.9568508857251,
+      "literature_apex_only_residual_percentiles_kms": [
+        155.203470119918,
+        185.97610682020132,
+        217.36612061765956
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 200.9875147898045,
+      "literature_residual_kms": 183.91855728475528,
+      "literature_apex_only_residual_percentiles_kms": [
+        153.14979013223297,
+        183.98538782517284,
+        215.43139634771967
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 213.06442423935624,
+      "literature_residual_kms": 195.53419603562836,
+      "literature_apex_only_residual_percentiles_kms": [
+        164.69986297141895,
+        195.4796760958631,
+        226.88450668216908
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 211.47058981668818,
+      "literature_residual_kms": 194.3598270715981,
+      "literature_apex_only_residual_percentiles_kms": [
+        163.49622120821428,
+        194.31762322926642,
+        225.7584934418726
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 209.9268578415753,
+      "literature_residual_kms": 193.19727997942076,
+      "literature_apex_only_residual_percentiles_kms": [
+        162.34462998660115,
+        193.20330422528602,
+        224.69281301160123
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 207.36615186523335,
+      "literature_residual_kms": 191.23670960565593,
+      "literature_apex_only_residual_percentiles_kms": [
+        160.27160289626417,
+        191.2332703501225,
+        222.77712397531212
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 217.0806660153325,
+      "literature_residual_kms": 200.8261800984999,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.80541760265626,
+        200.7576884379343,
+        232.23935433324965
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 215.8088004311108,
+      "literature_residual_kms": 199.90022308577306,
+      "literature_apex_only_residual_percentiles_kms": [
+        168.79976126241704,
+        199.83797403315177,
+        231.41467257594374
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 214.50506500894642,
+      "literature_residual_kms": 198.92054703849183,
+      "literature_apex_only_residual_percentiles_kms": [
+        167.82171917559737,
+        198.8593462075563,
+        230.45131285996442
+      ]
+    },
+    {
+      "resolved": false,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 212.24689450710696,
+      "literature_residual_kms": 197.18679572943662,
+      "literature_apex_only_residual_percentiles_kms": [
+        166.02485191538696,
+        197.13920659359542,
+        228.9374786614317
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 231.35984054478388,
+      "literature_residual_kms": 213.61472938190786,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.6616163360993,
+        213.43577874572782,
+        244.81411169878416
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 228.0701386895396,
+      "literature_residual_kms": 210.6968335687938,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.73536037978863,
+        210.53284725805935,
+        241.9304534625049
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 225.14990514486453,
+      "literature_residual_kms": 208.11837476066685,
+      "literature_apex_only_residual_percentiles_kms": [
+        177.1650643344653,
+        207.96517078575437,
+        239.42119337125195
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 220.69061898421407,
+      "literature_residual_kms": 204.20398943561648,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.2255140563527,
+        204.11488758436792,
+        235.56900610093962
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 236.36361131943906,
+      "literature_residual_kms": 219.2054635789918,
+      "literature_apex_only_residual_percentiles_kms": [
+        188.1717554824175,
+        218.9644457179367,
+        250.3958199581094
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 233.14787232839532,
+      "literature_residual_kms": 216.35250690219377,
+      "literature_apex_only_residual_percentiles_kms": [
+        185.32312970720378,
+        216.14530735118672,
+        247.63386563773554
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 230.29192450795338,
+      "literature_residual_kms": 213.830935422636,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.77671621716541,
+        213.65923107569398,
+        245.12803611503853
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 225.9289107394038,
+      "literature_residual_kms": 210.00222060183708,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.840520556952,
+        209.87335780677807,
+        241.39365074944595
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 240.35750717550292,
+      "literature_residual_kms": 223.84869731336366,
+      "literature_apex_only_residual_percentiles_kms": [
+        192.7452050093667,
+        223.59024874995654,
+        255.1015116350054
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 237.27606417359826,
+      "literature_residual_kms": 221.1111765112972,
+      "literature_apex_only_residual_percentiles_kms": [
+        189.92909814334956,
+        220.9007355909414,
+        252.40292320954012
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 234.52930469452286,
+      "literature_residual_kms": 218.6839544403776,
+      "literature_apex_only_residual_percentiles_kms": [
+        187.4490689435699,
+        218.4874935362996,
+        250.0376708515932
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 230.31886849515627,
+      "literature_residual_kms": 214.98774786590556,
+      "literature_apex_only_residual_percentiles_kms": [
+        183.70549620589196,
+        214.81682735588527,
+        246.3946644194314
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 229.1429689949798,
+      "literature_residual_kms": 211.35175511862786,
+      "literature_apex_only_residual_percentiles_kms": [
+        180.41918775959581,
+        211.18892796567224,
+        242.5787639665309
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 225.9640833931171,
+      "literature_residual_kms": 208.54920587757556,
+      "literature_apex_only_residual_percentiles_kms": [
+        177.61007583239922,
+        208.40081288515634,
+        239.7948433968086
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 223.13560399994256,
+      "literature_residual_kms": 206.0663913209727,
+      "literature_apex_only_residual_percentiles_kms": [
+        175.12107002589858,
+        205.931110794118,
+        237.3704653194835
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 218.80575557586653,
+      "literature_residual_kms": 202.28717726944998,
+      "literature_apex_only_residual_percentiles_kms": [
+        171.3243313451859,
+        202.2084105992765,
+        233.65603540126162
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 234.4951096464906,
+      "literature_residual_kms": 217.36889684571392,
+      "literature_apex_only_residual_percentiles_kms": [
+        186.3540639070943,
+        217.13837865899586,
+        248.5776962258452
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 231.38439075583213,
+      "literature_residual_kms": 214.62093510327563,
+      "literature_apex_only_residual_percentiles_kms": [
+        183.59218915277103,
+        214.43922466532393,
+        245.92338887077346
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 228.6141256219744,
+      "literature_residual_kms": 212.1851868290737,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.1140555598711,
+        212.0345408902752,
+        243.515113697566
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 224.36997347313124,
+      "literature_residual_kms": 208.47578277237494,
+      "literature_apex_only_residual_percentiles_kms": [
+        177.3280257330005,
+        208.35008265745773,
+        239.89253565123715
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 238.65283698434177,
+      "literature_residual_kms": 222.2792918645898,
+      "literature_apex_only_residual_percentiles_kms": [
+        191.15391440821224,
+        222.04906154068485,
+        253.53878666154256
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 235.6927002398379,
+      "literature_residual_kms": 219.65525203240117,
+      "literature_apex_only_residual_percentiles_kms": [
+        188.43709894467398,
+        219.45677309708162,
+        250.97352035271373
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 233.04229361750367,
+      "literature_residual_kms": 217.31837377216164,
+      "literature_apex_only_residual_percentiles_kms": [
+        186.123628494019,
+        217.13613874046894,
+        248.67251718237074
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 1.5,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 228.96166284254807,
+      "literature_residual_kms": 213.74415413250154,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.46509056753055,
+        213.56781466761646,
+        245.1748635093272
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 227.08428140250987,
+      "literature_residual_kms": 209.24584943889408,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.34229925989308,
+        209.10185529298354,
+        240.483538933632
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 224.00452989772344,
+      "literature_residual_kms": 206.5467835889595,
+      "literature_apex_only_residual_percentiles_kms": [
+        175.61963019903465,
+        206.4047093793164,
+        237.81095231385007
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 221.25826261088292,
+      "literature_residual_kms": 204.1499231244362,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.21587712250317,
+        204.03285755640502,
+        235.45670755506623
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 217.04461210731367,
+      "literature_residual_kms": 200.4924360367526,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.5465632200323,
+        200.4300027606425,
+        231.87746313143447
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 232.71091097721106,
+      "literature_residual_kms": 215.6041467475636,
+      "literature_apex_only_residual_percentiles_kms": [
+        184.61192578085806,
+        215.3805968922536,
+        246.84668539576134
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 229.69555311432492,
+      "literature_residual_kms": 212.95202136687192,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.95706749435257,
+        212.7774160564772,
+        244.27042970984078
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 227.00332234197703,
+      "literature_residual_kms": 210.59486689116952,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.52352691905648,
+        210.46450676902128,
+        241.9303409092448
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 222.86781270257185,
+      "literature_residual_kms": 206.99515815900105,
+      "literature_apex_only_residual_percentiles_kms": [
+        175.85121813229358,
+        206.87755263586754,
+        238.4364911412119
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 236.98722587125147,
+      "literature_residual_kms": 220.72117369693464,
+      "literature_apex_only_residual_percentiles_kms": [
+        189.5809704695773,
+        220.49912020008298,
+        251.97684388863675
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 234.1371249802609,
+      "literature_residual_kms": 218.20096669785116,
+      "literature_apex_only_residual_percentiles_kms": [
+        186.96836897520657,
+        217.99828928695777,
+        249.53779269890896
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 231.5745708394548,
+      "literature_residual_kms": 215.94725137671347,
+      "literature_apex_only_residual_percentiles_kms": [
+        184.72353428346847,
+        215.77526916731156,
+        247.30712338580406
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 227.61303343789135,
+      "literature_residual_kms": 212.48614419060087,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.21854820026218,
+        212.3007967186653,
+        243.9483294279391
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 223.30002128394057,
+      "literature_residual_kms": 205.3656137807885,
+      "literature_apex_only_residual_percentiles_kms": [
+        174.49203872470574,
+        205.25231488426272,
+        236.60933396080492
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 220.39522878709826,
+      "literature_residual_kms": 202.84981698669992,
+      "literature_apex_only_residual_percentiles_kms": [
+        171.93709175921185,
+        202.72706004205799,
+        234.13893075620882
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 217.7942939156061,
+      "literature_residual_kms": 200.60544921414123,
+      "literature_apex_only_residual_percentiles_kms": [
+        169.6891736103853,
+        200.51375823672367,
+        231.9390537500275
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 213.78645959023612,
+      "literature_residual_kms": 197.16437926811568,
+      "literature_apex_only_residual_percentiles_kms": [
+        166.2648557678983,
+        197.12656080830712,
+        228.60669880255156
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 229.34200628350536,
+      "literature_residual_kms": 212.25175472003616,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.2703542449608,
+        212.0550478855871,
+        243.52336611961826
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 226.49708157998327,
+      "literature_residual_kms": 209.77182910212525,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.79285310584146,
+        209.61471342691965,
+        241.1038093365881
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 223.94471627480155,
+      "literature_residual_kms": 207.55633489560864,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.50152161803084,
+        207.45252762536109,
+        238.9052749484436
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 220.00460605645125,
+      "literature_residual_kms": 204.15509579047023,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.02400172671892,
+        204.05822848766903,
+        235.61263001922435
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 233.78107293382868,
+      "literature_residual_kms": 217.67927865619046,
+      "literature_apex_only_residual_percentiles_kms": [
+        186.48319586371753,
+        217.4963203359019,
+        248.99396441492374
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 231.12653054770308,
+      "literature_residual_kms": 215.34513745583624,
+      "literature_apex_only_residual_percentiles_kms": [
+        184.16180958313055,
+        215.17148256359684,
+        246.7036349948615
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 228.7209144685064,
+      "literature_residual_kms": 213.2413289362158,
+      "literature_apex_only_residual_percentiles_kms": [
+        182.01603707193655,
+        213.08771371933494,
+        244.66596150117599
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 3.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 224.97342164562096,
+      "literature_residual_kms": 209.9855424411127,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.73973774043594,
+        209.82712009141989,
+        241.56855221369995
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 219.8306435090715,
+      "literature_residual_kms": 201.79899738185622,
+      "literature_apex_only_residual_percentiles_kms": [
+        170.94741172102192,
+        201.71340295030666,
+        233.05504713655313
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 217.07984352871915,
+      "literature_residual_kms": 199.4451745131161,
+      "literature_apex_only_residual_percentiles_kms": [
+        168.57707417669764,
+        199.3651667434731,
+        230.77065376369873
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 214.60703440379126,
+      "literature_residual_kms": 197.33581454726834,
+      "literature_apex_only_residual_percentiles_kms": [
+        166.42088629594605,
+        197.2668738037375,
+        228.69261161023633
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 0.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 210.78100278863118,
+      "literature_residual_kms": 194.08674798472688,
+      "literature_apex_only_residual_percentiles_kms": [
+        163.23724356767906,
+        194.07526225262353,
+        225.5747200229602
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 226.17553306221444,
+      "literature_residual_kms": 209.08293713695195,
+      "literature_apex_only_residual_percentiles_kms": [
+        178.1190574799089,
+        208.91464682692344,
+        240.37464034450176
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 223.48226692869355,
+      "literature_residual_kms": 206.75709841666873,
+      "literature_apex_only_residual_percentiles_kms": [
+        175.81480422500726,
+        206.62669040081545,
+        238.10410480107012
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 221.05469277394744,
+      "literature_residual_kms": 204.66873214250012,
+      "literature_apex_only_residual_percentiles_kms": [
+        173.62161520290252,
+        204.58030243482887,
+        236.0297087800318
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 217.28948266876148,
+      "literature_residual_kms": 201.44622737460514,
+      "literature_apex_only_residual_percentiles_kms": [
+        170.3511626852728,
+        201.3716920537027,
+        232.94516960695867
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.819,
+      "archived_residual_kms": 230.71963599157203,
+      "literature_residual_kms": 214.73915163822804,
+      "literature_apex_only_residual_percentiles_kms": [
+        183.52834504466026,
+        214.56112553807077,
+        246.09830157428308
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.855,
+      "archived_residual_kms": 228.23756827397824,
+      "literature_residual_kms": 212.5704522844977,
+      "literature_apex_only_residual_percentiles_kms": [
+        181.3934871634122,
+        212.42440189395154,
+        243.97830416226643
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.887,
+      "archived_residual_kms": 225.9710628949822,
+      "literature_residual_kms": 210.60069057022807,
+      "literature_apex_only_residual_percentiles_kms": [
+        179.3508909979913,
+        210.4545952909446,
+        242.04956167911237
+      ]
+    },
+    {
+      "resolved": true,
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.5,
+      "D_mpc": 0.936,
+      "archived_residual_kms": 222.41441008699366,
+      "literature_residual_kms": 207.529710859217,
+      "literature_apex_only_residual_percentiles_kms": [
+        176.29995428640845,
+        207.3869682442583,
+        239.16831162240572
+      ]
+    }
+  ],
+  "archived_residual_kms_range": [
+    200.9875147898045,
+    240.35750717550292
+  ],
+  "literature_residual_kms_range": [
+    183.91855728475528,
+    223.84869731336366
+  ]
+}

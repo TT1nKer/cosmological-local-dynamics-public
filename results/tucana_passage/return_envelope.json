@@ -1,0 +1,374 @@
+{
+  "aperture_kpc": 300.0,
+  "mass_cap_msun": 4000000000000.0,
+  "scenarios": {
+    "HST": {
+      "6.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 14.10079641818853,
+          "inbound_possible_over_elapsed_time_alone": false,
+          "inbound_margin_lower_kms": null,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          40696226159775.98,
+          40704407108021.38
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 181.6468557600422,
+          "upper_kms": 181.6872742768013,
+          "grid_intervals": 2048,
+          "feasible_comparison_apocenter_kpc": 1382.679300296149,
+          "feasible_comparison_pericenter_kpc": 173.291015625,
+          "orientation_interval_kms": [
+            -33.60933100967874,
+            181.64685576004217
+          ]
+        }
+      },
+      "11.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 14.10079641818853,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 67.02621652403388,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          22478363827429.586,
+          22494320174850.973
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 181.6468113282758,
+          "upper_kms": 181.7589743630074,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1530.3689668336901,
+          "feasible_comparison_pericenter_kpc": 196.875,
+          "orientation_interval_kms": [
+            11.33695589580843,
+            181.64681132827582
+          ]
+        }
+      },
+      "13.8": {
+        "return_cap": {
+          "feasible": true,
+          "lower_kms": 31.119551637642715,
+          "upper_kms": 31.145564940806057,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1323.2498010806614,
+          "feasible_comparison_pericenter_kpc": 145.40186468658223
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 14.10079641818853,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 28.55500301464655,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          18709139555480.52,
+          18721812822174.695
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 181.6468003114217,
+          "upper_kms": 181.74618746840665,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1618.7196946181382,
+          "feasible_comparison_pericenter_kpc": 208.59374999999997,
+          "orientation_interval_kms": [
+            21.731240989080845,
+            181.6468003114217
+          ]
+        }
+      }
+    },
+    "new_spectroscopy": {
+      "6.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 20.744742852229784,
+          "inbound_possible_over_elapsed_time_alone": false,
+          "inbound_margin_lower_kms": null,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          41582535586918.49,
+          41590859425602.56
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 186.0503025834618,
+          "upper_kms": 186.09106168263256,
+          "grid_intervals": 2048,
+          "feasible_comparison_apocenter_kpc": 1386.474468153539,
+          "feasible_comparison_pericenter_kpc": 174.0234375,
+          "orientation_interval_kms": [
+            -31.97855918821807,
+            186.05030258346181
+          ]
+        }
+      },
+      "11.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 20.744742852229784,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 73.67016295807514,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          23106706958490.72,
+          23123028567405.656
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 186.05025809728554,
+          "upper_kms": 186.1636320210995,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1538.726100591132,
+          "feasible_comparison_pericenter_kpc": 198.04687499999997,
+          "orientation_interval_kms": [
+            12.868432174767307,
+            186.05025809728556
+          ]
+        }
+      },
+      "13.8": {
+        "return_cap": {
+          "feasible": true,
+          "lower_kms": 31.119551637642715,
+          "upper_kms": 31.145564940806057,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1323.2498010806614,
+          "feasible_comparison_pericenter_kpc": 145.40186468658223
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 20.744742852229784,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 35.198949448687806,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          19272579141096.312,
+          19285567450451.55
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 186.050247002647,
+          "upper_kms": 186.15078534608926,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1629.0258956416988,
+          "feasible_comparison_pericenter_kpc": 210.35156249999997,
+          "orientation_interval_kms": [
+            23.081445478176136,
+            186.05024700264707
+          ]
+        }
+      }
+    },
+    "long_distance": {
+      "6.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 2.321564671136187,
+          "inbound_possible_over_elapsed_time_alone": false,
+          "inbound_margin_lower_kms": null,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          41848534426228.914,
+          41856854516853.97
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 179.4635882482068,
+          "upper_kms": 179.50355006614544,
+          "grid_intervals": 2048,
+          "feasible_comparison_apocenter_kpc": 1402.9893574506282,
+          "feasible_comparison_pericenter_kpc": 179.736328125,
+          "orientation_interval_kms": [
+            -41.85590518758721,
+            179.46358824820678
+          ]
+        }
+      },
+      "11.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 2.321564671136187,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 65.94693245891315,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          22968481056839.336,
+          22984605834425.793
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 179.46354275056956,
+          "upper_kms": 179.5741193008778,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1546.0613012607866,
+          "feasible_comparison_pericenter_kpc": 203.90624999999997,
+          "orientation_interval_kms": [
+            5.071673211456215,
+            179.46354275056956
+          ]
+        }
+      },
+      "13.8": {
+        "return_cap": {
+          "feasible": true,
+          "lower_kms": 28.070884300002138,
+          "upper_kms": 28.14972811922549,
+          "grid_intervals": 128,
+          "feasible_comparison_apocenter_kpc": 1349.9477641638687,
+          "feasible_comparison_pericenter_kpc": 116.54306069073608
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 2.321564671136187,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 25.228890817059337,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          19073718264825.703,
+          19086496052736.613
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 179.4635318510139,
+          "upper_kms": 179.56141075259427,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1632.5038203108832,
+          "feasible_comparison_pericenter_kpc": 216.2109375,
+          "orientation_interval_kms": [
+            15.861700818627313,
+            179.4635318510139
+          ]
+        }
+      }
+    },
+    "both_updates": {
+      "6.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 8.965511105177441,
+          "inbound_possible_over_elapsed_time_alone": false,
+          "inbound_margin_lower_kms": null,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          42760106349605.555,
+          42768571951625.05
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 183.86703425479183,
+          "upper_kms": 183.90733548150544,
+          "grid_intervals": 2048,
+          "feasible_comparison_apocenter_kpc": 1406.602418808177,
+          "feasible_comparison_pericenter_kpc": 180.615234375,
+          "orientation_interval_kms": [
+            -40.366766939378266,
+            183.8670342547918
+          ]
+        }
+      },
+      "11.0": {
+        "return_cap": {
+          "feasible": false,
+          "lower_kms": 0.0,
+          "upper_kms": 0.0
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 8.965511105177441,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 72.59087889295441,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          23612550065377.336,
+          23629046859301.098
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 183.8669895224192,
+          "upper_kms": 183.97877799732098,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1554.3622132390597,
+          "feasible_comparison_pericenter_kpc": 205.078125,
+          "orientation_interval_kms": [
+            6.543736054933504,
+            183.8669895224192
+          ]
+        }
+      },
+      "13.8": {
+        "return_cap": {
+          "feasible": true,
+          "lower_kms": 28.070884300002138,
+          "upper_kms": 28.14972811922549,
+          "grid_intervals": 128,
+          "feasible_comparison_apocenter_kpc": 1349.9477641638687,
+          "feasible_comparison_pericenter_kpc": 116.54306069073608
+        },
+        "box_95": {
+          "outbound_margin_lower_kms": 8.965511105177441,
+          "inbound_possible_over_elapsed_time_alone": true,
+          "inbound_margin_lower_kms": 31.87283725110059,
+          "two_phase_exclusion": true
+        },
+        "necessary_mass_interval_msun": [
+          19650519987335.11,
+          19663615387967.062
+        ],
+        "returning_witness_at_upper_mass": {
+          "feasible": true,
+          "lower_kms": 183.86697852390952,
+          "upper_kms": 183.9659879363276,
+          "grid_intervals": 512,
+          "feasible_comparison_apocenter_kpc": 1643.1732843044867,
+          "feasible_comparison_pericenter_kpc": 217.38281249999997,
+          "orientation_interval_kms": [
+            17.349945925743725,
+            183.86697852390952
+          ]
+        }
+      }
+    }
+  }
+}

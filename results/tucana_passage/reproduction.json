@@ -1,0 +1,62 @@
+{
+  "research_date": "2026-11-28",
+  "design_commits": [
+    "10dcdae",
+    "27bbd46"
+  ],
+  "python": "3.14.10",
+  "library_versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "full_repository_pytest": {
+    "passed": 198,
+    "elapsed_s": 29.45,
+    "validation_extra": "python-flint 0.9.0"
+  },
+  "second_run": "Rebuilt the source-matched measurement table, all six derived numerical JSON files, and the figure using one OpenBLAS thread. Compared output bytes to the earlier run. The two protocol files were checked without regeneration.",
+  "files": {
+    "figures/tucana_passage.png": {
+      "sha256": "d563e581a6c080bf88b7448a004b936bc3cba4d57998cedb0054cb0b9a537912",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/bounds.json": {
+      "sha256": "088d8d6146ce5cacde2c20c0d5e78263b370e5ca079b87863bbb484a181f76cc",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/extended_halo.json": {
+      "sha256": "d30ab7408aa3ae7aa5d33410d8a4eb84e590f0141f6bb414a28426ac1c2f20f0",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/flow_frames.json": {
+      "sha256": "e92c6d3fcae262b7aabab689e6838a883bd22fcd5d87ee8f2cdb2b80f1609f4e",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/measurements.json": {
+      "sha256": "8813882e7b92484c21b43ccebe183b920d0a29593dcdfbb52dce123574148c45",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/moving_hosts.json": {
+      "sha256": "76c5365b9c552d9bcf50daeb4fa7e6c0ee080dd056f8751a5f2edacd8a04c5a7",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/moving_hosts_design.json": {
+      "sha256": "df51086716f7fbcc19f2d178c20647fb3791cb5f353abeca30c1cf4b6d2b7e11",
+      "role": "registered_input"
+    },
+    "results/tucana_passage/protocol.json": {
+      "sha256": "62076f60f835846727885ff2eb655c1628fd86cabda918bcd3ca62f5f143ee5d",
+      "role": "registered_input"
+    },
+    "results/tucana_passage/return_envelope.json": {
+      "sha256": "ad365b464a853dd6b8fac3495860f4b00e76470e8d3c7a62db0c0e8ffaddab6c",
+      "role": "regenerated"
+    },
+    "results/tucana_passage/validation.json": {
+      "sha256": "43f1a7baf14a37e12b90a613cc2276cd3c1975b23b0df4d1ee9a0affd7b23d66",
+      "role": "regenerated"
+    }
+  }
+}

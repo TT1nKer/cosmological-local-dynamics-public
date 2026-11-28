@@ -1,5 +1,12 @@
 # Verified references and related work
 
+## 2026-11-28 — Tucana's motion and the M31 passage prediction
+
+- Watkins, Evans and van de Ven (§6) already minimized a Kepler timing mass over unobserved velocities of And XII and And XIV. McConnachie et al. scanned transverse velocities for past host encounters of isolated Local Group dwarfs. The mathematical and orbital precedents matter for any originality claim. The specific question here uses a measured M31-sightline velocity of Tucana, a finite aperture crossing and a comparison for bounded spherical force profiles. [Minimum-mass timing argument](https://arxiv.org/abs/1211.2638) · [Isolated-dwarf orbital scan](https://arxiv.org/abs/2012.01586)
+- Santos-Santos, Navarro and McConnachie gave a quantitative proper-motion forecast before the HST measurement. Table 1 and §3.3 specify the sky data, two NFW masses and the approximately 11 Gyr flight time. We reconstructed the forecast and checked the printed Cartesian row against its sky coordinates. [Historical forecast](https://arxiv.org/html/2207.02229#S3.SS3)
+- Bennet, Patel et al. measured Tucana's first systemic proper motion. Their Tables 2 and 3 give observational inputs and a separate Cartesian check. Their §III.4 describes fixed MW and M31 masses, and §IV.6 considers Tucana's encounter and quenching history. [HST study](https://arxiv.org/html/2509.11299v2) · [Checksum-verified input rows](../results/tucana_passage/measurements.json)
+- The distance and spectroscopy variants draw on the compilations and reductions of Gregory et al. and Taibi et al. The moving-host integrations also use the M31 proper motion in the newer Gaia supergiant analysis. [Gregory et al.](https://arxiv.org/abs/1902.07228) · [Taibi et al.](https://arxiv.org/abs/2001.11410) · [M31 supergiant astrometry](https://arxiv.org/abs/2508.01127)
+
 ## 2026-11-17 population/transport and data feasibility check
 
 - J. D. Meiss, *Thirty Years of Turnstiles and Transport*, Chaos 25, 097602
