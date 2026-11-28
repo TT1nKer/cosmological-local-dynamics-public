@@ -1,0 +1,7 @@
+scenario,states,certified,rate,scope,recession_premise
+isolated,1024,874,1,all_future_conditional,prescribed
+prescribed_near,1024,859,1,all_future_conditional,prescribed
+pair_near,1024,858,0.8339178333414132,all_future_conditional,pair_comparison
+pair_massive,1024,843,0.8258012594283891,all_future_conditional,pair_comparison
+pair_uncertain,1024,768,0.8316593367930754,all_future_conditional,pair_comparison
+slow_recession,1024,739,0.1,all_future_conditional,prescribed

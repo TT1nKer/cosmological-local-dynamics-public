@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-14",
+  "first_test_run": {
+    "passed": 4,
+    "failed": 1,
+    "reason": "Interior-barrier fixture energy -1.285 was above the barrier; changed fixture to -1.299. Production logic unchanged."
+  },
+  "final_full_suite": {
+    "passed": 124,
+    "seconds": 16.39
+  },
+  "artifact_audit_checks": 145010,
+  "headline_reproduction": "Both T=.25 and T=1 refined state CSVs byte-identical.",
+  "scientific_decision": "Prior fixed-boundary classifier does not exceed the stronger classical comparison in coverage; source/work proof remains shared and required.",
+  "limitations": [
+    "No extension of the source horizon beyond T=1.",
+    "No external validated trajectory solver or external peer review.",
+    "No new radVP published-case dynamics.",
+    "Classical classifier uses more computation."
+  ],
+  "git_remote_status": "No configured remote; destination URL requested. No push performed."
+}

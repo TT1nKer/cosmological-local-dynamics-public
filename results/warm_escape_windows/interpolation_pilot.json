@@ -1,0 +1,218 @@
+{
+  "method": "Linearly interpolated total mass on a fixed Eulerian grid for both source force evaluations; superseded for production because cold A reopened with 114 instead of 101.",
+  "rows": [
+    {
+      "case": "coarse_A_0.0003",
+      "counts": [
+        0,
+        99
+      ],
+      "maxima": [
+        0.2708351237846663,
+        0.5502917485437363
+      ]
+    },
+    {
+      "case": "coarse_A_0.001",
+      "counts": [
+        0,
+        100
+      ],
+      "maxima": [
+        0.1759428793409073,
+        0.5244694024405785
+      ]
+    },
+    {
+      "case": "coarse_A_0.003",
+      "counts": [
+        62,
+        104
+      ],
+      "maxima": [
+        0.6441466731189445,
+        0.759965584378227
+      ]
+    },
+    {
+      "case": "coarse_A_0.01",
+      "counts": [
+        179,
+        179
+      ],
+      "maxima": [
+        8.134592445671952,
+        6.586443509577018
+      ]
+    },
+    {
+      "case": "coarse_A_0",
+      "counts": [
+        0,
+        114
+      ],
+      "maxima": [
+        0.33805967436637774,
+        0.6529119921865845
+      ]
+    },
+    {
+      "case": "coarse_B_0.0003",
+      "counts": [
+        156,
+        161
+      ],
+      "maxima": [
+        1.3805971238871761,
+        1.584518240735963
+      ]
+    },
+    {
+      "case": "coarse_B_0.001",
+      "counts": [
+        158,
+        161
+      ],
+      "maxima": [
+        1.4038479323004467,
+        1.6296635019739958
+      ]
+    },
+    {
+      "case": "coarse_B_0.003",
+      "counts": [
+        142,
+        165
+      ],
+      "maxima": [
+        1.1420270421050231,
+        1.4067220347254024
+      ]
+    },
+    {
+      "case": "coarse_B_0.01",
+      "counts": [
+        178,
+        178
+      ],
+      "maxima": [
+        7.385006280646259,
+        4.91836836838109
+      ]
+    },
+    {
+      "case": "coarse_B_0",
+      "counts": [
+        154,
+        159
+      ],
+      "maxima": [
+        1.3330281806504367,
+        1.4970414116830233
+      ]
+    },
+    {
+      "case": "coarse_control_0.0003",
+      "counts": [
+        0,
+        0
+      ],
+      "maxima": [
+        0.007417928135627975,
+        0.00580465109513108
+      ]
+    },
+    {
+      "case": "coarse_control_0.001",
+      "counts": [
+        0,
+        0
+      ],
+      "maxima": [
+        0.08247744328944615,
+        0.0644511729983391
+      ]
+    },
+    {
+      "case": "coarse_control_0.003",
+      "counts": [
+        145,
+        80
+      ],
+      "maxima": [
+        0.743574154532959,
+        0.5807454361064026
+      ]
+    },
+    {
+      "case": "coarse_control_0.01",
+      "counts": [
+        180,
+        180
+      ],
+      "maxima": [
+        8.279244511552513,
+        6.3663195577069125
+      ]
+    },
+    {
+      "case": "coarse_control_0",
+      "counts": [
+        0,
+        0
+      ],
+      "maxima": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "supplementary_mesh_failures": [
+    "fine_A_0.0048_eps4",
+    "coarse_A_0.003_balanced"
+  ],
+  "supplementary_mesh_outputs_excluded_from_stronger_impulse_and_balanced_claims": {
+    "coarse_A_0.0044_eps4": {
+      "counts": [
+        0,
+        106
+      ],
+      "jacobian": 0.947824544070954
+    },
+    "coarse_A_0.0048_eps4": {
+      "counts": [
+        5,
+        104
+      ],
+      "jacobian": 0.945715490700181
+    },
+    "fine_A_0.0044_eps4": {
+      "counts": [
+        0,
+        132
+      ],
+      "jacobian": 0.181986590402374
+    },
+    "coarse_A_0.01_balanced": {
+      "counts": [
+        0,
+        137
+      ],
+      "jacobian": 0.520971008633353
+    },
+    "coarse_control_0.003_balanced": {
+      "counts": [
+        0,
+        0
+      ],
+      "jacobian": 0.972348521814794
+    },
+    "fine_A_0.01_jeans": {
+      "counts": [
+        196,
+        194
+      ],
+      "jacobian": 0.0452891932452104
+    }
+  }
+}

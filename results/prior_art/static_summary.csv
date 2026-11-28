@@ -1,0 +1,3 @@
+scenario,alpha,states,energy_only,classical_bound,optimized_joint,grid_joint,independent_polynomial,disagreements
+initial_frozen,0.7700729927007299,1024,876,921,921,921,921,0
+de_sitter,1.0,1024,832,895,895,895,895,0

@@ -1,0 +1,22 @@
+# Numerical exploratory probe, 2026-11-14. Not a certificate.
+import json
+import numpy as np
+from scipy.integrate import quad
+from run_warm_shell_enclosure import tracer_grid
+from cosmolocal.cold_shells import initial_depth, ShellModel
+r, v, w = tracer_grid()
+j = (r*w)**2
+for name in ['main_1', 'same_horizon_.25', 'horizon_.5', 'horizon_.75']:
+    q = next(q for q in json.load(open('results/warm_volterra/interval_runs.json')) if q['name'] == name)
+    E = (v*v+w*w)/2-initial_depth(r, .9, ShellModel(kick='.015'))-1/.9-r*r/2+q['work_upper']
+    tmin = []
+    for ri, ji, ei in zip(r, j, E):
+        xx = np.linspace(ri, .9, 1001)
+        v2 = 2*(ei-ji/(2*xx*xx)+1/xx+xx*xx/2)
+        if min(v2) <= 0:
+            tmin.append(np.inf)
+            continue
+        tmin.append(quad(lambda x: 1/np.sqrt(2*(ei-ji/(2*x*x)+1/x+x*x/2)), ri, .9, epsabs=1e-9)[0])
+    old = E-j/(2*.9**2)+1/.9+.9**2/2 < 0
+    new = np.array(tmin) > float(q['horizon'])
+    print(name, 'old', sum(old), 'speed_barrier', sum(new), 'extra', sum(new & ~old), 'lost', sum(old & ~new))

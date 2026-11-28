@@ -1,0 +1,43 @@
+coverage {'scenario': 'core_0.05', 'maximum_scale': 0.05, 'expansion_legs': 0, 'states': 1024, 'certified': 874}
+coverage {'scenario': 'core_0.0525', 'maximum_scale': 0.0525, 'expansion_legs': 1, 'states': 1024, 'certified': 766}
+coverage {'scenario': 'core_0.06', 'maximum_scale': 0.06, 'expansion_legs': 1, 'states': 1024, 'certified': 374}
+coverage {'scenario': 'core_0.075', 'maximum_scale': 0.075, 'expansion_legs': 1, 'states': 1024, 'certified': 119}
+coverage {'scenario': 'core_0.1', 'maximum_scale': 0.1, 'expansion_legs': 1, 'states': 1024, 'certified': 6}
+coverage {'scenario': 'core_0.15', 'maximum_scale': 0.15, 'expansion_legs': 1, 'states': 1024, 'certified': 0}
+coverage {'scenario': 'two_expansions', 'maximum_scale': 0.06, 'expansion_legs': 2, 'states': 1024, 'certified': 175}
+coverage {'scenario': 'core_mass_force', 'maximum_scale': 0.06, 'expansion_legs': 1, 'states': 1024, 'certified': 300}
+counterexample {'history': 'fixed', 'total_mass': 1.0, 'maximum_scale': 0.05, 'final_scale': 0.05, 'fixed_shape_margin': 0.0009999999999992237, 'profile_margin': 0.0009999999999992237, 'radial_control_exited': False, 'max_radius_difference': 9.035706294291401e-09, 'end_time_difference': 0.0, 'exited': False, 'end_time': 8.0, 'min_radius': 0.13294594197031756, 'max_radius': 0.8928250843333091, 'energy_work_error': 5.384239720740425e-10, 'relative_work_error': 5.282578818821548e-10, 'angular_vector_change': 1.9231338743708193e-11}
+counterexample {'history': 'five_percent_expansion', 'total_mass': 1.0, 'maximum_scale': 0.0525, 'final_scale': 0.0525, 'fixed_shape_margin': 0.0009999999999992237, 'profile_margin': -0.05183800772096689, 'radial_control_exited': True, 'max_radius_difference': 1.2316370145981637e-11, 'end_time_difference': 8.350653502020577e-12, 'exited': True, 'end_time': 4.3236492228635255, 'min_radius': 0.3, 'max_radius': 2.0000000000000004, 'energy_work_error': 1.0278048377665439e-11, 'relative_work_error': 9.873003456450924e-12, 'angular_vector_change': 9.43689570931383e-16}
+counterexample {'history': 'closed_core_excursion', 'total_mass': 1.0, 'maximum_scale': 0.0525, 'final_scale': 0.05, 'fixed_shape_margin': 0.0009999999999992237, 'profile_margin': -0.05183800772096689, 'radial_control_exited': True, 'max_radius_difference': 1.2954970429746027e-11, 'end_time_difference': 8.735234757750732e-12, 'exited': True, 'end_time': 4.35793742762308, 'min_radius': 0.3, 'max_radius': 2.0000000000000013, 'energy_work_error': 4.467111836686799e-11, 'relative_work_error': 2.7606830016457806e-11, 'angular_vector_change': 8.881784197001252e-16}
+lost-label control 431 ['retained', 'retained', 'retained']
+lost-label control 43 ['retained', 'retained', 'retained']
+lost-label control 77 ['retained', 'retained', 'retained']
+lost-label control 142 ['retained', 'escape', 'retained']
+lost-label control 877 ['retained', 'retained', 'retained']
+lost-label control 716 ['retained', 'retained', 'retained']
+lost-label control 483 ['retained', 'retained', 'retained']
+lost-label control 153 ['retained', 'retained', 'retained']
+lost-label control 943 ['retained', 'retained', 'retained']
+lost-label control 333 ['retained', 'retained', 'retained']
+lost-label control 884 ['retained', 'retained', 'retained']
+lost-label control 112 ['retained', 'retained', 'retained']
+lost-label control 152 ['retained', 'retained', 'retained']
+lost-label control 101 ['retained', 'retained', 'retained']
+lost-label control 300 ['retained', 'retained', 'retained']
+lost-label control 84 ['retained', 'retained', 'retained']
+lost-label control 80 ['retained', 'retained', 'retained']
+lost-label control 916 ['retained', 'retained', 'retained']
+lost-label control 554 ['retained', 'retained', 'retained']
+lost-label control 329 ['retained', 'retained', 'retained']
+lost-label control 429 ['retained', 'retained', 'retained']
+lost-label control 630 ['retained', 'retained', 'retained']
+lost-label control 27 ['retained', 'retained', 'retained']
+lost-label control 997 ['retained', 'retained', 'retained']
+positive challenges core_0.0525 4
+positive challenges core_0.06 4
+positive challenges core_0.075 4
+positive challenges core_0.1 4
+positive challenges core_0.15 0
+positive challenges two_expansions 4
+positive challenges core_mass_force 4
+summary {"coverage": [{"scenario": "core_0.05", "maximum_scale": 0.05, "expansion_legs": 0, "states": 1024, "certified": 874}, {"scenario": "core_0.0525", "maximum_scale": 0.0525, "expansion_legs": 1, "states": 1024, "certified": 766}, {"scenario": "core_0.06", "maximum_scale": 0.06, "expansion_legs": 1, "states": 1024, "certified": 374}, {"scenario": "core_0.075", "maximum_scale": 0.075, "expansion_legs": 1, "states": 1024, "certified": 119}, {"scenario": "core_0.1", "maximum_scale": 0.1, "expansion_legs": 1, "states": 1024, "certified": 6}, {"scenario": "core_0.15", "maximum_scale": 0.15, "expansion_legs": 1, "states": 1024, "certified": 0}, {"scenario": "two_expansions", "maximum_scale": 0.06, "expansion_legs": 2, "states": 1024, "certified": 175}, {"scenario": "core_mass_force", "maximum_scale": 0.06, "expansion_legs": 1, "states": 1024, "certified": 300}], "counterexample_initial_state": [0.3, 0.0, 0.0, 1.2887678929271322, 1.4907119849998598, 0.0], "counterexample_initial_barrier": 0.9197847369225757, "initial_ball_checks": 2614, "terminal_ball_checks": 71, "lost_label_pool": 500, "selection_rule": "Six smallest frozen-shape margins, then 18 evenly spaced ranks among the remaining lost labels", "selected_ids": [431, 43, 77, 142, 877, 716, 483, 153, 943, 333, 884, 112, 152, 101, 300, 84, 80, 916, 554, 329, 429, 630, 27, 997], "lost_label_challenges": 72, "lost_label_outcomes": {"retained": 71, "escape": 1, "unresolved": 0}, "positive_challenges": 24, "violations": 0, "independent_radial_controls": 9, "max_work_error": 1.8062359542075912e-08, "max_relative_work_error": 1.7492278828537544e-08, "elapsed_seconds": 201.9614517840091, "scope": "Prescribed smooth spherical profiles; no fitted or self-consistent halo evolution, no interval ODE validation"}

@@ -1,0 +1,9 @@
+# Versions used by the recorded experiments; Python 3.14.8.
+# For other Python versions, use the compatible ranges in pyproject.toml.
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.1.1
+sympy==1.14.0
+# Optional arithmetic-validation extra, used in cycles 3 and later.
+python-flint==0.9.0

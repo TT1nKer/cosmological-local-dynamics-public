@@ -1,0 +1,24 @@
+{
+  "elapsed_seconds": 59.73746536600811,
+  "source_sha256": {
+    "scripts/run_energy_controls.py": "a0f9d715876bde450867d10e886043d646f530a62df4420648f83fa6ebff7a1a",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a",
+    "src/cosmolocal/warm_shells.py": "b38a974a2d0ef7a29e94c49637a4b764d53c2c5e1cd59a451986329871ae7d51",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "input_sha256": {
+    "extended_2.6_source.json": "93acd4b787f4df428cb54d9c1700cfc60881825fc2e77052d9531485f4b1ae0d",
+    "extended_2.6_r2048_states.csv": "cea4554250841f1372d781dc87e16af94f3e2733e321f5be3bc250f5aebab7fb"
+  },
+  "output_sha256": {
+    "particle_coarse_timeseries.csv": "8289fa29654535dd6226605088182efc3956ec26c903d36c2223cb5bac269aa0",
+    "particle_coarse_tracers.csv": "aaf19e71550fd0e5566d6dac534843c39adc13a68d2b3e6cc6bbef3f503b5713",
+    "particle_medium_timeseries.csv": "5781111130bd07364c60d2af39e93304661e6ca1f8a54bff9f006b27ebc63e31",
+    "particle_medium_tracers.csv": "eafbb3be8ded301c62f679ab286f7eeb457ab1dbf1c5871ea765debf0e2a542d",
+    "particle_dt_control_timeseries.csv": "ffcdf3b86ace1847406028d005ed0895c7c14089d740546c66fd89dbe2b7052b",
+    "particle_dt_control_tracers.csv": "bc12ad45f3d8f4036644dd24f54b3330e0e1c557d8967a654623e67b8a2768c5",
+    "particle_fine_timeseries.csv": "d872a5c9a3b93b83ecd51f9510e99b1f5aabb4adfc536c7a791d3efdcc0b9949",
+    "particle_fine_tracers.csv": "54f4af899a283d1927f5a2644c1a1aa7ebdb06577258d8576fa753b4c4a9db72",
+    "particle_science.json": "e28b49c7630eda445c0894809838ac4e57df7220af445b762c0ebcfb2ba9e511"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "absolute_kernel_obstruction": [
+    {
+      "reference_radius": 0.4,
+      "reference_mass": 0.75,
+      "cdf_lipschitz": 5.0,
+      "physical_frequency_squared": 7.71875,
+      "artificial_frequency_squared": 38.96875,
+      "positive_pole_lower": 3.0584371641487818,
+      "positive_pole_upper": 3.0584371641487826,
+      "interpretation": "Growth obstruction of an absolute-kernel comparison, not a physical instability rate."
+    },
+    {
+      "reference_radius": 0.4,
+      "reference_mass": 0.75,
+      "cdf_lipschitz": 7.931908036835152,
+      "physical_frequency_squared": 7.71875,
+      "artificial_frequency_squared": 57.293175230219695,
+      "positive_pole_lower": 3.9776774404634994,
+      "positive_pole_upper": 3.9776774404635002,
+      "interpretation": "Growth obstruction of an absolute-kernel comparison, not a physical instability rate."
+    }
+  ],
+  "main_horizon_gain": 4.0,
+  "main_count": 1254,
+  "main_work_upper": 0.05275540170978295,
+  "matched_horizon": {
+    "horizon": 0.25,
+    "old_count": 1319,
+    "new_count": 1320,
+    "old_work": 0.011999662040939352,
+    "new_work": 0.011570231465643633
+  },
+  "reconstructed_net_reduction": 0.05510751572385386,
+  "remaining_gap": "No full-period support proof or verified continuum error for reconstructed current.",
+  "statement": "The current-reconstruction values are numerical controls, not certificate inputs."
+}

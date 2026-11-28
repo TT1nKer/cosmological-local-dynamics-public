@@ -1,0 +1,50 @@
+[
+  {
+    "radial_cells": 64,
+    "velocity_nodes": 32,
+    "inner_cutoff": 0.05,
+    "net_positive": 5.15117129957627e-17,
+    "gross_positive": 0.4692749388663088,
+    "signed": -9.215718466126788e-19,
+    "radial_intervals": 64,
+    "exact_truncated_gross": 0.46818227927158335,
+    "gross_error": 0.0010926595947254314,
+    "scope": "Known stationary source at one instant; symmetry cancels reconstructed current."
+  },
+  {
+    "radial_cells": 128,
+    "velocity_nodes": 32,
+    "inner_cutoff": 0.05,
+    "net_positive": 8.625413261485821e-18,
+    "gross_positive": 0.46881887785703713,
+    "signed": -1.3145951341386741e-18,
+    "radial_intervals": 128,
+    "exact_truncated_gross": 0.46818227927158335,
+    "gross_error": 0.0006365985854537848,
+    "scope": "Known stationary source at one instant; symmetry cancels reconstructed current."
+  },
+  {
+    "radial_cells": 256,
+    "velocity_nodes": 32,
+    "inner_cutoff": 0.05,
+    "net_positive": 1.5198144896598629e-16,
+    "gross_positive": 0.46872755226536844,
+    "signed": -1.0367683274392636e-18,
+    "radial_intervals": 256,
+    "exact_truncated_gross": 0.46818227927158335,
+    "gross_error": 0.0005452729937850953,
+    "scope": "Known stationary source at one instant; symmetry cancels reconstructed current."
+  },
+  {
+    "radial_cells": 512,
+    "velocity_nodes": 32,
+    "inner_cutoff": 0.05,
+    "net_positive": 1.4636046493767963e-16,
+    "gross_positive": 0.46871274233551213,
+    "signed": -5.082197683525802e-20,
+    "radial_intervals": 512,
+    "exact_truncated_gross": 0.46818227927158335,
+    "gross_error": 0.0005304630639287877,
+    "scope": "Known stationary source at one instant; symmetry cancels reconstructed current."
+  }
+]

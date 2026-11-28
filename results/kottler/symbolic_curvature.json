@@ -1,0 +1,19 @@
+{
+  "signature": "-+++",
+  "coordinates": "outgoing Eddington-Finkelstein",
+  "metric": "ds^2=-f du^2-2 du dr+r^2 dOmega^2; f=1-2M/r-H^2*r^2",
+  "tetrad_orthonormal": true,
+  "tetrad_parallel_transport": true,
+  "radial_geodesic_verified": true,
+  "tidal_matrix": [
+    "H**2 + 2*M/r**3",
+    "H**2 - M/r**3",
+    "H**2 - M/r**3"
+  ],
+  "external_weyl_norm": "2*M/r^3",
+  "weyl_trace": 0,
+  "ricci_tensor": "3*H^2*g",
+  "kretschmann": "24*H**4 + 48*M**2/r**6",
+  "horizon_regularity": "No 1/f denominator in the outgoing geodesic/tetrad; E+v>0",
+  "seconds": 4.689692590996856
+}

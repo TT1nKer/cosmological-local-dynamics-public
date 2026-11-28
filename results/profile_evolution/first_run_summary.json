@@ -1,0 +1,369 @@
+{
+  "configs": {
+    "core_0.05": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.05,
+        "expansion_legs": []
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_0.0525": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.0525,
+        "expansion_legs": [
+          [
+            0.05,
+            0.0525
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_0.06": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.06,
+        "expansion_legs": [
+          [
+            0.05,
+            0.06
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_0.075": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.075,
+        "expansion_legs": [
+          [
+            0.05,
+            0.075
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_0.1": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.1,
+        "expansion_legs": [
+          [
+            0.05,
+            0.1
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_0.15": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.15,
+        "expansion_legs": [
+          [
+            0.05,
+            0.15
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "two_expansions": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.0,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.06,
+        "expansion_legs": [
+          [
+            0.05,
+            0.06
+          ],
+          [
+            0.05,
+            0.06
+          ]
+        ]
+      },
+      "forcing_integral": 0.0,
+      "all_future": true
+    },
+    "core_mass_force": {
+      "budget": {
+        "horizon": 8,
+        "mass_initial_min": 1.0156590782315549,
+        "mass_upper": 1.0156590782315549,
+        "mass_loss": 0.01,
+        "position_error": 0.0,
+        "velocity_error": 0.0,
+        "tide_amplitude": 0.0,
+        "tide_variation": 0.0
+      },
+      "shape": {
+        "initial_scale": 0.05,
+        "minimum_scale": 0.05,
+        "maximum_scale": 0.06,
+        "expansion_legs": [
+          [
+            0.05,
+            0.06
+          ]
+        ]
+      },
+      "forcing_integral": 0.01,
+      "all_future": true
+    }
+  },
+  "coverage": [
+    {
+      "scenario": "core_0.05",
+      "maximum_scale": 0.05,
+      "expansion_legs": 0,
+      "states": 1024,
+      "certified": 874
+    },
+    {
+      "scenario": "core_0.0525",
+      "maximum_scale": 0.0525,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 766
+    },
+    {
+      "scenario": "core_0.06",
+      "maximum_scale": 0.06,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 374
+    },
+    {
+      "scenario": "core_0.075",
+      "maximum_scale": 0.075,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 119
+    },
+    {
+      "scenario": "core_0.1",
+      "maximum_scale": 0.1,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 6
+    },
+    {
+      "scenario": "core_0.15",
+      "maximum_scale": 0.15,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 0
+    },
+    {
+      "scenario": "two_expansions",
+      "maximum_scale": 0.06,
+      "expansion_legs": 2,
+      "states": 1024,
+      "certified": 175
+    },
+    {
+      "scenario": "core_mass_force",
+      "maximum_scale": 0.06,
+      "expansion_legs": 1,
+      "states": 1024,
+      "certified": 300
+    }
+  ],
+  "counterexample_initial_state": [
+    0.3,
+    0.0,
+    0.0,
+    1.2887678929271322,
+    1.4907119849998598,
+    0.0
+  ],
+  "counterexample_initial_barrier": 0.9197847369225757,
+  "initial_ball_checks": 2614,
+  "terminal_ball_checks": 71,
+  "lost_label_pool": 500,
+  "selection_rule": "Six smallest frozen-shape margins, then 18 evenly spaced ranks among the remaining lost labels",
+  "selected_ids": [
+    431,
+    43,
+    77,
+    142,
+    877,
+    716,
+    483,
+    153,
+    943,
+    333,
+    884,
+    112,
+    152,
+    101,
+    300,
+    84,
+    80,
+    916,
+    554,
+    329,
+    429,
+    630,
+    27,
+    997
+  ],
+  "lost_label_challenges": 72,
+  "lost_label_outcomes": {
+    "retained": 71,
+    "escape": 1,
+    "unresolved": 0
+  },
+  "positive_challenges": 24,
+  "violations": 0,
+  "independent_radial_controls": 9,
+  "max_work_error": 1.8062359542075912e-08,
+  "max_relative_work_error": 1.7492278828537544e-08,
+  "counterexamples": [
+    {
+      "history": "fixed",
+      "total_mass": 1.0,
+      "maximum_scale": 0.05,
+      "final_scale": 0.05,
+      "fixed_shape_margin": 0.0009999999999992237,
+      "profile_margin": 0.0009999999999992237,
+      "radial_control_exited": false,
+      "max_radius_difference": 9.035706294291401e-09,
+      "end_time_difference": 0.0,
+      "exited": false,
+      "end_time": 8.0,
+      "min_radius": 0.13294594197031756,
+      "max_radius": 0.8928250843333091,
+      "energy_work_error": 5.384239720740425e-10,
+      "relative_work_error": 5.282578818821548e-10,
+      "angular_vector_change": 1.9231338743708193e-11
+    },
+    {
+      "history": "five_percent_expansion",
+      "total_mass": 1.0,
+      "maximum_scale": 0.0525,
+      "final_scale": 0.0525,
+      "fixed_shape_margin": 0.0009999999999992237,
+      "profile_margin": -0.05183800772096689,
+      "radial_control_exited": true,
+      "max_radius_difference": 1.2316370145981637e-11,
+      "end_time_difference": 8.350653502020577e-12,
+      "exited": true,
+      "end_time": 4.3236492228635255,
+      "min_radius": 0.3,
+      "max_radius": 2.0000000000000004,
+      "energy_work_error": 1.0278048377665439e-11,
+      "relative_work_error": 9.873003456450924e-12,
+      "angular_vector_change": 9.43689570931383e-16
+    },
+    {
+      "history": "closed_core_excursion",
+      "total_mass": 1.0,
+      "maximum_scale": 0.0525,
+      "final_scale": 0.05,
+      "fixed_shape_margin": 0.0009999999999992237,
+      "profile_margin": -0.05183800772096689,
+      "radial_control_exited": true,
+      "max_radius_difference": 1.2954970429746027e-11,
+      "end_time_difference": 8.735234757750732e-12,
+      "exited": true,
+      "end_time": 4.35793742762308,
+      "min_radius": 0.3,
+      "max_radius": 2.0000000000000013,
+      "energy_work_error": 4.467111836686799e-11,
+      "relative_work_error": 2.7606830016457806e-11,
+      "angular_vector_change": 8.881784197001252e-16
+    }
+  ],
+  "elapsed_seconds": 185.8653153549967,
+  "scope": "Prescribed smooth spherical profiles; no fitted or self-consistent halo evolution, no interval ODE validation"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "labels": 128,
+    "velocity_nodes": 3,
+    "particle_count": 1161,
+    "dt": 0.0005,
+    "samples": 200,
+    "reconstructed_work": {
+      "net_positive": 0.009204471107609424,
+      "gross_positive": 0.009655953879261764,
+      "signed": 0.0005906779655291739
+    },
+    "min_sampled_same_stream_slope": 0.06568213802108147,
+    "max_energy_drift": 2.421529310403514e-09,
+    "scope": "Affine-sheet numerical reconstruction only; no continuum current-error enclosure.",
+    "name": "coarse"
+  },
+  {
+    "labels": 256,
+    "velocity_nodes": 5,
+    "particle_count": 6425,
+    "dt": 0.00025,
+    "samples": 200,
+    "reconstructed_work": {
+      "net_positive": 0.0092028949158715,
+      "gross_positive": 0.00972297126559625,
+      "signed": 0.0006008047238010238
+    },
+    "min_sampled_same_stream_slope": 0.04795337891385998,
+    "max_energy_drift": 6.319765821771739e-10,
+    "scope": "Affine-sheet numerical reconstruction only; no continuum current-error enclosure.",
+    "name": "medium"
+  },
+  {
+    "labels": 256,
+    "velocity_nodes": 5,
+    "particle_count": 6425,
+    "dt": 0.000125,
+    "samples": 200,
+    "reconstructed_work": {
+      "net_positive": 0.00920289252332784,
+      "gross_positive": 0.009722901941486907,
+      "signed": 0.0006008038559929539
+    },
+    "min_sampled_same_stream_slope": 0.047927256334332924,
+    "max_energy_drift": 3.1613622830661825e-10,
+    "scope": "Affine-sheet numerical reconstruction only; no continuum current-error enclosure.",
+    "name": "dt_control"
+  },
+  {
+    "labels": 256,
+    "velocity_nodes": 5,
+    "particle_count": 6425,
+    "dt": 0.00025,
+    "samples": 400,
+    "reconstructed_work": {
+      "net_positive": 0.009202853730279483,
+      "gross_positive": 0.009722947370719166,
+      "signed": 0.0006008117820621827
+    },
+    "min_sampled_same_stream_slope": 0.04795337891385998,
+    "max_energy_drift": 6.320418632910219e-10,
+    "scope": "Affine-sheet numerical reconstruction only; no continuum current-error enclosure.",
+    "name": "time_sampling"
+  },
+  {
+    "labels": 512,
+    "velocity_nodes": 7,
+    "particle_count": 25137,
+    "dt": 0.000125,
+    "samples": 400,
+    "reconstructed_work": {
+      "net_positive": 0.009202958448917166,
+      "gross_positive": 0.009739688485264308,
+      "signed": 0.0006034438204492816
+    },
+    "min_sampled_same_stream_slope": -0.0017436510542268024,
+    "max_energy_drift": 1.6044687800587099e-10,
+    "scope": "Affine-sheet numerical reconstruction only; no continuum current-error enclosure.",
+    "name": "fine"
+  }
+]

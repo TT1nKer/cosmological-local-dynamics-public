@@ -1,0 +1,148 @@
+{
+  "certified_source": false,
+  "horizon": 2.4,
+  "scaling": [
+    {
+      "name": "edge_resolved",
+      "scale": 1.0,
+      "max_time_bulk_linear_error": 0.0006658777974488106,
+      "max_time_global_linear_error": 0.004649073460615882,
+      "final_bulk_linear_error": 0.00024355208776921655,
+      "final_global_linear_error": 0.0033296947071037586,
+      "final_global_rank_reference_error": 0.0001932893754882925
+    },
+    {
+      "name": "scale_0.5",
+      "scale": 0.5,
+      "max_time_bulk_linear_error": 0.0001613548095124595,
+      "max_time_global_linear_error": 0.002356201740777275,
+      "final_bulk_linear_error": 3.507140176789436e-05,
+      "final_global_linear_error": 0.0014942693639794502,
+      "final_global_rank_reference_error": 4.660354295032976e-05,
+      "max_time_bulk_linear_error_observed_order": 2.0450208558062712,
+      "max_time_global_linear_error_observed_order": 0.9804801525383763,
+      "final_global_rank_reference_error_observed_order": 2.052250796848897
+    },
+    {
+      "name": "scale_0.25",
+      "scale": 0.25,
+      "max_time_bulk_linear_error": 4.0059832426719844e-05,
+      "max_time_global_linear_error": 0.0011869782344022806,
+      "final_bulk_linear_error": 6.364056526098061e-06,
+      "final_global_linear_error": 0.0007046310957135593,
+      "final_global_rank_reference_error": 1.1380185449383351e-05,
+      "max_time_bulk_linear_error_observed_order": 2.0100082895886997,
+      "max_time_global_linear_error_observed_order": 0.9891695891606996,
+      "final_global_rank_reference_error_observed_order": 2.033915569612373
+    },
+    {
+      "name": "scale_0.125",
+      "scale": 0.125,
+      "max_time_bulk_linear_error": 1.0001720118668622e-05,
+      "max_time_global_linear_error": 0.0005960747027986546,
+      "final_bulk_linear_error": 1.3195569606438973e-06,
+      "final_global_linear_error": 0.0003407714292535391,
+      "final_global_rank_reference_error": 2.751996850014482e-06,
+      "max_time_bulk_linear_error_observed_order": 2.001908246935353,
+      "max_time_global_linear_error_observed_order": 0.993728428301352,
+      "final_global_rank_reference_error_observed_order": 2.0479733439071643
+    }
+  ],
+  "folds": [
+    {
+      "name": "steady",
+      "first_sampled_negative_slope_time": null,
+      "final_min_positive_weight_stream_slope": 0.09999999999999787,
+      "final_folded_positive_mass_fraction": 0.0,
+      "final_max_fold_depth_in_label": 0.0,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "coarse",
+      "first_sampled_negative_slope_time": 1.24,
+      "final_min_positive_weight_stream_slope": 0.04928337101854652,
+      "final_folded_positive_mass_fraction": 0.0,
+      "final_max_fold_depth_in_label": 0.0,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "medium",
+      "first_sampled_negative_slope_time": 1.02,
+      "final_min_positive_weight_stream_slope": -0.23770264413929,
+      "final_folded_positive_mass_fraction": 0.0009594304850582665,
+      "final_max_fold_depth_in_label": 0.009765625,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "dt_control",
+      "first_sampled_negative_slope_time": 1.02,
+      "final_min_positive_weight_stream_slope": -0.2376996944355909,
+      "final_folded_positive_mass_fraction": 0.0009594304850582665,
+      "final_max_fold_depth_in_label": 0.009765625,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "fine",
+      "first_sampled_negative_slope_time": 0.99,
+      "final_min_positive_weight_stream_slope": -0.592361022692387,
+      "final_folded_positive_mass_fraction": 0.00227568686983116,
+      "final_max_fold_depth_in_label": 0.0107421875,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "edge_resolved",
+      "first_sampled_negative_slope_time": 0.97,
+      "final_min_positive_weight_stream_slope": -0.8658451905430119,
+      "final_folded_positive_mass_fraction": 0.00257389915818978,
+      "final_max_fold_depth_in_label": 0.010224337219285506,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "scale_0.5",
+      "first_sampled_negative_slope_time": 0.9400000000000001,
+      "final_min_positive_weight_stream_slope": -0.814192495559435,
+      "final_folded_positive_mass_fraction": 0.0012890835860952614,
+      "final_max_fold_depth_in_label": 0.004980213651859744,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "scale_0.25",
+      "first_sampled_negative_slope_time": 0.93,
+      "final_min_positive_weight_stream_slope": -0.7659496913824722,
+      "final_folded_positive_mass_fraction": 0.0006393951885639015,
+      "final_max_fold_depth_in_label": 0.0021256652862563508,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    },
+    {
+      "name": "scale_0.125",
+      "first_sampled_negative_slope_time": 0.93,
+      "final_min_positive_weight_stream_slope": -0.7065920772973738,
+      "final_folded_positive_mass_fraction": 0.00030714131567805404,
+      "final_max_fold_depth_in_label": 0.0011478576052901535,
+      "scope": "Finite reconstruction only. Negative radial-projection slopes are not a continuum proof."
+    }
+  ],
+  "physical_final_timestep_radius_difference": 5.291328025736064e-08,
+  "reference_final_timestep_radius_difference": 6.208235558968767e-08,
+  "linear_reference_amplitude_bound": 0.006744688820646162,
+  "conditional_same_configuration_force_bounds": [
+    0.06508350391871792,
+    0.015068483929463765,
+    0.003631732890525837,
+    0.0008918003212107124
+  ],
+  "reference_final_errors": {
+    "medium": 0.00016855199329735004,
+    "dt_control": 0.00016854116050024626,
+    "edge_resolved": 0.0001932893754882925,
+    "scale_0.5": 4.660354295032976e-05,
+    "scale_0.25": 1.1380185449383351e-05,
+    "scale_0.125": 2.751996850014482e-06,
+    "fine": 0.00018172532858629076
+  },
+  "conclusions": [
+    "Bulk phase modes are positive; sharp edges obstruct a global quadratic bulk remainder.",
+    "Keeping full rank rearrangement has approximately quadratic final-time errors in the tested scaling family.",
+    "The force bound assumes a tube; neither it nor the reference energy proves the physical tube."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "elapsed_seconds": 81.77030535000085,
+  "source_sha256": {
+    "scripts/run_edge_reference.py": "9421c3e4b37fd96de4d1646e131f03926ae3e1c72c717bb311d20084f8149415",
+    "src/cosmolocal/affine_source.py": "c0b8d93195de2535f218e99a2e33c22eed28ab483343b1dede1609fd36acaf58",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "input_sha256": {
+    "numerical_runs.json": "833be87759af8996421e5187815f13271c3404f8a6a0bc67cd54325fdb4059b8",
+    "medium_final.npz": "b654c78d57230607311f0144590a447c5669f3add3f9e96739212818d69b1f11",
+    "dt_control_final.npz": "301e30f07973545eb55dfd8c8ada50498fc888c739376a468542fef427b96707",
+    "edge_resolved_final.npz": "1ca814b167a2936be0799d842d04edeea8dd05bfd3602fdb5cfa81a1e3222b8d",
+    "scale_0.5_final.npz": "56617eead4778118c2664313844a55e1604128073e146cad080c0696017895a1",
+    "scale_0.25_final.npz": "3b4ec5e688d7da149ff094042e3e66259e8d03ffb2fdca72eb1c28973a6f450e",
+    "scale_0.125_final.npz": "0cabc40593b7d24e2ed81172e925becdc730ff0d7be54dd3c717addf668e59c3"
+  },
+  "output_sha256": {
+    "reference_medium_timeseries.csv": "f411249184096aa3032b4732ddc7d4fff9ead2c40d368b6df5a40061979dfbbd",
+    "reference_medium_final.npz": "d0ce7b0839b2ac10800cfcbfe516fcff6d09a9f6ce5b693244fa74a70a6ee681",
+    "reference_dt_control_timeseries.csv": "07cfc6cfa7bd61efe5552d48e3f83903459c898f4a87d7396ff590915831d265",
+    "reference_dt_control_final.npz": "fe710037302b3303e2b301b6ec40531d06379241f831bc76d7c76ccc45e934db",
+    "reference_edge_resolved_timeseries.csv": "3c0de385a1a3f34cd832babfe997c695776d42770ca806c9d6e7436be4c451cb",
+    "reference_edge_resolved_final.npz": "9bd777e07a08a1fcad24e25d73f773792c6cd7fcd638224de39ef54b371154d2",
+    "reference_scale_0.5_timeseries.csv": "d4d0c9c79f0889729b4172106cd20d3007ad4246e9ee517167ab960b28ff6d54",
+    "reference_scale_0.5_final.npz": "79af05f63564fa7bf8588f0bcf2b3c182c005ec76158ff5c82e93c36b3287165",
+    "reference_scale_0.25_timeseries.csv": "1026f4bae66eba0cb97ba64c0ead3ee24cb3b22209278d0c4370bd53b33f2309",
+    "reference_scale_0.25_final.npz": "e932472dda776daa46f86ceff1b4394bd27ab98ce8d52032ac2e9aae02ef337c",
+    "reference_scale_0.125_timeseries.csv": "ffa1151be46dab31f68404056470d9f44c2f76b9bd4e77f15ae3c4f02464dbe3",
+    "reference_scale_0.125_final.npz": "a105cf343e9e8bd00b81784085fea6b19259d0b2d0334c2fd1b748088af2b427",
+    "rank_reference_runs.json": "95e8b4fb67ebae2435c5873d672da956bc3100af8c9db52144b69c738de674fc"
+  }
+}

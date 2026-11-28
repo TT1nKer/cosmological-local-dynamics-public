@@ -1,0 +1,7 @@
+{
+  "question": "Can the intermediate expansion history change the earlier near-boundary example when the scale factor, expansion rate and cosmic tidal acceleration agree at both ends?",
+  "model": "For 0 < tau < 1 set log(a_delta/a_LCDM) = delta sin(pi tau)^4, exactly zero outside. Define h = d log(a)/dtau and alpha = h' + h^2. These are kinematic counterfactuals, without a fitted equation of state.",
+  "fixed": "Use archived x=.49, j=.46 and radial velocities -.05 and +.05. Compare delta=-.003,-.001,-.0003,0,.0003,.001,.003 without selecting new initial states. Hold the central mass and local initial conditions fixed within each equation. No stellar kick. Use timelike McVittie geodesics at illustrative mass scales of 10^12 and 10^15 solar masses.",
+  "outcomes": "Weak field: after tau=1 use existing sufficient confinement and outward escape criteria with the same LCDM cosmic age. Exact GR: outward crossing of x=2 and maximum areal radius by cosmic tau=12. Finite non-crossing does not prove permanent GR confinement. Record changes in a, h and alpha.",
+  "checks": "Repeat weak-field decisions under refinement. Verify geodesic normalization and compare two integration formulations. Recover the archived unmodified Newtonian pair."
+}

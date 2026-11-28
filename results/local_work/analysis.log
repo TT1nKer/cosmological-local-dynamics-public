@@ -1,0 +1,51 @@
+{
+  "physical_horizon": 4.2,
+  "support_union": [
+    0.24599999999999997,
+    0.7670000000000001
+  ],
+  "cold_reference_periods_completed": [
+    1.7645806772792552,
+    1.874181118186969
+  ],
+  "main_inward_margin": 0.007573784578691143,
+  "main_outward_margin": 0.000678490323471871,
+  "matched_T26": {
+    "old_count": 1241,
+    "new_count": 1255,
+    "lost_count": 0,
+    "prior_work": 0.06120440104048134,
+    "new_work": 0.05356385058937464
+  },
+  "T42_count": 1196,
+  "radial_refinement_membership_identical": true,
+  "global_ablation_margin": -0.020284387951894314,
+  "verified_tests": 152,
+  "audit_checks": 52717,
+  "numerical": [
+    {
+      "name": "particle_medium",
+      "certified_count": 1196,
+      "certified_crossings": 0,
+      "max_certified_radius": 0.762096978857741
+    },
+    {
+      "name": "particle_fine",
+      "certified_count": 1196,
+      "certified_crossings": 0,
+      "max_certified_radius": 0.762104131788936
+    },
+    {
+      "name": "affine_medium",
+      "certified_count": 1196,
+      "certified_crossings": 0,
+      "max_certified_radius": 0.7621011300321842
+    },
+    {
+      "name": "affine_fine",
+      "certified_count": 1196,
+      "certified_crossings": 0,
+      "max_certified_radius": 0.7621040721416693
+    }
+  ]
+}

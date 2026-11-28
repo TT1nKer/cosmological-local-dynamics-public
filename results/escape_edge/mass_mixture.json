@@ -1,0 +1,3956 @@
+{
+  "method": "Five equally weighted discrete potential choices. Each has identical source masses in its own past and future at today's join. Independently marginalize distance and 3D velocity per object using the published solar-frame fit, all available PMs and latest short-distance choices for the two edge objects. Infer shared model weights from all 32 likelihoods, including their normalizations; within each case use conditional per-object fate probabilities without multiplying the data a second time. All-sky likelihood assumes independent tracer residuals; this explicit discrete prior does not bound other potentials. Integrations of different histories weight identical future samples inside a case. Tail allowance bounds omitted distance support in model weights and per-object TV.",
+  "cases": [
+    {
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.0,
+      "logz": {
+        "-0.003": -149.29583514563822,
+        "0.0": -149.26645979127824,
+        "0.003": -149.2371813973709
+      },
+      "log_upper_evidence_correction": {
+        "-0.003": 3.448778802733692e-05,
+        "0.0": 3.4453909596768366e-05,
+        "0.003": 3.4420206723608906e-05
+      },
+      "rows": {
+        "Leo A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.01952526265958246,
+              "undecided": 0.0,
+              "escaped": 0.9804747373404175
+            },
+            "0.0": {
+              "retained": 0.01953125,
+              "undecided": 0.0,
+              "escaped": 0.98046875
+            },
+            "0.003": {
+              "retained": 0.019537230480089145,
+              "undecided": 0.0,
+              "escaped": 0.9804627695199111
+            }
+          },
+          "conditional_tv_upper": 0.00036812962259135854
+        },
+        "Tucana": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00037755650067738223
+        },
+        "WLM": {
+          "P": {
+            "-0.003": {
+              "retained": 0.9687498066608897,
+              "undecided": 0.0,
+              "escaped": 0.03125019333911015
+            },
+            "0.0": {
+              "retained": 0.96875,
+              "undecided": 0.0,
+              "escaped": 0.03125
+            },
+            "0.003": {
+              "retained": 0.9687501868328329,
+              "undecided": 0.0,
+              "escaped": 0.031249813167167115
+            }
+          },
+          "conditional_tv_upper": 0.00033621804473176945
+        },
+        "Sagittarius dIrr": {
+          "P": {
+            "-0.003": {
+              "retained": 0.07415235138673927,
+              "undecided": 0.0,
+              "escaped": 0.9258476486132607
+            },
+            "0.0": {
+              "retained": 0.07421875,
+              "undecided": 0.0,
+              "escaped": 0.92578125
+            },
+            "0.003": {
+              "retained": 0.07428500346940642,
+              "undecided": 0.0,
+              "escaped": 0.9257149965305935
+            }
+          },
+          "conditional_tv_upper": 0.0009472736386119043
+        },
+        "Aquarius (DDO 210)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.8138853003118431,
+              "undecided": 0.004880003894146872,
+              "escaped": 0.18123469579401014
+            },
+            "0.0": {
+              "retained": 0.81396484375,
+              "undecided": 0.0048828125,
+              "escaped": 0.18115234375
+            },
+            "0.003": {
+              "retained": 0.8140439292054207,
+              "undecided": 0.004885611273093555,
+              "escaped": 0.18107045952148568
+            }
+          },
+          "conditional_tv_upper": 0.0008157524621395198
+        },
+        "NGC 3109": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009277623568562079
+        },
+        "Antlia": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009908271522969198
+        },
+        "Andromeda XVIII": {
+          "P": {
+            "-0.003": {
+              "retained": 0.7937871194677466,
+              "undecided": 0.0004885335294880923,
+              "escaped": 0.20572434700276532
+            },
+            "0.0": {
+              "retained": 0.7939453125,
+              "undecided": 0.00048828125,
+              "escaped": 0.20556640625
+            },
+            "0.003": {
+              "retained": 0.7941029887310138,
+              "undecided": 0.000488028615068907,
+              "escaped": 0.20540898265391744
+            }
+          },
+          "conditional_tv_upper": 0.000763582234177772
+        },
+        "UGC 4879": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0011705075747872255
+        },
+        "Sextans B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00022881956018568373
+        },
+        "Sextans A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005503018792293177
+        },
+        "Leo P": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0008730743561988992
+        },
+        "KKR 25": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006482187504911962
+        },
+        "NGC 55": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.000248543053418243
+        },
+        "IC 5152": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.0001938692038048044
+        },
+        "ESO 294- G 010": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.000221102163444594
+        },
+        "NGC 300": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00028347218671386746
+        },
+        "GR 8": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00057876269397944
+        },
+        "KKR 3 (KK 230)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004890121058116181
+        },
+        "UKS 2323-326 (UGCA 438)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00016465962867548068
+        },
+        "IC 3104": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0006920340973686743
+        },
+        "UGC 9128 (DDO 187)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00031843221349668496
+        },
+        "IC 4662": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004314304878351603
+        },
+        "KKH 98": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0003997176865040155
+        },
+        "DDO 125": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004919099642049936
+        },
+        "UGC 8508": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006457792165705647
+        },
+        "KKH 86": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009305788743787658
+        },
+        "DDO 99": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0007570138637392785
+        },
+        "DDO 190": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00044872429935068374
+        },
+        "NGC 4163": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00034930426569717524
+        },
+        "NGC 404": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00050395932776539
+        },
+        "HIZSS 3 A+B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0007027546536631584
+        }
+      }
+    },
+    {
+      "mass_1e12": 1.0,
+      "neighbor_multiplier": 1.0,
+      "logz": {
+        "-0.003": -149.03446366219467,
+        "0.0": -149.01319878498387,
+        "0.003": -148.992021986907
+      },
+      "log_upper_evidence_correction": {
+        "-0.003": 3.0359097379278535e-05,
+        "0.0": 3.0339492784822217e-05,
+        "0.003": 3.0320008051804853e-05
+      },
+      "rows": {
+        "Leo A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.000348386838188496
+        },
+        "Tucana": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0002795276739799645
+        },
+        "WLM": {
+          "P": {
+            "-0.003": {
+              "retained": 0.6015510276545468,
+              "undecided": 0.019530903998525227,
+              "escaped": 0.378918068346928
+            },
+            "0.0": {
+              "retained": 0.6015625,
+              "undecided": 0.01953125,
+              "escaped": 0.37890625
+            },
+            "0.003": {
+              "retained": 0.6015738906091035,
+              "undecided": 0.019531592565922563,
+              "escaped": 0.3788945168249738
+            }
+          },
+          "conditional_tv_upper": 0.0002502513917149458
+        },
+        "Sagittarius dIrr": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0007494369477136858
+        },
+        "Aquarius (DDO 210)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.031240866471074647,
+              "undecided": 0.001952081528685731,
+              "escaped": 0.9668070520002396
+            },
+            "0.0": {
+              "retained": 0.03125,
+              "undecided": 0.001953125,
+              "escaped": 0.966796875
+            },
+            "0.003": {
+              "retained": 0.03125909686977025,
+              "undecided": 0.001954164658340433,
+              "escaped": 0.9667867384718895
+            }
+          },
+          "conditional_tv_upper": 0.0006240755884839783
+        },
+        "NGC 3109": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0007963839828696346
+        },
+        "Antlia": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0008552413399246535
+        },
+        "Andromeda XVIII": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0006286384875141995
+        },
+        "UGC 4879": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0010646670727461616
+        },
+        "Sextans B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00019909810433591245
+        },
+        "Sextans A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.000482736753280571
+        },
+        "Leo P": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0008109103332035429
+        },
+        "KKR 25": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006168308325464187
+        },
+        "NGC 55": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.00020652318287216916
+        },
+        "IC 5152": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00018084597375097182
+        },
+        "ESO 294- G 010": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00019419031000277433
+        },
+        "NGC 300": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00024057463865239076
+        },
+        "GR 8": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0005280906772251768
+        },
+        "KKR 3 (KK 230)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00045443957802977476
+        },
+        "UKS 2323-326 (UGCA 438)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00014295818356028128
+        },
+        "IC 3104": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005505951480669219
+        },
+        "UGC 9128 (DDO 187)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00027993068212273347
+        },
+        "IC 4662": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0003647700186236483
+        },
+        "KKH 98": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00034233823507205267
+        },
+        "DDO 125": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004949320349542368
+        },
+        "UGC 8508": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0006442744742033639
+        },
+        "KKH 86": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0008839897634842204
+        },
+        "DDO 99": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0007475592761133584
+        },
+        "DDO 190": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00043288586135618504
+        },
+        "NGC 4163": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.00034749535059850804
+        },
+        "NGC 404": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00040202086358609847
+        },
+        "HIZSS 3 A+B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.0006313634610055448
+        }
+      }
+    },
+    {
+      "mass_1e12": 4.0,
+      "neighbor_multiplier": 1.0,
+      "logz": {
+        "-0.003": -162.81851399384766,
+        "0.0": -162.7746676347283,
+        "0.003": -162.73091147942858
+      },
+      "log_upper_evidence_correction": {
+        "-0.003": 5.288107964871475e-05,
+        "0.0": 5.2802084055971216e-05,
+        "0.003": 5.272342382305087e-05
+      },
+      "rows": {
+        "Leo A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.9960883537488314,
+              "undecided": 0.0,
+              "escaped": 0.003911646251168636
+            },
+            "0.0": {
+              "retained": 0.99609375,
+              "undecided": 0.0,
+              "escaped": 0.00390625
+            },
+            "0.003": {
+              "retained": 0.9960991396986786,
+              "undecided": 0.0,
+              "escaped": 0.003900860301321492
+            }
+          },
+          "conditional_tv_upper": 0.00033644684302974834
+        },
+        "Tucana": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00046643412915608226
+        },
+        "WLM": {
+          "P": {
+            "-0.003": {
+              "retained": 1.0,
+              "undecided": 0.0,
+              "escaped": 0.0
+            },
+            "0.0": {
+              "retained": 1.0,
+              "undecided": 0.0,
+              "escaped": 0.0
+            },
+            "0.003": {
+              "retained": 1.0,
+              "undecided": 0.0,
+              "escaped": 0.0
+            }
+          },
+          "conditional_tv_upper": 0.00043423311463664226
+        },
+        "Sagittarius dIrr": {
+          "P": {
+            "-0.003": {
+              "retained": 0.796706421145833,
+              "undecided": 0.0,
+              "escaped": 0.20329357885416693
+            },
+            "0.0": {
+              "retained": 0.796875,
+              "undecided": 0.0,
+              "escaped": 0.203125
+            },
+            "0.003": {
+              "retained": 0.7970429746597214,
+              "undecided": 0.0,
+              "escaped": 0.2029570253402785
+            }
+          },
+          "conditional_tv_upper": 0.00116969077690636
+        },
+        "Aquarius (DDO 210)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.999022756268923,
+              "undecided": 0.0,
+              "escaped": 0.0009772437310769239
+            },
+            "0.0": {
+              "retained": 0.9990234375,
+              "undecided": 0.0,
+              "escaped": 0.0009765625
+            },
+            "0.003": {
+              "retained": 0.9990241070322439,
+              "undecided": 0.0,
+              "escaped": 0.0009758929677563173
+            }
+          },
+          "conditional_tv_upper": 0.0010581035751444723
+        },
+        "NGC 3109": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0010885348472009623
+        },
+        "Antlia": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0011593072658037406
+        },
+        "Andromeda XVIII": {
+          "P": {
+            "-0.003": {
+              "retained": 0.9975515904191212,
+              "undecided": 0.0,
+              "escaped": 0.002448409580878853
+            },
+            "0.0": {
+              "retained": 0.99755859375,
+              "undecided": 0.0,
+              "escaped": 0.00244140625
+            },
+            "0.003": {
+              "retained": 0.997565560168496,
+              "undecided": 0.0,
+              "escaped": 0.0024344398315039035
+            }
+          },
+          "conditional_tv_upper": 0.000908080478030359
+        },
+        "UGC 4879": {
+          "P": {
+            "-0.003": {
+              "retained": 0.6910051023079458,
+              "undecided": 0.015635821870668903,
+              "escaped": 0.2933590758213853
+            },
+            "0.0": {
+              "retained": 0.69140625,
+              "undecided": 0.015625,
+              "escaped": 0.29296875
+            },
+            "0.003": {
+              "retained": 0.6918069186566682,
+              "undecided": 0.015614161106004432,
+              "escaped": 0.2925789202373274
+            }
+          },
+          "conditional_tv_upper": 0.0011849004737647774
+        },
+        "Sextans B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00029388035531796976
+        },
+        "Sextans A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006467668438731965
+        },
+        "Leo P": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009525171380011364
+        },
+        "KKR 25": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0006830931715212081
+        },
+        "NGC 55": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00029574421580193466
+        },
+        "IC 5152": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00021365489621104683
+        },
+        "ESO 294- G 010": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00026274675087305737
+        },
+        "NGC 300": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00034331469067437213
+        },
+        "GR 8": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0006550211630264813
+        },
+        "KKR 3 (KK 230)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0005456836909084016
+        },
+        "UKS 2323-326 (UGCA 438)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0001952467608082986
+        },
+        "IC 3104": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0008868618139237785
+        },
+        "UGC 9128 (DDO 187)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00038274356550573486
+        },
+        "IC 4662": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0005741713829346135
+        },
+        "KKH 98": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004878319710520242
+        },
+        "DDO 125": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004774956587781638
+        },
+        "UGC 8508": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006437206333170212
+        },
+        "KKH 86": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.0010001616346518593
+        },
+        "DDO 99": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.000768364382410967
+        },
+        "DDO 190": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00047483146576039937
+        },
+        "NGC 4163": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.00035178390277093504
+        },
+        "NGC 404": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006633865252762497
+        },
+        "HIZSS 3 A+B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0007965314101772352
+        }
+      }
+    },
+    {
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 0.5,
+      "logz": {
+        "-0.003": -139.01653893122926,
+        "0.0": -139.00719606780677,
+        "0.003": -138.99788491114174
+      },
+      "log_upper_evidence_correction": {
+        "-0.003": 2.6405921852433245e-05,
+        "0.0": 2.6400638001260527e-05,
+        "0.003": 2.6395375736627647e-05
+      },
+      "rows": {
+        "Leo A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.027338951424895928,
+              "undecided": 0.0,
+              "escaped": 0.972661048575104
+            },
+            "0.0": {
+              "retained": 0.02734375,
+              "undecided": 0.0,
+              "escaped": 0.97265625
+            },
+            "0.003": {
+              "retained": 0.027348555671768672,
+              "undecided": 0.0,
+              "escaped": 0.9726514443282315
+            }
+          },
+          "conditional_tv_upper": 0.00018691559634485176
+        },
+        "Tucana": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.00021344947389792657
+        },
+        "WLM": {
+          "P": {
+            "-0.003": {
+              "retained": 0.9648440701172494,
+              "undecided": 0.0,
+              "escaped": 0.035155929882750625
+            },
+            "0.0": {
+              "retained": 0.96484375,
+              "undecided": 0.0,
+              "escaped": 0.03515625
+            },
+            "0.003": {
+              "retained": 0.9648434363370528,
+              "undecided": 0.0,
+              "escaped": 0.035156563662947164
+            }
+          },
+          "conditional_tv_upper": 0.00015047209770489085
+        },
+        "Sagittarius dIrr": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0898125971234799,
+              "undecided": 0.0,
+              "escaped": 0.9101874028765202
+            },
+            "0.0": {
+              "retained": 0.08984375,
+              "undecided": 0.0,
+              "escaped": 0.91015625
+            },
+            "0.003": {
+              "retained": 0.0898748376890941,
+              "undecided": 0.0,
+              "escaped": 0.9101251623109058
+            }
+          },
+          "conditional_tv_upper": 0.0004873603852191176
+        },
+        "Aquarius (DDO 210)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.8520420915342601,
+              "undecided": 0.004393351455069355,
+              "escaped": 0.14356455701067067
+            },
+            "0.0": {
+              "retained": 0.85205078125,
+              "undecided": 0.00439453125,
+              "escaped": 0.1435546875
+            },
+            "0.003": {
+              "retained": 0.8520593738725186,
+              "undecided": 0.004395704035106438,
+              "escaped": 0.1435449220923748
+            }
+          },
+          "conditional_tv_upper": 0.000386295397218315
+        },
+        "NGC 3109": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005700555249076749
+        },
+        "Antlia": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006030184531598004
+        },
+        "Andromeda XVIII": {
+          "P": {
+            "-0.003": {
+              "retained": 0.833432926853487,
+              "undecided": 0.0,
+              "escaped": 0.16656707314651287
+            },
+            "0.0": {
+              "retained": 0.83349609375,
+              "undecided": 0.0,
+              "escaped": 0.16650390625
+            },
+            "0.003": {
+              "retained": 0.8335590804120657,
+              "undecided": 0.0,
+              "escaped": 0.16644091958793458
+            }
+          },
+          "conditional_tv_upper": 0.0004356465784275969
+        },
+        "UGC 4879": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0007887566383300896
+        },
+        "Sextans B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00013781132554712355
+        },
+        "Sextans A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.0003415414961523746
+        },
+        "Leo P": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005357692467262493
+        },
+        "KKR 25": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00042974107406357724
+        },
+        "NGC 55": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00014894186946871492
+        },
+        "IC 5152": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 9.457306115547068e-05
+        },
+        "ESO 294- G 010": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00011250961154248498
+        },
+        "NGC 300": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.00014750181633750115
+        },
+        "GR 8": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00032904722711743007
+        },
+        "KKR 3 (KK 230)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0003129168527368962
+        },
+        "UKS 2323-326 (UGCA 438)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 9.922335052555507e-05
+        },
+        "IC 3104": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.00041964099878255464
+        },
+        "UGC 9128 (DDO 187)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00013040651599602787
+        },
+        "IC 4662": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00031496147974767854
+        },
+        "KKH 98": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00022399165819871728
+        },
+        "DDO 125": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0003975604995130877
+        },
+        "UGC 8508": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00048142675626701773
+        },
+        "KKH 86": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.000545994252435367
+        },
+        "DDO 99": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004968831511497703
+        },
+        "DDO 190": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0002757927057245744
+        },
+        "NGC 4163": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0002799808452533623
+        },
+        "NGC 404": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00032498210954955094
+        },
+        "HIZSS 3 A+B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0004032603561572903
+        }
+      }
+    },
+    {
+      "mass_1e12": 2.0,
+      "neighbor_multiplier": 1.5,
+      "logz": {
+        "-0.003": -166.07281578724186,
+        "0.0": -166.0100220987574,
+        "0.003": -165.9474187062759
+      },
+      "log_upper_evidence_correction": {
+        "-0.003": 5.4843282150581954e-05,
+        "0.0": 5.470119089308181e-05,
+        "0.003": 5.456005129564115e-05
+      },
+      "rows": {
+        "Leo A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.011712002862500641,
+              "undecided": 0.0,
+              "escaped": 0.9882879971374992
+            },
+            "0.0": {
+              "retained": 0.01171875,
+              "undecided": 0.0,
+              "escaped": 0.98828125
+            },
+            "0.003": {
+              "retained": 0.011725472825612118,
+              "undecided": 0.0,
+              "escaped": 0.9882745271743878
+            }
+          },
+          "conditional_tv_upper": 0.0005892696795033373
+        },
+        "Tucana": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005068868832406478
+        },
+        "WLM": {
+          "P": {
+            "-0.003": {
+              "retained": 0.9726429912552088,
+              "undecided": 0.0,
+              "escaped": 0.027357008744791113
+            },
+            "0.0": {
+              "retained": 0.97265625,
+              "undecided": 0.0,
+              "escaped": 0.02734375
+            },
+            "0.003": {
+              "retained": 0.9726694232834592,
+              "undecided": 0.0,
+              "escaped": 0.02733057671654096
+            }
+          },
+          "conditional_tv_upper": 0.0005144730040293325
+        },
+        "Sagittarius dIrr": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0428950113951769,
+              "undecided": 0.0,
+              "escaped": 0.9571049886048231
+            },
+            "0.0": {
+              "retained": 0.04296875,
+              "undecided": 0.0,
+              "escaped": 0.95703125
+            },
+            "0.003": {
+              "retained": 0.043042349317016816,
+              "undecided": 0.0,
+              "escaped": 0.9569576506829832
+            }
+          },
+          "conditional_tv_upper": 0.0014058621551500993
+        },
+        "Aquarius (DDO 210)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.7580925614057352,
+              "undecided": 0.003902039323143815,
+              "escaped": 0.23800539927112108
+            },
+            "0.0": {
+              "retained": 0.75830078125,
+              "undecided": 0.00390625,
+              "escaped": 0.23779296875
+            },
+            "0.003": {
+              "retained": 0.7585079131902331,
+              "undecided": 0.003910461278805342,
+              "escaped": 0.2375816255309614
+            }
+          },
+          "conditional_tv_upper": 0.001267777432931275
+        },
+        "NGC 3109": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0012957505659507444
+        },
+        "Antlia": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0013915014073564286
+        },
+        "Andromeda XVIII": {
+          "P": {
+            "-0.003": {
+              "retained": 0.7340816516018812,
+              "undecided": 0.0014658894900382864,
+              "escaped": 0.26445245890808045
+            },
+            "0.0": {
+              "retained": 0.734375,
+              "undecided": 0.00146484375,
+              "escaped": 0.26416015625
+            },
+            "0.003": {
+              "retained": 0.7346670990917402,
+              "undecided": 0.00146380218588479,
+              "escaped": 0.26386909872237485
+            }
+          },
+          "conditional_tv_upper": 0.001259031969372257
+        },
+        "UGC 4879": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0016521731997910108
+        },
+        "Sextans B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0003444050027476066
+        },
+        "Sextans A": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0007820457205222206
+        },
+        "Leo P": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.001489060049167695
+        },
+        "KKR 25": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009625460989262664
+        },
+        "NGC 55": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            }
+          },
+          "conditional_tv_upper": 0.00036476767037998167
+        },
+        "IC 5152": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00029765887198947077
+        },
+        "ESO 294- G 010": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0003553199122571801
+        },
+        "NGC 300": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.00044687870967753305
+        },
+        "GR 8": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009140519692509937
+        },
+        "KKR 3 (KK 230)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.000859481175521739
+        },
+        "UKS 2323-326 (UGCA 438)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.00024007779872151468
+        },
+        "IC 3104": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.001114660709555992
+        },
+        "UGC 9128 (DDO 187)": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006542808531993582
+        },
+        "IC 4662": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0005899655591564151
+        },
+        "KKH 98": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006509020411457466
+        },
+        "DDO 125": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0006297470010951573
+        },
+        "UGC 8508": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0009206382497525024
+        },
+        "KKH 86": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.001385343415010894
+        },
+        "DDO 99": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999999
+            }
+          },
+          "conditional_tv_upper": 0.0011231725343680541
+        },
+        "DDO 190": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0000000000000002
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0007913966542163123
+        },
+        "NGC 4163": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.00047451726703273987
+        },
+        "NGC 404": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 0.9999999999999998
+            }
+          },
+          "conditional_tv_upper": 0.0007765715144031628
+        },
+        "HIZSS 3 A+B": {
+          "P": {
+            "-0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.0": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            },
+            "0.003": {
+              "retained": 0.0,
+              "undecided": 0.0,
+              "escaped": 1.0
+            }
+          },
+          "conditional_tv_upper": 0.0011241129204954143
+        }
+      }
+    }
+  ],
+  "mass_weights": {
+    "-0.003": [
+      3.433397595554453e-05,
+      4.4589878775218544e-05,
+      4.6014986011541555e-11,
+      0.9999210760974843,
+      1.7765358793021452e-12
+    ],
+    "0.0": [
+      3.502866330705297e-05,
+      4.5124605952301645e-05,
+      4.7630313295120233e-11,
+      0.999919846681223,
+      1.8740744829176517e-12
+    ],
+    "0.003": [
+      3.573507395202188e-05,
+      4.566317071712519e-05,
+      4.929946090666252e-11,
+      0.9999186017040406,
+      1.976654796510387e-12
+    ]
+  },
+  "potential_weight_tv": 2.474393433337203e-06,
+  "evidence_tail_gain_upper": {
+    "-0.003": 2.6406724260793538e-05,
+    "0.0": 2.64014463507164e-05,
+    "0.003": 2.639619009186251e-05
+  },
+  "rows": {
+    "Leo A": {
+      "P": {
+        "-0.003": {
+          "retained": 0.027337464153913266,
+          "escaped": 0.9726625358460933,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.027342242508736125,
+          "escaped": 0.9726577574912506,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.02734702775944639,
+          "escaped": 0.9726529722405396,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00024220586341683505
+    },
+    "Tucana": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999856,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0002687348344037478
+    },
+    "WLM": {
+      "P": {
+        "-0.003": {
+          "retained": 0.9648280050256285,
+          "escaped": 0.03517112409373635,
+          "undecided": 8.70880641664671e-07
+        },
+        "0.0": {
+          "retained": 0.9648274939091364,
+          "escaped": 0.035171624750890446,
+          "undecided": 8.813399600058915e-07
+        },
+        "0.003": {
+          "retained": 0.9648269879075229,
+          "escaped": 0.035172120218017314,
+          "undecided": 8.918744457150552e-07
+        }
+      },
+      "full_tv_upper": 0.00020575985972092023
+    },
+    "Sagittarius dIrr": {
+      "P": {
+        "-0.003": {
+          "retained": 0.08980805474460604,
+          "escaped": 0.9101919452554007,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.08983914854690689,
+          "escaped": 0.9101608514530799,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.08987017664992795,
+          "escaped": 0.9101298233500578,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0005426639637295365
+    },
+    "Aquarius (DDO 210)": {
+      "P": {
+        "-0.003": {
+          "retained": 0.8520041820393857,
+          "escaped": 0.14360255865297167,
+          "undecided": 0.004393259307649418
+        },
+        "0.0": {
+          "retained": 0.8520124088455127,
+          "escaped": 0.14359315296833983,
+          "undecided": 0.004394438186134218
+        },
+        "0.003": {
+          "retained": 0.852020535051667,
+          "escaped": 0.143583854894988,
+          "undecided": 0.004395610053330716
+        }
+      },
+      "full_tv_upper": 0.0004415970967484364
+    },
+    "NGC 3109": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0006253537956334368
+    },
+    "Antlia": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0006583188304703858
+    },
+    "Andromeda XVIII": {
+      "P": {
+        "-0.003": {
+          "retained": 0.8333944029894947,
+          "escaped": 0.16660558023721067,
+          "undecided": 1.6773301059126742e-08
+        },
+        "0.0": {
+          "retained": 0.8334570971638243,
+          "escaped": 0.16654288573232012,
+          "undecided": 1.7103842250623253e-08
+        },
+        "0.003": {
+          "retained": 0.8335196075029981,
+          "escaped": 0.16648037505724647,
+          "undecided": 1.743974154362182e-08
+        }
+      },
+      "full_tv_upper": 0.0004909426730965076
+    },
+    "UGC 4879": {
+      "P": {
+        "-0.003": {
+          "retained": 3.1796590116603966e-11,
+          "escaped": 0.9999999999674908,
+          "undecided": 7.19482124657785e-13
+        },
+        "0.0": {
+          "retained": 3.293189630170423e-11,
+          "escaped": 0.9999999999663106,
+          "undecided": 7.442236452362536e-13
+        },
+        "0.003": {
+          "retained": 3.4105708141273075e-11,
+          "escaped": 0.9999999999651102,
+          "undecided": 7.69769725035796e-13
+        }
+      },
+      "full_tv_upper": 0.0008440574042818926
+    },
+    "Sextans B": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00019309414978580238
+    },
+    "Sextans A": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.999999999999986,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00039683142229853083
+    },
+    "Leo P": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0005910690783624152
+    },
+    "KKR 25": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00048503316203062183
+    },
+    "NGC 55": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999857,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0002042247959695016
+    },
+    "IC 5152": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999856,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00014985739106643085
+    },
+    "ESO 294- G 010": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000062,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999857,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0001677940114892869
+    },
+    "NGC 300": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.999999999999986,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00020278757766480174
+    },
+    "GR 8": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000067,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0003843411697753093
+    },
+    "KKR 3 (KK 230)": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0003682057427865141
+    },
+    "UKS 2323-326 (UGCA 438)": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00015450460961711362
+    },
+    "IC 3104": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999856,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0004749324598020875
+    },
+    "UGC 9128 (DDO 187)": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00018569662405175432
+    },
+    "IC 4662": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00037024422800830314
+    },
+    "KKH 98": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0002792797221868674
+    },
+    "DDO 125": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00045284440475929443
+    },
+    "UGC 8508": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.000536715777055475
+    },
+    "KKH 86": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999857,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0006012984847371819
+    },
+    "DDO 99": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000067,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0005521793384046155
+    },
+    "DDO 190": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00033108227329492484
+    },
+    "NGC 4163": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0003352628508724987
+    },
+    "NGC 404": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.00038026819336652934
+    },
+    "HIZSS 3 A+B": {
+      "P": {
+        "-0.003": {
+          "retained": 0.0,
+          "escaped": 1.0000000000000064,
+          "undecided": 0.0
+        },
+        "0.0": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999868,
+          "undecided": 0.0
+        },
+        "0.003": {
+          "retained": 0.0,
+          "escaped": 0.9999999999999858,
+          "undecided": 0.0
+        }
+      },
+      "full_tv_upper": 0.0004585571200576846
+    }
+  }
+}

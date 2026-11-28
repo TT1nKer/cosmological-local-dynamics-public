@@ -1,0 +1,24 @@
+import numpy as np
+from cosmolocal.cold_shells import ShellModel, shell_fields
+s=(np.arange(64)+.5)/64
+r,m,j,_,w2,u,_=shell_fields(s,ShellModel(kick='.015'))
+L=5.; w=np.sqrt(w2+L/r**2)
+dt=.001; N=1500
+E=np.zeros(N+1)
+kernel=np.abs(np.sin(w[:,None]*np.arange(N+1)*dt))/w[:,None]
+v0=np.abs(u)+.005
+forcing=np.zeros((len(s),N+1))
+for n in range(N+1):
+    e=np.max(v0*kernel[:,n]+dt*np.sum(kernel[:,1:n+1]*forcing[:,n-1::-1],axis=1)) if n else 0.
+    E[n]=e
+    if e>.13:
+        print('fail',n*dt,e);break
+    lo=r-e; hi=r+e
+    # G=Fs(r)-L*(r-r0)/r^2; G''=12j/r^5-6m/r^4+4L/r^3-6L*(r-r0)/r^4
+    B=12*j/lo**5+6*m/lo**4+4*L/lo**3+6*L*e/lo**4
+    # tighter cancellation via G''(r0) + G''' interval *e
+    G20=12*j/r**5-6*m/r**4+4*L/r**3
+    G3=60*j/lo**6+24*m/lo**5+18*L/lo**4+24*L*e/lo**5
+    B=np.minimum(B,abs(G20)+G3*e)
+    forcing[:,n]=B*e**2/2+L*e/lo**2+.0005/lo**3
+    if n%100==0:print(n*dt,e)

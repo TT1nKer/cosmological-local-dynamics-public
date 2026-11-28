@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-06",
+  "seed": 20261107,
+  "states": 1024,
+  "scale": 0.05,
+  "mass": 1.0156590782315549,
+  "nominal_tensor": [
+    [
+      -0.015,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.015,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.03
+    ]
+  ],
+  "radial_selection": [
+    0.25,
+    0.8
+  ],
+  "retention_boundary": 1,
+  "scenarios": {
+    "ideal": {},
+    "growth50": {
+      "upper": 1.5
+    },
+    "loss5": {
+      "loss": 0.05
+    },
+    "loss10": {
+      "loss": 0.1
+    },
+    "state1pct": {
+      "dq": 0.01,
+      "dv": 0.01
+    },
+    "mass10pct": {
+      "lower": 0.9,
+      "upper": 1.1
+    },
+    "slow_tide": {
+      "epsilon": 0.03,
+      "omega": 0.5
+    },
+    "fast_tide": {
+      "epsilon": 0.03,
+      "omega": 10
+    },
+    "combined_small": {
+      "lower": 0.95,
+      "upper": 1.1,
+      "loss": 0.02,
+      "dq": 0.005,
+      "dv": 0.005,
+      "epsilon": 0.01,
+      "omega": 1
+    },
+    "combined_moderate": {
+      "lower": 0.9,
+      "upper": 1.3,
+      "loss": 0.05,
+      "dq": 0.01,
+      "dv": 0.02,
+      "epsilon": 0.03,
+      "omega": 2
+    },
+    "combined_long": {
+      "lower": 0.9,
+      "upper": 1.3,
+      "loss": 0.05,
+      "dq": 0.01,
+      "dv": 0.02,
+      "epsilon": 0.03,
+      "omega": 2,
+      "T": 5
+    }
+  },
+  "population": "Conditional isolated Plummer DF, nonequilibrium after adding tides and cosmological acceleration",
+  "uncertainty_interpretation": "Specified stress-test budgets, not empirical errors",
+  "coverage": [
+    {
+      "scenario": "ideal",
+      "states": 1024,
+      "separate": 837,
+      "variation_sphere": 837,
+      "variation_annulus": 837,
+      "amplitude_sphere": 837,
+      "amplitude_annulus": 837,
+      "union": 837,
+      "seconds": 2.328459338998073
+    },
+    {
+      "scenario": "growth50",
+      "states": 1024,
+      "separate": 588,
+      "variation_sphere": 837,
+      "variation_annulus": 837,
+      "amplitude_sphere": 837,
+      "amplitude_annulus": 837,
+      "union": 837,
+      "seconds": 2.3147673810017295
+    },
+    {
+      "scenario": "loss5",
+      "states": 1024,
+      "separate": 360,
+      "variation_sphere": 386,
+      "variation_annulus": 447,
+      "amplitude_sphere": 386,
+      "amplitude_annulus": 447,
+      "union": 447,
+      "seconds": 2.26924963798956
+    },
+    {
+      "scenario": "loss10",
+      "states": 1024,
+      "separate": 34,
+      "variation_sphere": 47,
+      "variation_annulus": 92,
+      "amplitude_sphere": 47,
+      "amplitude_annulus": 92,
+      "union": 92,
+      "seconds": 2.3008534160035197
+    },
+    {
+      "scenario": "state1pct",
+      "states": 1024,
+      "separate": 817,
+      "variation_sphere": 817,
+      "variation_annulus": 817,
+      "amplitude_sphere": 817,
+      "amplitude_annulus": 817,
+      "union": 817,
+      "seconds": 2.28549836599268
+    },
+    {
+      "scenario": "mass10pct",
+      "states": 1024,
+      "separate": 664,
+      "variation_sphere": 773,
+      "variation_annulus": 773,
+      "amplitude_sphere": 773,
+      "amplitude_annulus": 773,
+      "union": 773,
+      "seconds": 2.2796879850066034
+    },
+    {
+      "scenario": "slow_tide",
+      "states": 1024,
+      "separate": 815,
+      "variation_sphere": 815,
+      "variation_annulus": 815,
+      "amplitude_sphere": 745,
+      "amplitude_annulus": 755,
+      "union": 815,
+      "seconds": 2.2906219369906466
+    },
+    {
+      "scenario": "fast_tide",
+      "states": 1024,
+      "separate": 715,
+      "variation_sphere": 715,
+      "variation_annulus": 715,
+      "amplitude_sphere": 745,
+      "amplitude_annulus": 755,
+      "union": 755,
+      "seconds": 2.3389670639880933
+    },
+    {
+      "scenario": "combined_small",
+      "states": 1024,
+      "separate": 501,
+      "variation_sphere": 583,
+      "variation_annulus": 626,
+      "amplitude_sphere": 560,
+      "amplitude_annulus": 605,
+      "union": 626,
+      "seconds": 2.309342426000512
+    },
+    {
+      "scenario": "combined_moderate",
+      "states": 1024,
+      "separate": 73,
+      "variation_sphere": 240,
+      "variation_annulus": 266,
+      "amplitude_sphere": 180,
+      "amplitude_annulus": 206,
+      "union": 266,
+      "seconds": 2.3166118869994534
+    },
+    {
+      "scenario": "combined_long",
+      "states": 1024,
+      "separate": 33,
+      "variation_sphere": 158,
+      "variation_annulus": 165,
+      "amplitude_sphere": 22,
+      "amplitude_annulus": 23,
+      "union": 165,
+      "seconds": 2.3630317320057657
+    }
+  ],
+  "rotating_challenges": 640,
+  "pumping_challenges": 236,
+  "certificate_violations": 0,
+  "max_work_error": 1.0013753382054347e-08,
+  "max_torque_error": 2.732309569027612e-10,
+  "dense_search_label_gains": 12,
+  "dense_search_label_losses": 0,
+  "independent_integrations": 18,
+  "independent_exit_disagreements": 0,
+  "seconds": 270.9136771420017
+}

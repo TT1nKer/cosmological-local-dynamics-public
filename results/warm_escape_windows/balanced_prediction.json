@@ -1,0 +1,6 @@
+{
+  "input_held_fixed": "Density, angular-momentum second-moment mean from Jeans, radial speed marginal (uniform with specified local RMS), coherent kick, tracers and two original windows.",
+  "new_control": "Give j-j_c a symmetric spread with variance r^6*kappa^2*sigma_r^2 and zero covariance with radial velocity at each r. This also balances the time derivative of the mixed radial velocity and angular-momentum moment to leading order.",
+  "prediction_before_running": "Relative to Jeans-mean-only preparation, the warm-only background at s=0.003 should shrink strongly and preparation A should return to 0/384 at 17 and nonzero at 25. At s=0.01 both windows are exploratory. Apply coarse/fine checks; a residual unforced transient remains possible.",
+  "qualification": "This perturbatively balanced ensemble is not an exact stationary distribution."
+}

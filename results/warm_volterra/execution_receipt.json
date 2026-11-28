@@ -1,0 +1,36 @@
+{
+  "elapsed_seconds": 142.12946651399943,
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "flint": "0.9.0",
+  "source_sha256": {
+    "src/cosmolocal/warm_volterra.py": "e3f07bb28dada916774761f416ef0a03dfb39100dddf7311265b3a272628bf03",
+    "src/cosmolocal/current_reconstruction.py": "3258ed173466066330070a61b90c6b396b870a4ac3e97b57045aa6782464b872",
+    "src/cosmolocal/warm_shells.py": "b38a974a2d0ef7a29e94c49637a4b764d53c2c5e1cd59a451986329871ae7d51",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59",
+    "scripts/run_warm_volterra.py": "a1e04f7b9b98208a62530a5e9a09d39f5e24458fcf739b186fd10fc1f49e4e02",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a"
+  },
+  "output_sha256": {
+    "coarse_timeseries.csv": "330fb74fa82b33f6195df2c0059aade897b77c4bed142e223417497e855b6578",
+    "coarse_tracers.csv": "586d70b87c5dd8124898dc3a5461ec80de86ac5b70747b0a9232f072a523189f",
+    "dt_control_timeseries.csv": "235045a9013cc5891f167ff828b77af2d4c0af97478f5d507e4f7b1e815b9783",
+    "dt_control_tracers.csv": "9be8af4fe649e1a32f26eb07f448157ffcbfe4a8382932c8eeb798d25e42e7ea",
+    "fine_timeseries.csv": "22c4bbb93b5580e5f0ec1b0d663719e7e8e7f9b5ba3a9b071595e18632f63f0c",
+    "fine_tracers.csv": "30d759772db5e0eb21aff97bc694b5edd629d7711a7e4c5865657387fb7c062b",
+    "flux_coarse.csv": "8f8c319a10f9490cc8d23879de557e430126bc6b87d9ac4edfc0ac8e4bbc611f",
+    "flux_controls.json": "8bfa73503ff3ede6ea8a354f4bb9198240c3ebed48f32b1003f80ec8209dda4e",
+    "flux_dt_control.csv": "4146f859e33bdb1311e645b21f2f82968db879ce3a54f3b94501375ec1f6ca2d",
+    "flux_fine.csv": "b0d07da523e17e41fd491aaf4890ef149445b1ad0f8d780712f3caa3ec7f809d",
+    "flux_medium.csv": "70c6675bc5edc34d8a03d6b52fcb4eecfca5e31ab00d8bbdd7bb619e0fc53546",
+    "flux_time_sampling.csv": "6136a9d0013646417887d28bbb39b7c28da407a66c687bc9c1e2946de0dfab34",
+    "interval_runs.json": "3ff10f53bbc7b1100346c8e674021e1a9f2945044ed1e0c5deb88a3b5b342f1d",
+    "legacy_same_horizon.json": "16480e2b4ae268e8e726e329fbd635e886cc8928f5129d7155be0634cffb8763",
+    "medium_timeseries.csv": "884f0af2194b729554f97c7f8aaabca3c1331c2f165f9b8f02f8456613c3a4af",
+    "medium_tracers.csv": "5f70e912dd969d1ff6d46c0e02a73e8aebfff214663b61ee1ca9eee5e3f7f88c",
+    "numerical_controls.json": "bb9e95259c6cb5fac68129f1ff4e5187d29f210a4e1cbabe7255a6f240e2adef",
+    "stationary_flux_controls.json": "d57ebd54943cf875ab2e85d25d5b71ce04bf9317c11b53cbdbbad1614fe5db60"
+  },
+  "certificate_inputs": "Analytic decimal model only; particle and reconstructed-current controls are not proof inputs."
+}

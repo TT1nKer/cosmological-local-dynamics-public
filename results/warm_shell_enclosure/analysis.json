@@ -1,0 +1,31 @@
+{
+  "main": {
+    "horizon": ".25",
+    "radial_width": ".005",
+    "angular_width": ".0005",
+    "cold_p_lower": 0.07638721233315955,
+    "radius_error_upper": 0.0042187836761262976,
+    "velocity_error_upper": 0.04768958018925884,
+    "work_upper": 0.011999662040939352,
+    "gross_transport_work_upper": 0.015246631855988886,
+    "gross_energy_work_upper": 0.011999662040939352,
+    "certified_count": 1319,
+    "radial_kinetic_upper": 3.263881573174853e-05
+  },
+  "main_precision_labels_equal": true,
+  "main_width_long_time_rejected": true,
+  "refined_gross_work": [
+    0.003925146436364906,
+    0.003930064080259932,
+    0.0039315533122166735
+  ],
+  "fine_numerical_max_displacement": 0.0013071402473823768,
+  "all_main_controls_zero_certified_crossings": true,
+  "elementary_acceleration_baseline": {
+    "acceleration_upper": 12.500000000000002,
+    "certified_count": 371,
+    "energy_only_count": 948,
+    "baseline_only_count": 0,
+    "scope": "Same tube and finite horizon; one elementary comparator, not an optimized reachable-set benchmark."
+  }
+}

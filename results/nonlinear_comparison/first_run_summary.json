@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-06",
+  "coverage": [
+    {
+      "scenario": "finite_isolated",
+      "all_future": false,
+      "states": 1024,
+      "linear": 878,
+      "nonlinear": 878,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_far_equal",
+      "all_future": false,
+      "states": 1024,
+      "linear": 876,
+      "nonlinear": 876,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_near_equal",
+      "all_future": false,
+      "states": 1024,
+      "linear": 830,
+      "nonlinear": 830,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_near_massive",
+      "all_future": false,
+      "states": 1024,
+      "linear": 793,
+      "nonlinear": 797,
+      "gained": 4,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_near_equal_long",
+      "all_future": false,
+      "states": 1024,
+      "linear": 658,
+      "nonlinear": 676,
+      "gained": 18,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_uncertain_equal",
+      "all_future": false,
+      "states": 1024,
+      "linear": 738,
+      "nonlinear": 739,
+      "gained": 1,
+      "lost": 0
+    },
+    {
+      "scenario": "finite_evolving_equal",
+      "all_future": false,
+      "states": 1024,
+      "linear": 311,
+      "nonlinear": 314,
+      "gained": 3,
+      "lost": 0
+    },
+    {
+      "scenario": "future_isolated",
+      "all_future": true,
+      "states": 1024,
+      "linear": 874,
+      "nonlinear": 874,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "future_prescribed_near",
+      "all_future": true,
+      "states": 1024,
+      "linear": 859,
+      "nonlinear": 859,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "future_pair_near",
+      "all_future": true,
+      "states": 1024,
+      "linear": 858,
+      "nonlinear": 858,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "future_pair_massive",
+      "all_future": true,
+      "states": 1024,
+      "linear": 843,
+      "nonlinear": 844,
+      "gained": 1,
+      "lost": 0
+    },
+    {
+      "scenario": "future_pair_uncertain",
+      "all_future": true,
+      "states": 1024,
+      "linear": 768,
+      "nonlinear": 768,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "scenario": "future_slow_recession",
+      "all_future": true,
+      "states": 1024,
+      "linear": 739,
+      "nonlinear": 744,
+      "gained": 5,
+      "lost": 0
+    }
+  ],
+  "new_positive_candidate_checks": 10057,
+  "arb_positive": 10057,
+  "gains": 32,
+  "lost": 0,
+  "challenges": 22,
+  "violations": 0,
+  "max_work_error": 5.597944885415984e-10,
+  "evaluation_seconds": {
+    "linear": 9.796967561895144,
+    "nonlinear": 13.050828972322051
+  },
+  "total_seconds": 41.763020340993535,
+  "scope": "Classical nonlinear comparison applied to the same specialized scalar inequality; not new physics or a benchmark of an external solver."
+}

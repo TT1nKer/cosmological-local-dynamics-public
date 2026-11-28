@@ -1,0 +1,2102 @@
+{
+  "sources": {
+    "coordinates": "Penarrubia et al. (2014), A dynamical model of the local cosmic expansion, Table 2 and its caption (IC 342, M81 and Centaurus A). Caption's coordinate subscript reads IC348; table labels and surrounding text identify IC 342.",
+    "catalog_url": "https://arxiv.org/pdf/1405.0306#page=13",
+    "orbital_masses": "Karachentsev & Kudrya (2014), Orbital masses of nearby luminous galaxies, Table 1, Basic properties of the nearby galaxy suites, column 6. Individual rows IC342, M81 and N5128, units 10^12 solar masses. Adopt central values with fixed masses for this sensitivity calculation.",
+    "mass_url": "https://arxiv.org/pdf/1405.7496#page=19"
+  },
+  "input_catalog": "results/group_flow/galaxies.json",
+  "ideal_observer": "The known three-dimensional histories differ only in the pulse. All positions, source masses, frame and orbits are known exactly. The published velocity errors are independent Gaussian dispersions and the intrinsic scatter is zero. The two HIZSS measurements have independent errors and one known common systemic speed. Equal-prior optimal accuracy is Phi(Mahalanobis distance / 2). This quantifies expected classification accuracy under these assumptions and uses no measured velocity values.",
+  "empirical_scatter_oracle": {
+    "scatter_kms": 32.4125,
+    "calibration": "Reference history, primary fit in results/group_flow/fits.json; rounded to four decimals. Add independent Gaussian intrinsic variance once per sightline to the instrument-only variance, including the shared HIZSS systemic sightline. All other inputs are known exactly."
+  },
+  "neighbor_fields": [
+    "l_deg",
+    "b_deg",
+    "heliocentric_D_Mpc",
+    "present_mass_Msun"
+  ],
+  "neighbors": {
+    "IC 342": [
+      138.17,
+      10.58,
+      3.3,
+      1810000000000.0
+    ],
+    "M81": [
+      142.09,
+      40.9,
+      3.6,
+      4890000000000.0
+    ],
+    "Cen A": [
+      309.52,
+      19.42,
+      3.8,
+      6710000000000.0
+    ]
+  },
+  "method": "3D Newton shooting on all independent sky directions using RK4, variational Jacobians, a continuation in neighbor mass from the cold radial branch, and 2x step refinement.",
+  "assumptions": "Cold initial momentum at reference a=.1. All masses grow as a_ref and stay at fixed group-centric comoving coordinates. Differential neighbor gravity subtracts the acceleration of the origin. MW/M31 mass is central, barycenter halfway to M31. HIZSS measured coordinates coincide and are used once. No velocity data used by this sensitivity study. No claim of unique global 3D orbit, resolved group histories, or sensitivity to every possible environment.",
+  "time_units": "H0=70, Omega_m=.3; same matched histories as the independent radial audit. Reported v is group-relative velocity projected on heliocentric sightline, without solar reflex.",
+  "unsupported": [],
+  "runs": [
+    {
+      "mass_Msun": 1000000000000.0,
+      "supports": {
+        "0.0": {
+          "endpoint_max_mpc": 1.484885152617049e-11,
+          "min_determinant": 0.6411752342205618,
+          "min_source_separation_mpc": 0.7942786777905521,
+          "min_central_mpc": 0.7942786777905521,
+          "min_neighbor_mpc": 1.779183423820172
+        },
+        "-0.003": {
+          "endpoint_max_mpc": 1.8141417169225847e-12,
+          "min_determinant": 0.6405511447944703,
+          "min_source_separation_mpc": 0.7942786778045643,
+          "min_central_mpc": 0.7942786778045643,
+          "min_neighbor_mpc": 1.7791834238303497
+        },
+        "0.003": {
+          "endpoint_max_mpc": 1.7725756950279186e-12,
+          "min_determinant": 0.6417967015596611,
+          "min_source_separation_mpc": 0.7942786778045788,
+          "min_central_mpc": 0.7942786778045788,
+          "min_neighbor_mpc": 1.7791834238303166
+        }
+      },
+      "summary": {
+        "0.0": {
+          "environment_at_fixed_history": {
+            "rms_kms": 24.690939640175547,
+            "max_abs_kms": 49.94140446137678
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 6.195295443311685,
+            "max_abs_kms": 19.719679840399806
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          }
+        },
+        "-0.003": {
+          "environment_at_fixed_history": {
+            "rms_kms": 24.718496828490686,
+            "max_abs_kms": 49.99098100609433
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.03355212335332057,
+            "max_abs_kms": 0.058396704459056537
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 6.210593503092349,
+            "max_abs_kms": 19.76321850403113
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.007249779647402269,
+            "max_abs_kms": 0.009276590132145657
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.02099611921419415,
+            "max_abs_kms": 0.03911922834032566
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.01550155918311158,
+            "max_abs_kms": 0.04353866363132397
+          }
+        },
+        "0.003": {
+          "environment_at_fixed_history": {
+            "rms_kms": 24.663464602995383,
+            "max_abs_kms": 49.89194167320713
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.0334602643166901,
+            "max_abs_kms": 0.05823040138537294
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 6.180058732938382,
+            "max_abs_kms": 19.6762940286188
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.007248106705457498,
+            "max_abs_kms": 0.009280604665974579
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.02095734571784828,
+            "max_abs_kms": 0.03903577781349554
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.015438114994000445,
+            "max_abs_kms": 0.04338581178100753
+          }
+        }
+      },
+      "galaxies": [
+        {
+          "name": "Leo A",
+          "group_r_Mpc": 0.9406184206236862,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 13.6917782359414,
+              "central_v_kms": 23.5271264644097,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 13.667311688397982,
+              "central_v_kms": 23.519330914369576,
+              "full_dv_kms": -0.024466547543418926,
+              "central_dv_kms": -0.007795550040125221,
+              "central_plus_linear_environment_dv_kms": -0.013960885209803209
+            },
+            "0.003": {
+              "full_v_kms": 13.716177143590347,
+              "central_v_kms": 23.53493947501763,
+              "full_dv_kms": 0.024398907648945922,
+              "central_dv_kms": 0.007813010607929272,
+              "central_plus_linear_environment_dv_kms": 0.013964873846747494
+            }
+          }
+        },
+        {
+          "name": "Tucana",
+          "group_r_Mpc": 1.076085367376936,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 45.111306928620195,
+              "central_v_kms": 39.15468932816165,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 45.102722037262524,
+              "central_v_kms": 39.14595456005124,
+              "full_dv_kms": -0.008584891357671154,
+              "central_dv_kms": -0.008734768110414848,
+              "central_plus_linear_environment_dv_kms": -0.0005294164944729118
+            },
+            "0.003": {
+              "full_v_kms": 45.119899007581374,
+              "central_v_kms": 39.163436638230436,
+              "full_dv_kms": 0.008592078961179084,
+              "central_dv_kms": 0.008747310068784486,
+              "central_plus_linear_environment_dv_kms": 0.0005598880424955155
+            }
+          }
+        },
+        {
+          "name": "WLM",
+          "group_r_Mpc": 0.7942786778053689,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 4.20449801942028,
+              "central_v_kms": 5.916457414515893,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 4.195320829106732,
+              "central_v_kms": 5.9099183112726505,
+              "full_dv_kms": -0.009177190313547356,
+              "central_dv_kms": -0.006539103243242472,
+              "central_plus_linear_environment_dv_kms": -0.006655933963185312
+            },
+            "0.003": {
+              "full_v_kms": 4.2136914744504494,
+              "central_v_kms": 5.923019471051382,
+              "full_dv_kms": 0.009193455030169773,
+              "central_dv_kms": 0.006562056535488914,
+              "central_plus_linear_environment_dv_kms": 0.006678631967545812
+            }
+          }
+        },
+        {
+          "name": "Sagittarius dIrr",
+          "group_r_Mpc": 1.1559364901794174,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 43.35654711121804,
+              "central_v_kms": 47.47585081804632,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 43.343199487093685,
+              "central_v_kms": 47.46686055798921,
+              "full_dv_kms": -0.013347624124357083,
+              "central_dv_kms": -0.008990260057110788,
+              "central_plus_linear_environment_dv_kms": -0.010859370408169866
+            },
+            "0.003": {
+              "full_v_kms": 43.369900723485884,
+              "central_v_kms": 47.484850607247175,
+              "full_dv_kms": 0.013353612267842152,
+              "central_dv_kms": 0.008999789200856867,
+              "central_plus_linear_environment_dv_kms": 0.010864815341612655
+            }
+          }
+        },
+        {
+          "name": "Aquarius (DDO 210)",
+          "group_r_Mpc": 1.0532578793887233,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 32.85543121247078,
+              "central_v_kms": 36.496577762677695,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 32.84411949670764,
+              "central_v_kms": 36.48798966244385,
+              "full_dv_kms": -0.01131171576314216,
+              "central_dv_kms": -0.008588100233843932,
+              "central_plus_linear_environment_dv_kms": -0.010815154374711256
+            },
+            "0.003": {
+              "full_v_kms": 32.86675874509638,
+              "central_v_kms": 36.50517921583522,
+              "full_dv_kms": 0.01132753262559305,
+              "central_dv_kms": 0.008601453157524475,
+              "central_plus_linear_environment_dv_kms": 0.01082364094179411
+            }
+          }
+        },
+        {
+          "name": "NGC 3109",
+          "group_r_Mpc": 1.6327472415836974,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 85.9434848632312,
+              "central_v_kms": 95.24482940244513,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 85.91468366820429,
+              "central_v_kms": 95.23588148198162,
+              "full_dv_kms": -0.02880119502691514,
+              "central_dv_kms": -0.00894792046351256,
+              "central_plus_linear_environment_dv_kms": -0.01147991746861976
+            },
+            "0.003": {
+              "full_v_kms": 85.97219421972636,
+              "central_v_kms": 95.25377382954093,
+              "full_dv_kms": 0.028709356495156158,
+              "central_dv_kms": 0.008944427095798346,
+              "central_plus_linear_environment_dv_kms": 0.01147089141083768
+            }
+          }
+        },
+        {
+          "name": "Antlia",
+          "group_r_Mpc": 1.6839423354442233,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 91.06152832165945,
+              "central_v_kms": 99.7730122372877,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 91.03297867087787,
+              "central_v_kms": 99.76422420462178,
+              "full_dv_kms": -0.028549650781585,
+              "central_dv_kms": -0.008788032665918877,
+              "central_plus_linear_environment_dv_kms": -0.01060797112080536
+            },
+            "0.003": {
+              "full_v_kms": 91.08998510202761,
+              "central_v_kms": 99.78179592365682,
+              "full_dv_kms": 0.028456780368159684,
+              "central_dv_kms": 0.008783686369113752,
+              "central_plus_linear_environment_dv_kms": 0.010599648059653077
+            }
+          }
+        },
+        {
+          "name": "Andromeda XVIII",
+          "group_r_Mpc": 0.9693040622835041,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 29.523632805067443,
+              "central_v_kms": 29.265946898610753,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 29.513201562079598,
+              "central_v_kms": 29.2572104938197,
+              "full_dv_kms": -0.01043124298784548,
+              "central_dv_kms": -0.008736404791054753,
+              "central_plus_linear_environment_dv_kms": -0.006940838924709425
+            },
+            "0.003": {
+              "full_v_kms": 29.534076478898513,
+              "central_v_kms": 29.274701191365473,
+              "full_dv_kms": 0.010443673831069589,
+              "central_dv_kms": 0.008754292754719728,
+              "central_plus_linear_environment_dv_kms": 0.006962650395944792
+            }
+          }
+        },
+        {
+          "name": "UGC 4879",
+          "group_r_Mpc": 1.3214172165175329,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 74.04829621240764,
+              "central_v_kms": 64.52490154813545,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 74.02741789259214,
+              "central_v_kms": 64.5156249580033,
+              "full_dv_kms": -0.020878319815494706,
+              "central_dv_kms": -0.009276590132145657,
+              "central_plus_linear_environment_dv_kms": 0.005316394393844348
+            },
+            "0.003": {
+              "full_v_kms": 74.06906766784957,
+              "central_v_kms": 64.53418215280142,
+              "full_dv_kms": 0.020771455441931153,
+              "central_dv_kms": 0.009280604665974579,
+              "central_plus_linear_environment_dv_kms": -0.005280492594664565
+            }
+          }
+        },
+        {
+          "name": "Sextans B",
+          "group_r_Mpc": 1.6588949184551292,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 69.15077081875013,
+              "central_v_kms": 96.44032079458262,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 69.10896374366571,
+              "central_v_kms": 96.43155526020175,
+              "full_dv_kms": -0.04180707508442083,
+              "central_dv_kms": -0.008765534380870577,
+              "central_plus_linear_environment_dv_kms": -0.02763707998838072
+            },
+            "0.003": {
+              "full_v_kms": 69.19244991382133,
+              "central_v_kms": 96.44908243259282,
+              "full_dv_kms": 0.04167909507120271,
+              "central_dv_kms": 0.008761638010199135,
+              "central_plus_linear_environment_dv_kms": 0.02759194722898428
+            }
+          }
+        },
+        {
+          "name": "Sextans A",
+          "group_r_Mpc": 1.7106299358168118,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 77.18585313701696,
+              "central_v_kms": 101.4020736480575,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 77.14608134285005,
+              "central_v_kms": 101.39343374417224,
+              "full_dv_kms": -0.03977179416691001,
+              "central_dv_kms": -0.008639903885253375,
+              "central_plus_linear_environment_dv_kms": -0.02444234739785145
+            },
+            "0.003": {
+              "full_v_kms": 77.22550141315712,
+              "central_v_kms": 101.41070883382423,
+              "full_dv_kms": 0.03964827614015576,
+              "central_dv_kms": 0.008635185766735276,
+              "central_plus_linear_environment_dv_kms": 0.02440309921396988
+            }
+          }
+        },
+        {
+          "name": "HIZSS 3 A/B",
+          "group_r_Mpc": 1.760051855242158,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 79.91863345216532,
+              "central_v_kms": 104.57136756791881,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 79.88908165933357,
+              "central_v_kms": 104.56298301876416,
+              "full_dv_kms": -0.029551792831753687,
+              "central_dv_kms": -0.008384549154655474,
+              "central_plus_linear_environment_dv_kms": -0.02817120156477415
+            },
+            "0.003": {
+              "full_v_kms": 79.94812624812256,
+              "central_v_kms": 104.57974677807768,
+              "full_dv_kms": 0.029492795957239082,
+              "central_dv_kms": 0.008379210158864225,
+              "central_plus_linear_environment_dv_kms": 0.02812262657191411
+            }
+          }
+        },
+        {
+          "name": "Leo P",
+          "group_r_Mpc": 1.9029638347839681,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 84.76562908530771,
+              "central_v_kms": 117.03079889012803,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 84.71785225754081,
+              "central_v_kms": 117.02289149069459,
+              "full_dv_kms": -0.047776827766895735,
+              "central_dv_kms": -0.007907399433435103,
+              "central_plus_linear_environment_dv_kms": -0.029818403708503638
+            },
+            "0.003": {
+              "full_v_kms": 84.81325167177583,
+              "central_v_kms": 117.03869942575541,
+              "full_dv_kms": 0.04762258646812256,
+              "central_dv_kms": 0.007900535627385352,
+              "central_plus_linear_environment_dv_kms": 0.02976366196450897
+            }
+          }
+        },
+        {
+          "name": "KKR 25",
+          "group_r_Mpc": 1.8380054260811478,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 89.4183088819896,
+              "central_v_kms": 111.39159744420805,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 89.3814289933804,
+              "central_v_kms": 111.38346868004881,
+              "full_dv_kms": -0.036879888609206546,
+              "central_dv_kms": -0.008128764159238244,
+              "central_plus_linear_environment_dv_kms": -0.02153630215396163
+            },
+            "0.003": {
+              "full_v_kms": 89.45507954166868,
+              "central_v_kms": 111.39971996332899,
+              "full_dv_kms": 0.03677065967907822,
+              "central_dv_kms": 0.008122519120945526,
+              "central_plus_linear_environment_dv_kms": 0.021500760180487077
+            }
+          }
+        },
+        {
+          "name": "NGC 55",
+          "group_r_Mpc": 1.90836284477342,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 121.82823131629904,
+              "central_v_kms": 117.18022197124276,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 121.82345329594983,
+              "central_v_kms": 117.17235453018063,
+              "full_dv_kms": -0.004778020349206713,
+              "central_dv_kms": -0.007867441062131775,
+              "central_plus_linear_environment_dv_kms": -0.0037648061937716193
+            },
+            "0.003": {
+              "full_v_kms": 121.83300774746519,
+              "central_v_kms": 117.18808252089238,
+              "full_dv_kms": 0.004776431166149564,
+              "central_dv_kms": 0.007860549649620907,
+              "central_plus_linear_environment_dv_kms": 0.0037668794866476674
+            }
+          }
+        },
+        {
+          "name": "IC 5152",
+          "group_r_Mpc": 2.0473819441546355,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 134.49775745687222,
+              "central_v_kms": 128.63398921315934,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 134.49409898968287,
+              "central_v_kms": 128.62663275729477,
+              "full_dv_kms": -0.003658467189353587,
+              "central_dv_kms": -0.007356455864567124,
+              "central_plus_linear_environment_dv_kms": -0.00212312211536414
+            },
+            "0.003": {
+              "full_v_kms": 134.50141347595104,
+              "central_v_kms": 128.6413378572265,
+              "full_dv_kms": 0.0036560190788179625,
+              "central_dv_kms": 0.00734864406715019,
+              "central_plus_linear_environment_dv_kms": 0.0021267457238991483
+            }
+          }
+        },
+        {
+          "name": "ESO 294- G 010",
+          "group_r_Mpc": 2.023328299494264,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 131.57008100102777,
+              "central_v_kms": 126.64657846881553,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 131.56601997222174,
+              "central_v_kms": 126.63913472711951,
+              "full_dv_kms": -0.004061028806034983,
+              "central_dv_kms": -0.0074437416960222436,
+              "central_plus_linear_environment_dv_kms": -0.0031672979863799355
+            },
+            "0.003": {
+              "full_v_kms": 131.57414040568221,
+              "central_v_kms": 126.65401452816945,
+              "full_dv_kms": 0.004059404654441323,
+              "central_dv_kms": 0.0074360593539211095,
+              "central_plus_linear_environment_dv_kms": 0.0031689601409539137
+            }
+          }
+        },
+        {
+          "name": "NGC 300",
+          "group_r_Mpc": 2.0417500829628654,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 132.48827833272088,
+              "central_v_kms": 128.20572135217088,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 132.48393088093027,
+              "central_v_kms": 128.19834236415923,
+              "full_dv_kms": -0.004347451790607693,
+              "central_dv_kms": -0.0073789880116521545,
+              "central_plus_linear_environment_dv_kms": -0.003690168303421615
+            },
+            "0.003": {
+              "full_v_kms": 132.49262388848933,
+              "central_v_kms": 128.2130925554121,
+              "full_dv_kms": 0.004345555768452414,
+              "central_dv_kms": 0.0073712032412061035,
+              "central_plus_linear_environment_dv_kms": 0.0036904440070202327
+            }
+          }
+        },
+        {
+          "name": "GR 8",
+          "group_r_Mpc": 2.4208367299511027,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 118.71234286551027,
+              "central_v_kms": 158.9057469640533,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 118.6610549729575,
+              "central_v_kms": 158.89968681442946,
+              "full_dv_kms": -0.05128789255276445,
+              "central_dv_kms": -0.006060149623834832,
+              "central_plus_linear_environment_dv_kms": -0.033751158942635584
+            },
+            "0.003": {
+              "full_v_kms": 118.76348403853375,
+              "central_v_kms": 158.91179847338844,
+              "full_dv_kms": 0.0511411730234812,
+              "central_dv_kms": 0.006051509335151195,
+              "central_plus_linear_environment_dv_kms": 0.03368201077354627
+            }
+          }
+        },
+        {
+          "name": "KKR 3 (KK 230)",
+          "group_r_Mpc": 2.2969425856176215,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 110.0509391056626,
+              "central_v_kms": 148.62963077773566,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 110.00212532141244,
+              "central_v_kms": 148.6231729679141,
+              "full_dv_kms": -0.048813784250157255,
+              "central_dv_kms": -0.006457809821569072,
+              "central_plus_linear_environment_dv_kms": -0.033362774545651064
+            },
+            "0.003": {
+              "full_v_kms": 110.09961566141818,
+              "central_v_kms": 148.63608004200728,
+              "full_dv_kms": 0.048676555755591266,
+              "central_dv_kms": 0.0064492642716231785,
+              "central_plus_linear_environment_dv_kms": 0.033295438708620395
+            }
+          }
+        },
+        {
+          "name": "UKS 2323-326 (UGCA 438)",
+          "group_r_Mpc": 2.1449900640878905,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 142.17629172385728,
+              "central_v_kms": 136.61260465894725,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 142.17307801324708,
+              "central_v_kms": 136.60560177406617,
+              "full_dv_kms": -0.0032137106101970403,
+              "central_dv_kms": -0.007002884881075033,
+              "central_plus_linear_environment_dv_kms": -0.002209465915399278
+            },
+            "0.003": {
+              "full_v_kms": 142.17950325521642,
+              "central_v_kms": 136.6195993222422,
+              "full_dv_kms": 0.0032115313591418726,
+              "central_dv_kms": 0.006994663294960901,
+              "central_plus_linear_environment_dv_kms": 0.0022117184733758677
+            }
+          }
+        },
+        {
+          "name": "IC 3104",
+          "group_r_Mpc": 2.5875171351403026,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 188.81401927842143,
+              "central_v_kms": 172.28949993225697,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 188.8143886112689,
+              "central_v_kms": 172.28395318434337,
+              "full_dv_kms": 0.00036933284746965,
+              "central_dv_kms": -0.005546747913598438,
+              "central_plus_linear_environment_dv_kms": 0.011663592014258484
+            },
+            "0.003": {
+              "full_v_kms": 188.81363600899584,
+              "central_v_kms": 172.2950381309473,
+              "full_dv_kms": -0.00038326942558342125,
+              "central_dv_kms": 0.005538198690317131,
+              "central_plus_linear_environment_dv_kms": -0.011634534764738191
+            }
+          }
+        },
+        {
+          "name": "UGC 9128 (DDO 187)",
+          "group_r_Mpc": 2.465515478833814,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 120.85400644031861,
+              "central_v_kms": 161.988044037416,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 120.80737091708315,
+              "central_v_kms": 161.982144540834,
+              "full_dv_kms": -0.046635523235465826,
+              "central_dv_kms": -0.005899496581974972,
+              "central_plus_linear_environment_dv_kms": -0.036092736678199344
+            },
+            "0.003": {
+              "full_v_kms": 120.90052321071025,
+              "central_v_kms": 161.99393492634394,
+              "full_dv_kms": 0.0465167703916336,
+              "central_dv_kms": 0.005890888927950755,
+              "central_plus_linear_environment_dv_kms": 0.036018153496172545
+            }
+          }
+        },
+        {
+          "name": "IC 4662",
+          "group_r_Mpc": 2.7223232139040077,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 194.13216795586771,
+              "central_v_kms": 182.19166110981658,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 194.13339517451817,
+              "central_v_kms": 182.18652118865353,
+              "full_dv_kms": 0.0012272186504560523,
+              "central_dv_kms": -0.005139921163049621,
+              "central_plus_linear_environment_dv_kms": 0.006098091740739164
+            },
+            "0.003": {
+              "full_v_kms": 194.13093730564685,
+              "central_v_kms": 182.19679270790485,
+              "full_dv_kms": -0.001230650220861662,
+              "central_dv_kms": 0.005131598088269129,
+              "central_plus_linear_environment_dv_kms": -0.006081858529682904
+            }
+          }
+        },
+        {
+          "name": "KKH 98",
+          "group_r_Mpc": 2.140376855896529,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 127.20534678038308,
+              "central_v_kms": 138.3457840951988,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 127.18875799830256,
+              "central_v_kms": 138.33865600220432,
+              "full_dv_kms": -0.016588782080518172,
+              "central_dv_kms": -0.007128092994491908,
+              "central_plus_linear_environment_dv_kms": -0.016013994223072814
+            },
+            "0.003": {
+              "full_v_kms": 127.22190363032519,
+              "central_v_kms": 138.35290385519755,
+              "full_dv_kms": 0.0165568499421056,
+              "central_dv_kms": 0.007119759998744257,
+              "central_plus_linear_environment_dv_kms": 0.015986244562427032
+            }
+          }
+        },
+        {
+          "name": "DDO 125",
+          "group_r_Mpc": 2.6460637425517257,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 136.83017111321467,
+              "central_v_kms": 175.5520778167756,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 136.77177440875562,
+              "central_v_kms": 175.54674390460787,
+              "full_dv_kms": -0.058396704459056537,
+              "central_dv_kms": -0.005333912167742483,
+              "central_plus_linear_environment_dv_kms": -0.025091190285593257
+            },
+            "0.003": {
+              "full_v_kms": 136.88840151460005,
+              "central_v_kms": 175.5574033189189,
+              "full_dv_kms": 0.05823040138537294,
+              "central_dv_kms": 0.005325502143278982,
+              "central_plus_linear_environment_dv_kms": 0.02503960845012898
+            }
+          }
+        },
+        {
+          "name": "UGC 8508",
+          "group_r_Mpc": 2.565949974237752,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 140.8065894826892,
+              "central_v_kms": 169.44664652656863,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 140.7502762881816,
+              "central_v_kms": 169.44107256179282,
+              "full_dv_kms": -0.0563131945075952,
+              "central_dv_kms": -0.005573964775805962,
+              "central_plus_linear_environment_dv_kms": -0.012774530876271228
+            },
+            "0.003": {
+              "full_v_kms": 140.8627255763868,
+              "central_v_kms": 169.45221197640828,
+              "full_dv_kms": 0.05613609369760297,
+              "central_dv_kms": 0.005565449839650682,
+              "central_plus_linear_environment_dv_kms": 0.01275028191659544
+            }
+          }
+        },
+        {
+          "name": "KKH 86",
+          "group_r_Mpc": 2.8573186722263437,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 154.75146333952338,
+              "central_v_kms": 192.30173482150923,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 154.7076089074322,
+              "central_v_kms": 192.2969613091187,
+              "full_dv_kms": -0.04385443209119444,
+              "central_dv_kms": -0.004773512390528367,
+              "central_plus_linear_environment_dv_kms": -0.0306513898453602
+            },
+            "0.003": {
+              "full_v_kms": 154.79520804139275,
+              "central_v_kms": 192.30650028568837,
+              "full_dv_kms": 0.04374470186937174,
+              "central_dv_kms": 0.004765464179143919,
+              "central_plus_linear_environment_dv_kms": 0.030586795644808262
+            }
+          }
+        },
+        {
+          "name": "DDO 99",
+          "group_r_Mpc": 2.683073196158722,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 136.65058917724795,
+              "central_v_kms": 178.39618704312971,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 136.59236532899092,
+              "central_v_kms": 178.3909592566041,
+              "full_dv_kms": -0.058223848257028976,
+              "central_dv_kms": -0.005227786525608735,
+              "central_plus_linear_environment_dv_kms": -0.028887801530061097
+            },
+            "0.003": {
+              "full_v_kms": 136.70865400997644,
+              "central_v_kms": 178.4014064764071,
+              "full_dv_kms": 0.0580648327284905,
+              "central_dv_kms": 0.005219433277375174,
+              "central_plus_linear_environment_dv_kms": 0.02882774856436754
+            }
+          }
+        },
+        {
+          "name": "DDO 190",
+          "group_r_Mpc": 2.828848874077467,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 144.95858377608684,
+              "central_v_kms": 189.35705806248384,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 144.9111931680344,
+              "central_v_kms": 189.3522307579601,
+              "full_dv_kms": -0.047390608052438665,
+              "central_dv_kms": -0.004827304523757903,
+              "central_plus_linear_environment_dv_kms": -0.03700994385152967
+            },
+            "0.003": {
+              "full_v_kms": 145.00586272511325,
+              "central_v_kms": 189.3618772919137,
+              "full_dv_kms": 0.04727894902640628,
+              "central_dv_kms": 0.004819229429841698,
+              "central_plus_linear_environment_dv_kms": 0.0369315461749693
+            }
+          }
+        },
+        {
+          "name": "NGC 4163",
+          "group_r_Mpc": 2.965961122794875,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 149.75529090198472,
+              "central_v_kms": 199.6966953633615,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 149.70122887301542,
+              "central_v_kms": 199.69220987910975,
+              "full_dv_kms": -0.054062028969298126,
+              "central_dv_kms": -0.00448548425174522,
+              "central_plus_linear_environment_dv_kms": -0.03911922834032566
+            },
+            "0.003": {
+              "full_v_kms": 149.8092314023936,
+              "central_v_kms": 199.70117307560074,
+              "full_dv_kms": 0.05394050040888487,
+              "central_dv_kms": 0.004477712239236098,
+              "central_plus_linear_environment_dv_kms": 0.03903577781349554
+            }
+          }
+        },
+        {
+          "name": "NGC 404",
+          "group_r_Mpc": 2.6724595729747462,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 164.4648206323428,
+              "central_v_kms": 179.44561904929645,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 164.44703924745184,
+              "central_v_kms": 179.4403058599325,
+              "full_dv_kms": -0.017781384890952268,
+              "central_dv_kms": -0.005313189363960191,
+              "central_plus_linear_environment_dv_kms": -0.017471032323385316
+            },
+            "0.003": {
+              "full_v_kms": 164.4825621210204,
+              "central_v_kms": 179.45092378067363,
+              "full_dv_kms": 0.017741488677614825,
+              "central_dv_kms": 0.005304731377179905,
+              "central_plus_linear_environment_dv_kms": 0.017436008121563873
+            }
+          }
+        }
+      ],
+      "history_pair_velocity_difference": {
+        "rms_kms": 0.06701238405303926,
+        "max_abs_kms": 0.11662710584442948
+      },
+      "max_refinement_v_kms": 1.257787005215505e-06,
+      "max_refinement_dv_kms": 5.331969532562653e-09,
+      "central_solver_crosschecks": [
+        {
+          "name": "Leo A",
+          "cartesian_minus_radial_kms": 5.8691004056754537e-08
+        },
+        {
+          "name": "ESO 294- G 010",
+          "cartesian_minus_radial_kms": 1.7254905060326564e-08
+        },
+        {
+          "name": "NGC 404",
+          "cartesian_minus_radial_kms": 6.4152061440836405e-09
+        }
+      ],
+      "instrument_only_ideal_observer": [
+        {
+          "delta_pair": [
+            0.0,
+            0.003
+          ],
+          "mahalanobis_distance": 0.31391612609324493,
+          "equal_prior_optimal_accuracy": 0.5623610503996521
+        },
+        {
+          "delta_pair": [
+            -0.003,
+            0.003
+          ],
+          "mahalanobis_distance": 0.6287207679578011,
+          "equal_prior_optimal_accuracy": 0.6233763294542497
+        }
+      ],
+      "empirical_scatter_ideal_observer": [
+        {
+          "delta_pair": [
+            0.0,
+            0.003
+          ],
+          "mahalanobis_distance": 0.005814573970681051,
+          "equal_prior_optimal_accuracy": 0.5011598380658263
+        },
+        {
+          "delta_pair": [
+            -0.003,
+            0.003
+          ],
+          "mahalanobis_distance": 0.01164511481749844,
+          "equal_prior_optimal_accuracy": 0.502322851205456
+        }
+      ]
+    },
+    {
+      "mass_Msun": 4000000000000.0,
+      "supports": {
+        "0.0": {
+          "endpoint_max_mpc": 1.1527427195068275e-10,
+          "min_determinant": 0.4044037277900366,
+          "min_source_separation_mpc": 0.7942786776901121,
+          "min_central_mpc": 0.7942786776901121,
+          "min_neighbor_mpc": 1.779183423820257
+        },
+        "-0.003": {
+          "endpoint_max_mpc": 3.999854712511617e-11,
+          "min_determinant": 0.4038224931450945,
+          "min_source_separation_mpc": 0.7942786777696262,
+          "min_central_mpc": 0.7942786777696262,
+          "min_neighbor_mpc": 1.779183423829761
+        },
+        "0.003": {
+          "endpoint_max_mpc": 3.905636745031395e-11,
+          "min_determinant": 0.40498301485162647,
+          "min_source_separation_mpc": 0.7942786777702645,
+          "min_central_mpc": 0.7942786777702645,
+          "min_neighbor_mpc": 1.7791834238297473
+        }
+      },
+      "summary": {
+        "0.0": {
+          "environment_at_fixed_history": {
+            "rms_kms": 23.503992916879756,
+            "max_abs_kms": 47.58940894963047
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 5.87762504339284,
+            "max_abs_kms": 19.01675392453633
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.0,
+            "max_abs_kms": 0.0
+          }
+        },
+        "-0.003": {
+          "environment_at_fixed_history": {
+            "rms_kms": 23.527129465429162,
+            "max_abs_kms": 47.63121551646759
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.03527370531744963,
+            "max_abs_kms": 0.058621902997373354
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 5.889785781731468,
+            "max_abs_kms": 19.05273238051788
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.0133416901020435,
+            "max_abs_kms": 0.015335946842583326
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.026610293750205283,
+            "max_abs_kms": 0.047523510946518854
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.012640973392120182,
+            "max_abs_kms": 0.03597845598154947
+          }
+        },
+        "0.003": {
+          "environment_at_fixed_history": {
+            "rms_kms": 23.480912921201593,
+            "max_abs_kms": 47.54768049452761
+          },
+          "full_vs_reference": {
+            "rms_kms": 0.03521915252157894,
+            "max_abs_kms": 0.05850645249678621
+          },
+          "full_minus_template_at_fixed_history": {
+            "rms_kms": 5.86550385481722,
+            "max_abs_kms": 18.98087756501336
+          },
+          "central_vs_reference": {
+            "rms_kms": 0.01335135056245834,
+            "max_abs_kms": 0.015341249196950457
+          },
+          "central_plus_template_vs_reference": {
+            "rms_kms": 0.02658154190965712,
+            "max_abs_kms": 0.04743731367165083
+          },
+          "full_minus_template_history_response": {
+            "rms_kms": 0.01259741692286101,
+            "max_abs_kms": 0.03587635952297319
+          }
+        }
+      },
+      "galaxies": [
+        {
+          "name": "Leo A",
+          "group_r_Mpc": 0.9406184206236862,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -48.69682966308382,
+              "central_v_kms": -37.50552491642896,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -48.7234498021835,
+              "central_v_kms": -37.51184975887208,
+              "full_dv_kms": -0.02662013909968408,
+              "central_dv_kms": -0.006324842443120815,
+              "central_plus_linear_environment_dv_kms": -0.012490177612804132
+            },
+            "0.003": {
+              "full_v_kms": -48.670253773596315,
+              "central_v_kms": -37.499154734545336,
+              "full_dv_kms": 0.026575889487503446,
+              "central_dv_kms": 0.006370181883625037,
+              "central_plus_linear_environment_dv_kms": 0.012522045122445036
+            }
+          }
+        },
+        {
+          "name": "Tucana",
+          "group_r_Mpc": 1.076085367376936,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -13.988498865486857,
+              "central_v_kms": -16.582170711036166,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -13.999617715417436,
+              "central_v_kms": -16.59063666482909,
+              "full_dv_kms": -0.011118849930578989,
+              "central_dv_kms": -0.008465953792924807,
+              "central_plus_linear_environment_dv_kms": -0.0002606021769846478
+            },
+            "0.003": {
+              "full_v_kms": -13.977336643067513,
+              "central_v_kms": -16.573661173553486,
+              "full_dv_kms": 0.011162222419343948,
+              "central_dv_kms": 0.008509537482680685,
+              "central_plus_linear_environment_dv_kms": 0.00032211545638993755
+            }
+          }
+        },
+        {
+          "name": "WLM",
+          "group_r_Mpc": 0.7942786778053689,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -67.29398533096848,
+              "central_v_kms": -64.1921817696967,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -67.30249742527593,
+              "central_v_kms": -64.19626079359503,
+              "full_dv_kms": -0.008512094307448592,
+              "central_dv_kms": -0.004079023898327705,
+              "central_plus_linear_environment_dv_kms": -0.0041958546182740974
+            },
+            "0.003": {
+              "full_v_kms": -67.28543883893825,
+              "central_v_kms": -64.18805596013668,
+              "full_dv_kms": 0.008546492030234276,
+              "central_dv_kms": 0.004125809560022731,
+              "central_plus_linear_environment_dv_kms": 0.004242384992082293
+            }
+          }
+        },
+        {
+          "name": "Sagittarius dIrr",
+          "group_r_Mpc": 1.1559364901794174,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -9.968003632564788,
+              "central_v_kms": -4.78625106567317,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -9.979812979705288,
+              "central_v_kms": -4.795778848781619,
+              "full_dv_kms": -0.011809347140500748,
+              "central_dv_kms": -0.009527783108448595,
+              "central_plus_linear_environment_dv_kms": -0.011396893459506785
+            },
+            "0.003": {
+              "full_v_kms": -9.956128922821303,
+              "central_v_kms": -4.776681971586531,
+              "full_dv_kms": 0.011874709743484146,
+              "central_dv_kms": 0.009569094086638863,
+              "central_plus_linear_environment_dv_kms": 0.011434120227393763
+            }
+          }
+        },
+        {
+          "name": "Aquarius (DDO 210)",
+          "group_r_Mpc": 1.0532578793887233,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -24.053091236597673,
+              "central_v_kms": -19.973173084020516,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -24.061843706652965,
+              "central_v_kms": -19.98127260457514,
+              "full_dv_kms": -0.008752470055291894,
+              "central_dv_kms": -0.008099520554623041,
+              "central_plus_linear_environment_dv_kms": -0.01032657469548326
+            },
+            "0.003": {
+              "full_v_kms": -24.044270517180845,
+              "central_v_kms": -19.965029656336508,
+              "full_dv_kms": 0.008820719416828382,
+              "central_dv_kms": 0.008143427684007776,
+              "central_plus_linear_environment_dv_kms": 0.010365615468284517
+            }
+          }
+        },
+        {
+          "name": "NGC 3109",
+          "group_r_Mpc": 1.6327472415836974,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 47.005631119939366,
+              "central_v_kms": 57.071613788372204,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 46.97376593653267,
+              "central_v_kms": 57.057321885638615,
+              "full_dv_kms": -0.031865183406694086,
+              "central_dv_kms": -0.014291902733589268,
+              "central_plus_linear_environment_dv_kms": -0.01682389973869647
+            },
+            "0.003": {
+              "full_v_kms": 47.03746331606025,
+              "central_v_kms": 57.085929846589636,
+              "full_dv_kms": 0.03183219612088095,
+              "central_dv_kms": 0.01431605821743176,
+              "central_plus_linear_environment_dv_kms": 0.0168425225324782
+            }
+          }
+        },
+        {
+          "name": "Antlia",
+          "group_r_Mpc": 1.6839423354442233,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 53.49220823507149,
+              "central_v_kms": 62.92939533657508,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 53.46032321575972,
+              "central_v_kms": 62.91485254544528,
+              "full_dv_kms": -0.03188501931176546,
+              "central_dv_kms": -0.014542791129798616,
+              "central_plus_linear_environment_dv_kms": -0.016362729584677993
+            },
+            "0.003": {
+              "full_v_kms": 53.52405858023049,
+              "central_v_kms": 62.943960157070556,
+              "full_dv_kms": 0.031850345159000426,
+              "central_dv_kms": 0.01456482049547958,
+              "central_plus_linear_environment_dv_kms": 0.016380782186018905
+            }
+          }
+        },
+        {
+          "name": "Andromeda XVIII",
+          "group_r_Mpc": 0.9693040622835041,
+          "runs": {
+            "0.0": {
+              "full_v_kms": -36.359706432889226,
+              "central_v_kms": -35.85796040534482,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": -36.368829330521535,
+              "central_v_kms": -35.86534712213566,
+              "full_dv_kms": -0.009122897632309446,
+              "central_dv_kms": -0.007386716790840353,
+              "central_plus_linear_environment_dv_kms": -0.005591150924495025
+            },
+            "0.003": {
+              "full_v_kms": -36.35053545816422,
+              "central_v_kms": -35.850524604291174,
+              "full_dv_kms": 0.009170974725009273,
+              "central_dv_kms": 0.007435801053645719,
+              "central_plus_linear_environment_dv_kms": 0.005644158694870782
+            }
+          }
+        },
+        {
+          "name": "UGC 4879",
+          "group_r_Mpc": 1.3214172165175329,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 29.373569122782854,
+              "central_v_kms": 17.94345764876984,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 29.34960672149649,
+              "central_v_kms": 17.931898365902907,
+              "full_dv_kms": -0.023962401286365065,
+              "central_dv_kms": -0.011559282866933529,
+              "central_plus_linear_environment_dv_kms": 0.0030337016590493704
+            },
+            "0.003": {
+              "full_v_kms": 29.397447889882507,
+              "central_v_kms": 17.955052995880536,
+              "full_dv_kms": 0.023878767099652976,
+              "central_dv_kms": 0.011595347110695542,
+              "central_plus_linear_environment_dv_kms": -0.002965750149932944
+            }
+          }
+        },
+        {
+          "name": "Sextans B",
+          "group_r_Mpc": 1.6588949184551292,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 32.77003061772747,
+              "central_v_kms": 59.38586981759173,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 32.726590771301595,
+              "central_v_kms": 59.37161114455671,
+              "full_dv_kms": -0.04343984642587628,
+              "central_dv_kms": -0.01425867303502315,
+              "central_plus_linear_environment_dv_kms": -0.03313021864252619
+            },
+            "0.003": {
+              "full_v_kms": 32.81340440814101,
+              "central_v_kms": 59.40015129122347,
+              "full_dv_kms": 0.04337379041353984,
+              "central_dv_kms": 0.014281473631740482,
+              "central_plus_linear_environment_dv_kms": 0.033111782850532734
+            }
+          }
+        },
+        {
+          "name": "Sextans A",
+          "group_r_Mpc": 1.7106299358168118,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 41.55307767926414,
+              "central_v_kms": 65.47907285793629,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 41.51105690922396,
+              "central_v_kms": 65.46451634872675,
+              "full_dv_kms": -0.04202077004018179,
+              "central_dv_kms": -0.014556509209540991,
+              "central_plus_linear_environment_dv_kms": -0.030358952722139065
+            },
+            "0.003": {
+              "full_v_kms": 41.595036164821,
+              "central_v_kms": 65.49365015416339,
+              "full_dv_kms": 0.04195848555686155,
+              "central_dv_kms": 0.014577296227102465,
+              "central_plus_linear_environment_dv_kms": 0.03034520967433707
+            }
+          }
+        },
+        {
+          "name": "HIZSS 3 A/B",
+          "group_r_Mpc": 1.760051855242158,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 48.08972276205831,
+              "central_v_kms": 70.19818406348197,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 48.059276575850234,
+              "central_v_kms": 70.18359402726402,
+              "full_dv_kms": -0.030446186208074266,
+              "central_dv_kms": -0.014590036217953184,
+              "central_plus_linear_environment_dv_kms": -0.034376688628064755
+            },
+            "0.003": {
+              "full_v_kms": 48.12015689545797,
+              "central_v_kms": 70.21279270119435,
+              "full_dv_kms": 0.030434133399658947,
+              "central_dv_kms": 0.014608637712370864,
+              "central_plus_linear_environment_dv_kms": 0.034352054125427856
+            }
+          }
+        },
+        {
+          "name": "Leo P",
+          "group_r_Mpc": 1.9029638347839681,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 54.87899039613897,
+              "central_v_kms": 85.65921584831776,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 54.82989354545791,
+              "central_v_kms": 85.6442056773224,
+              "full_dv_kms": -0.04909685068106029,
+              "central_dv_kms": -0.015010170995353178,
+              "central_plus_linear_environment_dv_kms": -0.03692117527042171
+            },
+            "0.003": {
+              "full_v_kms": 54.927995874404495,
+              "central_v_kms": 85.67423923078154,
+              "full_dv_kms": 0.04900547826552781,
+              "central_dv_kms": 0.015023382463780877,
+              "central_plus_linear_environment_dv_kms": 0.03688650880089739
+            }
+          }
+        },
+        {
+          "name": "KKR 25",
+          "group_r_Mpc": 1.8380054260811478,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 58.24981713780857,
+              "central_v_kms": 78.70140106260905,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 58.21135497214599,
+              "central_v_kms": 78.68655177141589,
+              "full_dv_kms": -0.03846216566257965,
+              "central_dv_kms": -0.014849291193158365,
+              "central_plus_linear_environment_dv_kms": -0.028256829187888854
+            },
+            "0.003": {
+              "full_v_kms": 58.288222227983816,
+              "central_v_kms": 78.71626596817862,
+              "full_dv_kms": 0.03840509017524596,
+              "central_dv_kms": 0.0148649055695671,
+              "central_plus_linear_environment_dv_kms": 0.02824314662910865
+            }
+          }
+        },
+        {
+          "name": "NGC 55",
+          "group_r_Mpc": 1.90836284477342,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 90.20296593645482,
+              "central_v_kms": 85.99953258446997,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 90.19080362430435,
+              "central_v_kms": 85.98455179291058,
+              "full_dv_kms": -0.012162312150465482,
+              "central_dv_kms": -0.014980791559395357,
+              "central_plus_linear_environment_dv_kms": -0.010878156691035201
+            },
+            "0.003": {
+              "full_v_kms": 90.21514805975036,
+              "central_v_kms": 86.01452635654263,
+              "full_dv_kms": 0.012182123295545466,
+              "central_dv_kms": 0.014993772072656952,
+              "central_plus_linear_environment_dv_kms": 0.010900101909683713
+            }
+          }
+        },
+        {
+          "name": "IC 5152",
+          "group_r_Mpc": 2.0473819441546355,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 104.75949945537091,
+              "central_v_kms": 100.13099320891283,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 104.74637608337201,
+              "central_v_kms": 100.11588281425252,
+              "full_dv_kms": -0.013123371998901234,
+              "central_dv_kms": -0.0151103946603115,
+              "central_plus_linear_environment_dv_kms": -0.009877060911108515
+            },
+            "0.003": {
+              "full_v_kms": 104.77263409615776,
+              "central_v_kms": 100.14611176009653,
+              "full_dv_kms": 0.013134640786844898,
+              "central_dv_kms": 0.015118551183704199,
+              "central_plus_linear_environment_dv_kms": 0.009896652840467368
+            }
+          }
+        },
+        {
+          "name": "ESO 294- G 010",
+          "group_r_Mpc": 2.023328299494264,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 102.20109845694537,
+              "central_v_kms": 97.70707544133856,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 102.18908246450752,
+              "central_v_kms": 97.6919763127786,
+              "full_dv_kms": -0.012015992437852674,
+              "central_dv_kms": -0.015099128559953101,
+              "central_plus_linear_environment_dv_kms": -0.010822684850325004
+            },
+            "0.003": {
+              "full_v_kms": 102.21313093533841,
+              "central_v_kms": 97.72218352353806,
+              "full_dv_kms": 0.01203247839303856,
+              "central_dv_kms": 0.01510808219950377,
+              "central_plus_linear_environment_dv_kms": 0.010840982986536574
+            }
+          }
+        },
+        {
+          "name": "NGC 300",
+          "group_r_Mpc": 2.0417500829628654,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 103.66371011361822,
+              "central_v_kms": 99.59313253879961,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 103.6517202324788,
+              "central_v_kms": 99.57801998902634,
+              "full_dv_kms": -0.011989881139427894,
+              "central_dv_kms": -0.015112549773263595,
+              "central_plus_linear_environment_dv_kms": -0.011423730065047266
+            },
+            "0.003": {
+              "full_v_kms": 103.67571697463259,
+              "central_v_kms": 99.60825343272957,
+              "full_dv_kms": 0.012006861014370429,
+              "central_dv_kms": 0.015120893929960744,
+              "central_plus_linear_environment_dv_kms": 0.011440134695760662
+            }
+          }
+        },
+        {
+          "name": "GR 8",
+          "group_r_Mpc": 2.4208367299511027,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 97.91480123302546,
+              "central_v_kms": 136.2035144979312,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 97.86245758707452,
+              "central_v_kms": 136.18880127005346,
+              "full_dv_kms": -0.05234364595094121,
+              "central_dv_kms": -0.01471322787773488,
+              "central_plus_linear_environment_dv_kms": -0.04240423719653563
+            },
+            "0.003": {
+              "full_v_kms": 97.96705117155501,
+              "central_v_kms": 136.21822557871917,
+              "full_dv_kms": 0.05224993852955606,
+              "central_dv_kms": 0.014711080787975561,
+              "central_plus_linear_environment_dv_kms": 0.04234158222637063
+            }
+          }
+        },
+        {
+          "name": "KKR 3 (KK 230)",
+          "group_r_Mpc": 2.2969425856176215,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 87.9318951658697,
+              "central_v_kms": 124.24455840242454,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 87.88190274656652,
+              "central_v_kms": 124.22964535787035,
+              "full_dv_kms": -0.04999241930318021,
+              "central_dv_kms": -0.014913044554191401,
+              "central_plus_linear_environment_dv_kms": -0.04181800927825918
+            },
+            "0.003": {
+              "full_v_kms": 87.9817994721437,
+              "central_v_kms": 124.25947227842279,
+              "full_dv_kms": 0.04990430627400144,
+              "central_dv_kms": 0.01491387599824634,
+              "central_plus_linear_environment_dv_kms": 0.04176005043525777
+            }
+          }
+        },
+        {
+          "name": "UKS 2323-326 (UGCA 438)",
+          "group_r_Mpc": 2.1449900640878905,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 115.00220575844732,
+              "central_v_kms": 109.80214669812524,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 114.99052591771222,
+              "central_v_kms": 109.78704675182934,
+              "full_dv_kms": -0.011679840735098423,
+              "central_dv_kms": -0.015099946295904942,
+              "central_plus_linear_environment_dv_kms": -0.010306527330229187
+            },
+            "0.003": {
+              "full_v_kms": 115.01389704833727,
+              "central_v_kms": 109.81725172665762,
+              "full_dv_kms": 0.011691289889952827,
+              "central_dv_kms": 0.015105028532374831,
+              "central_plus_linear_environment_dv_kms": 0.010322083710789798
+            }
+          }
+        },
+        {
+          "name": "IC 3104",
+          "group_r_Mpc": 2.5875171351403026,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 164.6500846498655,
+              "central_v_kms": 151.66306080630167,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 164.63606068791597,
+              "central_v_kms": 151.64876336803468,
+              "full_dv_kms": -0.014023961949533259,
+              "central_dv_kms": -0.014297438266993368,
+              "central_plus_linear_environment_dv_kms": 0.002912901660863554
+            },
+            "0.003": {
+              "full_v_kms": 164.66409170382738,
+              "central_v_kms": 151.67735274454515,
+              "full_dv_kms": 0.014007053961876181,
+              "central_dv_kms": 0.014291938243474078,
+              "central_plus_linear_environment_dv_kms": -0.002880795211581244
+            }
+          }
+        },
+        {
+          "name": "UGC 9128 (DDO 187)",
+          "group_r_Mpc": 2.465515478833814,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 101.17547980535122,
+              "central_v_kms": 139.93846227874388,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 101.12732717985135,
+              "central_v_kms": 139.92389562385463,
+              "full_dv_kms": -0.048152625499866986,
+              "central_dv_kms": -0.014566654889250685,
+              "central_plus_linear_environment_dv_kms": -0.04475989498547506
+            },
+            "0.003": {
+              "full_v_kms": 101.2235552152493,
+              "central_v_kms": 139.95302582554456,
+              "full_dv_kms": 0.04807540989808956,
+              "central_dv_kms": 0.014563546800673066,
+              "central_plus_linear_environment_dv_kms": 0.044690811368894856
+            }
+          }
+        },
+        {
+          "name": "IC 4662",
+          "group_r_Mpc": 2.7223232139040077,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 171.90847121002727,
+              "central_v_kms": 163.15327869009622,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 171.89491663987997,
+              "central_v_kms": 163.13945156353154,
+              "full_dv_kms": -0.013554570147306322,
+              "central_dv_kms": -0.013827126564677883,
+              "central_plus_linear_environment_dv_kms": -0.0025891136608890974
+            },
+            "0.003": {
+              "full_v_kms": 171.922007239093,
+              "central_v_kms": 163.16709815279168,
+              "full_dv_kms": 0.013536029065733146,
+              "central_dv_kms": 0.013819462695465745,
+              "central_plus_linear_environment_dv_kms": 0.0026060060775137117
+            }
+          }
+        },
+        {
+          "name": "KKH 98",
+          "group_r_Mpc": 2.140376855896529,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 100.28218704588784,
+              "central_v_kms": 111.04220640734258,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 100.25838736801974,
+              "central_v_kms": 111.02687046049999,
+              "full_dv_kms": -0.023799677868098,
+              "central_dv_kms": -0.015335946842583326,
+              "central_plus_linear_environment_dv_kms": -0.02422184807116423
+            },
+            "0.003": {
+              "full_v_kms": 100.30597302895251,
+              "central_v_kms": 111.05754765653953,
+              "full_dv_kms": 0.023785983064669836,
+              "central_dv_kms": 0.015341249196950457,
+              "central_plus_linear_environment_dv_kms": 0.024207733760633232
+            }
+          }
+        },
+        {
+          "name": "DDO 125",
+          "group_r_Mpc": 2.6460637425517257,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 118.68590984770718,
+              "central_v_kms": 155.75468447669317,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 118.6272879447098,
+              "central_v_kms": 155.74066987909183,
+              "full_dv_kms": -0.058621902997373354,
+              "central_dv_kms": -0.014014597601345713,
+              "central_plus_linear_environment_dv_kms": -0.03377187571919649
+            },
+            "0.003": {
+              "full_v_kms": 118.74441630020397,
+              "central_v_kms": 155.7686926174182,
+              "full_dv_kms": 0.05850645249678621,
+              "central_dv_kms": 0.014008140725024987,
+              "central_plus_linear_environment_dv_kms": 0.033722247031874986
+            }
+          }
+        },
+        {
+          "name": "UGC 8508",
+          "group_r_Mpc": 2.565949974237752,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 120.765710188449,
+              "central_v_kms": 148.70284131646497,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 120.70826793688445,
+              "central_v_kms": 148.68857808698243,
+              "full_dv_kms": -0.057442251564552294,
+              "central_dv_kms": -0.014263229482537554,
+              "central_plus_linear_environment_dv_kms": -0.02146379558300282
+            },
+            "0.003": {
+              "full_v_kms": 120.8230295360925,
+              "central_v_kms": 148.71709947250855,
+              "full_dv_kms": 0.05731934764349944,
+              "central_dv_kms": 0.014258156043581494,
+              "central_plus_linear_environment_dv_kms": 0.021442988120526252
+            }
+          }
+        },
+        {
+          "name": "KKH 86",
+          "group_r_Mpc": 2.8573186722263437,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 138.6500250640594,
+              "central_v_kms": 174.66762114452274,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 138.60396022326972,
+              "central_v_kms": 174.65427932802783,
+              "full_dv_kms": -0.04606484078968265,
+              "central_dv_kms": -0.013341816494914838,
+              "central_plus_linear_environment_dv_kms": -0.03921969394974667
+            },
+            "0.003": {
+              "full_v_kms": 138.69601430645702,
+              "central_v_kms": 174.68095354387,
+              "full_dv_kms": 0.04598924239761004,
+              "central_dv_kms": 0.013332399347262935,
+              "central_plus_linear_environment_dv_kms": 0.03915373081292728
+            }
+          }
+        },
+        {
+          "name": "DDO 99",
+          "group_r_Mpc": 2.683073196158722,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 119.17707069189058,
+              "central_v_kms": 159.01302462476337,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 119.11870858638721,
+              "central_v_kms": 158.99912817475402,
+              "full_dv_kms": -0.05836210550336318,
+              "central_dv_kms": -0.013896450009355021,
+              "central_plus_linear_environment_dv_kms": -0.03755646501380738
+            },
+            "0.003": {
+              "full_v_kms": 119.23532195717073,
+              "central_v_kms": 159.0269140310244,
+              "full_dv_kms": 0.058251265280148345,
+              "central_dv_kms": 0.01388940626102908,
+              "central_plus_linear_environment_dv_kms": 0.037497721548021445
+            }
+          }
+        },
+        {
+          "name": "DDO 190",
+          "group_r_Mpc": 2.828848874077467,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 129.4105577450893,
+              "central_v_kms": 171.51576119405496,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 129.361597081691,
+              "central_v_kms": 171.50237259489634,
+              "full_dv_kms": -0.048960663398304405,
+              "central_dv_kms": -0.013388599158616898,
+              "central_plus_linear_environment_dv_kms": -0.045571238486388665
+            },
+            "0.003": {
+              "full_v_kms": 129.45943789325395,
+              "central_v_kms": 171.52914075220792,
+              "full_dv_kms": 0.04888014816464192,
+              "central_dv_kms": 0.013379558152962545,
+              "central_plus_linear_environment_dv_kms": 0.045491874898090146
+            }
+          }
+        },
+        {
+          "name": "NGC 4163",
+          "group_r_Mpc": 2.965961122794875,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 135.56131628913838,
+              "central_v_kms": 183.15072523876884,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 135.5066199554433,
+              "central_v_kms": 183.1378354719109,
+              "full_dv_kms": -0.05469633369506255,
+              "central_dv_kms": -0.012889766857938412,
+              "central_plus_linear_environment_dv_kms": -0.047523510946518854
+            },
+            "0.003": {
+              "full_v_kms": 135.61592399233862,
+              "central_v_kms": 183.16360448686623,
+              "full_dv_kms": 0.054607703200247215,
+              "central_dv_kms": 0.012879248097391383,
+              "central_plus_linear_environment_dv_kms": 0.04743731367165083
+            }
+          }
+        },
+        {
+          "name": "NGC 404",
+          "group_r_Mpc": 2.6724595729747462,
+          "runs": {
+            "0.0": {
+              "full_v_kms": 145.29163478112454,
+              "central_v_kms": 159.7401019324194,
+              "full_dv_kms": 0.0,
+              "central_dv_kms": 0.0,
+              "central_plus_linear_environment_dv_kms": 0.0
+            },
+            "-0.003": {
+              "full_v_kms": 145.26646953791482,
+              "central_v_kms": 159.726024981319,
+              "full_dv_kms": -0.02516524320972735,
+              "central_dv_kms": -0.014076951100406632,
+              "central_plus_linear_environment_dv_kms": -0.026234794059831756
+            },
+            "0.003": {
+              "full_v_kms": 145.3167675494665,
+              "central_v_kms": 159.75417193250354,
+              "full_dv_kms": 0.025132768341961764,
+              "central_dv_kms": 0.014070000084132062,
+              "central_plus_linear_environment_dv_kms": 0.02620127682851603
+            }
+          }
+        }
+      ],
+      "history_pair_velocity_difference": {
+        "rms_kms": 0.07049284971007064,
+        "max_abs_kms": 0.11712835549415956
+      },
+      "max_refinement_v_kms": 4.313374532216585e-06,
+      "max_refinement_dv_kms": 2.0394082866914687e-08,
+      "central_solver_crosschecks": [
+        {
+          "name": "Leo A",
+          "cartesian_minus_radial_kms": -2.076838967468575e-08
+        },
+        {
+          "name": "ESO 294- G 010",
+          "cartesian_minus_radial_kms": 7.910493593499268e-08
+        },
+        {
+          "name": "NGC 404",
+          "cartesian_minus_radial_kms": 4.7048644091773895e-08
+        }
+      ],
+      "instrument_only_ideal_observer": [
+        {
+          "delta_pair": [
+            0.0,
+            0.003
+          ],
+          "mahalanobis_distance": 0.3177178134057061,
+          "equal_prior_optimal_accuracy": 0.563109981410853
+        },
+        {
+          "delta_pair": [
+            -0.003,
+            0.003
+          ],
+          "mahalanobis_distance": 0.6360362927522429,
+          "equal_prior_optimal_accuracy": 0.6247644139455504
+        }
+      ],
+      "empirical_scatter_ideal_observer": [
+        {
+          "delta_pair": [
+            0.0,
+            0.003
+          ],
+          "mahalanobis_distance": 0.0061190634543443504,
+          "equal_prior_optimal_accuracy": 0.5012205746599524
+        },
+        {
+          "delta_pair": [
+            -0.003,
+            0.003
+          ],
+          "mahalanobis_distance": 0.01224760050369692,
+          "equal_prior_optimal_accuracy": 0.502443027567885
+        }
+      ]
+    }
+  ]
+}

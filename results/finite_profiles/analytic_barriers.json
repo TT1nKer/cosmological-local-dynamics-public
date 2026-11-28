@@ -1,0 +1,27 @@
+{
+  "arithmetic": "Exact Python Fraction arithmetic; no rounded ODE endpoint is used.",
+  "initial_scale": "2/5",
+  "C": "234/625",
+  "initial_scale_rate_squared": "719/15000",
+  "lower_boundary": "3/10",
+  "upper_boundary": "3/5",
+  "lcdm_alpha_initial": "211/274",
+  "checks": {
+    "constant_lambda": {
+      "initial_scale_energy": "-41581/30000",
+      "left_margin": "877/10000",
+      "right_margin": "1781/30000",
+      "minimum_margin": 0.059366666666666665,
+      "strictly_positive": true
+    },
+    "lcdm": {
+      "initial_scale_energy": "-5620997/4110000",
+      "left_margin": "94949/1370000",
+      "right_margin": "168397/4110000",
+      "minimum_margin": 0.04097250608272506,
+      "strictly_positive": true
+    }
+  },
+  "proof": "For alpha prime >= 0 and alpha <= 1, E_alpha prime = -alpha prime R^2/2 <= 0. At either boundary E_alpha >= V_cap > E_initial. A first exit is impossible. Kurth support then gives |q| < R < 3/5 for all future time.",
+  "scope": "Exact rational benchmark parameters and the known Kurth family only; not a general halo stability theorem."
+}

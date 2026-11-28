@@ -1,0 +1,7 @@
+# Public research edition
+
+This edition publishes the scientific files from the recorded research checkpoints. The source revisions below identify the original work. Public snapshot commits use their publication time. The phase registers and derived measurement files retain their original bytes.
+
+| Source timestamp | Source revision | Scientific checkpoint |
+| --- | --- | --- |
+| 2026-11-20T17:05:17-05:00 | `a72b161e4d541c56b3ea63d67c3d720cd09eb4ff` | Publish the scientific baseline and reproducible Local Group escape experiment |

@@ -1,0 +1,12 @@
+{
+  "upstream": {
+    "max_normalized_scale_difference": 0.022808038113841134,
+    "matching_observation_times": true,
+    "observations": 104
+  },
+  "origin_fixed": {
+    "max_normalized_scale_difference": 6.8833827526759706e-15,
+    "matching_observation_times": true,
+    "observations": 104
+  }
+}

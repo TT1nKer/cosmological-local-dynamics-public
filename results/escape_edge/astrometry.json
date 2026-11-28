@@ -1,0 +1,713 @@
+{
+  "epoch_checked": "2026-11-20",
+  "units": "Heliocentric ICRS mu_alpha*cos(dec), mu_delta in mas/yr. Velocity is 4.74047 D[kpc] mu[mas/yr].",
+  "catalog": "Position/name match of all 32 predeclared Local Group field sightlines against the Pace Local Volume Database snapshot. Use its J2000 coordinates, then return to the primary measurement papers. All distances, LOS velocities and their errors are from our original flow sample for consistent comparisons.",
+  "covariance": "HST papers publish marginal errors, so the working bivariate Gaussian uses zero covariance. For Gaia add Table B.3's systematic variance independently to each axis. Keep Table B.2's statistical covariance and use the larger of the two statistical errors for each component in the Gaussian approximation.",
+  "source_selection": "Multi-epoch HST relative to background galaxies for four systems, Gaia EDR3 with local quasar zero-point subtraction for five. UGC 4879 and WLM also have GaiaHub alternative estimates in Bennet (2024); they share Gaia astrometry and are not combined as independent. A blank catalog entry means no systemic PM was found in the checked sources.",
+  "provenance_notes": [
+    "The typeset September 2026 erratum Table 4 is verified against its image hash. The Sag DIG values in the original 2024 article and the pinned LVDB snapshot are superseded.",
+    "For Leo A the peer-reviewed 2024 Table 4 and authors' TeX give errors 0.0097 and 0.0090 mas/yr. The pinned LVDB compilation lists 0.097 and 0.090. This extraction uses the original table."
+  ],
+  "sources": {
+    "Pace LVDB": {
+      "url": "https://raw.githubusercontent.com/apace7/local_volume_database/f0b735680c06bf25c5d2a92870f3ee545aae29ea/data/dwarf_all.csv",
+      "file_in_archive": null,
+      "sha256": "d89e05d4d996f86e3d76cb4987b96c58f2e5d1e35bd365503a1d3920052f1159"
+    },
+    "Battaglia 2022": {
+      "url": "https://arxiv.org/src/2106.08819",
+      "file_in_archive": "eGDR3_ppm_arxiv.tex",
+      "sha256": "5adae51294146230529310b35d677d9fe577bb5cd3180eba9dfc5e5c5cea018d"
+    },
+    "Bennet 2024": {
+      "url": "https://arxiv.org/src/2312.09276v1",
+      "file_in_archive": "gaiahub_LG.tex",
+      "sha256": "aac37671d84e935c862321df412a7175cf115a8d8bc9366b466e8ab1bce12afc"
+    },
+    "Bennet 2025": {
+      "url": "https://arxiv.org/src/2509.11299v2",
+      "file_in_archive": "new_kids_arxiv.tex",
+      "sha256": "651cf67993305e9aecad83d843d5624506f0acc718e510bf3419237c250438b1"
+    },
+    "Bennet 2026 erratum": {
+      "url": "https://content.cld.iop.org/journals/0004-637X/1009/1/92/revision1/apjae9d60t4_lr.gif",
+      "file_in_archive": null,
+      "sha256": "6e8a47e26b4474ecec24c7eee5d15b9e7ec830d2084f9d94125ed7324d85b452"
+    }
+  },
+  "journal_urls": {
+    "Bennet 2026 erratum": "https://doi.org/10.3847/1538-4357/ae9d60",
+    "Bennet 2024": "https://doi.org/10.3847/1538-4357/ad5349",
+    "Bennet 2025": "https://arxiv.org/abs/2509.11299",
+    "Battaglia 2022": "https://doi.org/10.1051/0004-6361/202141528"
+  },
+  "rows": [
+    {
+      "name": "Leo A",
+      "l_deg": 196.9,
+      "b_deg": 52.4,
+      "distance_mpc": 0.798,
+      "distance_error_mpc": 0.044,
+      "vhel_kms": 22.3,
+      "vhel_error_kms": 2.9,
+      "lvdb_name": "Leo A",
+      "ra_deg": 149.8604167,
+      "dec_deg": 30.74638889,
+      "angular_offset_arcmin": 1.3634843354239838,
+      "pmra_masyr": 0.0019,
+      "pmdec_masyr": -0.0836,
+      "err_ra_masyr": 0.0097,
+      "err_dec_masyr": 0.009,
+      "rho": 0.0,
+      "cov_masyr2": [
+        [
+          9.409e-05,
+          0.0
+        ],
+        [
+          0.0,
+          8.099999999999999e-05
+        ]
+      ],
+      "source": "Bennet 2024"
+    },
+    {
+      "name": "Tucana",
+      "l_deg": 322.9,
+      "b_deg": -47.4,
+      "distance_mpc": 0.887,
+      "distance_error_mpc": 0.049,
+      "vhel_kms": 194.0,
+      "vhel_error_kms": 4.3,
+      "lvdb_name": "Tucana",
+      "ra_deg": 340.4566667,
+      "dec_deg": -64.41944444,
+      "angular_offset_arcmin": 1.8687400137287287,
+      "pmra_masyr": 0.0135,
+      "pmdec_masyr": -0.0224,
+      "err_ra_masyr": 0.0074,
+      "err_dec_masyr": 0.0074,
+      "rho": 0.0,
+      "cov_masyr2": [
+        [
+          5.4760000000000004e-05,
+          0.0
+        ],
+        [
+          0.0,
+          5.4760000000000004e-05
+        ]
+      ],
+      "source": "Bennet 2025"
+    },
+    {
+      "name": "WLM",
+      "l_deg": 75.9,
+      "b_deg": -73.6,
+      "distance_mpc": 0.933,
+      "distance_error_mpc": 0.034,
+      "vhel_kms": -130.0,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "WLM",
+      "ra_deg": 0.4925,
+      "dec_deg": -15.46083333,
+      "angular_offset_arcmin": 1.5852766145779333,
+      "pmra_masyr": 0.093,
+      "pmdec_masyr": -0.07300000000000001,
+      "err_ra_masyr": 0.03661966684720111,
+      "err_dec_masyr": 0.029,
+      "rho": 0.11299750627848834,
+      "cov_masyr2": [
+        [
+          0.0013410000000000002,
+          0.00012
+        ],
+        [
+          0.00012,
+          0.0008410000000000001
+        ]
+      ],
+      "source": "Battaglia 2022",
+      "raw_pm_masyr": [
+        0.09,
+        -0.07
+      ],
+      "raw_stat_offsets_masyr": [
+        [
+          -0.03,
+          0.03
+        ],
+        [
+          -0.02,
+          0.02
+        ]
+      ],
+      "qso_zero_subtracted_masyr": [
+        -0.003,
+        0.003
+      ],
+      "additional_error_per_axis_masyr": 0.021,
+      "published_stat_rho": 0.2,
+      "high_probability_members": 117
+    },
+    {
+      "name": "Sagittarius dIrr",
+      "l_deg": 21.1,
+      "b_deg": -16.3,
+      "distance_mpc": 1.067,
+      "distance_error_mpc": 0.088,
+      "vhel_kms": -78.5,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "Sagittarius dIrr",
+      "ra_deg": 292.4958333,
+      "dec_deg": -17.68083333,
+      "angular_offset_arcmin": 2.8160947818176463,
+      "pmra_masyr": -0.0412,
+      "pmdec_masyr": -0.0483,
+      "err_ra_masyr": 0.0166,
+      "err_dec_masyr": 0.0191,
+      "rho": 0.0,
+      "cov_masyr2": [
+        [
+          0.00027556,
+          0.0
+        ],
+        [
+          0.0,
+          0.00036480999999999997
+        ]
+      ],
+      "source": "Bennet 2026 erratum"
+    },
+    {
+      "name": "Aquarius (DDO 210)",
+      "l_deg": 34.0,
+      "b_deg": -31.3,
+      "distance_mpc": 1.072,
+      "distance_error_mpc": 0.039,
+      "vhel_kms": -140.7,
+      "vhel_error_kms": 2.5,
+      "lvdb_name": "Aquarius",
+      "ra_deg": 311.7158333,
+      "dec_deg": -12.84805556,
+      "angular_offset_arcmin": 3.6128826744723783,
+      "pmra_masyr": -0.0179,
+      "pmdec_masyr": -0.0477,
+      "err_ra_masyr": 0.0123,
+      "err_dec_masyr": 0.0123,
+      "rho": 0.0,
+      "cov_masyr2": [
+        [
+          0.00015129,
+          0.0
+        ],
+        [
+          0.0,
+          0.00015129
+        ]
+      ],
+      "source": "Bennet 2025"
+    },
+    {
+      "name": "NGC 3109",
+      "l_deg": 262.1,
+      "b_deg": 23.1,
+      "distance_mpc": 1.3,
+      "distance_error_mpc": 0.048,
+      "vhel_kms": 403.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "NGC 3109",
+      "ra_deg": 150.77875,
+      "dec_deg": -26.15972222,
+      "angular_offset_arcmin": 1.7958305328840423,
+      "pmra_masyr": -0.044,
+      "pmdec_masyr": 0.002,
+      "err_ra_masyr": 0.03720215047547655,
+      "err_dec_masyr": 0.03720215047547655,
+      "rho": 0.01950867052023121,
+      "cov_masyr2": [
+        [
+          0.001384,
+          2.7e-05
+        ],
+        [
+          2.7e-05,
+          0.001384
+        ]
+      ],
+      "source": "Battaglia 2022",
+      "raw_pm_masyr": [
+        -0.04,
+        -0.01
+      ],
+      "raw_stat_offsets_masyr": [
+        [
+          -0.03,
+          0.03
+        ],
+        [
+          -0.03,
+          0.03
+        ]
+      ],
+      "qso_zero_subtracted_masyr": [
+        0.004,
+        -0.012
+      ],
+      "additional_error_per_axis_masyr": 0.022,
+      "published_stat_rho": 0.03,
+      "high_probability_members": 227
+    },
+    {
+      "name": "UGC 4879",
+      "l_deg": 164.7,
+      "b_deg": 42.9,
+      "distance_mpc": 1.361,
+      "distance_error_mpc": 0.025,
+      "vhel_kms": -29.1,
+      "vhel_error_kms": 1.3,
+      "lvdb_name": "UGC 4879",
+      "ra_deg": 139.0091667,
+      "dec_deg": 52.84,
+      "angular_offset_arcmin": 1.794836362822257,
+      "pmra_masyr": -0.016,
+      "pmdec_masyr": -0.028,
+      "err_ra_masyr": 0.11217842929904126,
+      "err_dec_masyr": 0.09264987857520375,
+      "rho": 0.11430421129873186,
+      "cov_masyr2": [
+        [
+          0.012583999999999998,
+          0.001188
+        ],
+        [
+          0.001188,
+          0.008584
+        ]
+      ],
+      "source": "Battaglia 2022",
+      "raw_pm_masyr": [
+        -0.0,
+        -0.04
+      ],
+      "raw_stat_offsets_masyr": [
+        [
+          -0.11,
+          0.11
+        ],
+        [
+          -0.09,
+          0.09
+        ]
+      ],
+      "qso_zero_subtracted_masyr": [
+        0.016,
+        -0.012
+      ],
+      "additional_error_per_axis_masyr": 0.022,
+      "published_stat_rho": 0.12,
+      "high_probability_members": 6
+    },
+    {
+      "name": "Sextans B",
+      "l_deg": 233.2,
+      "b_deg": 43.8,
+      "distance_mpc": 1.426,
+      "distance_error_mpc": 0.02,
+      "vhel_kms": 304.0,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "Sextans B",
+      "ra_deg": 150.0004167,
+      "dec_deg": 5.332222222,
+      "angular_offset_arcmin": 0.9731983948687514,
+      "pmra_masyr": -0.27799999999999997,
+      "pmdec_masyr": -0.29100000000000004,
+      "err_ra_masyr": 0.16150541786577935,
+      "err_dec_masyr": 0.17141761869772898,
+      "rho": -0.5010678369418108,
+      "cov_masyr2": [
+        [
+          0.026084,
+          -0.013872000000000002
+        ],
+        [
+          -0.013872000000000002,
+          0.029384000000000004
+        ]
+      ],
+      "source": "Battaglia 2022",
+      "raw_pm_masyr": [
+        -0.29,
+        -0.28
+      ],
+      "raw_stat_offsets_masyr": [
+        [
+          -0.16,
+          0.16
+        ],
+        [
+          -0.17,
+          0.17
+        ]
+      ],
+      "qso_zero_subtracted_masyr": [
+        -0.012,
+        0.011
+      ],
+      "additional_error_per_axis_masyr": 0.022,
+      "published_stat_rho": -0.51,
+      "high_probability_members": 12
+    },
+    {
+      "name": "Sextans A",
+      "l_deg": 246.1,
+      "b_deg": 39.9,
+      "distance_mpc": 1.432,
+      "distance_error_mpc": 0.053,
+      "vhel_kms": 324.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "Sextans A",
+      "ra_deg": 152.7533333,
+      "dec_deg": -4.692777778,
+      "angular_offset_arcmin": 2.6596953730937307,
+      "pmra_masyr": -0.129,
+      "pmdec_masyr": -0.036,
+      "err_ra_masyr": 0.05462600113499065,
+      "err_dec_masyr": 0.05462600113499065,
+      "rho": -0.16756032171581772,
+      "cov_masyr2": [
+        [
+          0.002984,
+          -0.0005
+        ],
+        [
+          -0.0005,
+          0.002984
+        ]
+      ],
+      "source": "Battaglia 2022",
+      "raw_pm_masyr": [
+        -0.15,
+        -0.03
+      ],
+      "raw_stat_offsets_masyr": [
+        [
+          -0.04,
+          0.05
+        ],
+        [
+          -0.05,
+          0.04
+        ]
+      ],
+      "qso_zero_subtracted_masyr": [
+        -0.021,
+        0.006
+      ],
+      "additional_error_per_axis_masyr": 0.022,
+      "published_stat_rho": -0.2,
+      "high_probability_members": 87
+    }
+  ],
+  "unmeasured": [
+    {
+      "name": "Antlia",
+      "l_deg": 263.1,
+      "b_deg": 22.3,
+      "distance_mpc": 1.349,
+      "distance_error_mpc": 0.062,
+      "vhel_kms": 362.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "Antlia",
+      "ra_deg": 151.0170833,
+      "dec_deg": -27.33111111,
+      "angular_offset_arcmin": 0.7531667188458866
+    },
+    {
+      "name": "Andromeda XVIII",
+      "l_deg": 113.9,
+      "b_deg": -16.9,
+      "distance_mpc": 1.355,
+      "distance_error_mpc": 0.081,
+      "vhel_kms": -326.2,
+      "vhel_error_kms": 2.7,
+      "lvdb_name": "Andromeda XVIII",
+      "ra_deg": 0.56025,
+      "dec_deg": 45.08772222,
+      "angular_offset_arcmin": 1.3101830979605509
+    },
+    {
+      "name": "Leo P",
+      "l_deg": 219.6,
+      "b_deg": 54.4,
+      "distance_mpc": 1.72,
+      "distance_error_mpc": 0.4,
+      "vhel_kms": 264.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "Leo P",
+      "ra_deg": 155.4379167,
+      "dec_deg": 18.08805556,
+      "angular_offset_arcmin": 2.4917330900674033
+    },
+    {
+      "name": "KKR 25",
+      "l_deg": 83.9,
+      "b_deg": 44.4,
+      "distance_mpc": 1.905,
+      "distance_error_mpc": 0.061,
+      "vhel_kms": -139.5,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "KKR 25",
+      "ra_deg": 243.45,
+      "dec_deg": 54.37111111,
+      "angular_offset_arcmin": 1.0337548755208252
+    },
+    {
+      "name": "NGC 55",
+      "l_deg": 332.9,
+      "b_deg": -75.7,
+      "distance_mpc": 1.932,
+      "distance_error_mpc": 0.107,
+      "vhel_kms": 129.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "NGC 55",
+      "ra_deg": 3.7233333,
+      "dec_deg": -39.19666667,
+      "angular_offset_arcmin": 1.871494960411052
+    },
+    {
+      "name": "IC 5152",
+      "l_deg": 343.9,
+      "b_deg": -50.2,
+      "distance_mpc": 1.95,
+      "distance_error_mpc": 0.045,
+      "vhel_kms": 122.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "IC 5152",
+      "ra_deg": 330.6735,
+      "dec_deg": -51.2963,
+      "angular_offset_arcmin": 0.8649537858514019
+    },
+    {
+      "name": "ESO 294- G 010",
+      "l_deg": 320.4,
+      "b_deg": -74.4,
+      "distance_mpc": 2.032,
+      "distance_error_mpc": 0.037,
+      "vhel_kms": 117.0,
+      "vhel_error_kms": 5.0,
+      "lvdb_name": "ESO 294-G010",
+      "ra_deg": 6.6395,
+      "dec_deg": -41.8559,
+      "angular_offset_arcmin": 1.052310025961245
+    },
+    {
+      "name": "NGC 300",
+      "l_deg": 299.2,
+      "b_deg": -79.4,
+      "distance_mpc": 2.08,
+      "distance_error_mpc": 0.057,
+      "vhel_kms": 146.0,
+      "vhel_error_kms": 2.0,
+      "lvdb_name": "NGC 300",
+      "ra_deg": 13.7229167,
+      "dec_deg": -37.68444444,
+      "angular_offset_arcmin": 1.1330285955773434
+    },
+    {
+      "name": "GR 8",
+      "l_deg": 310.7,
+      "b_deg": 77.0,
+      "distance_mpc": 2.178,
+      "distance_error_mpc": 0.12,
+      "vhel_kms": 213.9,
+      "vhel_error_kms": 2.5,
+      "lvdb_name": "GR 8",
+      "ra_deg": 194.6663,
+      "dec_deg": 14.2178,
+      "angular_offset_arcmin": 1.2615208490636252
+    },
+    {
+      "name": "KKR 3 (KK 230)",
+      "l_deg": 63.7,
+      "b_deg": 72.0,
+      "distance_mpc": 2.188,
+      "distance_error_mpc": 0.121,
+      "vhel_kms": 63.3,
+      "vhel_error_kms": 1.8,
+      "lvdb_name": "KKR 3",
+      "ra_deg": 211.79375,
+      "dec_deg": 35.06027778,
+      "angular_offset_arcmin": 0.5018953603900789
+    },
+    {
+      "name": "UKS 2323-326 (UGCA 438)",
+      "l_deg": 11.9,
+      "b_deg": -70.9,
+      "distance_mpc": 2.208,
+      "distance_error_mpc": 0.092,
+      "vhel_kms": 62.0,
+      "vhel_error_kms": 5.0,
+      "lvdb_name": "UKS 2323-326",
+      "ra_deg": 351.6145833,
+      "dec_deg": -32.38888889,
+      "angular_offset_arcmin": 2.551729879022976
+    },
+    {
+      "name": "IC 3104",
+      "l_deg": 301.4,
+      "b_deg": -17.0,
+      "distance_mpc": 2.27,
+      "distance_error_mpc": 0.188,
+      "vhel_kms": 429.0,
+      "vhel_error_kms": 4.0,
+      "lvdb_name": "IC 3104",
+      "ra_deg": 184.6916667,
+      "dec_deg": -79.72611111,
+      "angular_offset_arcmin": 3.060027013267132
+    },
+    {
+      "name": "UGC 9128 (DDO 187)",
+      "l_deg": 25.6,
+      "b_deg": 70.5,
+      "distance_mpc": 2.291,
+      "distance_error_mpc": 0.042,
+      "vhel_kms": 152.0,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "UGC 9128",
+      "ra_deg": 213.9857,
+      "dec_deg": 23.055,
+      "angular_offset_arcmin": 2.199895336740405
+    },
+    {
+      "name": "IC 4662",
+      "l_deg": 328.5,
+      "b_deg": -17.8,
+      "distance_mpc": 2.443,
+      "distance_error_mpc": 0.191,
+      "vhel_kms": 302.0,
+      "vhel_error_kms": 3.0,
+      "lvdb_name": "IC 4662",
+      "ra_deg": 266.7866667,
+      "dec_deg": -64.64166667,
+      "angular_offset_arcmin": 4.07224568290219
+    },
+    {
+      "name": "KKH 98",
+      "l_deg": 109.1,
+      "b_deg": -22.4,
+      "distance_mpc": 2.523,
+      "distance_error_mpc": 0.105,
+      "vhel_kms": -136.9,
+      "vhel_error_kms": 1.0,
+      "lvdb_name": "KKH 98",
+      "ra_deg": 356.3916667,
+      "dec_deg": 38.71777778,
+      "angular_offset_arcmin": 1.4099665632060447
+    },
+    {
+      "name": "DDO 125",
+      "l_deg": 137.8,
+      "b_deg": 72.9,
+      "distance_mpc": 2.582,
+      "distance_error_mpc": 0.059,
+      "vhel_kms": 194.9,
+      "vhel_error_kms": 0.2,
+      "lvdb_name": "DDO 125",
+      "ra_deg": 186.920417,
+      "dec_deg": 43.495556,
+      "angular_offset_arcmin": 2.6404203694358594
+    },
+    {
+      "name": "UGC 8508",
+      "l_deg": 111.1,
+      "b_deg": 61.3,
+      "distance_mpc": 2.582,
+      "distance_error_mpc": 0.036,
+      "vhel_kms": 56.0,
+      "vhel_error_kms": 5.0,
+      "lvdb_name": "UGC 8508",
+      "ra_deg": 202.685,
+      "dec_deg": 54.9107,
+      "angular_offset_arcmin": 1.3063465576884976
+    },
+    {
+      "name": "KKH 86",
+      "l_deg": 339.0,
+      "b_deg": 62.6,
+      "distance_mpc": 2.582,
+      "distance_error_mpc": 0.19,
+      "vhel_kms": 287.2,
+      "vhel_error_kms": 0.7,
+      "lvdb_name": "KKH 86",
+      "ra_deg": 208.6397,
+      "dec_deg": 4.2444,
+      "angular_offset_arcmin": 1.2751372059864043
+    },
+    {
+      "name": "DDO 99",
+      "l_deg": 166.2,
+      "b_deg": 72.7,
+      "distance_mpc": 2.594,
+      "distance_error_mpc": 0.167,
+      "vhel_kms": 251.0,
+      "vhel_error_kms": 4.0,
+      "lvdb_name": "DDO 99",
+      "ra_deg": 177.7223,
+      "dec_deg": 38.8801,
+      "angular_offset_arcmin": 2.7738816177891477
+    },
+    {
+      "name": "DDO 190",
+      "l_deg": 82.0,
+      "b_deg": 64.5,
+      "distance_mpc": 2.793,
+      "distance_error_mpc": 0.039,
+      "vhel_kms": 150.0,
+      "vhel_error_kms": 4.0,
+      "lvdb_name": "DDO 190",
+      "ra_deg": 216.1808333,
+      "dec_deg": 44.52583333,
+      "angular_offset_arcmin": 1.390027958835554
+    },
+    {
+      "name": "NGC 4163",
+      "l_deg": 163.2,
+      "b_deg": 77.7,
+      "distance_mpc": 2.858,
+      "distance_error_mpc": 0.039,
+      "vhel_kms": 165.0,
+      "vhel_error_kms": 5.0,
+      "lvdb_name": "NGC 4163",
+      "ra_deg": 183.038917,
+      "dec_deg": 36.168917,
+      "angular_offset_arcmin": 0.06673843030776622
+    },
+    {
+      "name": "NGC 404",
+      "l_deg": 127.1,
+      "b_deg": -27.0,
+      "distance_mpc": 3.06,
+      "distance_error_mpc": 0.37,
+      "vhel_kms": -48.0,
+      "vhel_error_kms": 9.0,
+      "lvdb_name": "NGC 404",
+      "ra_deg": 17.36208333333333,
+      "dec_deg": 35.7175,
+      "angular_offset_arcmin": 3.5619609849105944
+    },
+    {
+      "name": "HIZSS 3 A+B",
+      "l_deg": 217.7,
+      "b_deg": 0.1,
+      "distance_mpc": 1.675,
+      "distance_error_mpc": 0.108,
+      "vhel_kms": 305.3,
+      "vhel_error_kms": 17.359219452498447,
+      "lvdb_name": "HIZSS 3A",
+      "ra_deg": 105.1220833,
+      "dec_deg": -4.208333333,
+      "angular_offset_arcmin": 0.7482584228076787
+    }
+  ]
+}

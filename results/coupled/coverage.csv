@@ -1,0 +1,8 @@
+scenario,states,amplitude,coupled,coupled_barrier,union,new_vs_amplitude
+isolated,1024,878,878,878,878,0
+far_equal,1024,872,872,876,876,4
+near_equal,1024,608,638,830,830,222
+near_massive,1024,426,455,793,793,367
+near_equal_long,1024,33,40,658,658,625
+uncertain_equal,1024,481,497,738,738,257
+evolving_equal,1024,81,89,311,311,230

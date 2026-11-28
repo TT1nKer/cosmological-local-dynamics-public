@@ -1,0 +1,13 @@
+{
+  "elapsed_seconds": 3.3838496720127296,
+  "input_sha256": {
+    "scripts/check_periodic_escape.py": "40437e2eaa1e4fe8c806131ad08f1e3df6f35154f726a94e9a19f43c2d5884bb",
+    "results/periodic_escape/small_amplitude_128.json": "8db0fa516d8e008ea72dd61d7004a6b198fc1239ef70c7f93670d0efeac34058"
+  },
+  "output_sha256": {
+    "results/periodic_escape/main_trajectory.csv": "d863bc94e0498e8666acdaefe0def7f256404534061854de9ec2b8cf276f485f",
+    "results/periodic_escape/tight_trajectory.csv": "192cb602b56a6ee1c939cbcaf3fcca469c9e6dd50848f23683b74b93cff71d42",
+    "results/periodic_escape/radau_trajectory.csv": "35261d5d26520f6860c24ac8115f6b23b577846885dd1c80bc9b26829b739b70",
+    "results/periodic_escape/numerical_controls.json": "15d0fa7f02defc20e6c29303f3c9d1ddee3a70cc5a27b7835ccdf83395cafefc"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "passed_checks": 128,
+  "paired_cases": 28,
+  "raw_node_rows": 25456,
+  "symbolic_mass_offset": "pi*h**2*rho*(5 - 4*h)/3",
+  "constant_density_rho_one": [
+    {
+      "h": 0.04,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 0.008109497836466454,
+      "first_force_difference": 5.068436147791533,
+      "fixed_radius_force_difference": 0.05068436147791533,
+      "discrete_volume_weighted_force_l2": 0.1821395533619724,
+      "maximum_mass_identity_residual": 3.642919299551295e-17,
+      "maximum_force_identity_residual": 3.434752482434078e-16
+    },
+    {
+      "h": 0.02,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 0.0020608847807549045,
+      "first_force_difference": 5.152211951887261,
+      "fixed_radius_force_difference": 0.012880529879718106,
+      "discrete_volume_weighted_force_l2": 0.06585489554722515,
+      "maximum_mass_identity_residual": 4.119968255444917e-17,
+      "maximum_force_identity_residual": 5.516420653606247e-16,
+      "fixed_force_halving_order": 1.9763487319353599,
+      "weighted_force_halving_order": 1.4676816542753577
+    },
+    {
+      "h": 0.01,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 0.0005194099853935124,
+      "first_force_difference": 5.194099853935125,
+      "fixed_radius_force_difference": 0.0032463124087094286,
+      "discrete_volume_weighted_force_l2": 0.023543550999744284,
+      "maximum_mass_identity_residual": 5.833007687972014e-17,
+      "maximum_force_identity_residual": 8.881784197001252e-16,
+      "fixed_force_halving_order": 1.9883181949523703,
+      "weighted_force_halving_order": 1.4839587581588582
+    },
+    {
+      "h": 0.005,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 0.00013037609512397643,
+      "first_force_difference": 5.215043804959057,
+      "fixed_radius_force_difference": 0.0008148505945249074,
+      "discrete_volume_weighted_force_l2": 0.008370140450339254,
+      "maximum_mass_identity_residual": 1.419762744869768e-16,
+      "maximum_force_identity_residual": 9.98224940207404e-16,
+      "fixed_force_halving_order": 1.9941943783186864,
+      "weighted_force_halving_order": 1.492008197535255
+    },
+    {
+      "h": 0.0025,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 3.26594736279439e-05,
+      "first_force_difference": 5.225515780471023,
+      "fixed_radius_force_difference": 0.00020412171017469838,
+      "discrete_volume_weighted_force_l2": 0.0029674847355068306,
+      "maximum_mass_identity_residual": 1.6723818510588906e-17,
+      "maximum_force_identity_residual": 8.881784197001252e-16,
+      "fixed_force_halving_order": 1.9971059267305706,
+      "weighted_force_halving_order": 1.4960112225113815
+    },
+    {
+      "h": 0.00125,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 8.173049637854697e-06,
+      "first_force_difference": 5.230751768227006,
+      "fixed_radius_force_difference": 5.108156023658772e-05,
+      "discrete_volume_weighted_force_l2": 0.0010506143729578715,
+      "maximum_mass_identity_residual": 5.102526474259905e-18,
+      "maximum_force_identity_residual": 8.881784197001252e-16,
+      "fixed_force_halving_order": 1.9985551375453057,
+      "weighted_force_halving_order": 1.4980073822155509
+    },
+    {
+      "h": 0.000625,
+      "rho": 1.0,
+      "profile": 0,
+      "predicted_mass_offset": 2.0442850633222645e-06,
+      "first_force_difference": 5.2333697621049975,
+      "fixed_radius_force_difference": 1.2776781645795765e-05,
+      "discrete_volume_weighted_force_l2": 0.0003717047665891508,
+      "maximum_mass_identity_residual": 9.264168750709734e-17,
+      "maximum_force_identity_residual": 1.0174060012979776e-15,
+      "fixed_force_halving_order": 1.9992781110441045,
+      "weighted_force_halving_order": 1.4990041326089807
+    }
+  ],
+  "max_mass_identity_residual": 3.968179951296946e-16,
+  "max_force_identity_residual": 3.552713678800501e-15,
+  "interpretation": "Static prescribed-density comparison of original versus one-line-corrected quadrature. No particle trajectories or published simulation conclusions are validated.",
+  "input_sha256": {
+    "radvp_mass_propagation_reproducer.py": "0681e1a34e9dcd0b68f2c6ec7b6fa7a70e7f46387c7e61dc05d2ed7aa3fa2879",
+    "propagation_nodes.csv": "9404aae0e734cc0b502f799932d7a4b26b2420948e5df7c74a2c4cd62b43dd62",
+    "propagation_summary.csv": "901b06d43b8bf4f1dc70d20e746aa9deba9517c2a78859fbedaa1a3fc10471e6"
+  },
+  "audit_script_sha256": "e3d6b79cccc5f4b7bc5e214a8b3e175a8687c56039fa5bb67bb445c5f3b561ec"
+}

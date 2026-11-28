@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-11-07T06:04:12.225430+00:00",
+  "finished_utc": "2026-11-07T06:05:24.771297+00:00",
+  "elapsed_seconds": 72.54588161899301,
+  "arguments": {
+    "quick": false
+  },
+  "powers": [
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "crossing_replicates": 24,
+  "current_replicates": 512,
+  "crossing_rows": 11520,
+  "snapshot_rows": 288,
+  "current_rows": 36864,
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "baseline_git_commit": "d716cb89abdab2dd8f1d4fed1e379a979c683def",
+  "source_hashes": {
+    "scripts/run_variation_sampling.py": "77160e4ee022379fc83775f6120b898a9c6775e15a162e8f8435135fcc217560",
+    "src/cosmolocal/variation_sampling.py": "f38fbde3acf7d87422608debf041d3d64260a553c66db22ecced0a8a03bef2ca",
+    "src/cosmolocal/spherical_vlasov.py": "24c9191b99ca5da4c1ea740d8fed9446e735376b7a9f3ba64e7644944fda2bd7"
+  },
+  "data_hashes": {
+    "snapshot_checks.csv": "2f4a4cf61987e92125af56e24cc2b4ed663a9babd232bdeb284c294682da0b2d",
+    "crossing_runs.csv": "38d899d6c62827b48c8d987d210de740ef0e4c01316ed2fa81abb2868a1b7573",
+    "cic_current_runs.csv": "fb6f9c7e3301ebfe9cf0acfb87d8678b38a48eab5f54d18f65a83f966cb12322"
+  },
+  "scope": "Exact characteristics of a stationary continuum source; no interacting particles or numerical force integration."
+}

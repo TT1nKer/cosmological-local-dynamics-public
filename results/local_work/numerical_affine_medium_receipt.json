@@ -1,0 +1,20 @@
+{
+  "elapsed_seconds": 43.81554788802168,
+  "source_sha256": {
+    "scripts/run_local_controls.py": "201a37456a5af393bae23e0ddd95bd4dfbfe3715c6c0e63886c60b9d9a20b522",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a",
+    "src/cosmolocal/warm_shells.py": "b38a974a2d0ef7a29e94c49637a4b764d53c2c5e1cd59a451986329871ae7d51",
+    "src/cosmolocal/affine_source.py": "c0b8d93195de2535f218e99a2e33c22eed28ab483343b1dede1609fd36acaf58",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "input_sha256": {
+    "trial_bands.json": "fa0009d4c7d1ba28196babc28f3ab95731e3fe23e46d64ecf7630aca2b385d04",
+    "main_4.2_source.json": "99f15b3ab5a908e42c6188691e0bc4bf0b24fe867ba83bacafcf018a154efaab"
+  },
+  "output_sha256": {
+    "affine_medium_final.npz": "e8c5251353d544de6469bfd9a072d2517d44cc8e6fd720d2270c987f70c80f9d",
+    "affine_medium_timeseries.csv": "4fd1f2b18a540b1d0babfefb770c314be851b6d6faadc1865c8bd3b2907720a8",
+    "affine_medium_tracers.csv": "8ace1c7712a5744b7f2a496d06555a2682069fac2b3631e51a145d75ca2882ed",
+    "numerical_affine_medium_runs.json": "8af808fd5cab3b8a0c69d9ba3a7d9c90377209b1b762a885edef1f2e388dbcfe"
+  }
+}

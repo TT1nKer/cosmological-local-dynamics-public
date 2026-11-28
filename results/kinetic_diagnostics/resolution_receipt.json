@@ -1,0 +1,5 @@
+{
+  "command": "python -u scripts/run_kinetic_diagnostics.py --cases base base_time base_space base_sample kick kick_fine kick_seed",
+  "exit_code": 0,
+  "elapsed_seconds": 667.6775691509247
+}

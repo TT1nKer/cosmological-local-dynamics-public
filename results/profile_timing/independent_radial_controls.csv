@@ -1,0 +1,5 @@
+id,history,exit_agreement,max_radius_difference,end_time_difference
+431,early_fast,True,1.5959455978986625e-13,0.0
+43,pericentre_fast,True,4.907896311578952e-11,2.892841521884293e-11
+43,pericentre_slow,True,1.7498447135722017e-11,1.0665690552968954e-11
+142,previous_late,True,,1.6405179437128936e-09

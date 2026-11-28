@@ -1,0 +1,21 @@
+coarse_1_failed volterra_supersolution_not_verified None None None
+medium_1 strict_volterra_supersolution 0.1317284148711346 0.05352552881425661 1252
+main_1 strict_volterra_supersolution 0.11983572000633815 0.05275540170978295 1254
+fine_1 strict_volterra_supersolution 0.11256437126825751 0.05231599083572715 1255
+precision_192 strict_volterra_supersolution 0.13172841485907294 0.053525528813501304 1252
+same_horizon_.25 strict_volterra_supersolution 0.0015514542796934614 0.011570231465643633 1320
+horizon_.5 strict_volterra_supersolution 0.005039544215575301 0.022854090506036054 1298
+horizon_.75 strict_volterra_supersolution 0.017859304478132568 0.03033904480937574 1287
+horizon_1.05_failed volterra_supersolution_not_verified None None None
+horizon_1.25_failed volterra_supersolution_not_verified None None None
+one_period_failed volterra_supersolution_not_verified None None None
+particle_control coarse 0.009659190691121132 0
+particle_control medium 0.00972437540109986 0
+particle_control dt_control 0.009724304391756363 0
+particle_control fine 0.009740093705240543 0
+flux_control coarse {'net_positive': 0.009204471107609424, 'gross_positive': 0.009655953879261764, 'signed': 0.0005906779655291739}
+flux_control medium {'net_positive': 0.0092028949158715, 'gross_positive': 0.00972297126559625, 'signed': 0.0006008047238010238}
+flux_control dt_control {'net_positive': 0.00920289252332784, 'gross_positive': 0.009722901941486907, 'signed': 0.0006008038559929539}
+flux_control time_sampling {'net_positive': 0.009202853730279483, 'gross_positive': 0.009722947370719166, 'signed': 0.0006008117820621827}
+flux_control fine {'net_positive': 0.009202958448917166, 'gross_positive': 0.009739688485264308, 'signed': 0.0006034438204492816}
+elapsed 142.12946651399943

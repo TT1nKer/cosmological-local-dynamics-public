@@ -1,0 +1,19 @@
+{
+  "elapsed_seconds": 3.6003073469910305,
+  "input_sha256": {
+    "src/cosmolocal/periodic_escape.py": "4b989f5618b065b9f0ac4be5cbaef9073a2c57161a2e0105039d4dbf3a436b4d",
+    "scripts/run_periodic_escape.py": "94b0add87e07abb42f51de679da3dc4aab4748531ca3fffce50daec1b0db176b"
+  },
+  "output_sha256": {
+    "results/periodic_escape/point_128.json": "27b07b2a08d1e20388a81c976fab55d938b7bf588b9b8d4f21a72840b368374d",
+    "results/periodic_escape/point_192.json": "ee878d2f54f5fb1e4e1ae8477937a3b66213d210700b90b89c1841754cc3df12",
+    "results/periodic_escape/point_riemann.json": "67bf19f4b609148ee78d7a9dae44bfd960f49b20781a2e2404056459fe1f1b28",
+    "results/periodic_escape/box_4096.json": "4d3d9c41c94c6cd20fa566af4f5ccc1b2f5b25ceee616aaca60dc19e8c2ceb00",
+    "results/periodic_escape/box_8192.json": "3d18ace58a257aeac3930a13299f4df124c7672a7e24a77fccf61c00595a8942",
+    "results/periodic_escape/box_192.json": "3105729ee8046e1711022c943865ceba40c099e507d4c39595346d9a80539892",
+    "results/periodic_escape/coarse_box.json": "818c88045ddf55621f40238aefe0c565600395cc41c58bcbe72eca546c6d6734",
+    "results/periodic_escape/wide_box.json": "11d0e57f77c7942b62cf9e5c192c7a98c3c59f1a04ba19f5ebce0c8d64e7f08b",
+    "results/periodic_escape/small_amplitude_128.json": "8db0fa516d8e008ea72dd61d7004a6b198fc1239ef70c7f93670d0efeac34058",
+    "results/periodic_escape/small_amplitude_192.json": "f2511d61a54e3089df2569b3a25b1b4a571b852f9dfff264e29944ebe740e138"
+  }
+}

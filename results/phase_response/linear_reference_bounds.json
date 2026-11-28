@@ -1,0 +1,2326 @@
+{
+  "certified_linear_reference": true,
+  "certified_source": false,
+  "reason": "Sharp-edge nonlinear remainder is not enclosed.",
+  "model": {
+    "core_mass": "0.5",
+    "shell_mass": "0.5",
+    "core_radius": "0.2",
+    "inner": "0.35",
+    "width": "0.1",
+    "alpha": "1",
+    "kick": ".015"
+  },
+  "radial_width": ".005",
+  "angular_width": ".0005",
+  "cells": 256,
+  "precision_bits": 128,
+  "all_time_reference_displacement_upper": 0.006744688820646162,
+  "all_time_reference_velocity_upper": 0.021444240080110106,
+  "cell_bounds": [
+    {
+      "cell": 0,
+      "coherent_frequency_lower": 2.760950610041618,
+      "coherent_frequency_upper": 2.776217479258776,
+      "relative_frequency_lower": 6.953288346529006,
+      "relative_frequency_upper": 6.965898051857949,
+      "radius_displacement_upper": 0.0013348273832889392,
+      "velocity_upper": 0.007045291070686452
+    },
+    {
+      "cell": 1,
+      "coherent_frequency_lower": 2.76212103664875,
+      "coherent_frequency_upper": 2.7773501425981526,
+      "relative_frequency_lower": 6.947231918573379,
+      "relative_frequency_upper": 6.95981826633215,
+      "radius_displacement_upper": 0.0014678183454179818,
+      "velocity_upper": 0.007409041953740226
+    },
+    {
+      "cell": 2,
+      "coherent_frequency_lower": 2.763267572969198,
+      "coherent_frequency_upper": 2.7784591205418114,
+      "relative_frequency_lower": 6.941182665526866,
+      "relative_frequency_upper": 6.953745722770692,
+      "radius_displacement_upper": 0.0016005426502943012,
+      "velocity_upper": 0.00777236550101089
+    },
+    {
+      "cell": 3,
+      "coherent_frequency_lower": 2.7643904425203796,
+      "coherent_frequency_upper": 2.779544644057751,
+      "relative_frequency_lower": 6.935140594840049,
+      "relative_frequency_upper": 6.947680421173573,
+      "radius_displacement_upper": 0.0017329239533410148,
+      "velocity_upper": 0.008135040289068371
+    },
+    {
+      "cell": 4,
+      "coherent_frequency_lower": 2.7654898576438423,
+      "coherent_frequency_upper": 2.7806069329380994,
+      "relative_frequency_lower": 6.929105706512927,
+      "relative_frequency_upper": 6.941622368991376,
+      "radius_displacement_upper": 0.0018648861189376478,
+      "velocity_upper": 0.008496845291184902
+    },
+    {
+      "cell": 5,
+      "coherent_frequency_lower": 2.7665660381317134,
+      "coherent_frequency_upper": 2.7816461920738225,
+      "relative_frequency_lower": 6.92307798564434,
+      "relative_frequency_upper": 6.935571551322938,
+      "radius_displacement_upper": 0.001996353263393758,
+      "velocity_upper": 0.008857560027821823
+    },
+    {
+      "cell": 6,
+      "coherent_frequency_lower": 2.76761919632554,
+      "coherent_frequency_upper": 2.782662626355887,
+      "relative_frequency_lower": 6.917057439684867,
+      "relative_frequency_upper": 6.9295279681682596,
+      "radius_displacement_upper": 0.0021272497995141752,
+      "velocity_upper": 0.009216964667267721
+    },
+    {
+      "cell": 7,
+      "coherent_frequency_lower": 2.7686495371162887,
+      "coherent_frequency_upper": 2.7836564555764203,
+      "relative_frequency_lower": 6.9110440611839286,
+      "relative_frequency_upper": 6.92349161207676,
+      "radius_displacement_upper": 0.00225750048343798,
+      "velocity_upper": 0.009574840191398818
+    },
+    {
+      "cell": 8,
+      "coherent_frequency_lower": 2.769657269120216,
+      "coherent_frequency_upper": 2.7846278809010987,
+      "relative_frequency_lower": 6.905037857592105,
+      "relative_frequency_upper": 6.9174624904990205,
+      "radius_displacement_upper": 0.002387030439649607,
+      "velocity_upper": 0.009930968502790563
+    },
+    {
+      "cell": 9,
+      "coherent_frequency_lower": 2.770642604678869,
+      "coherent_frequency_upper": 2.7855771034955983,
+      "relative_frequency_lower": 6.8990388065576544,
+      "relative_frequency_upper": 6.91144060343504,
+      "radius_displacement_upper": 0.0025157652132747903,
+      "velocity_upper": 0.010285132583377004
+    },
+    {
+      "cell": 10,
+      "coherent_frequency_lower": 2.7716057449579234,
+      "coherent_frequency_upper": 2.7865043282508855,
+      "relative_frequency_lower": 6.893046922981738,
+      "relative_frequency_upper": 6.905425943434239,
+      "radius_displacement_upper": 0.0026436308141910563,
+      "velocity_upper": 0.010637116590664483
+    },
+    {
+      "cell": 11,
+      "coherent_frequency_lower": 2.772546891123056,
+      "coherent_frequency_upper": 2.787409752607346,
+      "relative_frequency_lower": 6.8870621994137755,
+      "relative_frequency_upper": 6.899418495595456,
+      "radius_displacement_upper": 0.0027705537588644806,
+      "velocity_upper": 0.010986706005334976
+    },
+    {
+      "cell": 12,
+      "coherent_frequency_lower": 2.7734662331640716,
+      "coherent_frequency_upper": 2.7882935702800755,
+      "relative_frequency_lower": 6.881084620952605,
+      "relative_frequency_upper": 6.893418259918691,
+      "radius_displacement_upper": 0.0028964611040009918,
+      "velocity_upper": 0.011333687777182458
+    },
+    {
+      "cell": 13,
+      "coherent_frequency_lower": 2.7743639759719367,
+      "coherent_frequency_upper": 2.78915598243475,
+      "relative_frequency_lower": 6.875114202499389,
+      "relative_frequency_upper": 6.887425236403943,
+      "radius_displacement_upper": 0.0030212804897473693,
+      "velocity_upper": 0.011677850414279867
+    },
+    {
+      "cell": 14,
+      "coherent_frequency_lower": 2.775240316987037,
+      "coherent_frequency_upper": 2.789997182786465,
+      "relative_frequency_lower": 6.869150929152965,
+      "relative_frequency_upper": 6.881439432501794,
+      "radius_displacement_upper": 0.003144940178344769,
+      "velocity_upper": 0.012018984151950697
+    },
+    {
+      "cell": 15,
+      "coherent_frequency_lower": 2.7760954387485977,
+      "coherent_frequency_upper": 2.790817350149155,
+      "relative_frequency_lower": 6.863194808363914,
+      "relative_frequency_upper": 6.875460833311082,
+      "radius_displacement_upper": 0.003267369110062646,
+      "velocity_upper": 0.012356881043216106
+    },
+    {
+      "cell": 16,
+      "coherent_frequency_lower": 2.776929542422294,
+      "coherent_frequency_upper": 2.791616681963206,
+      "relative_frequency_lower": 6.857245832681655,
+      "relative_frequency_upper": 6.869489438831807,
+      "radius_displacement_upper": 0.0033884969072914832,
+      "velocity_upper": 0.012691335112067631
+    },
+    {
+      "cell": 17,
+      "coherent_frequency_lower": 2.777742806822061,
+      "coherent_frequency_upper": 2.792395364493132,
+      "relative_frequency_lower": 6.851303979754447,
+      "relative_frequency_upper": 6.863525241613389,
+      "radius_displacement_upper": 0.003508253965947006,
+      "velocity_upper": 0.013022142464443075
+    },
+    {
+      "cell": 18,
+      "coherent_frequency_lower": 2.7785354219377036,
+      "coherent_frequency_upper": 2.793153584003449,
+      "relative_frequency_lower": 6.845369264483451,
+      "relative_frequency_upper": 6.857568249106408,
+      "radius_displacement_upper": 0.003626571442737259,
+      "velocity_upper": 0.013349101410718075
+    },
+    {
+      "cell": 19,
+      "coherent_frequency_lower": 2.7793075740337367,
+      "coherent_frequency_upper": 2.7938915081322198,
+      "relative_frequency_lower": 6.839441686868667,
+      "relative_frequency_upper": 6.851618424057961,
+      "radius_displacement_upper": 0.003743381317462991,
+      "velocity_upper": 0.013672012578265908
+    },
+    {
+      "cell": 20,
+      "coherent_frequency_lower": 2.7800594419240947,
+      "coherent_frequency_upper": 2.7946093380451207,
+      "relative_frequency_lower": 6.833521232008933,
+      "relative_frequency_upper": 6.845675818622113,
+      "radius_displacement_upper": 0.0038586164562275376,
+      "velocity_upper": 0.013990679059259313
+    },
+    {
+      "cell": 21,
+      "coherent_frequency_lower": 2.780791204422712,
+      "coherent_frequency_upper": 2.795307237654925,
+      "relative_frequency_lower": 6.827607914805411,
+      "relative_frequency_upper": 6.839740373194219,
+      "radius_displacement_upper": 0.003972210592337434,
+      "velocity_upper": 0.014304906502692142
+    },
+    {
+      "cell": 22,
+      "coherent_frequency_lower": 2.781503044068813,
+      "coherent_frequency_upper": 2.795985389500857,
+      "relative_frequency_lower": 6.8217016980051985,
+      "relative_frequency_upper": 6.8338121175766,
+      "radius_displacement_upper": 0.00408409842088986,
+      "velocity_upper": 0.014614503244681692
+    },
+    {
+      "cell": 23,
+      "coherent_frequency_lower": 2.7821951359510417,
+      "coherent_frequency_upper": 2.7966439649462704,
+      "relative_frequency_lower": 6.815802603960036,
+      "relative_frequency_upper": 6.827891036868096,
+      "radius_displacement_upper": 0.0041942155805827505,
+      "velocity_upper": 0.014919280416499333
+    },
+    {
+      "cell": 24,
+      "coherent_frequency_lower": 2.782867647707462,
+      "coherent_frequency_upper": 2.7972831428051,
+      "relative_frequency_lower": 6.809910617768764,
+      "relative_frequency_upper": 6.821977123618127,
+      "radius_displacement_upper": 0.004302498755123453,
+      "velocity_upper": 0.015219052060727524
+    },
+    {
+      "cell": 25,
+      "coherent_frequency_lower": 2.783520765602588,
+      "coherent_frequency_upper": 2.7979030907154088,
+      "relative_frequency_lower": 6.80402573943138,
+      "relative_frequency_upper": 6.816070385277272,
+      "radius_displacement_upper": 0.00440888564139641,
+      "velocity_upper": 0.01551363524637924
+    },
+    {
+      "cell": 26,
+      "coherent_frequency_lower": 2.7841546498239036,
+      "coherent_frequency_upper": 2.79850397258997,
+      "relative_frequency_lower": 6.798147976398467,
+      "relative_frequency_upper": 6.810170799493791,
+      "radius_displacement_upper": 0.004513315046324352,
+      "velocity_upper": 0.015802850175181165
+    },
+    {
+      "cell": 27,
+      "coherent_frequency_lower": 2.7847694680094714,
+      "coherent_frequency_upper": 2.7990859597921376,
+      "relative_frequency_lower": 6.792277298867702,
+      "relative_frequency_upper": 6.804278373718263,
+      "radius_displacement_upper": 0.004615726877204907,
+      "velocity_upper": 0.01608652029691622
+    },
+    {
+      "cell": 28,
+      "coherent_frequency_lower": 2.785365398973226,
+      "coherent_frequency_upper": 2.7996492199599747,
+      "relative_frequency_lower": 6.786413721740245,
+      "relative_frequency_upper": 6.798393115401269,
+      "radius_displacement_upper": 0.0047160621794546395,
+      "velocity_upper": 0.016364472406929616
+    },
+    {
+      "cell": 29,
+      "coherent_frequency_lower": 2.78594259545207,
+      "coherent_frequency_upper": 2.800193920731545,
+      "relative_frequency_lower": 6.7805572375655165,
+      "relative_frequency_upper": 6.792514987289906,
+      "radius_displacement_upper": 0.004814263214598214,
+      "velocity_upper": 0.016636536745287894
+    },
+    {
+      "cell": 30,
+      "coherent_frequency_lower": 2.786501225084066,
+      "coherent_frequency_upper": 2.8007202148437504,
+      "relative_frequency_lower": 6.774707831442355,
+      "relative_frequency_upper": 6.786644011735917,
+      "radius_displacement_upper": 0.004910273432983559,
+      "velocity_upper": 0.01690254712071966
+    },
+    {
+      "cell": 31,
+      "coherent_frequency_lower": 2.787041455507278,
+      "coherent_frequency_upper": 2.8012282662093644,
+      "relative_frequency_lower": 6.768865503370761,
+      "relative_frequency_upper": 6.7807801738381395,
+      "radius_displacement_upper": 0.00500403754369927,
+      "velocity_upper": 0.017162340997884922
+    },
+    {
+      "cell": 32,
+      "coherent_frequency_lower": 2.787563439458608,
+      "coherent_frequency_upper": 2.8017182350158696,
+      "relative_frequency_lower": 6.763030253350734,
+      "relative_frequency_upper": 6.774923458695413,
+      "radius_displacement_upper": 0.00509550154868066,
+      "velocity_upper": 0.017415759576788595
+    },
+    {
+      "cell": 33,
+      "coherent_frequency_lower": 2.7880673371255393,
+      "coherent_frequency_upper": 2.8021902777254586,
+      "relative_frequency_lower": 6.757202081382274,
+      "relative_frequency_upper": 6.769073888659478,
+      "radius_displacement_upper": 0.005184612749985718,
+      "velocity_upper": 0.01766264792794311
+    },
+    {
+      "cell": 34,
+      "coherent_frequency_lower": 2.7885533086955543,
+      "coherent_frequency_upper": 2.8026445545256142,
+      "relative_frequency_lower": 6.7513809725642195,
+      "relative_frequency_upper": 6.763231441378594,
+      "radius_displacement_upper": 0.005271319767075512,
+      "velocity_upper": 0.0179028550474799
+    },
+    {
+      "cell": 35,
+      "coherent_frequency_lower": 2.7890215106308456,
+      "coherent_frequency_upper": 2.803081206977368,
+      "relative_frequency_lower": 6.745566926896571,
+      "relative_frequency_upper": 6.757396109402181,
+      "radius_displacement_upper": 0.0053555726409513236,
+      "velocity_upper": 0.01813623397926346
+    },
+    {
+      "cell": 36,
+      "coherent_frequency_lower": 2.789472088217735,
+      "coherent_frequency_upper": 2.8035003989934926,
+      "relative_frequency_lower": 6.739759929478168,
+      "relative_frequency_upper": 6.751567892730237,
+      "radius_displacement_upper": 0.005437322798229617,
+      "velocity_upper": 0.01836264187696453
+    },
+    {
+      "cell": 37,
+      "coherent_frequency_lower": 2.789905201643705,
+      "coherent_frequency_upper": 2.80390227586031,
+      "relative_frequency_lower": 6.733959987759589,
+      "relative_frequency_upper": 6.745746783912183,
+      "radius_displacement_upper": 0.005516523076153136,
+      "velocity_upper": 0.018581940106537312
+    },
+    {
+      "cell": 38,
+      "coherent_frequency_lower": 2.7903209961950775,
+      "coherent_frequency_upper": 2.8042869903147225,
+      "relative_frequency_lower": 6.728167086839675,
+      "relative_frequency_upper": 6.739932768046857,
+      "radius_displacement_upper": 0.005593127784891295,
+      "velocity_upper": 0.018793994327316366
+    },
+    {
+      "cell": 39,
+      "coherent_frequency_lower": 2.7907196246087547,
+      "coherent_frequency_upper": 2.8046546876430516,
+      "relative_frequency_lower": 6.7223812341690055,
+      "relative_frequency_upper": 6.734125867486001,
+      "radius_displacement_upper": 0.005667092712087652,
+      "velocity_upper": 0.018998674563732894
+    },
+    {
+      "cell": 40,
+      "coherent_frequency_lower": 2.791101239621639,
+      "coherent_frequency_upper": 2.8050055168569092,
+      "relative_frequency_lower": 6.716602422297,
+      "relative_frequency_upper": 6.728326044976712,
+      "radius_displacement_upper": 0.005738375133773844,
+      "velocity_upper": 0.0191958552945447
+    },
+    {
+      "cell": 41,
+      "coherent_frequency_lower": 2.7914659716188903,
+      "coherent_frequency_upper": 2.805339623242617,
+      "relative_frequency_lower": 6.710830628871917,
+      "relative_frequency_upper": 6.722533315420152,
+      "radius_displacement_upper": 0.005806933915778246,
+      "velocity_upper": 0.01938541553361128
+    },
+    {
+      "cell": 42,
+      "coherent_frequency_lower": 2.7918139770627017,
+      "coherent_frequency_upper": 2.8056571371853356,
+      "relative_frequency_lower": 6.705065853893756,
+      "relative_frequency_upper": 6.716747671365739,
+      "radius_displacement_upper": 0.005872729440966396,
+      "velocity_upper": 0.019567238876815597
+    },
+    {
+      "cell": 43,
+      "coherent_frequency_lower": 2.7921454012393947,
+      "coherent_frequency_upper": 2.8059582188725476,
+      "relative_frequency_lower": 6.699308119714259,
+      "relative_frequency_upper": 6.710969090461732,
+      "radius_displacement_upper": 0.0059357236556252255,
+      "velocity_upper": 0.019741213591030586
+    },
+    {
+      "cell": 44,
+      "coherent_frequency_lower": 2.79246037825942,
+      "coherent_frequency_upper": 2.806243002414704,
+      "relative_frequency_lower": 6.693557389080524,
+      "relative_frequency_upper": 6.705197595059873,
+      "radius_displacement_upper": 0.00599588014949859,
+      "velocity_upper": 0.01990723269631577
+    },
+    {
+      "cell": 45,
+      "coherent_frequency_lower": 2.792759053409099,
+      "coherent_frequency_upper": 2.806511621922255,
+      "relative_frequency_lower": 6.68781366944313,
+      "relative_frequency_upper": 6.699433155357839,
+      "radius_displacement_upper": 0.0060531641348688945,
+      "velocity_upper": 0.02006519399162138
+    },
+    {
+      "cell": 46,
+      "coherent_frequency_lower": 2.793041560798883,
+      "coherent_frequency_upper": 2.806764222681523,
+      "relative_frequency_lower": 6.682076945900916,
+      "relative_frequency_upper": 6.6936757788062105,
+      "radius_displacement_upper": 0.006107542451559312,
+      "velocity_upper": 0.02021500015242654
+    },
+    {
+      "cell": 47,
+      "coherent_frequency_lower": 2.7933080382645126,
+      "coherent_frequency_upper": 2.807000927627087,
+      "relative_frequency_lower": 6.676347218453883,
+      "relative_frequency_upper": 6.687925450503827,
+      "radius_displacement_upper": 0.006158983606951552,
+      "velocity_upper": 0.02035655876873786
+    },
+    {
+      "cell": 48,
+      "coherent_frequency_lower": 2.793558627367019,
+      "coherent_frequency_upper": 2.8072218857705598,
+      "relative_frequency_lower": 6.670624487102031,
+      "relative_frequency_upper": 6.682182163000108,
+      "radius_displacement_upper": 0.006207457786445048,
+      "velocity_upper": 0.020489782404016253
+    },
+    {
+      "cell": 49,
+      "coherent_frequency_lower": 2.7937934584915634,
+      "coherent_frequency_upper": 2.8074272274971013,
+      "relative_frequency_lower": 6.664908744394778,
+      "relative_frequency_upper": 6.6764459162950525,
+      "radius_displacement_upper": 0.006252936906207652,
+      "velocity_upper": 0.020614588654761328
+    },
+    {
+      "cell": 50,
+      "coherent_frequency_lower": 2.794012669473886,
+      "coherent_frequency_upper": 2.807617079466582,
+      "relative_frequency_lower": 6.6591999754309645,
+      "relative_frequency_upper": 6.670716710388661,
+      "radius_displacement_upper": 0.006295394561789181,
+      "velocity_upper": 0.020730900197305672
+    },
+    {
+      "cell": 51,
+      "coherent_frequency_lower": 2.7942163869738574,
+      "coherent_frequency_upper": 2.8077915832400326,
+      "relative_frequency_lower": 6.65349818766117,
+      "relative_frequency_upper": 6.664994537830354,
+      "radius_displacement_upper": 0.00633480613134907,
+      "velocity_upper": 0.020838644828950547
+    },
+    {
+      "cell": 52,
+      "coherent_frequency_lower": 2.7944047451019283,
+      "coherent_frequency_upper": 2.807950854301453,
+      "relative_frequency_lower": 6.647803366184234,
+      "relative_frequency_upper": 6.659279376268388,
+      "radius_displacement_upper": 0.006371148700623054,
+      "velocity_upper": 0.02093775551728382
+    },
+    {
+      "cell": 53,
+      "coherent_frequency_lower": 2.7945778705179687,
+      "coherent_frequency_upper": 2.808095030486584,
+      "relative_frequency_lower": 6.642115503549575,
+      "relative_frequency_upper": 6.653571240603925,
+      "radius_displacement_upper": 0.006404401153361051,
+      "velocity_upper": 0.021028170438496755
+    },
+    {
+      "cell": 54,
+      "coherent_frequency_lower": 2.794735893607139,
+      "coherent_frequency_upper": 2.808224238455296,
+      "relative_frequency_lower": 6.636434599757194,
+      "relative_frequency_upper": 6.647870108485223,
+      "radius_displacement_upper": 0.006434544108344654,
+      "velocity_upper": 0.021109833010415708
+    },
+    {
+      "cell": 55,
+      "coherent_frequency_lower": 2.79487894102931,
+      "coherent_frequency_upper": 2.808338597416878,
+      "relative_frequency_lower": 6.630760647356509,
+      "relative_frequency_upper": 6.642175979912282,
+      "radius_displacement_upper": 0.006461560026366443,
+      "velocity_upper": 0.021182691934265575
+    },
+    {
+      "cell": 56,
+      "coherent_frequency_lower": 2.7950071357190605,
+      "coherent_frequency_upper": 2.8084382452070717,
+      "relative_frequency_lower": 6.625093631446361,
+      "relative_frequency_upper": 6.636488854885102,
+      "radius_displacement_upper": 0.0064854331249648576,
+      "velocity_upper": 0.02124670122689689
+    },
+    {
+      "cell": 57,
+      "coherent_frequency_lower": 2.7951206080615516,
+      "coherent_frequency_upper": 2.808523286134005,
+      "relative_frequency_lower": 6.619433552026748,
+      "relative_frequency_upper": 6.630808718502522,
+      "radius_displacement_upper": 0.006506149459312383,
+      "velocity_upper": 0.021301820235896798
+    },
+    {
+      "cell": 58,
+      "coherent_frequency_lower": 2.795219477266073,
+      "coherent_frequency_upper": 2.8085938617587094,
+      "relative_frequency_lower": 6.61378040164709,
+      "relative_frequency_upper": 6.625135555863381,
+      "radius_displacement_upper": 0.0065236968744670784,
+      "velocity_upper": 0.02134801367718617
+    },
+    {
+      "cell": 59,
+      "coherent_frequency_lower": 2.795303866267204,
+      "coherent_frequency_upper": 2.808650083839894,
+      "relative_frequency_lower": 6.608134187757968,
+      "relative_frequency_upper": 6.61946938186884,
+      "radius_displacement_upper": 0.006538065078586897,
+      "velocity_upper": 0.021385251642649098
+    },
+    {
+      "cell": 60,
+      "coherent_frequency_lower": 2.7953738942742343,
+      "coherent_frequency_upper": 2.8086920715868477,
+      "relative_frequency_lower": 6.602494880557059,
+      "relative_frequency_upper": 6.613810174167157,
+      "radius_displacement_upper": 0.00654924559336223,
+      "velocity_upper": 0.021413509633373823
+    },
+    {
+      "cell": 61,
+      "coherent_frequency_lower": 2.795429684221744,
+      "coherent_frequency_upper": 2.808719944208861,
+      "relative_frequency_lower": 6.596862487494945,
+      "relative_frequency_upper": 6.608157947659493,
+      "radius_displacement_upper": 0.006557231774024786,
+      "velocity_upper": 0.02143276857024758
+    },
+    {
+      "cell": 62,
+      "coherent_frequency_lower": 2.795471347868442,
+      "coherent_frequency_upper": 2.8087338209152226,
+      "relative_frequency_lower": 6.591237001121043,
+      "relative_frequency_upper": 6.602512650191785,
+      "radius_displacement_upper": 0.006562018863462527,
+      "velocity_upper": 0.021443014791473446
+    },
+    {
+      "cell": 63,
+      "coherent_frequency_lower": 2.7954990155994888,
+      "coherent_frequency_upper": 2.8087338209152226,
+      "relative_frequency_lower": 6.585618413984775,
+      "relative_frequency_upper": 6.596874319016934,
+      "radius_displacement_upper": 0.006563603878049663,
+      "velocity_upper": 0.021444240080110106
+    },
+    {
+      "cell": 64,
+      "coherent_frequency_lower": 2.7955127917230125,
+      "coherent_frequency_upper": 2.8087200522422795,
+      "relative_frequency_lower": 6.580006718635558,
+      "relative_frequency_upper": 6.591242939233781,
+      "radius_displacement_upper": 0.0065636018221368895,
+      "velocity_upper": 0.02144095937810671
+    },
+    {
+      "cell": 65,
+      "coherent_frequency_lower": 2.795512795448303,
+      "coherent_frequency_upper": 2.808692634105683,
+      "relative_frequency_lower": 6.574401915073394,
+      "relative_frequency_upper": 6.585618488490582,
+      "radius_displacement_upper": 0.006562012474262247,
+      "velocity_upper": 0.02143317262907459
+    },
+    {
+      "cell": 66,
+      "coherent_frequency_lower": 2.795499145984649,
+      "coherent_frequency_upper": 2.808651681989432,
+      "relative_frequency_lower": 6.5688039883971205,
+      "relative_frequency_upper": 6.58000097423792,
+      "radius_displacement_upper": 0.006557220480829074,
+      "velocity_upper": 0.02141636477646826
+    },
+    {
+      "cell": 67,
+      "coherent_frequency_lower": 2.79547194764018,
+      "coherent_frequency_upper": 2.808597300201655,
+      "relative_frequency_lower": 6.563212923705577,
+      "relative_frequency_upper": 6.574390374124051,
+      "radius_displacement_upper": 0.00654922844120165,
+      "velocity_upper": 0.021390543933546644
+    },
+    {
+      "cell": 68,
+      "coherent_frequency_lower": 2.795431315898895,
+      "coherent_frequency_upper": 2.8085296079516415,
+      "relative_frequency_lower": 6.557628735899924,
+      "relative_frequency_upper": 6.568786695599557,
+      "radius_displacement_upper": 0.00653804076415554,
+      "velocity_upper": 0.021355723634805812
+    },
+    {
+      "cell": 69,
+      "coherent_frequency_lower": 2.795377362519502,
+      "coherent_frequency_upper": 2.80844870954752,
+      "relative_frequency_lower": 6.55205139517784,
+      "relative_frequency_upper": 6.563189923763276,
+      "radius_displacement_upper": 0.006523663739301356,
+      "velocity_upper": 0.021311922861047862
+    },
+    {
+      "cell": 70,
+      "coherent_frequency_lower": 2.795310195535421,
+      "coherent_frequency_upper": 2.8083547167479996,
+      "relative_frequency_lower": 6.546480923891067,
+      "relative_frequency_upper": 6.557600066065789,
+      "radius_displacement_upper": 0.006506105512983141,
+      "velocity_upper": 0.021259165985759523
+    },
+    {
+      "cell": 71,
+      "coherent_frequency_lower": 2.79522992670536,
+      "coherent_frequency_upper": 2.8082477375864987,
+      "relative_frequency_lower": 6.5409172847867,
+      "relative_frequency_upper": 6.552017100155354,
+      "radius_displacement_upper": 0.0064853760428036375,
+      "velocity_upper": 0.02119748281516489
+    },
+    {
+      "cell": 72,
+      "coherent_frequency_lower": 2.7951366603374477,
+      "coherent_frequency_upper": 2.8081278838217263,
+      "relative_frequency_lower": 6.535360485315322,
+      "relative_frequency_upper": 6.546441026031972,
+      "radius_displacement_upper": 0.006461487184026283,
+      "velocity_upper": 0.021126908513289792
+    },
+    {
+      "cell": 73,
+      "coherent_frequency_lower": 2.7950305044651027,
+      "coherent_frequency_upper": 2.8079952448606496,
+      "relative_frequency_lower": 6.529810518026351,
+      "relative_frequency_upper": 6.5408718213439,
+      "radius_displacement_upper": 0.0064344525845285725,
+      "velocity_upper": 0.021047483619769734
+    },
+    {
+      "cell": 74,
+      "coherent_frequency_lower": 2.7949115671217437,
+      "coherent_frequency_upper": 2.8078499436378483,
+      "relative_frequency_lower": 6.524267375469207,
+      "relative_frequency_upper": 6.535309493541718,
+      "radius_displacement_upper": 0.006404287732095782,
+      "velocity_upper": 0.020959254010433807
+    },
+    {
+      "cell": 75,
+      "coherent_frequency_lower": 2.794779952615499,
+      "coherent_frequency_upper": 2.80769207328558,
+      "relative_frequency_lower": 6.518731042742728,
+      "relative_frequency_upper": 6.529754050076009,
+      "radius_displacement_upper": 0.0063710099421996355,
+      "velocity_upper": 0.020862270869460787
+    },
+    {
+      "cell": 76,
+      "coherent_frequency_lower": 2.794635765254497,
+      "coherent_frequency_upper": 2.807521745562554,
+      "relative_frequency_lower": 6.5132015347480765,
+      "relative_frequency_upper": 6.524205461144448,
+      "radius_displacement_upper": 0.00633463835231396,
+      "velocity_upper": 0.020756590664427987
+    },
+    {
+      "cell": 77,
+      "coherent_frequency_lower": 2.794479105621576,
+      "coherent_frequency_upper": 2.807339053601027,
+      "relative_frequency_lower": 6.507678821682929,
+      "relative_frequency_upper": 6.518663704395295,
+      "radius_displacement_upper": 0.006295193884966467,
+      "velocity_upper": 0.020642275104547806
+    },
+    {
+      "cell": 78,
+      "coherent_frequency_lower": 2.794310070574283,
+      "coherent_frequency_upper": 2.807144101709128,
+      "relative_frequency_lower": 6.5021628960967055,
+      "relative_frequency_upper": 6.513128817081452,
+      "radius_displacement_upper": 0.0062526993079927715,
+      "velocity_upper": 0.020519391114912005
+    },
+    {
+      "cell": 79,
+      "coherent_frequency_lower": 2.794128771871328,
+      "coherent_frequency_upper": 2.806936994194985,
+      "relative_frequency_lower": 6.496653772890567,
+      "relative_frequency_upper": 6.507600761950017,
+      "radius_displacement_upper": 0.006207179074522174,
+      "velocity_upper": 0.020388010774641727
+    },
+    {
+      "cell": 80,
+      "coherent_frequency_lower": 2.7939353026449676,
+      "coherent_frequency_upper": 2.8067178241908555,
+      "relative_frequency_lower": 6.4911514297127715,
+      "relative_frequency_upper": 6.502079531550408,
+      "radius_displacement_upper": 0.006158659500329123,
+      "velocity_upper": 0.020248211303380934
+    },
+    {
+      "cell": 81,
+      "coherent_frequency_lower": 2.7937297634780403,
+      "coherent_frequency_upper": 2.806486696004868,
+      "relative_frequency_lower": 6.485655859112739,
+      "relative_frequency_upper": 6.496565140783788,
+      "radius_displacement_upper": 0.006107168601943159,
+      "velocity_upper": 0.020100074990374736
+    },
+    {
+      "cell": 82,
+      "coherent_frequency_lower": 2.7935122512280937,
+      "coherent_frequency_upper": 2.8062436953186993,
+      "relative_frequency_lower": 6.480167046189307,
+      "relative_frequency_upper": 6.491057544946671,
+      "radius_displacement_upper": 0.006052736154856576,
+      "velocity_upper": 0.019943689159384888
+    },
+    {
+      "cell": 83,
+      "coherent_frequency_lower": 2.793282870203256,
+      "coherent_frequency_upper": 2.8059889338910584,
+      "relative_frequency_lower": 6.474684998393058,
+      "relative_frequency_upper": 6.485556766390801,
+      "radius_displacement_upper": 0.005995393644866454,
+      "velocity_upper": 0.019779146101829397
+    },
+    {
+      "cell": 84,
+      "coherent_frequency_lower": 2.7930417023599143,
+      "coherent_frequency_upper": 2.805722497403622,
+      "relative_frequency_lower": 6.46920970827341,
+      "relative_frequency_upper": 6.480062790215016,
+      "radius_displacement_upper": 0.005935174312639902,
+      "velocity_upper": 0.019606543035249828
+    },
+    {
+      "cell": 85,
+      "coherent_frequency_lower": 2.7927888631820674,
+      "coherent_frequency_upper": 2.8054444864392285,
+      "relative_frequency_lower": 6.463741160929202,
+      "relative_frequency_upper": 6.474575608968736,
+      "radius_displacement_upper": 0.005872112996371471,
+      "velocity_upper": 0.019425982036890988
+    },
+    {
+      "cell": 86,
+      "coherent_frequency_lower": 2.7925244271755214,
+      "coherent_frequency_upper": 2.8051549904048447,
+      "relative_frequency_lower": 6.458279348909854,
+      "relative_frequency_upper": 6.469095222651959,
+      "radius_displacement_upper": 0.005806246293218465,
+      "velocity_upper": 0.01923756998471626
+    },
+    {
+      "cell": 87,
+      "coherent_frequency_lower": 2.792248502373695,
+      "coherent_frequency_upper": 2.8048541024327283,
+      "relative_frequency_lower": 6.452824264764785,
+      "relative_frequency_upper": 6.4636215940117845,
+      "radius_displacement_upper": 0.005737612398320381,
+      "velocity_upper": 0.019041418495778447
+    },
+    {
+      "cell": 88,
+      "coherent_frequency_lower": 2.791961174458265,
+      "coherent_frequency_upper": 2.804541923105717,
+      "relative_frequency_lower": 6.447375908493995,
+      "relative_frequency_upper": 6.458154752850533,
+      "radius_displacement_upper": 0.0056662511616423225,
+      "velocity_upper": 0.018837643850162244
+    },
+    {
+      "cell": 89,
+      "coherent_frequency_lower": 2.791662540286779,
+      "coherent_frequency_upper": 2.8042185269296174,
+      "relative_frequency_lower": 6.441934257745742,
+      "relative_frequency_upper": 6.452694661915303,
+      "radius_displacement_upper": 0.005592204019762904,
+      "velocity_upper": 0.018626366928734144
+    },
+    {
+      "cell": 90,
+      "coherent_frequency_lower": 2.791352685540914,
+      "coherent_frequency_upper": 2.8038840219378476,
+      "relative_frequency_lower": 6.436499319970607,
+      "relative_frequency_upper": 6.447241336107255,
+      "radius_displacement_upper": 0.005515514006788181,
+      "velocity_upper": 0.01840771313973162
+    },
+    {
+      "cell": 91,
+      "coherent_frequency_lower": 2.7910317033529277,
+      "coherent_frequency_upper": 2.8035384900867943,
+      "relative_frequency_lower": 6.431071087718009,
+      "relative_frequency_upper": 6.4417947605252275,
+      "radius_displacement_upper": 0.0054362257234288345,
+      "velocity_upper": 0.01818181233696488
+    },
+    {
+      "cell": 92,
+      "coherent_frequency_lower": 2.7906996868550773,
+      "coherent_frequency_upper": 2.803182020783425,
+      "relative_frequency_lower": 6.425649538636207,
+      "relative_frequency_upper": 6.436354912817479,
+      "radius_displacement_upper": 0.00535438527833776,
+      "velocity_upper": 0.017948798753551612
+    },
+    {
+      "cell": 93,
+      "coherent_frequency_lower": 2.7903567180037494,
+      "coherent_frequency_upper": 2.8028146959841256,
+      "relative_frequency_lower": 6.420234687626361,
+      "relative_frequency_upper": 6.430921807885171,
+      "radius_displacement_upper": 0.005270040324035109,
+      "velocity_upper": 0.017708810905871727
+    },
+    {
+      "cell": 94,
+      "coherent_frequency_lower": 2.790002886205911,
+      "coherent_frequency_upper": 2.8024366125464444,
+      "relative_frequency_lower": 6.4148265048861495,
+      "relative_frequency_upper": 6.425495423376561,
+      "radius_displacement_upper": 0.0051832399886961875,
+      "velocity_upper": 0.017461991525203422
+    },
+    {
+      "cell": 95,
+      "coherent_frequency_lower": 2.78963828459382,
+      "coherent_frequency_upper": 2.802047856152058,
+      "relative_frequency_lower": 6.409424982964992,
+      "relative_frequency_upper": 6.42007575929165,
+      "radius_displacement_upper": 0.005094034828857731,
+      "velocity_upper": 0.01720848745501852
+    },
+    {
+      "cell": 96,
+      "coherent_frequency_lower": 2.789262998849153,
+      "coherent_frequency_upper": 2.801648505032063,
+      "relative_frequency_lower": 6.404030136764049,
+      "relative_frequency_upper": 6.414662793278695,
+      "radius_displacement_upper": 0.005002476847607796,
+      "velocity_upper": 0.01694844957935969
+    },
+    {
+      "cell": 97,
+      "coherent_frequency_lower": 2.7888771072030063,
+      "coherent_frequency_upper": 2.8012386523187165,
+      "relative_frequency_lower": 6.398641936480998,
+      "relative_frequency_upper": 6.409256547689439,
+      "radius_displacement_upper": 0.004908619478669608,
+      "velocity_upper": 0.016682032721758347
+    },
+    {
+      "cell": 98,
+      "coherent_frequency_lower": 2.7884806953370567,
+      "coherent_frequency_upper": 2.800818379968405,
+      "relative_frequency_lower": 6.39326038211584,
+      "relative_frequency_upper": 6.403856970369817,
+      "radius_displacement_upper": 0.004812517484992896,
+      "velocity_upper": 0.01640939555465296
+    },
+    {
+      "cell": 99,
+      "coherent_frequency_lower": 2.7880738563835616,
+      "coherent_frequency_upper": 2.8003877662122254,
+      "relative_frequency_lower": 6.387885466217994,
+      "relative_frequency_upper": 6.398464083671571,
+      "radius_displacement_upper": 0.004714226964210867,
+      "velocity_upper": 0.01613070050333465
+    },
+    {
+      "cell": 100,
+      "coherent_frequency_lower": 2.787656664848327,
+      "coherent_frequency_upper": 2.7999469041824345,
+      "relative_frequency_lower": 6.382517181336879,
+      "relative_frequency_upper": 6.393077887594701,
+      "radius_displacement_upper": 0.004613805347730705,
+      "velocity_upper": 0.015846113649935444
+    },
+    {
+      "cell": 101,
+      "coherent_frequency_lower": 2.7872292138636108,
+      "coherent_frequency_upper": 2.7994958646595482,
+      "relative_frequency_lower": 6.377155527472495,
+      "relative_frequency_upper": 6.387698352336884,
+      "radius_displacement_upper": 0.004511311324336021,
+      "velocity_upper": 0.015555804625695314
+    },
+    {
+      "cell": 102,
+      "coherent_frequency_lower": 2.786791574209928,
+      "coherent_frequency_upper": 2.7990347370505337,
+      "relative_frequency_lower": 6.371800482273101,
+      "relative_frequency_upper": 6.382325470447541,
+      "radius_displacement_upper": 0.004406804835639378,
+      "velocity_upper": 0.01525994652590231
+    },
+    {
+      "cell": 103,
+      "coherent_frequency_lower": 2.7863438278436656,
+      "coherent_frequency_upper": 2.7985635995864873,
+      "relative_frequency_lower": 6.366452038288116,
+      "relative_frequency_upper": 6.376959256827832,
+      "radius_displacement_upper": 0.004300347029357,
+      "velocity_upper": 0.014958715787086666
+    },
+    {
+      "cell": 104,
+      "coherent_frequency_lower": 2.7858860641717906,
+      "coherent_frequency_upper": 2.7980825230479245,
+      "relative_frequency_lower": 6.36111020296812,
+      "relative_frequency_upper": 6.371599681675435,
+      "radius_displacement_upper": 0.004192000216107773,
+      "velocity_upper": 0.014652292085876786
+    },
+    {
+      "cell": 105,
+      "coherent_frequency_lower": 2.7854183539748187,
+      "coherent_frequency_upper": 2.797591604292393,
+      "relative_frequency_lower": 6.3557749539613715,
+      "relative_frequency_upper": 6.366246737539769,
+      "radius_displacement_upper": 0.0040818278514507264,
+      "velocity_upper": 0.014340858240482342
+    },
+    {
+      "cell": 106,
+      "coherent_frequency_lower": 2.7849407792091365,
+      "coherent_frequency_upper": 2.797090914100409,
+      "relative_frequency_lower": 6.350446291267871,
+      "relative_frequency_upper": 6.3609004244208345,
+      "radius_displacement_upper": 0.003969894490410298,
+      "velocity_upper": 0.014024600090313949
+    },
+    {
+      "cell": 107,
+      "coherent_frequency_lower": 2.7844534218311305,
+      "coherent_frequency_upper": 2.7965805232524876,
+      "relative_frequency_lower": 6.345124192535876,
+      "relative_frequency_upper": 6.3555607348680505,
+      "radius_displacement_upper": 0.0038562657648526515,
+      "velocity_upper": 0.013703706383364812
+    },
+    {
+      "cell": 108,
+      "coherent_frequency_lower": 2.7839563526213165,
+      "coherent_frequency_upper": 2.7960605137050156,
+      "relative_frequency_lower": 6.339808665215968,
+      "relative_frequency_upper": 6.350227653980256,
+      "radius_displacement_upper": 0.0037410083161830703,
+      "velocity_upper": 0.013378368668011807
+    },
+    {
+      "cell": 109,
+      "coherent_frequency_lower": 2.783449657261371,
+      "coherent_frequency_upper": 2.7955309674143796,
+      "relative_frequency_lower": 6.334499701857566,
+      "relative_frequency_upper": 6.344901189208032,
+      "radius_displacement_upper": 0.003624189788524746,
+      "velocity_upper": 0.013048781177936264
+    },
+    {
+      "cell": 110,
+      "coherent_frequency_lower": 2.78293340280652,
+      "coherent_frequency_upper": 2.794991955161095,
+      "relative_frequency_lower": 6.329197287559508,
+      "relative_frequency_upper": 6.339581310749055,
+      "radius_displacement_upper": 0.003505878775968086,
+      "velocity_upper": 0.012715140708870223
+    },
+    {
+      "cell": 111,
+      "coherent_frequency_lower": 2.78240767493844,
+      "coherent_frequency_upper": 2.7944435514509682,
+      "relative_frequency_lower": 6.323901414871215,
+      "relative_frequency_upper": 6.334268018603326,
+      "radius_displacement_upper": 0.003386144778460221,
+      "velocity_upper": 0.012377646507702761
+    },
+    {
+      "cell": 112,
+      "coherent_frequency_lower": 2.781872540712356,
+      "coherent_frequency_upper": 2.793885830789805,
+      "relative_frequency_lower": 6.318612083792686,
+      "relative_frequency_upper": 6.328961305320264,
+      "radius_displacement_upper": 0.003265058183615111,
+      "velocity_upper": 0.01203650014218596
+    },
+    {
+      "cell": 113,
+      "coherent_frequency_lower": 2.781328078359365,
+      "coherent_frequency_upper": 2.793318867683411,
+      "relative_frequency_lower": 6.3133292719721785,
+      "relative_frequency_upper": 6.323661163449288,
+      "radius_displacement_upper": 0.0031426901921349786,
+      "velocity_upper": 0.011691905395196283
+    },
+    {
+      "cell": 114,
+      "coherent_frequency_lower": 2.7807743586599822,
+      "coherent_frequency_upper": 2.7927427329123025,
+      "relative_frequency_lower": 6.308052979409694,
+      "relative_frequency_upper": 6.318367592990399,
+      "radius_displacement_upper": 0.0030191128150818263,
+      "velocity_upper": 0.011344068127008994
+    },
+    {
+      "cell": 115,
+      "coherent_frequency_lower": 2.7802114561200137,
+      "coherent_frequency_upper": 2.7921575084328656,
+      "relative_frequency_lower": 6.30278319120407,
+      "relative_frequency_upper": 6.313080564141274,
+      "radius_displacement_upper": 0.002894398808393817,
+      "velocity_upper": 0.01099319615841054
+    },
+    {
+      "cell": 116,
+      "coherent_frequency_lower": 2.779639448970556,
+      "coherent_frequency_upper": 2.7915632538497452,
+      "relative_frequency_lower": 6.297519922256469,
+      "relative_frequency_upper": 6.307800084352494,
+      "radius_displacement_upper": 0.0027686216205893292,
+      "velocity_upper": 0.010639499136070494
+    },
+    {
+      "cell": 117,
+      "coherent_frequency_lower": 2.779058396816253,
+      "coherent_frequency_upper": 2.7909600473940377,
+      "relative_frequency_lower": 6.292263135313987,
+      "relative_frequency_upper": 6.302526146173478,
+      "radius_displacement_upper": 0.002641855398223925,
+      "velocity_upper": 0.010283188431862622
+    },
+    {
+      "cell": 118,
+      "coherent_frequency_lower": 2.7784683816134925,
+      "coherent_frequency_upper": 2.7903479598462586,
+      "relative_frequency_lower": 6.287012837827205,
+      "relative_frequency_upper": 6.297258734703065,
+      "radius_displacement_upper": 0.0025141748840269433,
+      "velocity_upper": 0.009924476981396608
+    },
+    {
+      "cell": 119,
+      "coherent_frequency_lower": 2.777869470417499,
+      "coherent_frequency_upper": 2.789727054536343,
+      "relative_frequency_lower": 6.281769014894961,
+      "relative_frequency_upper": 6.291997842490674,
+      "radius_displacement_upper": 0.002385655417810995,
+      "velocity_upper": 0.009563579176433851
+    },
+    {
+      "cell": 120,
+      "coherent_frequency_lower": 2.7772617302834983,
+      "coherent_frequency_upper": 2.789097417145968,
+      "relative_frequency_lower": 6.276531659066676,
+      "relative_frequency_upper": 6.286743469536305,
+      "radius_displacement_upper": 0.002256372873716828,
+      "velocity_upper": 0.009200710736458848
+    },
+    {
+      "cell": 121,
+      "coherent_frequency_lower": 2.7766452394425865,
+      "coherent_frequency_upper": 2.788459096103907,
+      "relative_frequency_lower": 6.27130077779293,
+      "relative_frequency_upper": 6.281495600938798,
+      "radius_displacement_upper": 0.002126403606098393,
+      "velocity_upper": 0.008836088568351814
+    },
+    {
+      "cell": 122,
+      "coherent_frequency_lower": 2.776020053774118,
+      "coherent_frequency_upper": 2.7878121808171277,
+      "relative_frequency_lower": 6.266076333820819,
+      "relative_frequency_upper": 6.276254229247571,
+      "radius_displacement_upper": 0.00199582445179658,
+      "velocity_upper": 0.008469930644481798
+    },
+    {
+      "cell": 123,
+      "coherent_frequency_lower": 2.775386251509189,
+      "coherent_frequency_upper": 2.787156712263823,
+      "relative_frequency_lower": 6.260858334600925,
+      "relative_frequency_upper": 6.271019339561463,
+      "radius_displacement_upper": 0.0018647126205451061,
+      "velocity_upper": 0.008102455866557242
+    },
+    {
+      "cell": 124,
+      "coherent_frequency_lower": 2.7747438997030254,
+      "coherent_frequency_upper": 2.7864927835762505,
+      "relative_frequency_lower": 6.2556467801332465,
+      "relative_frequency_upper": 6.265790924429894,
+      "radius_displacement_upper": 0.0017331456981537487,
+      "velocity_upper": 0.007733883933275965
+    },
+    {
+      "cell": 125,
+      "coherent_frequency_lower": 2.774093054234981,
+      "coherent_frequency_upper": 2.785820443183184,
+      "relative_frequency_lower": 6.250441648066043,
+      "relative_frequency_upper": 6.260568991303445,
+      "radius_displacement_upper": 0.0016012015842079565,
+      "velocity_upper": 0.007364435210262412
+    },
+    {
+      "cell": 126,
+      "coherent_frequency_lower": 2.773433800786733,
+      "coherent_frequency_upper": 2.7851397730410103,
+      "relative_frequency_lower": 6.245242945849895,
+      "relative_frequency_upper": 6.255353517830373,
+      "radius_displacement_upper": 0.0014689584472762365,
+      "velocity_upper": 0.0069943305978245884
+    },
+    {
+      "cell": 127,
+      "coherent_frequency_lower": 2.7727661877870555,
+      "coherent_frequency_upper": 2.784450821578503,
+      "relative_frequency_lower": 6.240050643682479,
+      "relative_frequency_upper": 6.250144496560098,
+      "radius_displacement_upper": 0.0013364946885303655,
+      "velocity_upper": 0.006623791401158216
+    },
+    {
+      "cell": 128,
+      "coherent_frequency_lower": 2.7720902934670444,
+      "coherent_frequency_upper": 2.7837536670267586,
+      "relative_frequency_lower": 6.234864749014377,
+      "relative_frequency_upper": 6.244941920042039,
+      "radius_displacement_upper": 0.0013366834100452254,
+      "velocity_upper": 0.006621157611822256
+    },
+    {
+      "cell": 129,
+      "coherent_frequency_lower": 2.7714061737060542,
+      "coherent_frequency_upper": 2.783048372715712,
+      "relative_frequency_lower": 6.229685246944427,
+      "relative_frequency_upper": 6.239745780825616,
+      "radius_displacement_upper": 0.0014696216546781218,
+      "velocity_upper": 0.006986429195255904
+    },
+    {
+      "cell": 130,
+      "coherent_frequency_lower": 2.7707138955593105,
+      "coherent_frequency_upper": 2.7823349907994275,
+      "relative_frequency_lower": 6.224512130022048,
+      "relative_frequency_upper": 6.234556064009667,
+      "radius_displacement_upper": 0.0016024684357489607,
+      "velocity_upper": 0.007351266074407709
+    },
+    {
+      "cell": 131,
+      "coherent_frequency_lower": 2.7700135298073287,
+      "coherent_frequency_upper": 2.7816135995090012,
+      "relative_frequency_lower": 6.2193453907966605,
+      "relative_frequency_upper": 6.229372777044774,
+      "radius_displacement_upper": 0.00173514492985305,
+      "velocity_upper": 0.007715446873141355
+    },
+    {
+      "cell": 132,
+      "coherent_frequency_lower": 2.769305124878883,
+      "coherent_frequency_upper": 2.780884247273207,
+      "relative_frequency_lower": 6.214185021817683,
+      "relative_frequency_upper": 6.224195890128613,
+      "radius_displacement_upper": 0.0018675723665637636,
+      "velocity_upper": 0.008078750611113312
+    },
+    {
+      "cell": 133,
+      "coherent_frequency_lower": 2.768588755279779,
+      "coherent_frequency_upper": 2.7801470123231415,
+      "relative_frequency_lower": 6.209031015634536,
+      "relative_frequency_upper": 6.219025410711766,
+      "radius_displacement_upper": 0.0019996720668586936,
+      "velocity_upper": 0.008440956846528938
+    },
+    {
+      "cell": 134,
+      "coherent_frequency_lower": 2.7678644806146617,
+      "coherent_frequency_upper": 2.779401950538159,
+      "relative_frequency_lower": 6.203883357346057,
+      "relative_frequency_upper": 6.213861338794232,
+      "radius_displacement_upper": 0.002131365498144078,
+      "velocity_upper": 0.008801845801791759
+    },
+    {
+      "cell": 135,
+      "coherent_frequency_lower": 2.7671323567628856,
+      "coherent_frequency_upper": 2.778649110347033,
+      "relative_frequency_lower": 6.198742046952247,
+      "relative_frequency_upper": 6.208703637123109,
+      "radius_displacement_upper": 0.0022625743224580224,
+      "velocity_upper": 0.009161198494020917
+    },
+    {
+      "cell": 136,
+      "coherent_frequency_lower": 2.7663924582302566,
+      "coherent_frequency_upper": 2.77788856625557,
+      "relative_frequency_lower": 6.193607069551944,
+      "relative_frequency_upper": 6.203552313148976,
+      "radius_displacement_upper": 0.0023932204164793807,
+      "velocity_upper": 0.009518796881725787
+    },
+    {
+      "cell": 137,
+      "coherent_frequency_lower": 2.7656448334455486,
+      "coherent_frequency_upper": 2.7771203778684144,
+      "relative_frequency_lower": 6.188478425145148,
+      "relative_frequency_upper": 6.198407359421254,
+      "radius_displacement_upper": 0.0025232259552012697,
+      "velocity_upper": 0.009874423973670516
+    },
+    {
+      "cell": 138,
+      "coherent_frequency_lower": 2.7648895457386966,
+      "coherent_frequency_upper": 2.7763445973396306,
+      "relative_frequency_lower": 6.183356091380118,
+      "relative_frequency_upper": 6.193268761038781,
+      "radius_displacement_upper": 0.0026525134355779305,
+      "velocity_upper": 0.010227863976474148
+    },
+    {
+      "cell": 139,
+      "coherent_frequency_lower": 2.7641266547143455,
+      "coherent_frequency_upper": 2.7755612879991536,
+      "relative_frequency_lower": 6.178240068256854,
+      "relative_frequency_upper": 6.188136518001557,
+      "radius_displacement_upper": 0.0027810057192709796,
+      "velocity_upper": 0.010578902421522993
+    },
+    {
+      "cell": 140,
+      "coherent_frequency_lower": 2.76335621997714,
+      "coherent_frequency_upper": 2.7747705131769185,
+      "relative_frequency_lower": 6.173130348324775,
+      "relative_frequency_upper": 6.1830106154084215,
+      "radius_displacement_upper": 0.002908626091311817,
+      "velocity_upper": 0.010927326290215967
+    },
+    {
+      "cell": 141,
+      "coherent_frequency_lower": 2.762578304857015,
+      "coherent_frequency_upper": 2.7739723287522797,
+      "relative_frequency_lower": 6.1680269241333,
+      "relative_frequency_upper": 6.177891053259374,
+      "radius_displacement_upper": 0.0030352982878412153,
+      "velocity_upper": 0.01127292413882923
+    },
+    {
+      "cell": 142,
+      "coherent_frequency_lower": 2.761792957782745,
+      "coherent_frequency_upper": 2.773166783154011,
+      "relative_frequency_lower": 6.162929780781268,
+      "relative_frequency_upper": 6.172777801752091,
+      "radius_displacement_upper": 0.003160946581147073,
+      "velocity_upper": 0.011615486243386167
+    },
+    {
+      "cell": 143,
+      "coherent_frequency_lower": 2.7610002458095546,
+      "coherent_frequency_upper": 2.7723539471626286,
+      "relative_frequency_lower": 6.157838910818099,
+      "relative_frequency_upper": 6.167670875787736,
+      "radius_displacement_upper": 0.0032854957501058384,
+      "velocity_upper": 0.01195480470056367
+    },
+    {
+      "cell": 144,
+      "coherent_frequency_lower": 2.760200217366218,
+      "coherent_frequency_upper": 2.771533869206906,
+      "relative_frequency_lower": 6.152754306793212,
+      "relative_frequency_upper": 6.162570253014565,
+      "radius_displacement_upper": 0.003408871203873787,
+      "velocity_upper": 0.012290673573916304
+    },
+    {
+      "cell": 145,
+      "coherent_frequency_lower": 2.759392939507961,
+      "coherent_frequency_upper": 2.7707066088914876,
+      "relative_frequency_lower": 6.147675968706607,
+      "relative_frequency_upper": 6.1574759408831605,
+      "radius_displacement_upper": 0.003530998975520561,
+      "velocity_upper": 0.012622889004397416
+    },
+    {
+      "cell": 146,
+      "coherent_frequency_lower": 2.758578464388847,
+      "coherent_frequency_upper": 2.7698722220957284,
+      "relative_frequency_lower": 6.142603874206542,
+      "relative_frequency_upper": 6.152387909591199,
+      "radius_displacement_upper": 0.0036518057916055118,
+      "velocity_upper": 0.012951249348766873
+    },
+    {
+      "cell": 147,
+      "coherent_frequency_lower": 2.75775683671236,
+      "coherent_frequency_upper": 2.7690307646989827,
+      "relative_frequency_lower": 6.1375380232930175,
+      "relative_frequency_upper": 6.14730615913868,
+      "radius_displacement_upper": 0.0037712191090122364,
+      "velocity_upper": 0.013275555276007336
+    },
+    {
+      "cell": 148,
+      "coherent_frequency_lower": 2.756928130984306,
+      "coherent_frequency_upper": 2.768182281404734,
+      "relative_frequency_lower": 6.1324784085154525,
+      "relative_frequency_upper": 6.1422306820750245,
+      "radius_displacement_upper": 0.003889167137231198,
+      "velocity_upper": 0.01359560991489871
+    },
+    {
+      "cell": 149,
+      "coherent_frequency_lower": 2.756092388182878,
+      "coherent_frequency_upper": 2.767326850444079,
+      "relative_frequency_lower": 6.1274250224232665,
+      "relative_frequency_upper": 6.13716146349907,
+      "radius_displacement_upper": 0.00400557891657627,
+      "velocity_upper": 0.013911218955362096
+    },
+    {
+      "cell": 150,
+      "coherent_frequency_lower": 2.7552496716380115,
+      "coherent_frequency_upper": 2.7664645016193394,
+      "relative_frequency_lower": 6.122377842664718,
+      "relative_frequency_upper": 6.132098503410817,
+      "radius_displacement_upper": 0.00412038433955786,
+      "velocity_upper": 0.014222190773305193
+    },
+    {
+      "cell": 151,
+      "coherent_frequency_lower": 2.75440002605319,
+      "coherent_frequency_upper": 2.765595301985741,
+      "relative_frequency_lower": 6.117336876690387,
+      "relative_frequency_upper": 6.1270418018102655,
+      "radius_displacement_upper": 0.004233514188172195,
+      "velocity_upper": 0.014528336532741177
+    },
+    {
+      "cell": 152,
+      "coherent_frequency_lower": 2.7535435073077674,
+      "coherent_frequency_upper": 2.764719292521477,
+      "relative_frequency_lower": 6.112302102148532,
+      "relative_frequency_upper": 6.121991321444512,
+      "radius_displacement_upper": 0.004344900188016255,
+      "velocity_upper": 0.014829470325365222
+    },
+    {
+      "cell": 153,
+      "coherent_frequency_lower": 2.7526801787316795,
+      "coherent_frequency_upper": 2.7638365365564828,
+      "relative_frequency_lower": 6.107273511588573,
+      "relative_frequency_upper": 6.116947077214719,
+      "radius_displacement_upper": 0.004454475042393825,
+      "velocity_upper": 0.015125409256570096
+    },
+    {
+      "cell": 154,
+      "coherent_frequency_lower": 2.751810081303119,
+      "coherent_frequency_upper": 2.7629470899701123,
+      "relative_frequency_lower": 6.10225111991167,
+      "relative_frequency_upper": 6.111909054219724,
+      "radius_displacement_upper": 0.004562172487226236,
+      "velocity_upper": 0.01541597356059691
+    },
+    {
+      "cell": 155,
+      "coherent_frequency_lower": 2.7509332746267314,
+      "coherent_frequency_upper": 2.7620509974658494,
+      "relative_frequency_lower": 6.097234889864921,
+      "relative_frequency_upper": 6.106877237558366,
+      "radius_displacement_upper": 0.00466792728695964,
+      "velocity_upper": 0.01570098672974747
+    },
+    {
+      "cell": 156,
+      "coherent_frequency_lower": 2.75004980713129,
+      "coherent_frequency_upper": 2.7611483149230485,
+      "relative_frequency_lower": 6.092224821448325,
+      "relative_frequency_upper": 6.101851634681226,
+      "radius_displacement_upper": 0.00477167534529599,
+      "velocity_upper": 0.015980275593018282
+    },
+    {
+      "cell": 157,
+      "coherent_frequency_lower": 2.749159727245569,
+      "coherent_frequency_upper": 2.7602390795946126,
+      "relative_frequency_lower": 6.087220914661883,
+      "relative_frequency_upper": 6.0968322083354005,
+      "radius_displacement_upper": 0.004873353678362947,
+      "velocity_upper": 0.016253670434813763
+    },
+    {
+      "cell": 158,
+      "coherent_frequency_lower": 2.7482630908489223,
+      "coherent_frequency_upper": 2.7593233659863476,
+      "relative_frequency_lower": 6.082223154604434,
+      "relative_frequency_upper": 6.091818973422051,
+      "radius_displacement_upper": 0.004972900470988862,
+      "velocity_upper": 0.0165210050968317
+    },
+    {
+      "cell": 159,
+      "coherent_frequency_lower": 2.747359942644834,
+      "coherent_frequency_upper": 2.758401200175286,
+      "relative_frequency_lower": 6.077231526374816,
+      "relative_frequency_upper": 6.086811922490598,
+      "radius_displacement_upper": 0.005070255155828819,
+      "velocity_upper": 0.016782117075337038
+    },
+    {
+      "cell": 160,
+      "coherent_frequency_lower": 2.7464503459632392,
+      "coherent_frequency_upper": 2.7574726492166524,
+      "relative_frequency_lower": 6.072246029973029,
+      "relative_frequency_upper": 6.081811033189298,
+      "radius_displacement_upper": 0.005165358367889895,
+      "velocity_upper": 0.017036847618537913
+    },
+    {
+      "cell": 161,
+      "coherent_frequency_lower": 2.7455343380570407,
+      "coherent_frequency_upper": 2.7565377540886407,
+      "relative_frequency_lower": 6.067266657948493,
+      "relative_frequency_upper": 6.076816305518151,
+      "radius_displacement_upper": 0.005258152054580024,
+      "velocity_upper": 0.017285041822185234
+    },
+    {
+      "cell": 162,
+      "coherent_frequency_lower": 2.744611974805593,
+      "coherent_frequency_upper": 2.7555965632200246,
+      "relative_frequency_lower": 6.062293395400046,
+      "relative_frequency_upper": 6.071827724575997,
+      "radius_displacement_upper": 0.005348579467977289,
+      "velocity_upper": 0.017526548726066175
+    },
+    {
+      "cell": 163,
+      "coherent_frequency_lower": 2.7436832971870895,
+      "coherent_frequency_upper": 2.7546491324901585,
+      "relative_frequency_lower": 6.057326234877109,
+      "relative_frequency_upper": 6.066845282912255,
+      "radius_displacement_upper": 0.005436585264874339,
+      "velocity_upper": 0.01776122140303539
+    },
+    {
+      "cell": 164,
+      "coherent_frequency_lower": 2.742748364806175,
+      "coherent_frequency_upper": 2.7536955140531068,
+      "relative_frequency_lower": 6.052365168929099,
+      "relative_frequency_upper": 6.061868980526925,
+      "radius_displacement_upper": 0.0055221154090077116,
+      "velocity_upper": 0.017988917049055104
+    },
+    {
+      "cell": 165,
+      "coherent_frequency_lower": 2.741807214915752,
+      "coherent_frequency_upper": 2.7527357339859013,
+      "relative_frequency_lower": 6.047410182654857,
+      "relative_frequency_upper": 6.056898795068265,
+      "radius_displacement_upper": 0.005605117361142221,
+      "velocity_upper": 0.018209497063958205
+    },
+    {
+      "cell": 166,
+      "coherent_frequency_lower": 2.7408599033951755,
+      "coherent_frequency_upper": 2.751769863069058,
+      "relative_frequency_lower": 6.042461283504962,
+      "relative_frequency_upper": 6.051934726536275,
+      "radius_displacement_upper": 0.005685539988121492,
+      "velocity_upper": 0.018422827138570505
+    },
+    {
+      "cell": 167,
+      "coherent_frequency_lower": 2.739906474947929,
+      "coherent_frequency_upper": 2.750797931104899,
+      "relative_frequency_lower": 6.037518441677093,
+      "relative_frequency_upper": 6.046976760029794,
+      "radius_displacement_upper": 0.005763333665186111,
+      "velocity_upper": 0.018628777335067244
+    },
+    {
+      "cell": 168,
+      "coherent_frequency_lower": 2.738946978002786,
+      "coherent_frequency_upper": 2.7498199939727788,
+      "relative_frequency_lower": 6.03258167207241,
+      "relative_frequency_upper": 6.042024895548821,
+      "radius_displacement_upper": 0.005838450259602724,
+      "velocity_upper": 0.018827222168813374
+    },
+    {
+      "cell": 169,
+      "coherent_frequency_lower": 2.737981460988521,
+      "coherent_frequency_upper": 2.7488361038267617,
+      "relative_frequency_lower": 6.0276509523391715,
+      "relative_frequency_upper": 6.037079110741616,
+      "radius_displacement_upper": 0.005910843208880579,
+      "velocity_upper": 0.019018040675609964
+    },
+    {
+      "cell": 170,
+      "coherent_frequency_lower": 2.737009964883327,
+      "coherent_frequency_upper": 2.7478462941944604,
+      "relative_frequency_lower": 6.022726267576217,
+      "relative_frequency_upper": 6.032139413058759,
+      "radius_displacement_upper": 0.00598046753577819,
+      "velocity_upper": 0.019201116500338997
+    },
+    {
+      "cell": 171,
+      "coherent_frequency_lower": 2.7360325343906875,
+      "coherent_frequency_upper": 2.7468506209552292,
+      "relative_frequency_lower": 6.017807617783546,
+      "relative_frequency_upper": 6.027205787599088,
+      "radius_displacement_upper": 0.006047279826020714,
+      "velocity_upper": 0.019376337942842593
+    },
+    {
+      "cell": 172,
+      "coherent_frequency_lower": 2.7350492216646667,
+      "coherent_frequency_upper": 2.7458491213619713,
+      "relative_frequency_lower": 6.012894995510577,
+      "relative_frequency_upper": 6.022278219461442,
+      "radius_displacement_upper": 0.006111238304697509,
+      "velocity_upper": 0.019543598046372387
+    },
+    {
+      "cell": 173,
+      "coherent_frequency_lower": 2.734060071408748,
+      "coherent_frequency_upper": 2.7448418401181702,
+      "relative_frequency_lower": 6.007988385856151,
+      "relative_frequency_upper": 6.0173567086458215,
+      "radius_displacement_upper": 0.006172302880372627,
+      "velocity_upper": 0.019702794653648048
+    },
+    {
+      "cell": 174,
+      "coherent_frequency_lower": 2.7330651246011253,
+      "coherent_frequency_upper": 2.74382882937789,
+      "relative_frequency_lower": 6.003087781369685,
+      "relative_frequency_upper": 6.012441225349904,
+      "radius_displacement_upper": 0.0062304351177999715,
+      "velocity_upper": 0.01985383046754723
+    },
+    {
+      "cell": 175,
+      "coherent_frequency_lower": 2.7320644259452815,
+      "coherent_frequency_upper": 2.742810126394034,
+      "relative_frequency_lower": 5.998193182051181,
+      "relative_frequency_upper": 6.007531791925431,
+      "radius_displacement_upper": 0.006285598289309747,
+      "velocity_upper": 0.019996613109226718
+    },
+    {
+      "cell": 176,
+      "coherent_frequency_lower": 2.731058023869991,
+      "coherent_frequency_upper": 2.741785783320666,
+      "relative_frequency_lower": 5.993304565548896,
+      "relative_frequency_upper": 6.002628386020661,
+      "radius_displacement_upper": 0.006337757392998356,
+      "velocity_upper": 0.020131055180005162
+    },
+    {
+      "cell": 177,
+      "coherent_frequency_lower": 2.7300459593534465,
+      "coherent_frequency_upper": 2.7407558336853985,
+      "relative_frequency_lower": 5.98842193186283,
+      "relative_frequency_upper": 5.997730992734433,
+      "radius_displacement_upper": 0.006386879188653439,
+      "velocity_upper": 0.02025707430923766
+    },
+    {
+      "cell": 178,
+      "coherent_frequency_lower": 2.729028277099132,
+      "coherent_frequency_upper": 2.739720325917006,
+      "relative_frequency_lower": 5.983545280992984,
+      "relative_frequency_upper": 5.992839612066747,
+      "radius_displacement_upper": 0.006432932184566199,
+      "velocity_upper": 0.02037459319690366
+    },
+    {
+      "cell": 179,
+      "coherent_frequency_lower": 2.728005018085241,
+      "coherent_frequency_upper": 2.7386793009936814,
+      "relative_frequency_lower": 5.9786745831370345,
+      "relative_frequency_upper": 5.987954229116441,
+      "radius_displacement_upper": 0.006475886714383706,
+      "velocity_upper": 0.020483539680379036
+    },
+    {
+      "cell": 180,
+      "coherent_frequency_lower": 2.7269762270152564,
+      "coherent_frequency_upper": 2.7376328036189084,
+      "relative_frequency_lower": 5.973809845745563,
+      "relative_frequency_upper": 5.983074828982354,
+      "radius_displacement_upper": 0.006515714890667824,
+      "velocity_upper": 0.020583846756241794
+    },
+    {
+      "cell": 181,
+      "coherent_frequency_lower": 2.725941944867372,
+      "coherent_frequency_upper": 2.7365808784961705,
+      "relative_frequency_lower": 5.9689510464668265,
+      "relative_frequency_upper": 5.978201426565648,
+      "radius_displacement_upper": 0.00655239067606317,
+      "velocity_upper": 0.02067545263160603
+    },
+    {
+      "cell": 182,
+      "coherent_frequency_lower": 2.724902212619781,
+      "coherent_frequency_upper": 2.7355235591530804,
+      "relative_frequency_lower": 5.964098185300826,
+      "relative_frequency_upper": 5.973333977162839,
+      "radius_displacement_upper": 0.006585889865675655,
+      "velocity_upper": 0.020758300758972576
+    },
+    {
+      "cell": 183,
+      "coherent_frequency_lower": 2.7238570787012573,
+      "coherent_frequency_upper": 2.7344608977437024,
+      "relative_frequency_lower": 5.9592512622475615,
+      "relative_frequency_upper": 5.9684725031256685,
+      "radius_displacement_upper": 0.0066161901077634875,
+      "velocity_upper": 0.020832339866794326
+    },
+    {
+      "cell": 184,
+      "coherent_frequency_lower": 2.7228065766394134,
+      "coherent_frequency_upper": 2.7333929240703587,
+      "relative_frequency_lower": 5.95441024750471,
+      "relative_frequency_upper": 5.963616989552976,
+      "radius_displacement_upper": 0.0066432709618879935,
+      "velocity_upper": 0.020897524004606777
+    },
+    {
+      "cell": 185,
+      "coherent_frequency_lower": 2.7217507548630233,
+      "coherent_frequency_upper": 2.7323196865618233,
+      "relative_frequency_lower": 5.949575148522853,
+      "relative_frequency_upper": 5.9587674140930185,
+      "radius_displacement_upper": 0.006667113846162921,
+      "velocity_upper": 0.020953812551090436
+    },
+    {
+      "cell": 186,
+      "coherent_frequency_lower": 2.7206896468996997,
+      "coherent_frequency_upper": 2.7312412261962895,
+      "relative_frequency_lower": 5.944745957851409,
+      "relative_frequency_upper": 5.953923784196378,
+      "radius_displacement_upper": 0.006687702085457659,
+      "velocity_upper": 0.021001170245642495
+    },
+    {
+      "cell": 187,
+      "coherent_frequency_lower": 2.719623297452926,
+      "coherent_frequency_upper": 2.73015757650137,
+      "relative_frequency_lower": 5.939922653138637,
+      "relative_frequency_upper": 5.949086070060731,
+      "radius_displacement_upper": 0.006705020945048546,
+      "velocity_upper": 0.02103956722022166
+    },
+    {
+      "cell": 188,
+      "coherent_frequency_lower": 2.7185517437756057,
+      "coherent_frequency_upper": 2.7290687896311288,
+      "relative_frequency_lower": 5.935105234384536,
+      "relative_frequency_upper": 5.944254286587239,
+      "radius_displacement_upper": 0.006719057581051403,
+      "velocity_upper": 0.02106897900502
+    },
+    {
+      "cell": 189,
+      "coherent_frequency_lower": 2.717475030571222,
+      "coherent_frequency_upper": 2.727974891662598,
+      "relative_frequency_lower": 5.930293694138526,
+      "relative_frequency_upper": 5.939428411424161,
+      "radius_displacement_upper": 0.0067298011077241435,
+      "velocity_upper": 0.021089386544571615
+    },
+    {
+      "cell": 190,
+      "coherent_frequency_lower": 2.716393198817968,
+      "coherent_frequency_upper": 2.7268759272992615,
+      "relative_frequency_lower": 5.925488017499446,
+      "relative_frequency_upper": 5.934608437120915,
+      "radius_displacement_upper": 0.006737242566515534,
+      "velocity_upper": 0.02110077620982139
+    },
+    {
+      "cell": 191,
+      "coherent_frequency_lower": 2.7153062820434566,
+      "coherent_frequency_upper": 2.7257719375193123,
+      "relative_frequency_lower": 5.920688204467296,
+      "relative_frequency_upper": 5.929794356226922,
+      "radius_displacement_upper": 0.006741374970744119,
+      "velocity_upper": 0.021103139814750833
+    },
+    {
+      "cell": 192,
+      "coherent_frequency_lower": 2.714214317500591,
+      "coherent_frequency_upper": 2.7246629595756535,
+      "relative_frequency_lower": 5.915894240140914,
+      "relative_frequency_upper": 5.9249861612916,
+      "radius_displacement_upper": 0.006743857743032323,
+      "velocity_upper": 0.021100992324955953
+    },
+    {
+      "cell": 193,
+      "coherent_frequency_lower": 2.7131173498928542,
+      "coherent_frequency_upper": 2.723549030721188,
+      "relative_frequency_lower": 5.91110610961914,
+      "relative_frequency_upper": 5.920183837413789,
+      "radius_displacement_upper": 0.006744688820646162,
+      "velocity_upper": 0.02109433372224686
+    },
+    {
+      "cell": 194,
+      "coherent_frequency_lower": 2.7120154127478595,
+      "coherent_frequency_upper": 2.722430188208819,
+      "relative_frequency_lower": 5.906323820352553,
+      "relative_frequency_upper": 5.915387384593488,
+      "radius_displacement_upper": 0.006742201295367068,
+      "velocity_upper": 0.02107864897190594
+    },
+    {
+      "cell": 195,
+      "coherent_frequency_lower": 2.7109085470438,
+      "coherent_frequency_upper": 2.7213064767420296,
+      "relative_frequency_lower": 5.901547349989413,
+      "relative_frequency_upper": 5.910596787929536,
+      "radius_displacement_upper": 0.006736394052552442,
+      "velocity_upper": 0.021053946214505376
+    },
+    {
+      "cell": 196,
+      "coherent_frequency_lower": 2.709796797484159,
+      "coherent_frequency_upper": 2.7201779223978524,
+      "relative_frequency_lower": 5.896776698529719,
+      "relative_frequency_upper": 5.905812047421933,
+      "radius_displacement_upper": 0.006727267886674327,
+      "velocity_upper": 0.021020239020835774
+    },
+    {
+      "cell": 197,
+      "coherent_frequency_lower": 2.7086801864206786,
+      "coherent_frequency_upper": 2.7190445773303513,
+      "relative_frequency_lower": 5.8920118510723105,
+      "relative_frequency_upper": 5.901033148169518,
+      "radius_displacement_upper": 0.0067148256376299295,
+      "velocity_upper": 0.0209775463863364
+    },
+    {
+      "cell": 198,
+      "coherent_frequency_lower": 2.7075587622821327,
+      "coherent_frequency_upper": 2.717906460165978,
+      "relative_frequency_lower": 5.887252800166606,
+      "relative_frequency_upper": 5.896260060369969,
+      "radius_displacement_upper": 0.00669907207571896,
+      "velocity_upper": 0.02092589273175929
+    },
+    {
+      "cell": 199,
+      "coherent_frequency_lower": 2.7064325585961337,
+      "coherent_frequency_upper": 2.7167636267840867,
+      "relative_frequency_lower": 5.882499538362025,
+      "relative_frequency_upper": 5.891492806375028,
+      "radius_displacement_upper": 0.006680013932111707,
+      "velocity_upper": 0.020865307874242477
+    },
+    {
+      "cell": 200,
+      "coherent_frequency_lower": 2.705301612615585,
+      "coherent_frequency_upper": 2.7156160995364194,
+      "relative_frequency_lower": 5.877752058207988,
+      "relative_frequency_upper": 5.886731371283532,
+      "radius_displacement_upper": 0.006657659926133875,
+      "velocity_upper": 0.020795827012372585
+    },
+    {
+      "cell": 201,
+      "coherent_frequency_lower": 2.7041659578680988,
+      "coherent_frequency_upper": 2.7144639231264596,
+      "relative_frequency_lower": 5.873010344803332,
+      "relative_frequency_upper": 5.881975740194322,
+      "radius_displacement_upper": 0.006632020736162759,
+      "velocity_upper": 0.020717490713069962
+    },
+    {
+      "cell": 202,
+      "coherent_frequency_lower": 2.7030256353318687,
+      "coherent_frequency_upper": 2.7133071273565297,
+      "relative_frequency_lower": 5.868274398148059,
+      "relative_frequency_upper": 5.877225898206235,
+      "radius_displacement_upper": 0.0066031090023557235,
+      "velocity_upper": 0.02063034487762955
+    },
+    {
+      "cell": 203,
+      "coherent_frequency_lower": 2.7018806785345073,
+      "coherent_frequency_upper": 2.7121457457542424,
+      "relative_frequency_lower": 5.863544203341006,
+      "relative_frequency_upper": 5.872481852769853,
+      "radius_displacement_upper": 0.006570939301184354,
+      "velocity_upper": 0.020534440719390805
+    },
+    {
+      "cell": 204,
+      "coherent_frequency_lower": 2.7007311210036273,
+      "coherent_frequency_upper": 2.7109798230230813,
+      "relative_frequency_lower": 5.858819760382175,
+      "relative_frequency_upper": 5.867743581533433,
+      "radius_displacement_upper": 0.006535528194149266,
+      "velocity_upper": 0.020429834729407365
+    },
+    {
+      "cell": 205,
+      "coherent_frequency_lower": 2.699577003717422,
+      "coherent_frequency_upper": 2.7098093889653687,
+      "relative_frequency_lower": 5.854101046919822,
+      "relative_frequency_upper": 5.863011069595815,
+      "radius_displacement_upper": 0.0064968941393317445,
+      "velocity_upper": 0.020316588647984975
+    },
+    {
+      "cell": 206,
+      "coherent_frequency_lower": 2.698418356478214,
+      "coherent_frequency_upper": 2.7086344808340077,
+      "relative_frequency_lower": 5.8493880555033675,
+      "relative_frequency_upper": 5.85828433930874,
+      "radius_displacement_upper": 0.006455057575408319,
+      "velocity_upper": 0.02019476942198643
+    },
+    {
+      "cell": 207,
+      "coherent_frequency_lower": 2.6972552165389057,
+      "coherent_frequency_upper": 2.7074551247060303,
+      "relative_frequency_lower": 5.844680793583392,
+      "relative_frequency_upper": 5.853563338518144,
+      "radius_displacement_upper": 0.006410040806827056,
+      "velocity_upper": 0.020064449165093676
+    },
+    {
+      "cell": 208,
+      "coherent_frequency_lower": 2.69608761370182,
+      "coherent_frequency_upper": 2.70627136155963,
+      "relative_frequency_lower": 5.839979238808154,
+      "relative_frequency_upper": 5.848848097026349,
+      "radius_displacement_upper": 0.006361868108456293,
+      "velocity_upper": 0.019925705113321576
+    },
+    {
+      "cell": 209,
+      "coherent_frequency_lower": 2.69491558894515,
+      "coherent_frequency_upper": 2.7050832286477093,
+      "relative_frequency_lower": 5.835283383727073,
+      "relative_frequency_upper": 5.8441385850310335,
+      "radius_displacement_upper": 0.006310565596891139,
+      "velocity_upper": 0.01977861958865705
+    },
+    {
+      "cell": 210,
+      "coherent_frequency_lower": 2.693739172071218,
+      "coherent_frequency_upper": 2.703890752047301,
+      "relative_frequency_lower": 5.830593228340148,
+      "relative_frequency_upper": 5.839434795081616,
+      "radius_displacement_upper": 0.006256161302758302,
+      "velocity_upper": 0.019623279933051747
+    },
+    {
+      "cell": 211,
+      "coherent_frequency_lower": 2.692558396607637,
+      "coherent_frequency_upper": 2.702693976461888,
+      "relative_frequency_lower": 5.8259087428450576,
+      "relative_frequency_upper": 5.834736734628678,
+      "radius_displacement_upper": 0.00619868513479105,
+      "velocity_upper": 0.019459778472484472
+    },
+    {
+      "cell": 212,
+      "coherent_frequency_lower": 2.6913732960820194,
+      "coherent_frequency_upper": 2.7014929167926316,
+      "relative_frequency_lower": 5.8212299421429625,
+      "relative_frequency_upper": 5.830044366419316,
+      "radius_displacement_upper": 0.006138168837537706,
+      "velocity_upper": 0.01928821244268669
+    },
+    {
+      "cell": 213,
+      "coherent_frequency_lower": 2.6901839077472682,
+      "coherent_frequency_upper": 2.7002876251935963,
+      "relative_frequency_lower": 5.816556803882121,
+      "relative_frequency_upper": 5.825357697904111,
+      "radius_displacement_upper": 0.006074645980902461,
+      "velocity_upper": 0.019108683953645
+    },
+    {
+      "cell": 214,
+      "coherent_frequency_lower": 2.688990261405706,
+      "coherent_frequency_upper": 2.6990781202912335,
+      "relative_frequency_lower": 5.811889320611953,
+      "relative_frequency_upper": 5.820676729083062,
+      "radius_displacement_upper": 0.006008151986975464,
+      "velocity_upper": 0.018921299901626387
+    },
+    {
+      "cell": 215,
+      "coherent_frequency_lower": 2.6877923905849452,
+      "coherent_frequency_upper": 2.6978644467890267,
+      "relative_frequency_lower": 5.807227492332458,
+      "relative_frequency_upper": 5.816001437604428,
+      "radius_displacement_upper": 0.005938724050906786,
+      "velocity_upper": 0.018726171930513735
+    },
+    {
+      "cell": 216,
+      "coherent_frequency_lower": 2.6865903288125987,
+      "coherent_frequency_upper": 2.696646630764008,
+      "relative_frequency_lower": 5.802571311593055,
+      "relative_frequency_upper": 5.811331823468209,
+      "radius_displacement_upper": 0.005866401161824798,
+      "velocity_upper": 0.018523416344720718
+    },
+    {
+      "cell": 217,
+      "coherent_frequency_lower": 2.6853841021656986,
+      "coherent_frequency_upper": 2.695424694567919,
+      "relative_frequency_lower": 5.797920756042003,
+      "relative_frequency_upper": 5.806667864322663,
+      "radius_displacement_upper": 0.005791224070094359,
+      "velocity_upper": 0.018313154051943933
+    },
+    {
+      "cell": 218,
+      "coherent_frequency_lower": 2.684173751622438,
+      "coherent_frequency_upper": 2.694198686629534,
+      "relative_frequency_lower": 5.793275825679301,
+      "relative_frequency_upper": 5.802009567618371,
+      "radius_displacement_upper": 0.005713235246844307,
+      "velocity_upper": 0.018095510484181412
+    },
+    {
+      "cell": 219,
+      "coherent_frequency_lower": 2.682959299534559,
+      "coherent_frequency_upper": 2.6929686293005948,
+      "relative_frequency_lower": 5.788636505603789,
+      "relative_frequency_upper": 5.79735690355301,
+      "radius_displacement_upper": 0.00563247889806462,
+      "velocity_upper": 0.017870615518890205
+    },
+    {
+      "cell": 220,
+      "coherent_frequency_lower": 2.681740783154964,
+      "coherent_frequency_upper": 2.6917345561087136,
+      "relative_frequency_lower": 5.784002795815467,
+      "relative_frequency_upper": 5.792709901928903,
+      "radius_displacement_upper": 0.00554900090139654,
+      "velocity_upper": 0.017638603414653856
+    },
+    {
+      "cell": 221,
+      "coherent_frequency_lower": 2.6805182360112663,
+      "coherent_frequency_upper": 2.690496496856213,
+      "relative_frequency_lower": 5.779374681413173,
+      "relative_frequency_upper": 5.788068510591985,
+      "radius_displacement_upper": 0.0054628487852141925,
+      "velocity_upper": 0.017399612707861164
+    },
+    {
+      "cell": 222,
+      "coherent_frequency_lower": 2.6792916841804977,
+      "coherent_frequency_upper": 2.689254485070706,
+      "relative_frequency_lower": 5.774752147495746,
+      "relative_frequency_upper": 5.7834327444434175,
+      "radius_displacement_upper": 0.0053740717704613425,
+      "velocity_upper": 0.017153786157075166
+    },
+    {
+      "cell": 223,
+      "coherent_frequency_lower": 2.678061161190271,
+      "coherent_frequency_upper": 2.688008546829224,
+      "relative_frequency_lower": 5.770135208964347,
+      "relative_frequency_upper": 5.77880258858204,
+      "radius_displacement_upper": 0.005282720614218307,
+      "velocity_upper": 0.016901270627595562
+    },
+    {
+      "cell": 224,
+      "coherent_frequency_lower": 2.6768266968429084,
+      "coherent_frequency_upper": 2.6867587156593804,
+      "relative_frequency_lower": 5.7655238285660735,
+      "relative_frequency_upper": 5.77417802810669,
+      "radius_displacement_upper": 0.005188847704744149,
+      "velocity_upper": 0.016642217030522478
+    },
+    {
+      "cell": 225,
+      "coherent_frequency_lower": 2.675588317215442,
+      "coherent_frequency_upper": 2.6855050213634972,
+      "relative_frequency_lower": 5.760918013751506,
+      "relative_frequency_upper": 5.76955907791853,
+      "radius_displacement_upper": 0.0050925069677987276,
+      "velocity_upper": 0.01637678020803198
+    },
+    {
+      "cell": 226,
+      "coherent_frequency_lower": 2.674346067011356,
+      "coherent_frequency_upper": 2.684247493743897,
+      "relative_frequency_lower": 5.756317764520644,
+      "relative_frequency_upper": 5.7649457082152376,
+      "radius_displacement_upper": 0.0049937538470885565,
+      "velocity_upper": 0.01610511885620939
+    },
+    {
+      "cell": 227,
+      "coherent_frequency_lower": 2.67309995368123,
+      "coherent_frequency_upper": 2.6829861588776116,
+      "relative_frequency_lower": 5.7517230436205855,
+      "relative_frequency_upper": 5.760337904095651,
+      "radius_displacement_upper": 0.004892645299719335,
+      "velocity_upper": 0.015827395427403294
+    },
+    {
+      "cell": 228,
+      "coherent_frequency_lower": 2.6718500256538387,
+      "coherent_frequency_upper": 2.6817210577428345,
+      "relative_frequency_lower": 5.747133865952491,
+      "relative_frequency_upper": 5.75573567301035,
+      "radius_displacement_upper": 0.004789239703882232,
+      "velocity_upper": 0.015543776021253517
+    },
+    {
+      "cell": 229,
+      "coherent_frequency_lower": 2.670596301555633,
+      "coherent_frequency_upper": 2.6804522015154366,
+      "relative_frequency_lower": 5.74255022406578,
+      "relative_frequency_upper": 5.751139007508756,
+      "radius_displacement_upper": 0.0046835968885261545,
+      "velocity_upper": 0.015254430297649092
+    },
+    {
+      "cell": 230,
+      "coherent_frequency_lower": 2.6693388223648067,
+      "coherent_frequency_upper": 2.6791796348989014,
+      "relative_frequency_lower": 5.73797209560871,
+      "relative_frequency_upper": 5.746547885239125,
+      "radius_displacement_upper": 0.004575778055141201,
+      "velocity_upper": 0.014959531369158471
+    },
+    {
+      "cell": 231,
+      "coherent_frequency_lower": 2.668077606707811,
+      "coherent_frequency_upper": 2.6779033802449708,
+      "relative_frequency_lower": 5.733399473130702,
+      "relative_frequency_upper": 5.741962306201459,
+      "radius_displacement_upper": 0.004465845797994917,
+      "velocity_upper": 0.014659255698005117
+    },
+    {
+      "cell": 232,
+      "coherent_frequency_lower": 2.666812680661678,
+      "coherent_frequency_upper": 2.676623467355967,
+      "relative_frequency_lower": 5.7288323640823355,
+      "relative_frequency_upper": 5.737382262945176,
+      "radius_displacement_upper": 0.004353864004087883,
+      "velocity_upper": 0.014353782980826315
+    },
+    {
+      "cell": 233,
+      "coherent_frequency_lower": 2.6655440814793105,
+      "coherent_frequency_upper": 2.675339918583632,
+      "relative_frequency_lower": 5.724270738661288,
+      "relative_frequency_upper": 5.732807740569116,
+      "radius_displacement_upper": 0.00423989783689649,
+      "velocity_upper": 0.014043296061297597
+    },
+    {
+      "cell": 234,
+      "coherent_frequency_lower": 2.6642718315124507,
+      "coherent_frequency_upper": 2.6740527711808686,
+      "relative_frequency_lower": 5.7197145968675605,
+      "relative_frequency_upper": 5.728238731622697,
+      "radius_displacement_upper": 0.004124013726823251,
+      "velocity_upper": 0.013727980795200469
+    },
+    {
+      "cell": 235,
+      "coherent_frequency_lower": 2.662995964288711,
+      "coherent_frequency_upper": 2.6727620549499993,
+      "relative_frequency_lower": 5.7151639461517325,
+      "relative_frequency_upper": 5.72367523610592,
+      "radius_displacement_upper": 0.004006279315262874,
+      "velocity_upper": 0.013408025954402377
+    },
+    {
+      "cell": 236,
+      "coherent_frequency_lower": 2.6617165058851238,
+      "coherent_frequency_upper": 2.6714677847921853,
+      "relative_frequency_lower": 5.7106187492609015,
+      "relative_frequency_upper": 5.719117231667043,
+      "radius_displacement_upper": 0.003886763394120863,
+      "velocity_upper": 0.013083623113655546
+    },
+    {
+      "cell": 237,
+      "coherent_frequency_lower": 2.660433482378721,
+      "coherent_frequency_upper": 2.6701699979603295,
+      "relative_frequency_lower": 5.706079021096229,
+      "relative_frequency_upper": 5.7145647183060655,
+      "radius_displacement_upper": 0.003765535915817964,
+      "velocity_upper": 0.012754966520511085
+    },
+    {
+      "cell": 238,
+      "coherent_frequency_lower": 2.6591469198465343,
+      "coherent_frequency_upper": 2.668868720531464,
+      "relative_frequency_lower": 5.701544731855392,
+      "relative_frequency_upper": 5.710017688572408,
+      "radius_displacement_upper": 0.003642667893245744,
+      "velocity_upper": 0.012422252997985902
+    },
+    {
+      "cell": 239,
+      "coherent_frequency_lower": 2.657856851816177,
+      "coherent_frequency_upper": 2.6675639748573308,
+      "relative_frequency_lower": 5.697015888988971,
+      "relative_frequency_upper": 5.705476135015489,
+      "radius_displacement_upper": 0.003518231414318507,
+      "velocity_upper": 0.01208568181366007
+    },
+    {
+      "cell": 240,
+      "coherent_frequency_lower": 2.6565632969141,
+      "coherent_frequency_upper": 2.6662557981908326,
+      "relative_frequency_lower": 5.692492485046386,
+      "relative_frequency_upper": 5.700940035283566,
+      "radius_displacement_upper": 0.0033922995573902885,
+      "velocity_upper": 0.01174545455620404
+    },
+    {
+      "cell": 241,
+      "coherent_frequency_lower": 2.6552662961184974,
+      "coherent_frequency_upper": 2.6649442017078404,
+      "relative_frequency_lower": 5.687974520027637,
+      "relative_frequency_upper": 5.696409396827222,
+      "radius_displacement_upper": 0.0032649463694269802,
+      "velocity_upper": 0.011401775022818821
+    },
+    {
+      "cell": 242,
+      "coherent_frequency_lower": 2.653965856879949,
+      "coherent_frequency_upper": 2.6636292263865475,
+      "relative_frequency_lower": 5.683461941778659,
+      "relative_frequency_upper": 5.6918842047452936,
+      "radius_displacement_upper": 0.003136246844178459,
+      "velocity_upper": 0.011054849108340476
+    },
+    {
+      "cell": 243,
+      "coherent_frequency_lower": 2.6526620164513584,
+      "coherent_frequency_upper": 2.6623108945786957,
+      "relative_frequency_lower": 5.678954787552356,
+      "relative_frequency_upper": 5.687364451587201,
+      "radius_displacement_upper": 0.0030062768303196212,
+      "velocity_upper": 0.010704884639012419
+    },
+    {
+      "cell": 244,
+      "coherent_frequency_lower": 2.6513548046350475,
+      "coherent_frequency_upper": 2.6609892249107365,
+      "relative_frequency_lower": 5.6744530349969855,
+      "relative_frequency_upper": 5.682850122451783,
+      "radius_displacement_upper": 0.0028751130137152363,
+      "velocity_upper": 0.01035209129424604
+    },
+    {
+      "cell": 245,
+      "coherent_frequency_lower": 2.6500442437827583,
+      "coherent_frequency_upper": 2.659664254635573,
+      "relative_frequency_lower": 5.669956669211387,
+      "relative_frequency_upper": 5.67834121733904,
+      "radius_displacement_upper": 0.0027428328846781373,
+      "velocity_upper": 0.009996680456829027
+    },
+    {
+      "cell": 246,
+      "coherent_frequency_lower": 2.648730359971523,
+      "coherent_frequency_upper": 2.6583360023796563,
+      "relative_frequency_lower": 5.66546569019556,
+      "relative_frequency_upper": 5.67383772134781,
+      "radius_displacement_upper": 0.0026095146697571185,
+      "velocity_upper": 0.009638865087609551
+    },
+    {
+      "cell": 247,
+      "coherent_frequency_lower": 2.6474131718277927,
+      "coherent_frequency_upper": 2.657004497945309,
+      "relative_frequency_lower": 5.660980075597762,
+      "relative_frequency_upper": 5.6693396270275125,
+      "radius_displacement_upper": 0.0024752373085448203,
+      "velocity_upper": 0.009278859599040014
+    },
+    {
+      "cell": 248,
+      "coherent_frequency_lower": 2.6460927128791805,
+      "coherent_frequency_upper": 2.655669759958983,
+      "relative_frequency_lower": 5.656499832868575,
+      "relative_frequency_upper": 5.664846926927567,
+      "radius_displacement_upper": 0.0023400803804634056,
+      "velocity_upper": 0.008916879729931661
+    },
+    {
+      "cell": 249,
+      "coherent_frequency_lower": 2.6447690129280086,
+      "coherent_frequency_upper": 2.6543318219482903,
+      "relative_frequency_lower": 5.652024947106837,
+      "relative_frequency_upper": 5.660359613597394,
+      "radius_displacement_upper": 0.002204124074296488,
+      "velocity_upper": 0.008553142407401
+    },
+    {
+      "cell": 250,
+      "coherent_frequency_lower": 2.6434420906007285,
+      "coherent_frequency_upper": 2.652990702539683,
+      "relative_frequency_lower": 5.6475554034113875,
+      "relative_frequency_upper": 5.655877687036992,
+      "radius_displacement_upper": 0.002067449157721058,
+      "velocity_upper": 0.008187865623825934
+    },
+    {
+      "cell": 251,
+      "coherent_frequency_lower": 2.642111968249082,
+      "coherent_frequency_upper": 2.651646431535483,
+      "relative_frequency_lower": 5.643091209232806,
+      "relative_frequency_upper": 5.65140112489462,
+      "radius_displacement_upper": 0.0019301368945434663,
+      "velocity_upper": 0.007821268295466829
+    },
+    {
+      "cell": 252,
+      "coherent_frequency_lower": 2.6407786756753917,
+      "coherent_frequency_upper": 2.650299027562142,
+      "relative_frequency_lower": 5.638632342219352,
+      "relative_frequency_upper": 5.646929919719697,
+      "radius_displacement_upper": 0.0017922690246905406,
+      "velocity_upper": 0.007453570144668365
+    },
+    {
+      "cell": 253,
+      "coherent_frequency_lower": 2.639442235231399,
+      "coherent_frequency_upper": 2.6489485204219823,
+      "relative_frequency_lower": 5.634178802371024,
+      "relative_frequency_upper": 5.642464071512223,
+      "radius_displacement_upper": 0.0016539277014544498,
+      "velocity_upper": 0.007084991558882861
+    },
+    {
+      "cell": 254,
+      "coherent_frequency_lower": 2.6381026729941364,
+      "coherent_frequency_upper": 2.647594932466746,
+      "relative_frequency_lower": 5.629730574786662,
+      "relative_frequency_upper": 5.638003557920457,
+      "radius_displacement_upper": 0.0015151954517023116,
+      "velocity_upper": 0.006715753456608214
+    },
+    {
+      "cell": 255,
+      "coherent_frequency_lower": 2.6367600113153453,
+      "coherent_frequency_upper": 2.6462382860481743,
+      "relative_frequency_lower": 5.625287652015685,
+      "relative_frequency_upper": 5.6335483863949785,
+      "radius_displacement_upper": 0.0013761551213065106,
+      "velocity_upper": 0.006346077159411061
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "question": "Does preparation A still close in window 17 and reopen in window 25 after the source is given radial velocity dispersion?",
+  "fixed_inputs": {"eta":0.05,"coherent_amplitude":0.00001,"squared_pericentre_over_R2":0.32,"scaled_incoming_deficit":0.375,"windows":[17,25],"uniform_launch_clocks":384},
+  "initial_velocity_law": "At each radius add a symmetric uniform radial velocity with local standard deviation s*v_circular(a)*(1-a^2/R^2)/(1-0.32). Initial density and angular momentum are fixed. The outer shell stays at R.",
+  "primary_widths_sigma_over_local_circular_speed_at_focus":[0,0.0003,0.001,0.003,0.01],
+  "samples": "Use deterministic velocity quadrature and a fresh sum of all streams' enclosed masses. Diagnose folding within any single velocity stream.",
+  "primary_outcome": "Use full fields. Closed means zero of 384 escaping launches. Reopened means at least one of 384. Both need agreement of the qualitative outcome on finer resolution and a margin between maximum scaled work and 0.375 larger than the measured numerical change; otherwise report unresolved.",
+  "controls": "Recover the cold runs, compare preparation B, and evolve without the coherent impulse at matched width. Record maxima and counts, numerical refinement and mechanical-energy checks. Subtracting the control is diagnostic only.",
+  "expectation": "Persistence at sufficiently small width by finite-time continuity; the width at which the cold prediction fails and which window is lost first are open. No refitting the clock or deficit."
+}

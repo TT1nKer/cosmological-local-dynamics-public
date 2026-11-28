@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+tmp/
+
+/data/pal5_observations/raw/
+/data/escape_observation_followup/raw/

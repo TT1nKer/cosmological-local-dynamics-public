@@ -1,0 +1,109 @@
+tight-grid audit 3135 disagreements 0
+{
+  "phase_pair": [
+    {
+      "x0": 0.49,
+      "v0": -0.05,
+      "j": 0.46,
+      "initial_energy": -1.174079395218537,
+      "final_energy": -1.2019686827865623,
+      "final_work": -0.02788928756802539,
+      "limiting_barrier_minus_final_energy": -0.002214951425873579,
+      "fate": "escape",
+      "certificate_time": 2.7576794544346948,
+      "integration_end_time": 5.990051897184063,
+      "max_radius": 2.0,
+      "max_cartesian_radial_difference": 4.767297667740422e-13,
+      "max_cartesian_angular_momentum_error": 7.993605777301127e-15
+    },
+    {
+      "x0": 0.49,
+      "v0": 0.05,
+      "j": 0.46,
+      "initial_energy": -1.174079395218537,
+      "final_energy": -1.2044035576725725,
+      "final_work": -0.03032416245403538,
+      "limiting_barrier_minus_final_energy": 0.00021992346013655073,
+      "fate": "bound",
+      "certificate_time": 1.73223245526173,
+      "integration_end_time": 40.0,
+      "max_radius": 0.6789980140923879,
+      "max_cartesian_radial_difference": 1.3633538742396922e-13,
+      "max_cartesian_angular_momentum_error": 5.88418203051333e-15
+    }
+  ],
+  "constant_tide_controls": [
+    {
+      "alpha": 0.7700729927007299,
+      "v0": -0.05,
+      "energy": -1.174079395218537,
+      "barrier": -1.1361822417555465,
+      "static_prediction": "bound",
+      "reached_x2": false
+    },
+    {
+      "alpha": 0.7700729927007299,
+      "v0": 0.05,
+      "energy": -1.174079395218537,
+      "barrier": -1.1361822417555465,
+      "static_prediction": "bound",
+      "reached_x2": false
+    },
+    {
+      "alpha": 1.0,
+      "v0": -0.05,
+      "energy": -1.2016821324448146,
+      "barrier": -1.204183634212436,
+      "static_prediction": "escape",
+      "reached_x2": true
+    },
+    {
+      "alpha": 1.0,
+      "v0": 0.05,
+      "energy": -1.2016821324448146,
+      "barrier": -1.204183634212436,
+      "static_prediction": "escape",
+      "reached_x2": true
+    }
+  ],
+  "phase_grid_tight_audit": {
+    "points": 3135,
+    "disagreements": [],
+    "rtol": 3e-12,
+    "atol": 3e-14,
+    "max_step": 0.05
+  },
+  "independent_dimensional_benchmark": {
+    "H0_km_s_Mpc": 70,
+    "omega_lambda": 0.7,
+    "mass_Msun": 1000000000000000.0,
+    "derived_initial_age_Gyr": 13.466983947061875,
+    "trajectories": [
+      {
+        "ri_Mpc": 5.575,
+        "xmax_Mpc": 6.548702159660386,
+        "elapsed_Gyr": 700.0,
+        "reached_25Mpc": false
+      },
+      {
+        "ri_Mpc": 5.58,
+        "xmax_Mpc": 6.567999773117089,
+        "elapsed_Gyr": 700.0,
+        "reached_25Mpc": false
+      },
+      {
+        "ri_Mpc": 5.67,
+        "xmax_Mpc": 7.169288184645641,
+        "elapsed_Gyr": 700.0,
+        "reached_25Mpc": false
+      },
+      {
+        "ri_Mpc": 5.68,
+        "xmax_Mpc": 25.000000000000007,
+        "elapsed_Gyr": 154.2097573608068,
+        "reached_25Mpc": true
+      }
+    ]
+  },
+  "discrepancy_status": "No explanation established; do not call this a correction of the paper."
+}

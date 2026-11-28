@@ -1,0 +1,33 @@
+{
+  "certified_physical_source_horizon": 2.6,
+  "guaranteed_outer_support": [
+    0.25,
+    0.75
+  ],
+  "cold_linear_period_range": [
+    2.240978718248407,
+    2.380168871890761
+  ],
+  "horizon_exceeds_all_cold_linear_periods": true,
+  "note": "These are cold small-amplitude reference periods; the warm source need not be periodic.",
+  "matched_T1": {
+    "prior_classical_count": 1307,
+    "new_classical_count": 1342,
+    "lost_count": 0,
+    "prior_work_upper": 0.05275540170978295,
+    "new_work_upper": 0.03178053493621428
+  },
+  "short_time_adverse_comparison": {
+    "horizon": 0.25,
+    "prior_work_upper": 0.011570231465643633,
+    "new_work_upper": 0.017973463879050588,
+    "conclusion": "The new constant endpoint-moment budget is worse at this short horizon."
+  },
+  "T24_certified_count": 1248,
+  "T26_certified_count": 1241,
+  "T26_source_outward_margin": 0.0002851094737107151,
+  "rejected_horizon": 2.7,
+  "conditional_cap_lower": 2.615491481589126,
+  "verified_tests": 141,
+  "audit_checks": 353711
+}

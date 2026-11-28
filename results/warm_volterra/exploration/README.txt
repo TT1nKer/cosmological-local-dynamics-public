@@ -1,0 +1,2 @@
+Historical float-only exploratory source snapshots. Some retain their original tmp/ paths; these are records, not certificate implementations. The standalone final reproduction is scripts/run_warm_volterra.py.
+The fixed circular-reference probe exceeded error .13 near T=.923. The kicked-reference probe with the signed constant angular forcing remained below .13 at T=1 in a nonrigorous calculation. Formal interval and same-cell validation subsequently confirmed T=1 at sufficient resolution.

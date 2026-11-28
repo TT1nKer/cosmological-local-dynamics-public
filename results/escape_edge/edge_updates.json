@@ -1,0 +1,102 @@
+{
+  "scope": "Post-screen data-source sensitivity for the two nominated Local Group field galaxies. The first distance is used for the short-distance scenario. Distances are heliocentric. Angular geometry uses the rounded primary catalog directions and 0.783 Mpc for M31. The single Gaussian error field is the wider directional error for use by sensitivity runners. No error on host location included in reported nominal separations.",
+  "sources": {
+    "INT 2026": {
+      "url": "https://arxiv.org/html/2611.08648v1#S3.T1",
+      "method": "Isaac Newton Telescope, Sloan i TRGB, Table 1. Same INT photometry and numerics as the March 2026 analysis. Authors quote only the tip error; absolute-magnitude and reddening systematics are additional."
+    },
+    "Makarova 2017": {
+      "url": "https://doi.org/10.1093/mnras/stw2502",
+      "method": "HST/ACS TRGB from resolved stars. Reported central and asymmetric distance errors are taken directly from the paper."
+    },
+    "Weisz 2019": {
+      "url": "https://doi.org/10.1093/mnras/stz1984",
+      "method": "HST horizontal branch distance (Table 1, column 5). And XVIII is in their calibrating anchor sample. An absolute TRGB zero-point uncertainty of about 0.1 mag is excluded."
+    },
+    "Kvasova 2024": {
+      "url": "https://arxiv.org/html/2404.11804v2#S4.SS2",
+      "method": "Keck/DEIMOS, adopted nonrotating bulk velocity for 56 probable members after exclusion of a likely contaminant, Tables 3-4."
+    },
+    "Higgs 2021": {
+      "url": "https://academic.oup.com/mnras/article/503/1/176/6074262",
+      "method": "CFHT/MegaCam TRGB, interpretation and uncertainties from Section 6.2.3."
+    },
+    "Ordonez 2016": {
+      "url": "https://arxiv.org/abs/1510.07075",
+      "method": "HST pulsating stars, RR Lyrae modulus 25.07 +/- 0.12 mag."
+    },
+    "Hermosa Munoz 2020": {
+      "url": "https://doi.org/10.1051/0004-6361/201936136",
+      "method": "VLT/FORS2 resolved stellar spectroscopy, fitted systemic velocity."
+    }
+  },
+  "targets": {
+    "Andromeda XVIII": {
+      "vhel_kms": -337.2,
+      "vhel_error_kms": 1.4,
+      "velocity_source": "Kvasova 2024",
+      "distances": [
+        {
+          "source": "INT 2026",
+          "distance_mpc": 1.17674,
+          "distance_error_minus_mpc": 0.03207,
+          "distance_error_plus_mpc": 0.03297,
+          "distance_error_mpc": 0.03297,
+          "notes": "TRGB statistical-only interval; new November report repeats March survey value.",
+          "to_m31_mpc": 0.41775,
+          "to_lg_midpoint_mpc": 0.79142
+        },
+        {
+          "source": "Weisz 2019",
+          "distance_mpc": 1.219,
+          "distance_error_minus_mpc": 0.013,
+          "distance_error_plus_mpc": 0.029,
+          "distance_error_mpc": 0.029,
+          "notes": "HST horizontal branch distance in Table 1. Shared calibration uncertainty is additional.",
+          "to_m31_mpc": 0.45856,
+          "to_lg_midpoint_mpc": 0.83358
+        },
+        {
+          "source": "Makarova 2017",
+          "distance_mpc": 1.33,
+          "distance_error_minus_mpc": 0.09,
+          "distance_error_plus_mpc": 0.06,
+          "distance_error_mpc": 0.09,
+          "notes": "Independent reduction of deeper HST photometry. Do not pool these calibration and methodology scenarios as independent.",
+          "to_m31_mpc": 0.56677,
+          "to_lg_midpoint_mpc": 0.94435
+        }
+      ],
+      "proper_motion": "No published bulk transverse motion found in the cross-matched database or targeted literature. Kvasova et al. explicitly identify it as missing. Savino et al. 2022 explicitly exclude this object from their RR Lyrae survey (https://arxiv.org/html/2206.02801).",
+      "literature_binding": "Kvasova et al. use a static 1.2e12 solar mass M31, a 579 kpc separation, measured relative LOS about -36 km/s and a planar orbit. They quote about 128 km/s as the highest tangential speed bound to M31 in their model. Their M31 binding and backsplash questions differ from Local Group escape."
+    },
+    "Aquarius (DDO 210)": {
+      "vhel_kms": -142.2,
+      "vhel_error_kms": 1.8,
+      "velocity_source": "Hermosa Munoz 2020",
+      "distances": [
+        {
+          "source": "Higgs 2021",
+          "distance_mpc": 0.9862794856312099,
+          "distance_error_minus_mpc": 0.04004232426541742,
+          "distance_error_plus_mpc": 0.04173681249526309,
+          "distance_error_mpc": 0.04173681249526309,
+          "notes": "Conservative uncertainty reported with the distance in Sec. 6.2.3.",
+          "to_m31_mpc": 1.10928,
+          "to_lg_midpoint_mpc": 0.97384
+        },
+        {
+          "source": "Ordonez 2016",
+          "distance_mpc": 1.0327614057613976,
+          "distance_error_minus_mpc": 0.05552418480558674,
+          "distance_error_plus_mpc": 0.058678930687359084,
+          "distance_error_mpc": 0.058678930687359084,
+          "notes": "Separate distance indicator, also adopted in rounded form as 1.03 +/- 0.06 Mpc by Bennet et al. (2025).",
+          "to_m31_mpc": 1.14351,
+          "to_lg_midpoint_mpc": 1.01678
+        }
+      ],
+      "proper_motion": "Independent measurement of both transverse components included in astrometry.json, Bennet et al. (2025), Table 2."
+    }
+  }
+}

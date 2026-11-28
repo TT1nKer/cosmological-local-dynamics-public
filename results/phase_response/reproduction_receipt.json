@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "name": "medium",
+      "csv_byte_identical": true,
+      "arrays_bit_identical": true,
+      "csv_sha256": "f7fb0cb969f3f21c9e996ff6ecad446223a36c9e5df149a3edba69ccb2549806",
+      "compared_arrays": [
+        "s",
+        "radii",
+        "velocities",
+        "squared_angular_momentum",
+        "segment_masses",
+        "stream_weights",
+        "eta",
+        "zeta",
+        "initial_radii"
+      ]
+    },
+    {
+      "name": "reference_medium",
+      "csv_byte_identical": true,
+      "arrays_bit_identical": true,
+      "csv_sha256": "f411249184096aa3032b4732ddc7d4fff9ead2c40d368b6df5a40061979dfbbd",
+      "compared_arrays": [
+        "radii",
+        "velocities",
+        "s"
+      ]
+    }
+  ],
+  "elapsed_seconds": 26.398398895995342,
+  "note": "NPZ arrays compared directly; ZIP timestamps are irrelevant."
+}

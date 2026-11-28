@@ -1,0 +1,2228 @@
+{
+  "controls": [
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1103846724632946,
+      "first_exit": {
+        "time": 0.9125570055413045,
+        "radius": 0.4787261780352076,
+        "source_speed": 0.03473279879564148,
+        "tracer_speed": 1.1025518229039715,
+        "outward": true,
+        "energy": -1.3774855900741936
+      },
+      "crossings": [
+        {
+          "time": 0.3905268224527739,
+          "radius": 0.40385262845367903,
+          "source_speed": 0.21855119566051417,
+          "tracer_speed": -1.0472395513398476,
+          "outward": false,
+          "energy": -1.702777777773463
+        },
+        {
+          "time": 0.9125570055413045,
+          "radius": 0.4787261780352076,
+          "source_speed": 0.03473279879564148,
+          "tracer_speed": 1.1025518229039715,
+          "outward": true,
+          "energy": -1.3774855900741936
+        }
+      ],
+      "energy_work_error": 9.083800378562046e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17255054016976928,
+      "max_radius": 1.1,
+      "name": "main"
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1103846729934688,
+      "first_exit": {
+        "time": 0.9125570055408323,
+        "radius": 0.47872617803519174,
+        "source_speed": 0.03473279879586377,
+        "tracer_speed": 1.102551822905171,
+        "outward": true,
+        "energy": -1.3774855900729177
+      },
+      "crossings": [
+        {
+          "time": 0.39052682245277354,
+          "radius": 0.4038526284536791,
+          "source_speed": 0.21855119566051423,
+          "tracer_speed": -1.0472395513357364,
+          "outward": false,
+          "energy": -1.702777777777768
+        },
+        {
+          "time": 0.9125570055408323,
+          "radius": 0.47872617803519174,
+          "source_speed": 0.03473279879586377,
+          "tracer_speed": 1.102551822905171,
+          "outward": true,
+          "energy": -1.3774855900729177
+        }
+      ],
+      "energy_work_error": 3.677891324826987e-12,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17255054016870208,
+      "max_radius": 1.1,
+      "name": "tight"
+    },
+    {
+      "method": "Radau",
+      "rtol": 2e-11,
+      "max_step": 0.005,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1103846730607967,
+      "first_exit": {
+        "time": 0.9125570055408992,
+        "radius": 0.47872617803519346,
+        "source_speed": 0.03473279879583278,
+        "tracer_speed": 1.1025518229000781,
+        "outward": true,
+        "energy": -1.3774855900785283
+      },
+      "crossings": [
+        {
+          "time": 0.39052682245277387,
+          "radius": 0.403852628453679,
+          "source_speed": 0.21855119566051337,
+          "tracer_speed": -1.0472395513355683,
+          "outward": false,
+          "energy": -1.7027777777779445
+        },
+        {
+          "time": 0.9125570055408992,
+          "radius": 0.47872617803519346,
+          "source_speed": 0.03473279879583278,
+          "tracer_speed": 1.1025518229000781,
+          "outward": true,
+          "energy": -1.3774855900785283
+        }
+      ],
+      "energy_work_error": 1.2781511959936154e-11,
+      "source_energy_error": 4.39870362356487e-13,
+      "min_radius": 0.17255054016847476,
+      "max_radius": 1.0999999999999999,
+      "name": "radau"
+    },
+    {
+      "name": "cartesian",
+      "first_exit": {
+        "time": 0.9125570055698959,
+        "radius": 0.47872617803618067,
+        "radial_velocity": 1.1025518227063202,
+        "energy": -1.3774855902892456
+      },
+      "max_angular_momentum_square_error": 5.104389133592235e-13
+    }
+  ],
+  "frozen_controls": [
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": 0.3457129607197175,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.7798683791549064,
+        "radius": 0.3457129607197176,
+        "source_speed": 0.0,
+        "tracer_speed": 1.2893448501114564,
+        "outward": true,
+        "energy": -1.7027777758230802
+      },
+      "crossings": [
+        {
+          "time": 0.44053801884604993,
+          "radius": 0.34571296071971747,
+          "source_speed": 0.0,
+          "tracer_speed": -1.2893448488546775,
+          "outward": false,
+          "energy": -1.7027777774435024
+        },
+        {
+          "time": 0.7798683791549064,
+          "radius": 0.3457129607197176,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448501114564,
+          "outward": true,
+          "energy": -1.7027777758230802
+        },
+        {
+          "time": 1.7786378444352418,
+          "radius": 0.3457129607197176,
+          "source_speed": 0.0,
+          "tracer_speed": -1.2893448498465692,
+          "outward": false,
+          "energy": -1.7027777761646112
+        },
+        {
+          "time": 2.117968204748334,
+          "radius": 0.34571296071971747,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448500358113,
+          "outward": true,
+          "energy": -1.7027777759206137
+        },
+        {
+          "time": 3.116737670424314,
+          "radius": 0.3457129607197178,
+          "source_speed": 0.0,
+          "tracer_speed": -1.2893448500068365,
+          "outward": false,
+          "energy": -1.7027777759579705
+        },
+        {
+          "time": 3.456068030746363,
+          "radius": 0.34571296071971747,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448499545535,
+          "outward": true,
+          "energy": -1.702777776025383
+        },
+        {
+          "time": 4.4548374958774355,
+          "radius": 0.3457129607197172,
+          "source_speed": 0.0,
+          "tracer_speed": -1.2893448497812405,
+          "outward": false,
+          "energy": -1.702777776248845
+        },
+        {
+          "time": 4.794167856207161,
+          "radius": 0.34571296071971747,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448499476927,
+          "outward": true,
+          "energy": -1.702777776034229
+        },
+        {
+          "time": 5.792937322053802,
+          "radius": 0.34571296071971763,
+          "source_speed": 0.0,
+          "tracer_speed": -1.289344849972633,
+          "outward": false,
+          "energy": -1.7027777760020715
+        },
+        {
+          "time": 6.132267682403669,
+          "radius": 0.3457129607197178,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448498118236,
+          "outward": true,
+          "energy": -1.7027777762094094
+        },
+        {
+          "time": 7.131037148043462,
+          "radius": 0.3457129607197173,
+          "source_speed": 0.0,
+          "tracer_speed": -1.2893448499010778,
+          "outward": false,
+          "energy": -1.702777776094333
+        },
+        {
+          "time": 7.470367508379211,
+          "radius": 0.3457129607197171,
+          "source_speed": 0.0,
+          "tracer_speed": 1.2893448498946223,
+          "outward": true,
+          "energy": -1.7027777761026572
+        }
+      ],
+      "energy_work_error": 1.9546977370055174e-09,
+      "source_energy_error": 0.0,
+      "min_radius": 0.144525523981307,
+      "max_radius": 0.6029351832816733
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.4,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": 0.4,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.8515162197415992,
+        "radius": 0.4,
+        "source_speed": 0.0,
+        "tracer_speed": 1.062753237644484,
+        "outward": true,
+        "energy": -1.7027777779380835
+      },
+      "crossings": [
+        {
+          "time": 0.39417869787193344,
+          "radius": 0.4,
+          "source_speed": 0.0,
+          "tracer_speed": -1.062753237844363,
+          "outward": false,
+          "energy": -1.7027777777256614
+        },
+        {
+          "time": 0.8515162197415992,
+          "radius": 0.4,
+          "source_speed": 0.0,
+          "tracer_speed": 1.062753237644484,
+          "outward": true,
+          "energy": -1.7027777779380835
+        },
+        {
+          "time": 1.757567039626675,
+          "radius": 0.4000000000000003,
+          "source_speed": 0.0,
+          "tracer_speed": -1.0627532378303801,
+          "outward": false,
+          "energy": -1.7027777777405206
+        },
+        {
+          "time": 2.214904561491354,
+          "radius": 0.3999999999999999,
+          "source_speed": 0.0,
+          "tracer_speed": 1.0627532378272553,
+          "outward": true,
+          "energy": -1.7027777777438433
+        },
+        {
+          "time": 3.1209553814151016,
+          "radius": 0.3999999999999999,
+          "source_speed": 0.0,
+          "tracer_speed": -1.0627532376347322,
+          "outward": false,
+          "energy": -1.7027777779484476
+        },
+        {
+          "time": 3.5782929033572484,
+          "radius": 0.39999999999999986,
+          "source_speed": 0.0,
+          "tracer_speed": 1.0627532374475128,
+          "outward": true,
+          "energy": -1.7027777781474156
+        },
+        {
+          "time": 4.484343722262717,
+          "radius": 0.3999999999999998,
+          "source_speed": 0.0,
+          "tracer_speed": -1.0627532374858222,
+          "outward": false,
+          "energy": -1.7027777781067033
+        },
+        {
+          "time": 4.941681244202225,
+          "radius": 0.3999999999999997,
+          "source_speed": 0.0,
+          "tracer_speed": 1.062753237466908,
+          "outward": true,
+          "energy": -1.7027777781268043
+        },
+        {
+          "time": 5.847732063198581,
+          "radius": 0.4000000000000001,
+          "source_speed": 0.0,
+          "tracer_speed": -1.0627532374864799,
+          "outward": false,
+          "energy": -1.7027777781060025
+        },
+        {
+          "time": 6.305069585145415,
+          "radius": 0.40000000000000024,
+          "source_speed": 0.0,
+          "tracer_speed": 1.0627532373623774,
+          "outward": true,
+          "energy": -1.7027777782378923
+        },
+        {
+          "time": 7.211120404028387,
+          "radius": 0.3999999999999996,
+          "source_speed": 0.0,
+          "tracer_speed": -1.0627532374688597,
+          "outward": false,
+          "energy": -1.7027777781247306
+        },
+        {
+          "time": 7.668457925942638,
+          "radius": 0.3999999999999984,
+          "source_speed": 0.0,
+          "tracer_speed": 1.0627532375691204,
+          "outward": true,
+          "energy": -1.7027777780181834
+        }
+      ],
+      "energy_work_error": 4.78735717734935e-10,
+      "source_energy_error": 0.0,
+      "min_radius": 0.1644199793689373,
+      "max_radius": 0.6029352609195509
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.48,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": 0.48,
+      "escape_time": null,
+      "first_exit": {
+        "time": 1.0000291975689484,
+        "radius": 0.48,
+        "source_speed": 0.0,
+        "tracer_speed": 0.7466480651721105,
+        "outward": true,
+        "energy": -1.7027777778318165
+      },
+      "crossings": [
+        {
+          "time": 0.30478493163112325,
+          "radius": 0.48,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480652042263,
+          "outward": false,
+          "energy": -1.7027777778078372
+        },
+        {
+          "time": 1.0000291975689484,
+          "radius": 0.48,
+          "source_speed": 0.0,
+          "tracer_speed": 0.7466480651721105,
+          "outward": true,
+          "energy": -1.7027777778318165
+        },
+        {
+          "time": 1.7272924846424984,
+          "radius": 0.48,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480651347621,
+          "outward": false,
+          "energy": -1.7027777778597026
+        },
+        {
+          "time": 2.4225367506009334,
+          "radius": 0.48000000000000004,
+          "source_speed": 0.0,
+          "tracer_speed": 0.7466480651216154,
+          "outward": true,
+          "energy": -1.7027777778695181
+        },
+        {
+          "time": 3.1498000376401913,
+          "radius": 0.48000000000000026,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480651086077,
+          "outward": false,
+          "energy": -1.7027777778792297
+        },
+        {
+          "time": 3.845044303604143,
+          "radius": 0.4799999999999999,
+          "source_speed": 0.0,
+          "tracer_speed": 0.7466480651050699,
+          "outward": true,
+          "energy": -1.702777777881872
+        },
+        {
+          "time": 4.57230759057505,
+          "radius": 0.4800000000000001,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480650222939,
+          "outward": false,
+          "energy": -1.7027777779436764
+        },
+        {
+          "time": 5.267551856469925,
+          "radius": 0.4800000000000002,
+          "source_speed": 0.0,
+          "tracer_speed": 0.7466480652824542,
+          "outward": true,
+          "energy": -1.702777777749428
+        },
+        {
+          "time": 5.9948151437656225,
+          "radius": 0.47999999999999987,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480652732811,
+          "outward": false,
+          "energy": -1.7027777777562778
+        },
+        {
+          "time": 6.690059409697174,
+          "radius": 0.4799999999999989,
+          "source_speed": 0.0,
+          "tracer_speed": 0.7466480651431295,
+          "outward": true,
+          "energy": -1.702777777853458
+        },
+        {
+          "time": 7.417322696893849,
+          "radius": 0.4800000000000002,
+          "source_speed": 0.0,
+          "tracer_speed": -0.7466480652298639,
+          "outward": false,
+          "energy": -1.7027777777886943
+        }
+      ],
+      "energy_work_error": 1.658984061236879e-10,
+      "source_energy_error": 0.0,
+      "min_radius": 0.1989654197482567,
+      "max_radius": 0.6029352676560878
+    }
+  ],
+  "box_samples": [
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.101,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.1057653691164244,
+      "first_exit": {
+        "time": 0.9098779113129706,
+        "radius": 0.47863143133630137,
+        "source_speed": 0.03599750666778977,
+        "tracer_speed": 1.1045151267326023,
+        "outward": true,
+        "energy": -1.3777833488237756
+      },
+      "crossings": [
+        {
+          "time": 0.38830089655340605,
+          "radius": 0.40336604679072496,
+          "source_speed": 0.2186416791892747,
+          "tracer_speed": -1.049254124063008,
+          "outward": false,
+          "energy": -1.7057896000848354
+        },
+        {
+          "time": 0.9098779113129706,
+          "radius": 0.47863143133630137,
+          "source_speed": 0.03599750666778977,
+          "tracer_speed": 1.1045151267326023,
+          "outward": true,
+          "energy": -1.3777833488237756
+        }
+      ],
+      "energy_work_error": 1.2865875032019858e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17155904249654397,
+      "max_radius": 1.1000000000000003
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.101,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1074991581742992,
+      "first_exit": {
+        "time": 0.9102622226109449,
+        "radius": 0.47864523073078297,
+        "source_speed": 0.035816120394139964,
+        "tracer_speed": 1.1028757897326547,
+        "outward": true,
+        "energy": -1.3773690656744375
+      },
+      "crossings": [
+        {
+          "time": 0.3886943747005145,
+          "radius": 0.4034520745481548,
+          "source_speed": 0.21862654478902227,
+          "tracer_speed": -1.0473057774120542,
+          "outward": false,
+          "energy": -1.7043960699654557
+        },
+        {
+          "time": 0.9102622226109449,
+          "radius": 0.47864523073078297,
+          "source_speed": 0.035816120394139964,
+          "tracer_speed": 1.1028757897326547,
+          "outward": true,
+          "energy": -1.3773690656744375
+        }
+      ],
+      "energy_work_error": 4.462646918668156e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17248088185495808,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.101,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1092423181464506,
+      "first_exit": {
+        "time": 0.9106477560218994,
+        "radius": 0.4786590039635757,
+        "source_speed": 0.03563414582508186,
+        "tracer_speed": 1.1012339097781159,
+        "outward": true,
+        "energy": -1.3769552273150978
+      },
+      "crossings": [
+        {
+          "time": 0.3890891491516341,
+          "radius": 0.4035383796640049,
+          "source_speed": 0.2186109884644813,
+          "tracer_speed": -1.0453553337507608,
+          "outward": false,
+          "energy": -1.703002539848232
+        },
+        {
+          "time": 0.9106477560218994,
+          "radius": 0.4786590039635757,
+          "source_speed": 0.03563414582508186,
+          "tracer_speed": 1.1012339097781159,
+          "outward": true,
+          "energy": -1.3769552273150978
+        }
+      ],
+      "energy_work_error": 2.985393598997632e-10,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.17339949893243747,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.1,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.109081871406365,
+      "first_exit": {
+        "time": 0.9104826633369071,
+        "radius": 0.4786531145942001,
+        "source_speed": 0.03571207217532043,
+        "tracer_speed": 1.1040225922787796,
+        "outward": true,
+        "energy": -1.378262547888819
+      },
+      "crossings": [
+        {
+          "time": 0.3886966025284738,
+          "radius": 0.4034525616103873,
+          "source_speed": 0.2186264580451899,
+          "tracer_speed": -1.0488091873285184,
+          "outward": false,
+          "energy": -1.705890100080758
+        },
+        {
+          "time": 0.9104826633369071,
+          "radius": 0.4786531145942001,
+          "source_speed": 0.03571207217532043,
+          "tracer_speed": 1.1040225922787796,
+          "outward": true,
+          "energy": -1.378262547888819
+        }
+      ],
+      "energy_work_error": 3.043831853233314e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1715987700170045,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.110827502354377,
+      "first_exit": {
+        "time": 0.9108680750444424,
+        "radius": 0.47866684338752785,
+        "source_speed": 0.0355301485056921,
+        "tracer_speed": 1.1023825158847425,
+        "outward": true,
+        "energy": -1.3778486841588868
+      },
+      "crossings": [
+        {
+          "time": 0.38909093088640495,
+          "radius": 0.40353876917074094,
+          "source_speed": 0.218610917410258,
+          "tracer_speed": -1.0468606904912432,
+          "outward": false,
+          "energy": -1.7044965699670007
+        },
+        {
+          "time": 0.9108680750444424,
+          "radius": 0.47866684338752785,
+          "source_speed": 0.0355301485056921,
+          "tracer_speed": 1.1023825158847425,
+          "outward": true,
+          "energy": -1.3778486841588868
+        }
+      ],
+      "energy_work_error": 2.0817070289780304e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17252204486432893,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.1,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1125826017714497,
+      "first_exit": {
+        "time": 0.9112547132246627,
+        "radius": 0.47868054541640825,
+        "source_speed": 0.035347634459324616,
+        "tracer_speed": 1.100739893217833,
+        "outward": true,
+        "energy": -1.3774352656217808
+      },
+      "crossings": [
+        {
+          "time": 0.3894865594777393,
+          "radius": 0.4036252547542606,
+          "source_speed": 0.21859495245743138,
+          "tracer_speed": -1.0449100971347831,
+          "outward": false,
+          "energy": -1.703103039848254
+        },
+        {
+          "time": 0.9112547132246627,
+          "radius": 0.47868054541640825,
+          "source_speed": 0.035347634459324616,
+          "tracer_speed": 1.100739893217833,
+          "outward": true,
+          "energy": -1.3774352656217808
+        }
+      ],
+      "energy_work_error": 3.9245801053411355e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17344210539113647,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.099,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.112422114573333,
+      "first_exit": {
+        "time": 0.9110881771493474,
+        "radius": 0.4786746522139142,
+        "source_speed": 0.03542624985909473,
+        "tracer_speed": 1.103530156122152,
+        "outward": true,
+        "energy": -1.3787418367176059
+      },
+      "crossings": [
+        {
+          "time": 0.3890930080548468,
+          "radius": 0.4035392232623536,
+          "source_speed": 0.21861083456479688,
+          "tracer_speed": -1.0483645675988151,
+          "outward": false,
+          "energy": -1.7059896000865886
+        },
+        {
+          "time": 0.9110881771493474,
+          "radius": 0.4786746522139142,
+          "source_speed": 0.03542624985909473,
+          "tracer_speed": 1.103530156122152,
+          "outward": true,
+          "energy": -1.3787418367176059
+        }
+      ],
+      "energy_work_error": 8.527598738261588e-09,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17164240554425803,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.099,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1141797467349397,
+      "first_exit": {
+        "time": 0.9114746916368739,
+        "radius": 0.47868830971095755,
+        "source_speed": 0.03524378770501691,
+        "tracer_speed": 1.1018893475965321,
+        "outward": true,
+        "energy": -1.3783283844807281
+      },
+      "crossings": [
+        {
+          "time": 0.38948818904053323,
+          "radius": 0.4036256109684079,
+          "source_speed": 0.2185948859271159,
+          "tracer_speed": -1.0464159217711109,
+          "outward": false,
+          "energy": -1.7045960699618274
+        },
+        {
+          "time": 0.9114746916368739,
+          "radius": 0.47868830971095755,
+          "source_speed": 0.03524378770501691,
+          "tracer_speed": 1.1018893475965321,
+          "outward": true,
+          "energy": -1.3783283844807281
+        }
+      ],
+      "energy_work_error": 2.4456997538280234e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1725671425376411,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.599,
+        "v": -0.099,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.115946937482772,
+      "first_exit": {
+        "time": 0.9118624369813755,
+        "radius": 0.4787019398366422,
+        "source_speed": 0.035060733082046984,
+        "tracer_speed": 1.100245981508037,
+        "outward": true,
+        "energy": -1.3779153866299163
+      },
+      "crossings": [
+        {
+          "time": 0.38988467420385925,
+          "radius": 0.4037122773635339,
+          "source_speed": 0.21857851056763772,
+          "tracer_speed": -1.0444651798998437,
+          "outward": false,
+          "energy": -1.7032025398486574
+        },
+        {
+          "time": 0.9118624369813755,
+          "radius": 0.4787019398366422,
+          "source_speed": 0.035060733082046984,
+          "tracer_speed": 1.100245981508037,
+          "outward": true,
+          "energy": -1.3779153866299163
+        }
+      ],
+      "energy_work_error": 4.64548399747855e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17348867367485832,
+      "max_radius": 1.1000000000000003
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.101,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.1053077657276273,
+      "first_exit": {
+        "time": 0.9115632793834954,
+        "radius": 0.4786914300262705,
+        "source_speed": 0.035201966424938114,
+        "tracer_speed": 1.1046872182610001,
+        "outward": true,
+        "energy": -1.3774142675116776
+      },
+      "crossings": [
+        {
+          "time": 0.38973383210728607,
+          "radius": 0.40367930604885405,
+          "source_speed": 0.2185847846668778,
+          "tracer_speed": -1.0496333700029061,
+          "outward": false,
+          "energy": -1.7040661666641597
+        },
+        {
+          "time": 0.9115632793834954,
+          "radius": 0.4786914300262705,
+          "source_speed": 0.035201966424938114,
+          "tracer_speed": 1.1046872182610001,
+          "outward": true,
+          "energy": -1.3774142675116776
+        }
+      ],
+      "energy_work_error": 1.3726103587075045e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17158562971667182,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.101,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.107055277917116,
+      "first_exit": {
+        "time": 0.9119491127557978,
+        "radius": 0.47870497697939957,
+        "source_speed": 0.035019811881325594,
+        "tracer_speed": 1.103046380137426,
+        "outward": true,
+        "energy": -1.377003231205597
+      },
+      "crossings": [
+        {
+          "time": 0.39012851436770674,
+          "radius": 0.403765574335735,
+          "source_speed": 0.2185682538238512,
+          "tracer_speed": -1.0476853999852453,
+          "outward": false,
+          "energy": -1.7026772777707255
+        },
+        {
+          "time": 0.9119491127557978,
+          "radius": 0.47870497697939957,
+          "source_speed": 0.035019811881325594,
+          "tracer_speed": 1.103046380137426,
+          "outward": true,
+          "energy": -1.377003231205597
+        }
+      ],
+      "energy_work_error": 5.285544224520322e-11,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.17251023242870794,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.101,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1088122088282364,
+      "first_exit": {
+        "time": 0.9123361710278487,
+        "radius": 0.4787184963213251,
+        "source_speed": 0.03483706775514906,
+        "tracer_speed": 1.101402996642338,
+        "outward": true,
+        "energy": -1.3765926373425366
+      },
+      "crossings": [
+        {
+          "time": 0.3905244964845012,
+          "radius": 0.40385212011041494,
+          "source_speed": 0.2185512963673927,
+          "tracer_speed": -1.0457353380091279,
+          "outward": false,
+          "energy": -1.701288388836265
+        },
+        {
+          "time": 0.9123361710278487,
+          "radius": 0.4787184963213251,
+          "source_speed": 0.03483706775514906,
+          "tracer_speed": 1.101402996642338,
+          "outward": true,
+          "energy": -1.3765926373425366
+        }
+      ],
+      "energy_work_error": 6.362213421577897e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17343030404296386,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.1086252120301245,
+      "first_exit": {
+        "time": 0.9121700691133546,
+        "radius": 0.47871270330445326,
+        "source_speed": 0.034915491823000494,
+        "tracer_speed": 1.1041934022146511,
+        "outward": true,
+        "energy": -1.3778962068991498
+      },
+      "crossings": [
+        {
+          "time": 0.39013128626367255,
+          "radius": 0.4037661801840334,
+          "source_speed": 0.218568136415666,
+          "tracer_speed": -1.049187669363041,
+          "outward": false,
+          "energy": -1.7041666666627362
+        },
+        {
+          "time": 0.9121700691133546,
+          "radius": 0.47871270330445326,
+          "source_speed": 0.034915491823000494,
+          "tracer_speed": 1.1041934022146511,
+          "outward": true,
+          "energy": -1.3778962068991498
+        }
+      ],
+      "energy_work_error": 8.216854974207877e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17162800796856126,
+      "max_radius": 1.0999999999999999
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1103846724632946,
+      "first_exit": {
+        "time": 0.9125570055413045,
+        "radius": 0.4787261780352076,
+        "source_speed": 0.03473279879564148,
+        "tracer_speed": 1.1025518229039715,
+        "outward": true,
+        "energy": -1.3774855900741936
+      },
+      "crossings": [
+        {
+          "time": 0.3905268224527739,
+          "radius": 0.40385262845367903,
+          "source_speed": 0.21855119566051417,
+          "tracer_speed": -1.0472395513398476,
+          "outward": false,
+          "energy": -1.702777777773463
+        },
+        {
+          "time": 0.9125570055413045,
+          "radius": 0.4787261780352076,
+          "source_speed": 0.03473279879564148,
+          "tracer_speed": 1.1025518229039715,
+          "outward": true,
+          "energy": -1.3774855900741936
+        }
+      ],
+      "energy_work_error": 9.083800378562046e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17255054016976928,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.1,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1121536511763774,
+      "first_exit": {
+        "time": 0.9129451712404967,
+        "radius": 0.47873962454428565,
+        "source_speed": 0.03454951410113952,
+        "tracer_speed": 1.1009076947582221,
+        "outward": true,
+        "energy": -1.377075416237239
+      },
+      "crossings": [
+        {
+          "time": 0.39092366244563276,
+          "radius": 0.4039393548744449,
+          "source_speed": 0.2185338258853685,
+          "tracer_speed": -1.0452893418090305,
+          "outward": false,
+          "energy": -1.7013888888857187
+        },
+        {
+          "time": 0.9129451712404967,
+          "radius": 0.47873962454428565,
+          "source_speed": 0.03454951410113952,
+          "tracer_speed": 1.1009076947582221,
+          "outward": true,
+          "energy": -1.377075416237239
+        }
+      ],
+      "energy_work_error": 1.326361243059182e-11,
+      "source_energy_error": 4.440892098500626e-16,
+      "min_radius": 0.1734698794115484,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.099,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.1119664431027574,
+      "first_exit": {
+        "time": 0.9127776247485059,
+        "radius": 0.4787338292667531,
+        "source_speed": 0.0346286278487525,
+        "tracer_speed": 1.1036996907462109,
+        "outward": true,
+        "energy": -1.378378232482894
+      },
+      "crossings": [
+        {
+          "time": 0.3905294445979702,
+          "radius": 0.4038532015264981,
+          "source_speed": 0.21855108211473787,
+          "tracer_speed": -1.0487422852899242,
+          "outward": false,
+          "energy": -1.704266166667137
+        },
+        {
+          "time": 0.9127776247485059,
+          "radius": 0.4787338292667531,
+          "source_speed": 0.0346286278487525,
+          "tracer_speed": 1.1036996907462109,
+          "outward": true,
+          "energy": -1.378378232482894
+        }
+      ],
+      "energy_work_error": 1.4272694137673625e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17166850575044948,
+      "max_radius": 1.0999999999999999
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.099,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.1137380106587162,
+      "first_exit": {
+        "time": 0.9131656666162432,
+        "radius": 0.4787472310735825,
+        "source_speed": 0.03444539524556003,
+        "tracer_speed": 1.1020573692842355,
+        "outward": true,
+        "energy": -1.377968036289424
+      },
+      "crossings": [
+        {
+          "time": 0.39092583715015766,
+          "radius": 0.4039398301208403,
+          "source_speed": 0.21853372966936324,
+          "tracer_speed": -1.0467940204518789,
+          "outward": false,
+          "energy": -1.70287727777532
+        },
+        {
+          "time": 0.9131656666162432,
+          "radius": 0.4787472310735825,
+          "source_speed": 0.03444539524556003,
+          "tracer_speed": 1.1020573692842355,
+          "outward": true,
+          "energy": -1.377968036289424
+        }
+      ],
+      "energy_work_error": 2.106645413668673e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17259253770021785,
+      "max_radius": 1.0999999999999999
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.6,
+        "v": -0.099,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1155191949856107,
+      "first_exit": {
+        "time": 0.9135549421428394,
+        "radius": 0.4787606040437674,
+        "source_speed": 0.0342615688838392,
+        "tracer_speed": 1.1004124956862138,
+        "outward": true,
+        "energy": -1.3775582834433235
+      },
+      "crossings": [
+        {
+          "time": 0.391323537468447,
+          "radius": 0.40402673753077056,
+          "source_speed": 0.21851594578708858,
+          "tracer_speed": -1.0448436646018215,
+          "outward": false,
+          "energy": -1.7014883888882404
+        },
+        {
+          "time": 0.9135549421428394,
+          "radius": 0.4787606040437674,
+          "source_speed": 0.0342615688838392,
+          "tracer_speed": 1.1004124956862138,
+          "outward": true,
+          "energy": -1.3775582834433235
+        }
+      ],
+      "energy_work_error": 3.206929166665873e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1735133851565574,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.101,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.104941376057989,
+      "first_exit": {
+        "time": 0.9132523815752596,
+        "radius": 0.4787502162292145,
+        "source_speed": 0.034404447083479735,
+        "tracer_speed": 1.104850750512824,
+        "outward": true,
+        "energy": -1.3770582778528344
+      },
+      "crossings": [
+        {
+          "time": 0.39116918283593005,
+          "radius": 0.40399300804540583,
+          "source_speed": 0.2185228924970493,
+          "tracer_speed": -1.0500050003896584,
+          "outward": false,
+          "energy": -1.7023507008561842
+        },
+        {
+          "time": 0.9132523815752596,
+          "radius": 0.4787502162292145,
+          "source_speed": 0.034404447083479735,
+          "tracer_speed": 1.104850750512824,
+          "outward": true,
+          "energy": -1.3770582778528344
+        }
+      ],
+      "energy_work_error": 1.1883982686811123e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1716114058009303,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.101,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.106702560904897,
+      "first_exit": {
+        "time": 0.9136397364745216,
+        "radius": 0.4787635075328697,
+        "source_speed": 0.034221525237182644,
+        "tracer_speed": 1.1032084156997861,
+        "outward": true,
+        "energy": -1.3766504676071207
+      },
+      "crossings": [
+        {
+          "time": 0.3915650738365969,
+          "radius": 0.40407951575502876,
+          "source_speed": 0.2185049623739035,
+          "tracer_speed": -1.0480574176317063,
+          "outward": false,
+          "energy": -1.7009664300489473
+        },
+        {
+          "time": 0.9136397364745216,
+          "radius": 0.4787635075328697,
+          "source_speed": 0.034221525237182644,
+          "tracer_speed": 1.1032084156997861,
+          "outward": true,
+          "energy": -1.3766504676071207
+        }
+      ],
+      "energy_work_error": 1.450239928146857e-10,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.17253536977962253,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.101,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.108473213773126,
+      "first_exit": {
+        "time": 0.9140283190813561,
+        "radius": 0.4787767697677901,
+        "source_speed": 0.03403801251734773,
+        "tracer_speed": 1.1015635329836815,
+        "outward": true,
+        "energy": -1.3762430975422384
+      },
+      "crossings": [
+        {
+          "time": 0.39196226827305075,
+          "radius": 0.404166301076226,
+          "source_speed": 0.21848660095235897,
+          "tracer_speed": -1.046107747872106,
+          "outward": false,
+          "energy": -1.699582159241364
+        },
+        {
+          "time": 0.9140283190813561,
+          "radius": 0.4787767697677901,
+          "source_speed": 0.03403801251734773,
+          "tracer_speed": 1.1015635329836815,
+          "outward": true,
+          "energy": -1.3762430975422384
+        }
+      ],
+      "energy_work_error": 2.5257795854827236e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1734561477185948,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.1,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.1082604200168684,
+      "first_exit": {
+        "time": 0.9138612155692335,
+        "radius": 0.47877107530258944,
+        "source_speed": 0.03411693048163388,
+        "tracer_speed": 1.104355652631634,
+        "outward": true,
+        "energy": -1.3775429656161315
+      },
+      "crossings": [
+        {
+          "time": 0.391568394372122,
+          "radius": 0.4040802413082664,
+          "source_speed": 0.21850481041762992,
+          "tracer_speed": -1.0495585380557917,
+          "outward": false,
+          "energy": -1.7024512008580464
+        },
+        {
+          "time": 0.9138612155692335,
+          "radius": 0.47877107530258944,
+          "source_speed": 0.03411693048163388,
+          "tracer_speed": 1.104355652631634,
+          "outward": true,
+          "energy": -1.3775429656161315
+        }
+      ],
+      "energy_work_error": 9.220513241814388e-11,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.17165680661107793,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.1,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.110033663654013,
+      "first_exit": {
+        "time": 0.9142496761924519,
+        "radius": 0.4787842927532557,
+        "source_speed": 0.03393346906042096,
+        "tracer_speed": 1.1027125745258872,
+        "outward": true,
+        "energy": -1.377135575243735
+      },
+      "crossings": [
+        {
+          "time": 0.3919651430504193,
+          "radius": 0.4041669291763688,
+          "source_speed": 0.218486466700071,
+          "tracer_speed": -1.0476108094779828,
+          "outward": false,
+          "energy": -1.701066930049111
+        },
+        {
+          "time": 0.9142496761924519,
+          "radius": 0.4787842927532557,
+          "source_speed": 0.03393346906042096,
+          "tracer_speed": 1.1027125745258872,
+          "outward": true,
+          "energy": -1.377135575243735
+        }
+      ],
+      "energy_work_error": 7.147049618794199e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1725816671059237,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.1,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1118164765538787,
+      "first_exit": {
+        "time": 0.9146393688976219,
+        "radius": 0.4787974805166444,
+        "source_speed": 0.0337494146820888,
+        "tracer_speed": 1.1010669452335855,
+        "outward": true,
+        "energy": -1.376728625380928
+      },
+      "crossings": [
+        {
+          "time": 0.39236319913008116,
+          "radius": 0.4042538953179186,
+          "source_speed": 0.2184676892645654,
+          "tracer_speed": -1.0456609944026665,
+          "outward": false,
+          "energy": -1.6996826592341578
+        },
+        {
+          "time": 0.9146393688976219,
+          "radius": 0.4787974805166444,
+          "source_speed": 0.0337494146820888,
+          "tracer_speed": 1.1010669452335855,
+          "outward": true,
+          "energy": -1.376728625380928
+        }
+      ],
+      "energy_work_error": 1.5018236654285033e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1735002834238625,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.099,
+        "J": 0.099
+      },
+      "frozen": null,
+      "escape_time": 2.11160328780675,
+      "first_exit": {
+        "time": 0.914470819602098,
+        "radius": 0.4787917853675867,
+        "source_speed": 0.03382902295837499,
+        "tracer_speed": 1.1038606581870465,
+        "outward": true,
+        "energy": -1.3780277442426696
+      },
+      "crossings": [
+        {
+          "time": 0.3919683147531401,
+          "radius": 0.40416762215025476,
+          "source_speed": 0.21848631855872358,
+          "tracer_speed": -1.0491123918773484,
+          "outward": false,
+          "energy": -1.7025507008551228
+        },
+        {
+          "time": 0.914470819602098,
+          "radius": 0.4787917853675867,
+          "source_speed": 0.03382902295837499,
+          "tracer_speed": 1.1038606581870465,
+          "outward": true,
+          "energy": -1.3780277442426696
+        }
+      ],
+      "energy_work_error": 1.5636851813383146e-09,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1716974291947967,
+      "max_radius": 1.1
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.099,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": 2.113388761205795,
+      "first_exit": {
+        "time": 0.914860388345436,
+        "radius": 0.47880492825717513,
+        "source_speed": 0.033645020867381276,
+        "tracer_speed": 1.1022168352399409,
+        "outward": true,
+        "energy": -1.377620775537714
+      },
+      "crossings": [
+        {
+          "time": 0.39236592356113925,
+          "radius": 0.40425449051789963,
+          "source_speed": 0.2184675594585659,
+          "tracer_speed": -1.04716451866363,
+          "outward": false,
+          "energy": -1.701166430049375
+        },
+        {
+          "time": 0.914860388345436,
+          "radius": 0.47880492825717513,
+          "source_speed": 0.033645020867381276,
+          "tracer_speed": 1.1022168352399409,
+          "outward": true,
+          "energy": -1.377620775537714
+        }
+      ],
+      "energy_work_error": 1.9502566228624119e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17262075324836498,
+      "max_radius": 1.0999999999999999
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-11,
+      "max_step": 0.01,
+      "initial": {
+        "R": 0.3457129607197175,
+        "U": 0.0,
+        "r": 0.601,
+        "v": -0.099,
+        "J": 0.101
+      },
+      "frozen": null,
+      "escape_time": 2.1151838909427,
+      "first_exit": {
+        "time": 0.9152511935608159,
+        "radius": 0.4788180408363981,
+        "source_speed": 0.03346042372909938,
+        "tracer_speed": 1.1005704585236415,
+        "outward": true,
+        "energy": -1.3772142468913358
+      },
+      "crossings": [
+        {
+          "time": 0.39276484375115794,
+          "radius": 0.4043416378219983,
+          "source_speed": 0.21844836421052083,
+          "tracer_speed": -1.0452145594540259,
+          "outward": false,
+          "energy": -1.6997821592420277
+        },
+        {
+          "time": 0.9152511935608159,
+          "radius": 0.4788180408363981,
+          "source_speed": 0.03346042372909938,
+          "tracer_speed": 1.1005704585236415,
+          "outward": true,
+          "energy": -1.3772142468913358
+        }
+      ],
+      "energy_work_error": 2.447636537894482e-11,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.17354091507915598,
+      "max_radius": 1.1
+    }
+  ],
+  "small_amplitude": [
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.3901124376268406,
+        "U": 0.005098507863459797,
+        "r": 0.6,
+        "v": -0.6711437543700968,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6397211605822715,
+        "radius": 0.4074515053853707,
+        "source_speed": 0.024756055324228705,
+        "tracer_speed": 1.2837638401217015,
+        "outward": true,
+        "energy": -1.4120889007638613
+      },
+      "crossings": [
+        {
+          "time": 0.22255358624008334,
+          "radius": 0.394060263883128,
+          "source_speed": 0.02839359929926669,
+          "tracer_speed": -1.2733987005675578,
+          "outward": false,
+          "energy": -1.4825608082631128
+        },
+        {
+          "time": 0.6397211605822715,
+          "radius": 0.4074515053853707,
+          "source_speed": 0.024756055324228705,
+          "tracer_speed": 1.2837638401217015,
+          "outward": true,
+          "energy": -1.4120889007638613
+        }
+      ],
+      "energy_work_error": 3.6269459657845005e-12,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.15340762496768867,
+      "max_radius": 0.901475000520675,
+      "epsilon": 0.01,
+      "phase_sign": 1,
+      "initial_gap": 0.03437261607790543,
+      "first_pass_gain": 0.07047190749892218,
+      "gain_over_epsilon": 7.047190749892218,
+      "first_exit_gap": 0.036099291421016755,
+      "linear_gain": 0.06874523215581067,
+      "residual_over_epsilon_squared": 17.266753431115085
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.40988756237315943,
+        "U": -0.005098507863459797,
+        "r": 0.6,
+        "v": -0.6711437543700968,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.638304612433753,
+        "radius": 0.3936798919078741,
+        "source_speed": -0.024841431590687288,
+        "tracer_speed": 1.220481030649749,
+        "outward": true,
+        "energy": -1.550225527775361
+      },
+      "crossings": [
+        {
+          "time": 0.21254527030749623,
+          "radius": 0.40658829712523775,
+          "source_speed": -0.02476845306157452,
+          "tracer_speed": -1.2305542953776478,
+          "outward": false,
+          "energy": -1.482560808262853
+        },
+        {
+          "time": 0.638304612433753,
+          "radius": 0.3936798919078741,
+          "source_speed": -0.024841431590687288,
+          "tracer_speed": 1.220481030649749,
+          "outward": true,
+          "energy": -1.550225527775361
+        }
+      ],
+      "energy_work_error": 2.3812896099428826e-12,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1559684285811298,
+      "max_radius": 0.7215073831209684,
+      "epsilon": 0.01,
+      "phase_sign": -1,
+      "initial_gap": 0.03437261607790543,
+      "first_pass_gain": -0.06766471951257746,
+      "gain_over_epsilon": -6.7664719512577465,
+      "first_exit_gap": -0.10203733559048289,
+      "linear_gain": -0.06874523215581067,
+      "residual_over_epsilon_squared": 10.805126432332084
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.39505621881342035,
+        "U": 0.0025492539317298986,
+        "r": 0.6,
+        "v": -0.6962805146691197,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6317578390666765,
+        "radius": 0.4034848589043491,
+        "source_speed": 0.012676109258125247,
+        "tracer_speed": 1.2822956024465728,
+        "outward": true,
+        "energy": -1.4305415084390236
+      },
+      "crossings": [
+        {
+          "time": 0.21559572431428412,
+          "radius": 0.39688227282893807,
+          "source_speed": 0.013562023471934343,
+          "tracer_speed": -1.2771790278242554,
+          "outward": false,
+          "energy": -1.4653745002228522
+        },
+        {
+          "time": 0.6317578390666765,
+          "radius": 0.4034848589043491,
+          "source_speed": 0.012676109258125247,
+          "tracer_speed": 1.2822956024465728,
+          "outward": true,
+          "energy": -1.4305415084390236
+        }
+      ],
+      "energy_work_error": 8.5424931017819e-12,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.15325648620713855,
+      "max_radius": 0.879365278445819,
+      "epsilon": 0.005,
+      "phase_sign": 1,
+      "initial_gap": 0.017186308038952713,
+      "first_pass_gain": 0.034832991784807144,
+      "gain_over_epsilon": 6.966598356961429,
+      "first_exit_gap": 0.01764668374585443,
+      "linear_gain": 0.03437261607790534,
+      "residual_over_epsilon_squared": 18.415028276072274
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.4049437811865797,
+        "U": -0.0025492539317298986,
+        "r": 0.6,
+        "v": -0.6962805146691197,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.631218376587411,
+        "radius": 0.3967957524911051,
+        "source_speed": -0.012685497153717354,
+        "tracer_speed": 1.2504971961728106,
+        "outward": true,
+        "energy": -1.4994726380559138
+      },
+      "crossings": [
+        {
+          "time": 0.21054640832819174,
+          "radius": 0.40327623892526776,
+          "source_speed": -0.012654379069683157,
+          "tracer_speed": -1.255538236218576,
+          "outward": false,
+          "energy": -1.4653745002239862
+        },
+        {
+          "time": 0.631218376587411,
+          "radius": 0.3967957524911051,
+          "source_speed": -0.012685497153717354,
+          "tracer_speed": 1.2504971961728106,
+          "outward": true,
+          "energy": -1.4994726380559138
+        }
+      ],
+      "energy_work_error": 2.2631896356983816e-12,
+      "source_energy_error": 4.440892098500626e-16,
+      "min_radius": 0.15456928985894225,
+      "max_radius": 0.7860520509264007,
+      "epsilon": 0.005,
+      "phase_sign": -1,
+      "initial_gap": 0.017186308038952713,
+      "first_pass_gain": -0.03409813783208304,
+      "gain_over_epsilon": -6.819627566416608,
+      "first_exit_gap": -0.051284445871035755,
+      "linear_gain": -0.03437261607790534,
+      "residual_over_epsilon_squared": 10.979129832891786
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.3975281094067102,
+        "U": 0.0012746269658649493,
+        "r": 0.6,
+        "v": -0.7085145468844284,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6280854247588035,
+        "radius": 0.4016843141106698,
+        "source_speed": 0.006406196373192271,
+        "tracer_speed": 1.2812735541755247,
+        "outward": true,
+        "energy": -1.4394765725998582
+      },
+      "crossings": [
+        {
+          "time": 0.21216368057017213,
+          "radius": 0.39840616685259767,
+          "source_speed": 0.006624688234779502,
+          "tracer_speed": -1.2787324743978203,
+          "outward": false,
+          "energy": -1.4567813462044792
+        },
+        {
+          "time": 0.6280854247588035,
+          "radius": 0.4016843141106698,
+          "source_speed": 0.006406196373192271,
+          "tracer_speed": 1.2812735541755247,
+          "outward": true,
+          "energy": -1.4394765725998582
+        }
+      ],
+      "energy_work_error": 3.7391340024228725e-12,
+      "source_energy_error": 4.440892098500626e-16,
+      "min_radius": 0.1532185878873656,
+      "max_radius": 0.8682609848480942,
+      "epsilon": 0.0025,
+      "phase_sign": 1,
+      "initial_gap": 0.008593154019476357,
+      "first_pass_gain": 0.017304773604496226,
+      "gain_over_epsilon": 6.9219094417984905,
+      "first_exit_gap": 0.00871161958501987,
+      "linear_gain": 0.01718630803895267,
+      "residual_over_epsilon_squared": 18.954490486969288
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.40247189059328986,
+        "U": -0.0012746269658649493,
+        "r": 0.6,
+        "v": -0.7085145468844284,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6278541169575138,
+        "radius": 0.39838558527948764,
+        "source_speed": -0.006407020359628807,
+        "tracer_speed": 1.2653459148709332,
+        "outward": true,
+        "energy": -1.4738984990617041
+      },
+      "crossings": [
+        {
+          "time": 0.20962940872185573,
+          "radius": 0.4016330200824275,
+          "source_speed": -0.006397717753528587,
+          "tracer_speed": -1.2678677935693985,
+          "outward": false,
+          "energy": -1.4567813465177015
+        },
+        {
+          "time": 0.6278541169575138,
+          "radius": 0.39838558527948764,
+          "source_speed": -0.006407020359628807,
+          "tracer_speed": 1.2653459148709332,
+          "outward": true,
+          "energy": -1.4738984990617041
+        }
+      ],
+      "energy_work_error": 3.2667363362992585e-09,
+      "source_energy_error": 4.440892098500626e-16,
+      "min_radius": 0.15388423589991226,
+      "max_radius": 0.821809744220441,
+      "epsilon": 0.0025,
+      "phase_sign": -1,
+      "initial_gap": 0.008593154019476357,
+      "first_pass_gain": -0.017117152857349716,
+      "gain_over_epsilon": -6.846861142939886,
+      "first_exit_gap": -0.025710306876826072,
+      "linear_gain": -0.01718630803895267,
+      "residual_over_epsilon_squared": 11.064829056472435
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.3987640547033551,
+        "U": 0.0006373134829324746,
+        "r": 0.6,
+        "v": -0.7145530191429629,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6263215153104028,
+        "radius": 0.40082788006256914,
+        "source_speed": 0.003219351165880491,
+        "tracer_speed": 1.28069972937821,
+        "outward": true,
+        "energy": -1.4438615906613186
+      },
+      "crossings": [
+        {
+          "time": 0.21045856204864302,
+          "radius": 0.399194580348982,
+          "source_speed": 0.0032735979290759373,
+          "tracer_speed": -1.2794335755313133,
+          "outward": false,
+          "energy": -1.4524847691946636
+        },
+        {
+          "time": 0.6263215153104028,
+          "radius": 0.40082788006256914,
+          "source_speed": 0.003219351165880491,
+          "tracer_speed": 1.28069972937821,
+          "outward": true,
+          "energy": -1.4438615906613186
+        }
+      ],
+      "energy_work_error": 1.3010269944713215e-12,
+      "source_energy_error": 4.440892098500626e-16,
+      "min_radius": 0.15320979152625833,
+      "max_radius": 0.8627159591727094,
+      "epsilon": 0.00125,
+      "phase_sign": 1,
+      "initial_gap": 0.004296577009738067,
+      "first_pass_gain": 0.008623178533297526,
+      "gain_over_epsilon": 6.898542826638021,
+      "first_exit_gap": 0.004326601523559459,
+      "linear_gain": 0.008593154019476334,
+      "residual_over_epsilon_squared": 19.215688845563015
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.40123594529664497,
+        "U": -0.0006373134829324746,
+        "r": 0.6,
+        "v": -0.7145530191429629,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6262150236482663,
+        "radius": 0.3991895646839065,
+        "source_speed": -0.0032193653253583597,
+        "tracer_speed": 1.2727300773089436,
+        "outward": true,
+        "energy": -1.4610605695045575
+      },
+      "crossings": [
+        {
+          "time": 0.20918921896415724,
+          "radius": 0.40081516204422724,
+          "source_speed": -0.0032168542453062414,
+          "tracer_speed": -1.273991392728974,
+          "outward": false,
+          "energy": -1.452484769194863
+        },
+        {
+          "time": 0.6262150236482663,
+          "radius": 0.3991895646839065,
+          "source_speed": -0.0032193653253583597,
+          "tracer_speed": 1.2727300773089436,
+          "outward": true,
+          "energy": -1.4610605695045575
+        }
+      ],
+      "energy_work_error": 1.5999059715943176e-12,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1535445222812671,
+      "max_radius": 0.8395425425552361,
+      "epsilon": 0.00125,
+      "phase_sign": -1,
+      "initial_gap": 0.004296577009738067,
+      "first_pass_gain": -0.008575800309941428,
+      "gain_over_epsilon": -6.8606402479531425,
+      "first_exit_gap": -0.012872377319679495,
+      "linear_gain": -0.008593154019476334,
+      "residual_over_epsilon_squared": 11.106374102339833
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.39938202735167755,
+        "U": 0.0003186567414662373,
+        "r": 0.6,
+        "v": -0.7175531995441602,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6254570552396456,
+        "radius": 0.4004104015818298,
+        "source_speed": 0.0016136419683719602,
+        "tracer_speed": 1.280398206451435,
+        "outward": true,
+        "energy": -1.4460323473605035
+      },
+      "crossings": [
+        {
+          "time": 0.20960864120487405,
+          "radius": 0.399595193719976,
+          "source_speed": 0.0016271564683132825,
+          "tracer_speed": -1.2797662362642834,
+          "outward": false,
+          "energy": -1.4503364806898789
+        },
+        {
+          "time": 0.6254570552396456,
+          "radius": 0.4004104015818298,
+          "source_speed": 0.0016136419683719602,
+          "tracer_speed": 1.280398206451435,
+          "outward": true,
+          "energy": -1.4460323473605035
+        }
+      ],
+      "energy_work_error": 2.526961279114559e-12,
+      "source_energy_error": 8.881784197001252e-16,
+      "min_radius": 0.15320843728356293,
+      "max_radius": 0.8599476009194611,
+      "epsilon": 0.000625,
+      "phase_sign": 1,
+      "initial_gap": 0.0021482885048691447,
+      "first_pass_gain": 0.004304133329243731,
+      "gain_over_epsilon": 6.88661332678997,
+      "first_exit_gap": 0.0021558448243745865,
+      "linear_gain": 0.004296577009738167,
+      "residual_over_epsilon_squared": 19.344177934244033
+    },
+    {
+      "method": "DOP853",
+      "rtol": 2e-13,
+      "max_step": 0.003,
+      "initial": {
+        "R": 0.4006179726483225,
+        "U": -0.0003186567414662373,
+        "r": 0.6,
+        "v": -0.7175531995441602,
+        "J": 0.1
+      },
+      "frozen": null,
+      "escape_time": null,
+      "first_exit": {
+        "time": 0.6254060460160147,
+        "radius": 0.39959395593952035,
+        "source_speed": -0.001613621446961337,
+        "tracer_speed": 1.2764120782469808,
+        "outward": true,
+        "energy": -1.4546287109822948
+      },
+      "crossings": [
+        {
+          "time": 0.20897344166268095,
+          "radius": 0.4004072351348281,
+          "source_speed": -0.0016129707957121377,
+          "tracer_speed": -1.2770428338879465,
+          "outward": false,
+          "energy": -1.4503364807050096
+        },
+        {
+          "time": 0.6254060460160147,
+          "radius": 0.39959395593952035,
+          "source_speed": -0.001613621446961337,
+          "tracer_speed": 1.2764120782469808,
+          "outward": true,
+          "energy": -1.4546287109822948
+        }
+      ],
+      "energy_work_error": 1.256181833900194e-10,
+      "source_energy_error": 6.661338147750939e-16,
+      "min_radius": 0.1533775532374056,
+      "max_radius": 0.8483740607053876,
+      "epsilon": 0.000625,
+      "phase_sign": -1,
+      "initial_gap": 0.0021482885048691447,
+      "first_pass_gain": -0.004292230292547661,
+      "gain_over_epsilon": -6.867568468076257,
+      "first_exit_gap": -0.0064405187974168054,
+      "linear_gain": -0.004296577009738167,
+      "residual_over_epsilon_squared": 11.127596007696194
+    }
+  ],
+  "scope": "Floating ODE controls only; a negative first-pass gap is not all-future retention."
+}

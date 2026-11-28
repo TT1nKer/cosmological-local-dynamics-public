@@ -1,0 +1,38 @@
+[
+  {
+    "labels": 256,
+    "velocity_nodes_per_axis": 5,
+    "zero_weight_endpoint_probes": true,
+    "dt": 0.0005,
+    "horizon": 2.6,
+    "source_min_radius": 0.34580448369821654,
+    "source_max_radius": 0.45312234898493803,
+    "gross_plus_sampled_quadrature": 0.027995434560128832,
+    "gross_minus_sampled_quadrature": 0.026408396344890686,
+    "max_energy_drift": 1.5918655393853953e-08,
+    "scope": "Numerical affine-label/discrete-velocity field; sampled current quadrature is not a certificate.",
+    "name": "medium",
+    "certified_count": 1241,
+    "certified_crossings": 0,
+    "max_certified_radius": 0.7824873426372426,
+    "all_tracer_crossings": 1560
+  },
+  {
+    "labels": 512,
+    "velocity_nodes_per_axis": 7,
+    "zero_weight_endpoint_probes": true,
+    "dt": 0.00025,
+    "horizon": 2.6,
+    "source_min_radius": 0.34582731825053276,
+    "source_max_radius": 0.453105547323523,
+    "gross_plus_sampled_quadrature": 0.028001301484336806,
+    "gross_minus_sampled_quadrature": 0.026414953822062263,
+    "max_energy_drift": 7.90042575804506e-09,
+    "scope": "Numerical affine-label/discrete-velocity field; sampled current quadrature is not a certificate.",
+    "name": "fine",
+    "certified_count": 1241,
+    "certified_crossings": 0,
+    "max_certified_radius": 0.7824888704570159,
+    "all_tracer_crossings": 1560
+  }
+]

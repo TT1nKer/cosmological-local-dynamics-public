@@ -1,0 +1,79 @@
+{
+  "heyl-readme": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/926/132/ReadMe",
+    "sha256": "6dc4dfab24e5f5a1f0aefae40b8652a5c48495dcff43592c9856e0a3a6e07915",
+    "bytes": 7113
+  },
+  "heyl-table5.dat": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/926/132/table5.dat",
+    "sha256": "891bb4da043a62144212fe098cf5c5c945116d54f5833db65b03cee14aaa9eae",
+    "bytes": 40749
+  },
+  "vaher-readme": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/679/A105/ReadMe",
+    "sha256": "048affdb07f93ebc2b7a5fbe404f5a8fa38fea75814291f15cff5ce640c33658",
+    "bytes": 4642
+  },
+  "vaher-table4.dat": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/679/A105/table4.dat",
+    "sha256": "84bb7350a511b40f0ac0a40a8d77de4007fbd496b562443dd06b092379a7b2cb",
+    "bytes": 350930
+  },
+  "spline_nodes_intensity.fits": {
+    "url": "https://raw.githubusercontent.com/jmpatric-cmu/Uniform-Modelling-Thirteen-Streams/27b9e2da077cb06af9d730c5efc6f292d3d6965d/Cubic%20Splines/spline_nodes_intensity.fits",
+    "sha256": "6533d0561528a80fd28b658156517743b992b554e0506362c9c03aee8a24c1df",
+    "bytes": 17280
+  },
+  "rotation_matrices.fits": {
+    "url": "https://raw.githubusercontent.com/jmpatric-cmu/Uniform-Modelling-Thirteen-Streams/27b9e2da077cb06af9d730c5efc6f292d3d6965d/Rotation%20Matrices/rotation_matrices.fits",
+    "sha256": "00aeb26dbe380ecd26781e9d5c0967338ec4925fb13d040cec5a303b3d31ad19",
+    "bytes": 8640
+  },
+  "stream_track_pal_5_trailing.fits": {
+    "url": "https://raw.githubusercontent.com/jmpatric-cmu/Uniform-Modelling-Thirteen-Streams/27b9e2da077cb06af9d730c5efc6f292d3d6965d/Stream%20Tracks/stream_track_pal_5_trailing.fits",
+    "sha256": "0dfafe1342d21f8fe19d94a89fc4d2e156a44f6ef7557fbaa922818a483bd38d",
+    "bytes": 14400
+  },
+  "spline_nodes_sigma.fits": {
+    "url": "https://raw.githubusercontent.com/jmpatric-cmu/Uniform-Modelling-Thirteen-Streams/27b9e2da077cb06af9d730c5efc6f292d3d6965d/Cubic%20Splines/spline_nodes_sigma.fits",
+    "sha256": "a503f62719c55edd54f8e88fe9a3af738cf033efe282a721fbccc776676dd98e",
+    "bytes": 14400
+  },
+  "spline_nodes_phi_2.fits": {
+    "url": "https://raw.githubusercontent.com/jmpatric-cmu/Uniform-Modelling-Thirteen-Streams/27b9e2da077cb06af9d730c5efc6f292d3d6965d/Cubic%20Splines/spline_nodes_phi_2.fits",
+    "sha256": "81c76541ebd54dbb492d131a9380799584c6659a1bdaf6c9cb6a9c8b04bff61c",
+    "bytes": 14400
+  },
+  "final_NGC_2451A.fits": {
+    "url": "https://arxiv.org/src/2110.04296v1/anc/catalogues/final_NGC_2451A.fits",
+    "sha256": "c3f9e939f5766f32ae7df3d04dc2daa35d20395e1ad98cdab790b6765fc3f5b4",
+    "bytes": 414720,
+    "archive": "https://arxiv.org/src/2110.04296v1",
+    "member": "anc/catalogues/final_NGC_2451A.fits",
+    "archive_sha256": "5bc9da763e762b87a80b4d2a24a3d95be710c89d7d7a0666d8a073cbdda4a3ae"
+  },
+  "final_alpha_Persei_cluster.fits": {
+    "url": "https://arxiv.org/src/2110.04296v1/anc/catalogues/final_alpha_Persei_cluster.fits",
+    "sha256": "c2479a86c5dca2e279c3f6f2560ee40b8df8ceab757fcb514617ef7ae48e0e44",
+    "bytes": 878400,
+    "archive": "https://arxiv.org/src/2110.04296v1",
+    "member": "anc/catalogues/final_alpha_Persei_cluster.fits",
+    "archive_sha256": "5bc9da763e762b87a80b4d2a24a3d95be710c89d7d7a0666d8a073cbdda4a3ae"
+  },
+  "final_IC_2602.fits": {
+    "url": "https://arxiv.org/src/2110.04296v1/anc/catalogues/final_IC_2602.fits",
+    "sha256": "8e5bee06ea716bda26cc6de0891f915916de56b7422e0c9a9affe850b7e8bbf4",
+    "bytes": 567360,
+    "archive": "https://arxiv.org/src/2110.04296v1",
+    "member": "anc/catalogues/final_IC_2602.fits",
+    "archive_sha256": "5bc9da763e762b87a80b4d2a24a3d95be710c89d7d7a0666d8a073cbdda4a3ae"
+  },
+  "final_IC_2391.fits": {
+    "url": "https://arxiv.org/src/2110.04296v1/anc/catalogues/final_IC_2391.fits",
+    "sha256": "3474dc94a958d7d2259f6df1cd6eb124476cfffd17b76123d676314214c811f6",
+    "bytes": 244800,
+    "archive": "https://arxiv.org/src/2110.04296v1",
+    "member": "anc/catalogues/final_IC_2391.fits",
+    "archive_sha256": "5bc9da763e762b87a80b4d2a24a3d95be710c89d7d7a0666d8a073cbdda4a3ae"
+  }
+}

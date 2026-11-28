@@ -1,0 +1,33 @@
+{
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "flint": "0.9.0",
+  "elapsed_seconds": 73.16162549999717,
+  "source_sha256": {
+    "src/cosmolocal/energy_bootstrap.py": "4d5046b9adf911bb079d763853c3c156c35ea70e09321a9e779b535638bf0911",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59",
+    "src/cosmolocal/classical_comparison.py": "e89c0af698e35bb0ad0c5faa35d24f58f50c5a3da755ab1a2d7d1ec5ae0fe814",
+    "scripts/run_energy_bootstrap.py": "7adb064fd52b047fc73e5e379c29264ba690edff5148e413141aaddf84b1613b",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a"
+  },
+  "output_sha256": {
+    "coarse_2.4_source.json": "999e2ec3cf7bd8066fe7460626a3ef5e2f60486cd9701b039c7aee6c3781005a",
+    "main_2.4_source.json": "82ba9a244350b11a91ec18f419c5d34b93f6d1232be37c474be678d49de1f397",
+    "precision_2.4_source.json": "df8eb2696d3c12e37795773b9e175ac46194ff4827ddb091c623ddedb3bc1671",
+    "fine_2.4_source.json": "e2e3ebd5da7234e942378191187137a3b1a73166522a2eb759fa6d30948f3280",
+    "extended_2.6_source.json": "93acd4b787f4df428cb54d9c1700cfc60881825fc2e77052d9531485f4b1ae0d",
+    "fine_2.6_source.json": "a084fcac18de9b2ecb7df4c2889e3866f9e1866c03ba957acd7bd31553f65d81",
+    "rejected_2.7_source.json": "81fb0686a93be8fec6f76827905a2dd46846bc630ea3f91a37d1b8d0e9ddc597",
+    "rejected_wide_annulus_source.json": "1e999a616f069af3be6bd3f616517f4757853ca886eb85d3d8d99dfd0e2d6e4c",
+    "rejected_double_kick_source.json": "137040a0abc16c8354f5136b4ec19ee9272c24a267804943630c50cf62363b80",
+    "matched_1_source.json": "8379a9a960c8a780a5278c56af909dbd176989eae8c0e30148965807ed9cda9d",
+    "matched_.25_source.json": "152eabeac748a63fc08b9db7a978cf68c506406ccdf2a79c6eba723f9a2eee1f",
+    "sources.json": "25c84a5a5187f8bce022135062304767ff4e8e8e08231e0984e7a688d2b6e66a",
+    "main_2.4_r512_states.csv": "476abba3e60ed19cfcb59752e7a9df76c0bee77b1ee808c1afee60f883d32a51",
+    "main_2.4_r2048_states.csv": "e55f559bc62aa16214b5ba4967da80de45a97dd41af0ce83810ba41025a4dfef",
+    "extended_2.6_r2048_states.csv": "cea4554250841f1372d781dc87e16af94f3e2733e321f5be3bc250f5aebab7fb",
+    "matched_1_r2048_states.csv": "f591e66b4831025fb23a201f511df859a0bfcb8a67912d2a43de3ae85b71c43d",
+    "classification_science.json": "7824211f54ad849c71e2d7aadd899b3083705d03b239f427f9cdb1097e96e88a"
+  },
+  "scope": "Whole-label/norm Arb enclosures. No trajectory input; optimization exploration excluded."
+}

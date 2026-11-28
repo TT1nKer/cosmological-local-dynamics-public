@@ -1,0 +1,14 @@
+scenario,all_future,states,linear,nonlinear,gained,lost
+finite_isolated,False,1024,878,878,0,0
+finite_far_equal,False,1024,876,876,0,0
+finite_near_equal,False,1024,830,830,0,0
+finite_near_massive,False,1024,793,797,4,0
+finite_near_equal_long,False,1024,658,676,18,0
+finite_uncertain_equal,False,1024,738,739,1,0
+finite_evolving_equal,False,1024,311,314,3,0
+future_isolated,True,1024,874,874,0,0
+future_prescribed_near,True,1024,859,859,0,0
+future_pair_near,True,1024,858,858,0,0
+future_pair_massive,True,1024,843,844,1,0
+future_pair_uncertain,True,1024,768,768,0,0
+future_slow_recession,True,1024,739,744,5,0

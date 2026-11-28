@@ -1,0 +1,15 @@
+{
+  "source_sha256": "e3b7ba6a8cef02a30ff4c5b5f6820db57bacf1b2d5dbb7b27e0eebc9cd23ff2a",
+  "input_sha256": {
+    "interval_runs.json": "3ff10f53bbc7b1100346c8e674021e1a9f2945044ed1e0c5deb88a3b5b342f1d",
+    "fine_timeseries.csv": "22c4bbb93b5580e5f0ec1b0d663719e7e8e7f9b5ba3a9b071595e18632f63f0c",
+    "flux_fine.csv": "b0d07da523e17e41fd491aaf4890ef149445b1ad0f8d780712f3caa3ec7f809d",
+    "flux_controls.json": "8bfa73503ff3ede6ea8a354f4bb9198240c3ebed48f32b1003f80ec8209dda4e"
+  },
+  "prior_input_sha256": "bbd1bad2f7f25b8653eab471f4c797bbb2471ca6b65921974cafff0575e63aca",
+  "output_sha256": {
+    "figures/warm_volterra.png": "8224854ea12fe9396070e3756c0bfb2b71f342f8e5531894a0c072b35d21f105",
+    "figures/warm_volterra.svg": "365795a2ac85383be4354d29ba3f7994f88f013a983ce7e7bfe4722fba28107a",
+    "results/warm_volterra/analysis.json": "4ac9eb2e425dbbf83afbd6c1861ced1d26aa7409ae92eb8306b55b3585bed234"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "first_tool_exit_code": 143,
+  "first_run_final_summary_and_figures_present": true,
+  "first_exit_cause": "unknown",
+  "rerun_subprocess_returncode": 0,
+  "summary_equal_except_runtime": true,
+  "data_hashes_identical": true,
+  "data_sha256": {
+    "ball_validation.jsonl": "6187511a5c5c9f3dc74d223f414484a74b347262a1bfab769ab78ce90fc39143",
+    "certificates.csv": "9b995d457c4c9a2b51ef1d50d719748ea31504bd494bddb338e22b41a5a8ed24",
+    "counterexample_trajectories.csv": "75f4774cbd3562c35ce6a19f194b4447daf1078af6efb9ab1027689b0aab9293",
+    "counterexamples.csv": "654905a693941194ef05dc9e2f1d61d6b019ab56207af28efd0616a7914c0ffd",
+    "coverage.csv": "e22161222ae8c9038593882e7e208683e7bc13f5e13fb98cc599174c978937b9",
+    "independent_radial_controls.csv": "4399d2027a4ea30b39ba82d6bcf6179fb4be5171e7b7eb8ec969b7acbcdccf25",
+    "lost_label_challenges.csv": "42af8de818b8db84fc9a51330ca2c9694d3c89d71d112b1da13586583e9ee49d",
+    "positive_challenges.csv": "aec727b1faf649f736b6894f6dbfcb223dda2eaa8b7380a795e0ed3cee2769cb",
+    "terminal_certificates.json": "c60196523f594a1c16b653e2f521aed1ccde95f465fa622cc9e24e0afeaf6785"
+  },
+  "duplicate_run_not_counted_as_new_samples": true,
+  "source_change_between_runs": "Removed a dead conditional in the summary barrier-radius expression; same returned value."
+}

@@ -1,0 +1,28 @@
+{
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "flint": "0.9.0",
+  "elapsed_seconds": 87.00786647500354,
+  "source_sha256": {
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a",
+    "src/cosmolocal/warm_shells.py": "b38a974a2d0ef7a29e94c49637a4b764d53c2c5e1cd59a451986329871ae7d51",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "output_sha256": {
+    "interval_runs.json": "bbd1bad2f7f25b8653eab471f4c797bbb2471ca6b65921974cafff0575e63aca",
+    "transport_scan.csv": "e2324f22066093af83d1430a7e8f3d66340a8de95595bcb6491ce8bba4c7d4b8",
+    "warm_coarse_timeseries.csv": "cf0b7be6dafa93b1efe7766651bbe7c40dd80443d7b69ea851dd3d426d4a2552",
+    "warm_coarse_tracers.csv": "783e3193acb66087aa5adfb6ed0790cfb36a57d60871ca4bfea6d1bf2ac82531",
+    "warm_medium_timeseries.csv": "84d1b9515c41aead0df19bb779bcacf50d3207b764cf59cb365e39b5677ea0ae",
+    "warm_medium_tracers.csv": "6a77430e7fb433e7b0a60518a1fa3a3d3296f171e35656e5443416b2d6c41576",
+    "warm_dt_control_timeseries.csv": "5540b42a3f3ea6ba4cfca3c78b573d0af57216f803d36762bf9729b0ace884c3",
+    "warm_dt_control_tracers.csv": "5ffa947db2548d257dd3310f58580ff6df382f4251f8f813ae435a8c4d769194",
+    "warm_fine_timeseries.csv": "abf17695e84b4a310bf48b4ac2c4ee72389be133073e27a86bf2513b0f322bd1",
+    "warm_fine_tracers.csv": "2c14b00d6456b5586b1f774ceafbe4a1f0042f17a4ed28dd62a3173af6f06d75",
+    "long_coarse_timeseries.csv": "a73c66d01e7d48788538fb0a6249ff4ee029fa8a00297af5900d62917e31b74f",
+    "long_medium_timeseries.csv": "d4bf9a6baaccf067a2ff367ba52c6f8c8c68abd5c2b98aee8f0940626561198c",
+    "numerical_controls.json": "6cfd8a549af4d98456d26649b76e2d2e6cc720fda6e1512ca99e34dfad02de1b"
+  },
+  "certificate_inputs": "Analytic model and decimal widths only; numerical controls are never proof inputs."
+}

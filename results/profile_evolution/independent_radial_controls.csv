@@ -1,0 +1,7 @@
+id,history,exit_agreement,max_radius_difference,end_time_difference
+431,early,True,1.4371837053772651e-13,0.0
+431,late,True,1.479372180313021e-13,0.0
+431,closed,True,1.9739765377835283e-13,0.0
+43,early,True,4.714880263989585e-09,0.0
+43,late,True,5.890743615122318e-09,0.0
+43,closed,True,5.5972248502733635e-09,0.0

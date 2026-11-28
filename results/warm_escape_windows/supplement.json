@@ -1,0 +1,48 @@
+{
+  "reason": "Warm-only background is comparable to the imposed impulse at the larger primary widths.",
+  "template": "cold A work plus fine unforced s=0.0003 work times (s/0.0003)^2 times baseline epsilon / test epsilon. Transfer to fourfold coherent amplitude with twice the width is a prospective test.",
+  "predictions": {
+    "1x_0.0022": {
+      "counts": [
+        0,
+        97
+      ],
+      "maxima": [
+        0.3273942302749255,
+        0.6060108522685317
+      ]
+    },
+    "1x_0.0024": {
+      "counts": [
+        8,
+        87
+      ],
+      "maxima": [
+        0.40296364914170835,
+        0.6388377731281326
+      ]
+    },
+    "4x_0.0044": {
+      "counts": [
+        0,
+        97
+      ],
+      "maxima": [
+        0.3273942302749255,
+        0.6060108522685317
+      ]
+    },
+    "4x_0.0048": {
+      "counts": [
+        8,
+        87
+      ],
+      "maxima": [
+        0.40296364914170835,
+        0.6388377731281326
+      ]
+    }
+  },
+  "comparison": "Qualitative transfer uses window 17 closed at the lower width, open at the upper, with window 25 open. Report integer errors too.",
+  "jeans_test": "At fixed initial density and radial velocity law for s=0.003 and 0.01, adjust tangential support for instantaneous spherical Jeans pressure balance; use the same full-field windows and controls. This tests sensitivity to preparation. It does not guarantee a stationary warm distribution."
+}

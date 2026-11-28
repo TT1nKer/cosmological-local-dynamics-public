@@ -1,0 +1,3212 @@
+{
+  "method": "For every observed nominal sightline, set a_ref=.1 comoving P=0 and shoot its initial comoving position so the negative registered expansion pulse ends exactly at the measured present position. Reuse that identical initial position and zero momentum for the positive pulse. Both past integrations include full differential forces of IC 342, Cen A and M81, and all excess masses grow with a_ref. Pass the two full (position, velocity) endpoints into the same future classifier (fixed softened host mass, receding neighbors, shared LCDM future), at the same mass as the past. Lower mass selected from the separate post-hoc And XVIII common-launch experiment. No velocity was used to tune this cold solution. Labels are numerical evaluations of sufficient future bounds.",
+  "inputs": [
+    "results/group_flow/galaxies.json",
+    "results/escape_edge/edge_updates.json"
+  ],
+  "scope": "32 nominal directions with HIZSS collapsed. And XVIII and Aquarius (DDO 210) use the short targeted measurement where indicated in edge_updates. Radial velocities refer to the measured heliocentric line of sight in each model; sigma residuals use instrument error only, omitting intrinsic scatter. Sightline offsets refer to the same rounded catalog direction in each case. This finite selection is not exhaustive over distances, angular coordinates, mass models or initial states.",
+  "updated_distances": {
+    "Andromeda XVIII": "INT 2026",
+    "Aquarius (DDO 210)": "Higgs 2021"
+  },
+  "observer_motion_galactic_kms": [
+    -12.710789423572677,
+    317.29102922440507,
+    -35.60536489796145
+  ],
+  "horizon_H0": 25.0,
+  "result": [
+    {
+      "mass_1e12": 2.0,
+      "rows": [
+        {
+          "name": "Leo A",
+          "distance_mpc": 0.798,
+          "observed_vhel_kms": 22.3,
+          "vhel_error_kms": 2.9,
+          "cold_launch_q_mpc": [
+            -0.7458234239514734,
+            -1.1810990813675664,
+            1.65344959195784
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.27730284086912454,
+              -0.45290068996324795,
+              0.7763678977733338
+            ],
+            "velocity_group_kms": [
+              7.599287213556533,
+              13.450856662002643,
+              -5.120724845464987
+            ],
+            "sky_offset_arcsec": 1.562183736326844e-08,
+            "distance_offset_mpc": -1.7152945730458669e-13,
+            "predicted_heliocentric_vlos_kms": 66.18803446666853,
+            "vlos_residual_kms": 43.88803446666853,
+            "vlos_residual_spectroscopic_sigma": 15.13380498850639,
+            "fate": "retained",
+            "witness_time_H0": 0.984
+          },
+          "plus": {
+            "position_mpc": [
+              -0.27942326503636633,
+              -0.4563798520585083,
+              0.7808901317569173
+            ],
+            "velocity_group_kms": [
+              7.335814108936927,
+              13.004693350047678,
+              -4.442752425213752
+            ],
+            "sky_offset_arcsec": 702.1589644633244,
+            "distance_offset_mpc": 0.0054425686834411735,
+            "predicted_heliocentric_vlos_kms": 67.94470831433989,
+            "vlos_residual_kms": 45.644708314339894,
+            "vlos_residual_spectroscopic_sigma": 15.739554591151688,
+            "fate": "retained",
+            "witness_time_H0": 0.984
+          }
+        },
+        {
+          "name": "Tucana",
+          "distance_mpc": 0.887,
+          "observed_vhel_kms": 194.0,
+          "vhel_error_kms": 4.3,
+          "cold_launch_q_mpc": [
+            0.9182964158720631,
+            -1.008029453600187,
+            -1.0780738250015618
+          ],
+          "minus": {
+            "position_mpc": [
+              0.6674263191890542,
+              -0.6735184325625005,
+              -0.5087973538990981
+            ],
+            "velocity_group_kms": [
+              23.49887041818325,
+              -20.510004666989623,
+              -1.0982394769276955
+            ],
+            "sky_offset_arcsec": 1.6948544322728326e-08,
+            "distance_offset_mpc": -1.3888890038060708e-13,
+            "predicted_heliocentric_vlos_kms": 132.0708937199926,
+            "vlos_residual_kms": -61.9291062800074,
+            "vlos_residual_spectroscopic_sigma": -14.402117739536607,
+            "fate": "escaped",
+            "witness_time_H0": 9.6
+          },
+          "plus": {
+            "position_mpc": [
+              0.6690751511937639,
+              -0.6754575303403537,
+              -0.5114453964495973
+            ],
+            "velocity_group_kms": [
+              23.774110390111872,
+              -20.80269038055511,
+              -1.3935400363485606
+            ],
+            "sky_offset_arcsec": 128.12207204767697,
+            "distance_offset_mpc": 0.003631263355679648,
+            "predicted_heliocentric_vlos_kms": 132.71783175841614,
+            "vlos_residual_kms": -61.28216824158386,
+            "vlos_residual_spectroscopic_sigma": -14.25166703292648,
+            "fate": "escaped",
+            "witness_time_H0": 8.736
+          }
+        },
+        {
+          "name": "WLM",
+          "distance_mpc": 0.933,
+          "observed_vhel_kms": -130.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            0.3815933637276985,
+            0.03666336636073179,
+            -1.6750799559426475
+          ],
+          "minus": {
+            "position_mpc": [
+              0.25273989559765864,
+              -0.0558708734532061,
+              -0.7509191758693485
+            ],
+            "velocity_group_kms": [
+              0.7943279485394333,
+              -6.132097364727025,
+              23.601086417411537
+            ],
+            "sky_offset_arcsec": 4.982454158380364e-08,
+            "distance_offset_mpc": -4.533040609544514e-13,
+            "predicted_heliocentric_vlos_kms": -144.43325582412575,
+            "vlos_residual_kms": -14.433255824125752,
+            "vlos_residual_spectroscopic_sigma": -14.433255824125752,
+            "fate": "retained",
+            "witness_time_H0": 0.672
+          },
+          "plus": {
+            "position_mpc": [
+              0.25390106563222065,
+              -0.055652341191109865,
+              -0.7564549410698566
+            ],
+            "velocity_group_kms": [
+              1.0768611036169262,
+              -6.166626514016607,
+              22.64416459159084
+            ],
+            "sky_offset_arcsec": 335.90037287635175,
+            "distance_offset_mpc": 0.005451491407636788,
+            "predicted_heliocentric_vlos_kms": -143.07352906329297,
+            "vlos_residual_kms": -13.073529063292966,
+            "vlos_residual_spectroscopic_sigma": -13.073529063292966,
+            "fate": "retained",
+            "witness_time_H0": 0.672
+          }
+        },
+        {
+          "name": "Sagittarius dIrr",
+          "distance_mpc": 1.067,
+          "observed_vhel_kms": -78.5,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            1.8865505845375534,
+            0.5881845639894756,
+            -0.00827096140594866
+          ],
+          "minus": {
+            "position_mpc": [
+              1.1440148540880548,
+              0.05731813891932247,
+              -0.15535061604240952
+            ],
+            "velocity_group_kms": [
+              29.185735546686324,
+              -21.647037696943432,
+              -14.003829302073733
+            ],
+            "sky_offset_arcsec": 1.1716779947704016e-08,
+            "distance_offset_mpc": -1.0125233984581428e-13,
+            "predicted_heliocentric_vlos_kms": -85.65863166710733,
+            "vlos_residual_kms": -7.158631667107329,
+            "vlos_residual_spectroscopic_sigma": -7.158631667107329,
+            "fate": "escaped",
+            "witness_time_H0": 7.176
+          },
+          "plus": {
+            "position_mpc": [
+              1.1478294543937475,
+              0.05939512972259763,
+              -0.15501150987000598
+            ],
+            "velocity_group_kms": [
+              29.6813670911245,
+              -21.492395173767306,
+              -14.021467394612255
+            ],
+            "sky_offset_arcsec": 314.82402117395503,
+            "distance_offset_mpc": 0.004039525926954779,
+            "predicted_heliocentric_vlos_kms": -85.33441900778016,
+            "vlos_residual_kms": -6.834419007780156,
+            "vlos_residual_spectroscopic_sigma": -6.834419007780156,
+            "fate": "escaped",
+            "witness_time_H0": 7.128
+          }
+        },
+        {
+          "name": "Aquarius (DDO 210)",
+          "distance_mpc": 0.9862794856312099,
+          "observed_vhel_kms": -142.2,
+          "vhel_error_kms": 1.8,
+          "cold_launch_q_mpc": [
+            1.6640613792587309,
+            0.7221333620488465,
+            -0.4610928411782201
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8872248709679305,
+              0.15989255100843516,
+              -0.3682702800639617
+            ],
+            "velocity_group_kms": [
+              4.453776063049072,
+              -18.95255651380552,
+              -11.042362454205382
+            ],
+            "sky_offset_arcsec": 2.2685506910495117e-08,
+            "distance_offset_mpc": -2.0583534876550402e-13,
+            "predicted_heliocentric_vlos_kms": -161.2615850929108,
+            "vlos_residual_kms": -19.061585092910803,
+            "vlos_residual_spectroscopic_sigma": -10.589769496061557,
+            "fate": "retained",
+            "witness_time_H0": 1.032
+          },
+          "plus": {
+            "position_mpc": [
+              0.8914875129339492,
+              0.16226731573466513,
+              -0.3692554489073181
+            ],
+            "velocity_group_kms": [
+              5.0826389858460885,
+              -18.738084143466065,
+              -11.264247702083448
+            ],
+            "sky_offset_arcsec": 361.010670689494,
+            "distance_offset_mpc": 0.0046675755952310105,
+            "predicted_heliocentric_vlos_kms": -160.59484841800995,
+            "vlos_residual_kms": -18.394848418009957,
+            "vlos_residual_spectroscopic_sigma": -10.219360232227753,
+            "fate": "retained",
+            "witness_time_H0": 1.032
+          }
+        },
+        {
+          "name": "NGC 3109",
+          "distance_mpc": 1.3,
+          "observed_vhel_kms": 403.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.715141841352753,
+            -2.0345560065891606,
+            1.1796846723386372
+          ],
+          "minus": {
+            "position_mpc": [
+              0.024213931047916727,
+              -1.4957784678542205,
+              0.6541590139606788
+            ],
+            "velocity_group_kms": [
+              37.84260277941604,
+              -74.99878494080929,
+              19.684795531608916
+            ],
+            "sky_offset_arcsec": 4.1463081254100555e-09,
+            "distance_offset_mpc": -1.2878587085651816e-14,
+            "predicted_heliocentric_vlos_kms": 372.713268600809,
+            "vlos_residual_kms": -30.286731399191012,
+            "vlos_residual_spectroscopic_sigma": -15.143365699595506,
+            "fate": "escaped",
+            "witness_time_H0": 5.5200000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              0.021288792983576738,
+              -1.4981191181652522,
+              0.6562698165467131
+            ],
+            "velocity_group_kms": [
+              37.61066959383294,
+              -75.23569365434192,
+              19.87024543718922
+            ],
+            "sky_offset_arcsec": 430.46354597364814,
+            "distance_offset_mpc": 0.003333340930959494,
+            "predicted_heliocentric_vlos_kms": 372.7589919143904,
+            "vlos_residual_kms": -30.24100808560962,
+            "vlos_residual_spectroscopic_sigma": -15.12050404280481,
+            "fate": "escaped",
+            "witness_time_H0": 5.5200000000000005
+          }
+        },
+        {
+          "name": "Antlia",
+          "distance_mpc": 1.349,
+          "observed_vhel_kms": 362.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.7117545984218924,
+            -2.076637174200964,
+            1.1706303483808131
+          ],
+          "minus": {
+            "position_mpc": [
+              0.03862197477866781,
+              -1.550427292265244,
+              0.6560071215806804
+            ],
+            "velocity_group_kms": [
+              39.63999962402647,
+              -80.02604703531141,
+              20.691692813077914
+            ],
+            "sky_offset_arcsec": 3.781429988965585e-09,
+            "distance_offset_mpc": -7.105427357601002e-15,
+            "predicted_heliocentric_vlos_kms": 380.48258979959724,
+            "vlos_residual_kms": 18.482589799597235,
+            "vlos_residual_spectroscopic_sigma": 9.241294899798618,
+            "fate": "escaped",
+            "witness_time_H0": 5.448
+          },
+          "plus": {
+            "position_mpc": [
+              0.03563818939137461,
+              -1.5526825550179206,
+              0.6580540846206596
+            ],
+            "velocity_group_kms": [
+              39.400314313170504,
+              -80.24830102065432,
+              20.867995905808616
+            ],
+            "sky_offset_arcsec": 433.2764260519955,
+            "distance_offset_mpc": 0.0031828475333273154,
+            "predicted_heliocentric_vlos_kms": 380.5175129093769,
+            "vlos_residual_kms": 18.517512909376876,
+            "vlos_residual_spectroscopic_sigma": 9.258756454688438,
+            "fate": "escaped",
+            "witness_time_H0": 5.448
+          }
+        },
+        {
+          "name": "Andromeda XVIII",
+          "distance_mpc": 1.17674,
+          "observed_vhel_kms": -337.2,
+          "vhel_error_kms": 1.4,
+          "cold_launch_q_mpc": [
+            -0.19289796767329528,
+            1.7368368165879677,
+            -0.6058456530732185
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.2675916327258467,
+              0.7180185591437975,
+              -0.19796013691869302
+            ],
+            "velocity_group_kms": [
+              -11.417334698403357,
+              -26.862322770541482,
+              15.629791302820768
+            ],
+            "sky_offset_arcsec": 1.098381195479254e-08,
+            "distance_offset_mpc": -4.134470543704083e-13,
+            "predicted_heliocentric_vlos_kms": -316.4508089914333,
+            "vlos_residual_kms": 20.749191008566697,
+            "vlos_residual_spectroscopic_sigma": 14.820850720404785,
+            "fate": "retained",
+            "witness_time_H0": 0.6960000000000001
+          },
+          "plus": {
+            "position_mpc": [
+              -0.2679929983960904,
+              0.7237326289712612,
+              -0.200147462838609
+            ],
+            "velocity_group_kms": [
+              -11.682545656256037,
+              -25.914228560971974,
+              15.32421063023555
+            ],
+            "sky_offset_arcsec": 352.0039751172625,
+            "distance_offset_mpc": 0.005791670117357706,
+            "predicted_heliocentric_vlos_kms": -315.63787030217117,
+            "vlos_residual_kms": 21.562129697828823,
+            "vlos_residual_spectroscopic_sigma": 15.401521212734874,
+            "fate": "retained",
+            "witness_time_H0": 0.6960000000000001
+          }
+        },
+        {
+          "name": "UGC 4879",
+          "distance_mpc": 1.361,
+          "observed_vhel_kms": -29.1,
+          "vhel_error_kms": 1.3,
+          "cold_launch_q_mpc": [
+            -1.1428510651627992,
+            -0.9474426690772543,
+            1.7830550422487426
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.7730892408793947,
+              -0.04827997531242549,
+              1.070581865029116
+            ],
+            "velocity_group_kms": [
+              -35.01812891356955,
+              40.9083496620068,
+              35.6037893764007
+            ],
+            "sky_offset_arcsec": 7.936793088991972e-09,
+            "distance_offset_mpc": -4.285460875053104e-14,
+            "predicted_heliocentric_vlos_kms": 10.81116023267277,
+            "vlos_residual_kms": 39.91116023267277,
+            "vlos_residual_spectroscopic_sigma": 30.70089248667136,
+            "fate": "escaped",
+            "witness_time_H0": 6.024
+          },
+          "plus": {
+            "position_mpc": [
+              -0.7746344922739369,
+              -0.05184227991606462,
+              1.0736934156681988
+            ],
+            "velocity_group_kms": [
+              -35.188495913026436,
+              40.64531984567331,
+              35.937676686687325
+            ],
+            "sky_offset_arcsec": 648.9306690342668,
+            "distance_offset_mpc": 0.0025281012526845448,
+            "predicted_heliocentric_vlos_kms": 11.998871968060541,
+            "vlos_residual_kms": 41.09887196806054,
+            "vlos_residual_spectroscopic_sigma": 31.614516898508107,
+            "fate": "escaped",
+            "witness_time_H0": 6.0
+          }
+        },
+        {
+          "name": "Sextans B",
+          "distance_mpc": 1.426,
+          "observed_vhel_kms": 304.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            -1.0113065856356882,
+            -1.732931402458676,
+            1.856608709170929
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.4279673957549879,
+              -1.135495818189392,
+              1.1311169283152347
+            ],
+            "velocity_group_kms": [
+              -0.4253956998033376,
+              -46.7410284629706,
+              40.971081140565424
+            ],
+            "sky_offset_arcsec": 1.5467246377576734e-09,
+            "distance_offset_mpc": -1.554312234475219e-14,
+            "predicted_heliocentric_vlos_kms": 258.0775091371229,
+            "vlos_residual_kms": -45.92249086287711,
+            "vlos_residual_spectroscopic_sigma": -45.92249086287711,
+            "fate": "escaped",
+            "witness_time_H0": 5.808
+          },
+          "plus": {
+            "position_mpc": [
+              -0.43034187032070453,
+              -1.1380810738965854,
+              1.1341656837395848
+            ],
+            "velocity_group_kms": [
+              -0.6347093928153791,
+              -47.00283953910932,
+              41.268703290137005
+            ],
+            "sky_offset_arcsec": 59.689506520220455,
+            "distance_offset_mpc": 0.004630955071988296,
+            "predicted_heliocentric_vlos_kms": 258.4905522271781,
+            "vlos_residual_kms": -45.509447772821886,
+            "vlos_residual_spectroscopic_sigma": -45.509447772821886,
+            "fate": "escaped",
+            "witness_time_H0": 5.784
+          }
+        },
+        {
+          "name": "Sextans A",
+          "distance_mpc": 1.432,
+          "observed_vhel_kms": 324.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.8890063103596849,
+            -1.857876884295625,
+            1.7700963181086595
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.2565149322989452,
+              -1.3157405658815757,
+              1.0626766347830743
+            ],
+            "velocity_group_kms": [
+              13.967267092562182,
+              -62.71740081875787,
+              37.79612977420419
+            ],
+            "sky_offset_arcsec": 2.2044440787751613e-09,
+            "distance_offset_mpc": -1.176836406102666e-14,
+            "predicted_heliocentric_vlos_kms": 305.3232883986373,
+            "vlos_residual_kms": -18.676711601362683,
+            "vlos_residual_spectroscopic_sigma": -9.338355800681342,
+            "fate": "escaped",
+            "witness_time_H0": 5.6160000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              -0.2590799782065848,
+              -1.3180682922610036,
+              1.0656071973221746
+            ],
+            "velocity_group_kms": [
+              13.74815866405602,
+              -62.95183662934431,
+              38.071394077296425
+            ],
+            "sky_offset_arcsec": 203.73117371387565,
+            "distance_offset_mpc": 0.004310381614245129,
+            "predicted_heliocentric_vlos_kms": 305.5341877747042,
+            "vlos_residual_kms": -18.465812225295792,
+            "vlos_residual_spectroscopic_sigma": -9.232906112647896,
+            "fate": "escaped",
+            "witness_time_H0": 5.6160000000000005
+          }
+        },
+        {
+          "name": "Leo P",
+          "distance_mpc": 1.72,
+          "observed_vhel_kms": 264.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -1.0328322365395124,
+            -1.5630030718580123,
+            2.389066494768812
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5829118331569768,
+              -0.9495807323895336,
+              1.542654071376932
+            ],
+            "velocity_group_kms": [
+              -18.90985966833614,
+              -33.67126605203759,
+              64.95847610319832
+            ],
+            "sky_offset_arcsec": 9.167150937420619e-10,
+            "distance_offset_mpc": -3.1086244689504383e-15,
+            "predicted_heliocentric_vlos_kms": 214.77679568193065,
+            "vlos_residual_kms": -49.22320431806935,
+            "vlos_residual_spectroscopic_sigma": -24.611602159034675,
+            "fate": "escaped",
+            "witness_time_H0": 5.5440000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5846941688616409,
+              -0.9521795029247023,
+              1.546117734556234
+            ],
+            "velocity_group_kms": [
+              -19.063282497504154,
+              -33.91562404083649,
+              65.27914596342865
+            ],
+            "sky_offset_arcsec": 116.60561481808489,
+            "distance_offset_mpc": 0.004580317515298082,
+            "predicted_heliocentric_vlos_kms": 215.36389280983533,
+            "vlos_residual_kms": -48.636107190164665,
+            "vlos_residual_spectroscopic_sigma": -24.318053595082333,
+            "fate": "escaped",
+            "witness_time_H0": 5.5200000000000005
+          }
+        },
+        {
+          "name": "KKR 25",
+          "distance_mpc": 1.905,
+          "observed_vhel_kms": -139.5,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            0.9814879346737791,
+            1.4999312913449645,
+            2.2670879335042233
+          ],
+          "minus": {
+            "position_mpc": [
+              0.3331986015148541,
+              1.0420049967564726,
+              1.4769794260540143
+            ],
+            "velocity_group_kms": [
+              -13.443620504456675,
+              48.723665678680895,
+              63.38598144506515
+            ],
+            "sky_offset_arcsec": 9.04862217132073e-10,
+            "distance_offset_mpc": 3.552713678800501e-15,
+            "predicted_heliocentric_vlos_kms": -121.59260822352692,
+            "vlos_residual_kms": 17.907391776473077,
+            "vlos_residual_spectroscopic_sigma": 17.907391776473077,
+            "fate": "escaped",
+            "witness_time_H0": 5.496
+          },
+          "plus": {
+            "position_mpc": [
+              0.33605927098010524,
+              1.0439320852977458,
+              1.480201063111914
+            ],
+            "velocity_group_kms": [
+              -13.171047151313566,
+              48.90560622369902,
+              63.679489681757026
+            ],
+            "sky_offset_arcsec": 296.48138502030594,
+            "distance_offset_mpc": 0.00384227951123961,
+            "predicted_heliocentric_vlos_kms": -121.09733771509966,
+            "vlos_residual_kms": 18.402662284900345,
+            "vlos_residual_spectroscopic_sigma": 18.402662284900345,
+            "fate": "escaped",
+            "witness_time_H0": 5.496
+          }
+        },
+        {
+          "name": "NGC 55",
+          "distance_mpc": 1.932,
+          "observed_vhel_kms": 129.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            0.5667660441678558,
+            -0.5702062584793416,
+            -2.0960418258749116
+          ],
+          "minus": {
+            "position_mpc": [
+              0.6133771268251522,
+              -0.5287459839870096,
+              -1.7280176307020174
+            ],
+            "velocity_group_kms": [
+              44.074818726615405,
+              -34.39427406480298,
+              -99.6046629284234
+            ],
+            "sky_offset_arcsec": 3.458837587468607e-10,
+            "distance_offset_mpc": -3.9968028886505635e-15,
+            "predicted_heliocentric_vlos_kms": 114.07377042796594,
+            "vlos_residual_kms": -14.92622957203406,
+            "vlos_residual_spectroscopic_sigma": -7.46311478601703,
+            "fate": "escaped",
+            "witness_time_H0": 5.184
+          },
+          "plus": {
+            "position_mpc": [
+              0.613258834349963,
+              -0.5289450839814597,
+              -1.729673788169391
+            ],
+            "velocity_group_kms": [
+              44.07487866479261,
+              -34.416759317878125,
+              -99.77350601014733
+            ],
+            "sky_offset_arcsec": 51.440546299795336,
+            "distance_offset_mpc": 0.0016012949824659728,
+            "predicted_heliocentric_vlos_kms": 114.2330202027855,
+            "vlos_residual_kms": -14.766979797214503,
+            "vlos_residual_spectroscopic_sigma": -7.383489898607252,
+            "fate": "escaped",
+            "witness_time_H0": 5.184
+          }
+        },
+        {
+          "name": "IC 5152",
+          "distance_mpc": 1.95,
+          "observed_vhel_kms": 122.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            1.5545917220805676,
+            -0.5723807830895746,
+            -1.632766666293563
+          ],
+          "minus": {
+            "position_mpc": [
+              1.3878236221194058,
+              -0.6575070097977709,
+              -1.3540321086313194
+            ],
+            "velocity_group_kms": [
+              87.72206964834477,
+              -49.7217598790844,
+              -79.03249014681664
+            ],
+            "sky_offset_arcsec": 2.4590850918026697e-10,
+            "distance_offset_mpc": -4.440892098500626e-16,
+            "predicted_heliocentric_vlos_kms": 160.2800610466272,
+            "vlos_residual_kms": 38.280061046627196,
+            "vlos_residual_spectroscopic_sigma": 19.140030523313598,
+            "fate": "escaped",
+            "witness_time_H0": 5.04
+          },
+          "plus": {
+            "position_mpc": [
+              1.388559501906185,
+              -0.6571964735730252,
+              -1.3552615303575588
+            ],
+            "velocity_group_kms": [
+              87.79532401131789,
+              -49.69967816451267,
+              -79.15369307009163
+            ],
+            "sky_offset_arcsec": 62.40062841714824,
+            "distance_offset_mpc": 0.0013420789609275285,
+            "predicted_heliocentric_vlos_kms": 160.31091935295387,
+            "vlos_residual_kms": 38.310919352953874,
+            "vlos_residual_spectroscopic_sigma": 19.155459676476937,
+            "fate": "escaped",
+            "witness_time_H0": 5.04
+          }
+        },
+        {
+          "name": "ESO 294- G 010",
+          "distance_mpc": 2.032,
+          "observed_vhel_kms": 117.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.5298699406992224,
+            -0.726037040933808,
+            -2.1436657099042793
+          ],
+          "minus": {
+            "position_mpc": [
+              0.6096088807377392,
+              -0.6596762011883612,
+              -1.8130255733567886
+            ],
+            "velocity_group_kms": [
+              45.70390652079711,
+              -42.42148480841453,
+              -107.97148134281197
+            ],
+            "sky_offset_arcsec": 3.8379112322443285e-10,
+            "distance_offset_mpc": -2.220446049250313e-15,
+            "predicted_heliocentric_vlos_kms": 143.4646869988377,
+            "vlos_residual_kms": 26.464686998837692,
+            "vlos_residual_spectroscopic_sigma": 5.292937399767538,
+            "fate": "escaped",
+            "witness_time_H0": 5.088
+          },
+          "plus": {
+            "position_mpc": [
+              0.6093430377262274,
+              -0.6599693940932289,
+              -1.8144990520303537
+            ],
+            "velocity_group_kms": [
+              45.68875533463125,
+              -42.451055017331555,
+              -108.11941846378267
+            ],
+            "sky_offset_arcsec": 58.034642494397694,
+            "distance_offset_mpc": 0.0014144535839006878,
+            "predicted_heliocentric_vlos_kms": 143.60599001224804,
+            "vlos_residual_kms": 26.605990012248043,
+            "vlos_residual_spectroscopic_sigma": 5.321198002449608,
+            "fate": "escaped",
+            "witness_time_H0": 5.088
+          }
+        },
+        {
+          "name": "NGC 300",
+          "distance_mpc": 2.08,
+          "observed_vhel_kms": 146.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            0.22660036752814386,
+            -0.7330078191955312,
+            -2.2224407114645275
+          ],
+          "minus": {
+            "position_mpc": [
+              0.37522999549561553,
+              -0.6453554067852205,
+              -1.900384763855019
+            ],
+            "velocity_group_kms": [
+              32.91867447084883,
+              -40.398930295884504,
+              -114.39348144390453
+            ],
+            "sky_offset_arcsec": 2.4776848871819767e-10,
+            "distance_offset_mpc": -3.1086244689504383e-15,
+            "predicted_heliocentric_vlos_kms": 138.9746594510163,
+            "vlos_residual_kms": -7.025340548983706,
+            "vlos_residual_spectroscopic_sigma": -3.512670274491853,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          },
+          "plus": {
+            "position_mpc": [
+              0.37467602015891854,
+              -0.6457318434459788,
+              -1.9018307450350997
+            ],
+            "velocity_group_kms": [
+              32.87690107692353,
+              -40.43533865514636,
+              -114.54002936145089
+            ],
+            "sky_offset_arcsec": 69.27789728543979,
+            "distance_offset_mpc": 0.0014321547070421659,
+            "predicted_heliocentric_vlos_kms": 139.13247981372524,
+            "vlos_residual_kms": -6.86752018627476,
+            "vlos_residual_spectroscopic_sigma": -3.43376009313738,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          }
+        },
+        {
+          "name": "GR 8",
+          "distance_mpc": 2.178,
+          "observed_vhel_kms": 213.9,
+          "vhel_error_kms": 2.5,
+          "cold_launch_q_mpc": [
+            0.4790634255156663,
+            -0.7056902042449573,
+            3.4334470854219674
+          ],
+          "minus": {
+            "position_mpc": [
+              0.5080570203571277,
+              -0.6828019125653878,
+              2.2662987634783085
+            ],
+            "velocity_group_kms": [
+              37.348274991421434,
+              -47.60929317890331,
+              100.25863402683768
+            ],
+            "sky_offset_arcsec": 3.372681314870404e-10,
+            "distance_offset_mpc": 1.5987211554602254e-14,
+            "predicted_heliocentric_vlos_kms": 201.95622761790324,
+            "vlos_residual_kms": -11.943772382096768,
+            "vlos_residual_spectroscopic_sigma": -4.777508952838707,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          },
+          "plus": {
+            "position_mpc": [
+              0.5079207829752466,
+              -0.682839675907288,
+              2.271009209798855
+            ],
+            "velocity_group_kms": [
+              37.33302755783815,
+              -47.60646903244214,
+              100.67024028791243
+            ],
+            "sky_offset_arcsec": 106.37304229734137,
+            "distance_offset_mpc": 0.0045764637093435034,
+            "predicted_heliocentric_vlos_kms": 202.22756601882253,
+            "vlos_residual_kms": -11.672433981177477,
+            "vlos_residual_spectroscopic_sigma": -4.668973592470991,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          }
+        },
+        {
+          "name": "KKR 3 (KK 230)",
+          "distance_mpc": 2.188,
+          "observed_vhel_kms": 63.3,
+          "vhel_error_kms": 1.8,
+          "cold_launch_q_mpc": [
+            0.8646377808071283,
+            0.42943302836518493,
+            3.3071680946286706
+          ],
+          "minus": {
+            "position_mpc": [
+              0.488139076192482,
+              0.2947816373756001,
+              2.225032420029858
+            ],
+            "velocity_group_kms": [
+              12.07167376234805,
+              14.727198613936645,
+              101.35776017836756
+            ],
+            "sky_offset_arcsec": 2.5744993926071644e-10,
+            "distance_offset_mpc": 1.1546319456101628e-14,
+            "predicted_heliocentric_vlos_kms": 49.83368191798921,
+            "vlos_residual_kms": -13.466318082010787,
+            "vlos_residual_spectroscopic_sigma": -7.481287823339326,
+            "fate": "escaped",
+            "witness_time_H0": 5.184
+          },
+          "plus": {
+            "position_mpc": [
+              0.48984430194472217,
+              0.29527766687408674,
+              2.229416147585155
+            ],
+            "velocity_group_kms": [
+              12.240805380565398,
+              14.763506694749866,
+              101.74476026406391
+            ],
+            "sky_offset_arcsec": 124.7613179153374,
+            "distance_offset_mpc": 0.0045404621474722795,
+            "predicted_heliocentric_vlos_kms": 50.35650521325637,
+            "vlos_residual_kms": -12.943494786743628,
+            "vlos_residual_spectroscopic_sigma": -7.190830437079793,
+            "fate": "escaped",
+            "witness_time_H0": 5.184
+          }
+        },
+        {
+          "name": "UKS 2323-326 (UGCA 438)",
+          "distance_mpc": 2.208,
+          "observed_vhel_kms": 62.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.9315630095710543,
+            -0.06369605930355315,
+            -2.2088166930792066
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8955356381786032,
+              -0.1623770707148088,
+              -1.9423264356677694
+            ],
+            "velocity_group_kms": [
+              60.14252653644879,
+              -16.192455725556307,
+              -120.71079220055748
+            ],
+            "sky_offset_arcsec": 1.3392703581623244e-10,
+            "distance_offset_mpc": -7.105427357601002e-15,
+            "predicted_heliocentric_vlos_kms": 81.24550286172203,
+            "vlos_residual_kms": 19.24550286172203,
+            "vlos_residual_spectroscopic_sigma": 3.849100572344406,
+            "fate": "escaped",
+            "witness_time_H0": 4.968
+          },
+          "plus": {
+            "position_mpc": [
+              0.8957241771973605,
+              -0.16198537300168098,
+              -1.9435132492796643
+            ],
+            "velocity_group_kms": [
+              60.16507959198205,
+              -16.15928487350359,
+              -120.8297214459076
+            ],
+            "sky_offset_arcsec": 34.6300922606404,
+            "distance_offset_mpc": 0.0012083061507262016,
+            "predicted_heliocentric_vlos_kms": 81.31572258015288,
+            "vlos_residual_kms": 19.31572258015288,
+            "vlos_residual_spectroscopic_sigma": 3.8631445160305757,
+            "fate": "escaped",
+            "witness_time_H0": 4.968
+          }
+        },
+        {
+          "name": "IC 3104",
+          "distance_mpc": 2.27,
+          "observed_vhel_kms": 429.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            0.9067080644751533,
+            -2.3128339241833746,
+            -0.9693331626200685
+          ],
+          "minus": {
+            "position_mpc": [
+              1.3195795682708598,
+              -2.1642571402321646,
+              -0.5195630073445513
+            ],
+            "velocity_group_kms": [
+              114.3985574654139,
+              -147.35151699278478,
+              -9.541546460121282
+            ],
+            "sky_offset_arcsec": 1.2226323582215175e-09,
+            "distance_offset_mpc": 8.881784197001252e-15,
+            "predicted_heliocentric_vlos_kms": 434.9778010619935,
+            "vlos_residual_kms": 5.977801061993489,
+            "vlos_residual_spectroscopic_sigma": 1.4944502654983722,
+            "fate": "escaped",
+            "witness_time_H0": 4.6080000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              1.3178337179889843,
+              -2.1646627482293757,
+              -0.5216298651995374
+            ],
+            "velocity_group_kms": [
+              114.23219108447321,
+              -147.35530060442125,
+              -9.758433322560961
+            ],
+            "sky_offset_arcsec": 248.5082653644215,
+            "distance_offset_mpc": 6.715833046211372e-05,
+            "predicted_heliocentric_vlos_kms": 434.9104016322855,
+            "vlos_residual_kms": 5.910401632285527,
+            "vlos_residual_spectroscopic_sigma": 1.4776004080713818,
+            "fate": "escaped",
+            "witness_time_H0": 4.6080000000000005
+          }
+        },
+        {
+          "name": "UGC 9128 (DDO 187)",
+          "distance_mpc": 2.291,
+          "observed_vhel_kms": 152.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            1.127436125303766,
+            0.21672828792150364,
+            3.376419294856923
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8782435040207104,
+              0.01907922980129766,
+              2.303712418468239
+            ],
+            "velocity_group_kms": [
+              47.55580423646601,
+              -9.183554100162105,
+              107.01178153020803
+            ],
+            "sky_offset_arcsec": 2.0746702357966677e-10,
+            "distance_offset_mpc": 7.993605777301127e-15,
+            "predicted_heliocentric_vlos_kms": 105.49089780874367,
+            "vlos_residual_kms": -46.50910219125633,
+            "vlos_residual_spectroscopic_sigma": -46.50910219125633,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          },
+          "plus": {
+            "position_mpc": [
+              0.8793326174804127,
+              0.019913093527339096,
+              2.3080763937623923
+            ],
+            "velocity_group_kms": [
+              47.65991595141433,
+              -9.107457708203361,
+              107.39863130614853
+            ],
+            "sky_offset_arcsec": 30.571846192792336,
+            "distance_offset_mpc": 0.004561824625947342,
+            "predicted_heliocentric_vlos_kms": 105.86936718991299,
+            "vlos_residual_kms": -46.13063281008701,
+            "vlos_residual_spectroscopic_sigma": -46.13063281008701,
+            "fate": "escaped",
+            "witness_time_H0": 5.04
+          }
+        },
+        {
+          "name": "IC 4662",
+          "distance_mpc": 2.443,
+          "observed_vhel_kms": 302.0,
+          "vhel_error_kms": 3.0,
+          "cold_launch_q_mpc": [
+            2.3322177079657873,
+            -1.2109305259035996,
+            -0.9612443656448729
+          ],
+          "minus": {
+            "position_mpc": [
+              2.17185116397887,
+              -1.5267178880754542,
+              -0.6026928676488076
+            ],
+            "velocity_group_kms": [
+              145.02734954633542,
+              -124.82577018002026,
+              -20.602705929844937
+            ],
+            "sky_offset_arcsec": 9.55594676737018e-10,
+            "distance_offset_mpc": 7.549516567451064e-15,
+            "predicted_heliocentric_vlos_kms": 343.416351644209,
+            "vlos_residual_kms": 41.41635164420899,
+            "vlos_residual_spectroscopic_sigma": 13.805450548069663,
+            "fate": "escaped",
+            "witness_time_H0": 4.5840000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              2.172437688736572,
+              -1.5253175146841602,
+              -0.6043523801049037
+            ],
+            "velocity_group_kms": [
+              145.0682134150657,
+              -124.68356639290354,
+              -20.778384046448807
+            ],
+            "sky_offset_arcsec": 188.332442207364,
+            "distance_offset_mpc": 0.0002878118684930264,
+            "predicted_heliocentric_vlos_kms": 343.1665169180773,
+            "vlos_residual_kms": 41.16651691807732,
+            "vlos_residual_spectroscopic_sigma": 13.722172306025774,
+            "fate": "escaped",
+            "witness_time_H0": 4.5840000000000005
+          }
+        },
+        {
+          "name": "KKH 98",
+          "distance_mpc": 2.523,
+          "observed_vhel_kms": -136.9,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            -0.5404250136486726,
+            2.4878230560141072,
+            -1.0311689621696936
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5747124571917411,
+              1.8928568424430627,
+              -0.8173197971556874
+            ],
+            "velocity_group_kms": [
+              -42.243413854945665,
+              100.88082448479693,
+              -43.256290464150624
+            ],
+            "sky_offset_arcsec": 3.787271446146362e-10,
+            "distance_offset_mpc": -1.3322676295501878e-15,
+            "predicted_heliocentric_vlos_kms": -177.21652170241643,
+            "vlos_residual_kms": -40.31652170241642,
+            "vlos_residual_spectroscopic_sigma": -40.31652170241642,
+            "fate": "escaped",
+            "witness_time_H0": 5.112
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5745587555333238,
+              1.8953660263909278,
+              -0.8183714572045981
+            ],
+            "velocity_group_kms": [
+              -42.23024181348589,
+              101.1157610529665,
+              -43.37294813860371
+            ],
+            "sky_offset_arcsec": 79.24434020573783,
+            "distance_offset_mpc": 0.00254658928546192,
+            "predicted_heliocentric_vlos_kms": -177.00569120463624,
+            "vlos_residual_kms": -40.10569120463623,
+            "vlos_residual_spectroscopic_sigma": -40.10569120463623,
+            "fate": "escaped",
+            "witness_time_H0": 5.112
+          }
+        },
+        {
+          "name": "DDO 125",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 194.9,
+          "vhel_error_kms": 0.2,
+          "cold_launch_q_mpc": [
+            -0.07389842173552405,
+            -0.08527254346508299,
+            3.9126059605251347
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.3738621142444037,
+              0.19861941150867687,
+              2.611978326585374
+            ],
+            "velocity_group_kms": [
+              -50.668454443134294,
+              34.89533608248371,
+              117.67399350036814
+            ],
+            "sky_offset_arcsec": 4.233953734923514e-09,
+            "distance_offset_mpc": 5.1958437552457326e-14,
+            "predicted_heliocentric_vlos_kms": 98.99471876960024,
+            "vlos_residual_kms": -95.90528123039977,
+            "vlos_residual_spectroscopic_sigma": -479.5264061519988,
+            "fate": "escaped",
+            "witness_time_H0": 4.896
+          },
+          "plus": {
+            "position_mpc": [
+              -0.3721031915491619,
+              0.1970819874258489,
+              2.617217743443315
+            ],
+            "velocity_group_kms": [
+              -50.43498771139882,
+              34.70323493019029,
+              118.11057315620974
+            ],
+            "sky_offset_arcsec": 300.93050508334267,
+            "distance_offset_mpc": 0.004323749589952186,
+            "predicted_heliocentric_vlos_kms": 99.61088200640768,
+            "vlos_residual_kms": -95.28911799359233,
+            "vlos_residual_spectroscopic_sigma": -476.4455899679616,
+            "fate": "escaped",
+            "witness_time_H0": 4.896
+          }
+        },
+        {
+          "name": "UGC 8508",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 56.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.4131784135052928,
+            0.9195584168630822,
+            3.625829700166347
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.2578076739903009,
+              0.8454446717984534,
+              2.4089121570639254
+            ],
+            "velocity_group_kms": [
+              -66.25724040230114,
+              60.03473440480922,
+              108.66012927949865
+            ],
+            "sky_offset_arcsec": 6.8018528981519095e-09,
+            "distance_offset_mpc": 7.593925488436071e-14,
+            "predicted_heliocentric_vlos_kms": 20.54141509917291,
+            "vlos_residual_kms": -35.45858490082709,
+            "vlos_residual_spectroscopic_sigma": -7.091716980165418,
+            "fate": "escaped",
+            "witness_time_H0": 4.824
+          },
+          "plus": {
+            "position_mpc": [
+              -0.2542545728892963,
+              0.8454745657554991,
+              2.413747999440327
+            ],
+            "velocity_group_kms": [
+              -65.82099582552274,
+              59.98715446000222,
+              109.04279589010552
+            ],
+            "sky_offset_arcsec": 380.5335711238866,
+            "distance_offset_mpc": 0.0036452777830682237,
+            "predicted_heliocentric_vlos_kms": 20.945612151623408,
+            "vlos_residual_kms": -35.05438784837659,
+            "vlos_residual_spectroscopic_sigma": -7.010877569675318,
+            "fate": "escaped",
+            "witness_time_H0": 4.824
+          }
+        },
+        {
+          "name": "KKH 86",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 287.2,
+          "vhel_error_kms": 0.7,
+          "cold_launch_q_mpc": [
+            1.3235309898638135,
+            -0.47690964177651873,
+            3.5990908643019783
+          ],
+          "minus": {
+            "position_mpc": [
+              1.2978794399348959,
+              -0.7371846440931638,
+              2.436460086798252
+            ],
+            "velocity_group_kms": [
+              91.07571512676644,
+              -68.87457351805438,
+              111.06635570712756
+            ],
+            "sky_offset_arcsec": 1.1256721288393675e-09,
+            "distance_offset_mpc": 1.865174681370263e-14,
+            "predicted_heliocentric_vlos_kms": 238.49433120028482,
+            "vlos_residual_kms": -48.70566879971517,
+            "vlos_residual_spectroscopic_sigma": -69.57952685673597,
+            "fate": "escaped",
+            "witness_time_H0": 4.728
+          },
+          "plus": {
+            "position_mpc": [
+              1.2978940742306346,
+              -0.7358864117326146,
+              2.441225503126215
+            ],
+            "velocity_group_kms": [
+              91.06085556694454,
+              -68.72514462721747,
+              111.4876422453447
+            ],
+            "sky_offset_arcsec": 228.54591112873212,
+            "distance_offset_mpc": 0.004024579174874976,
+            "predicted_heliocentric_vlos_kms": 238.5434866367276,
+            "vlos_residual_kms": -48.65651336327238,
+            "vlos_residual_spectroscopic_sigma": -69.50930480467484,
+            "fate": "escaped",
+            "witness_time_H0": 4.728
+          }
+        },
+        {
+          "name": "DDO 99",
+          "distance_mpc": 2.594,
+          "observed_vhel_kms": 251.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            -0.4766183963299838,
+            -0.5803970260644351,
+            3.8927925450552094
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5605579696938722,
+              -0.12735657616429025,
+              2.6207702762863323
+            ],
+            "velocity_group_kms": [
+              -50.74708404393802,
+              21.14261504455904,
+              119.73545224184576
+            ],
+            "sky_offset_arcsec": 3.68427224139182e-09,
+            "distance_offset_mpc": 3.774758283725532e-14,
+            "predicted_heliocentric_vlos_kms": 138.290910588982,
+            "vlos_residual_kms": -112.709089411018,
+            "vlos_residual_spectroscopic_sigma": -28.1772723527545,
+            "fate": "escaped",
+            "witness_time_H0": 4.896
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5597955413605575,
+              -0.12960960248817302,
+              2.6258959838423044
+            ],
+            "velocity_group_kms": [
+              -50.61718143891837,
+              20.887048139471574,
+              120.16542772006707
+            ],
+            "sky_offset_arcsec": 269.83450767450404,
+            "distance_offset_mpc": 0.004516049921646115,
+            "predicted_heliocentric_vlos_kms": 138.9579730257891,
+            "vlos_residual_kms": -112.0420269742109,
+            "vlos_residual_spectroscopic_sigma": -28.010506743552725,
+            "fate": "escaped",
+            "witness_time_H0": 4.896
+          }
+        },
+        {
+          "name": "DDO 190",
+          "distance_mpc": 2.793,
+          "observed_vhel_kms": 150.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            0.8082434626448614,
+            1.0805597283024024,
+            3.7732582956233185
+          ],
+          "minus": {
+            "position_mpc": [
+              0.35590988482599145,
+              0.8793566480051582,
+              2.665041461565233
+            ],
+            "velocity_group_kms": [
+              -4.683298101700856,
+              52.18198756190526,
+              130.22730823314035
+            ],
+            "sky_offset_arcsec": 1.6318611928082032e-09,
+            "distance_offset_mpc": 2.3092638912203256e-14,
+            "predicted_heliocentric_vlos_kms": 37.137446323769964,
+            "vlos_residual_kms": -112.86255367623004,
+            "vlos_residual_spectroscopic_sigma": -28.21563841905751,
+            "fate": "escaped",
+            "witness_time_H0": 4.848
+          },
+          "plus": {
+            "position_mpc": [
+              0.3581377102223925,
+              0.8801271322950988,
+              2.6695598205096087
+            ],
+            "velocity_group_kms": [
+              -4.434447659403775,
+              52.239827257480975,
+              130.62102935317807
+            ],
+            "sky_offset_arcsec": 170.68901596648925,
+            "distance_offset_mpc": 0.004541117515517001,
+            "predicted_heliocentric_vlos_kms": 37.67352405217112,
+            "vlos_residual_kms": -112.32647594782888,
+            "vlos_residual_spectroscopic_sigma": -28.08161898695722,
+            "fate": "escaped",
+            "witness_time_H0": 4.848
+          }
+        },
+        {
+          "name": "NGC 4163",
+          "distance_mpc": 2.858,
+          "observed_vhel_kms": 165.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            -0.31576019591867005,
+            -0.4466727848635714,
+            4.220153659930851
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.3942894972071968,
+              -0.13538463780387514,
+              2.936517014112056
+            ],
+            "velocity_group_kms": [
+              -37.624298909348255,
+              11.652095924935962,
+              139.6060531971513
+            ],
+            "sky_offset_arcsec": 2.6479580845363976e-09,
+            "distance_offset_mpc": 2.886579864025407e-14,
+            "predicted_heliocentric_vlos_kms": 157.4513853469084,
+            "vlos_residual_kms": -7.54861465309159,
+            "vlos_residual_spectroscopic_sigma": -1.509722930618318,
+            "fate": "escaped",
+            "witness_time_H0": 4.8
+          },
+          "plus": {
+            "position_mpc": [
+              -0.3936176570456664,
+              -0.13696260853414627,
+              2.941788339409379
+            ],
+            "velocity_group_kms": [
+              -37.51186382469246,
+              11.46738889206632,
+              140.06589527307673
+            ],
+            "sky_offset_arcsec": 184.52613834237422,
+            "distance_offset_mpc": 0.004917297158350209,
+            "predicted_heliocentric_vlos_kms": 158.08141671972783,
+            "vlos_residual_kms": -6.918583280272173,
+            "vlos_residual_spectroscopic_sigma": -1.3837166560544347,
+            "fate": "escaped",
+            "witness_time_H0": 4.8
+          }
+        },
+        {
+          "name": "NGC 404",
+          "distance_mpc": 3.06,
+          "observed_vhel_kms": -48.0,
+          "vhel_error_kms": 9.0,
+          "cold_launch_q_mpc": [
+            -1.717010588174503,
+            2.2409157649815192,
+            -1.5604209100737547
+          ],
+          "minus": {
+            "position_mpc": [
+              -1.456068779099255,
+              1.863237600572614,
+              -1.2450901668269598
+            ],
+            "velocity_group_kms": [
+              -89.18276734682777,
+              110.80403773369696,
+              -68.23272902303665
+            ],
+            "sky_offset_arcsec": 2.2349502241680353e-10,
+            "distance_offset_mpc": 2.220446049250313e-15,
+            "predicted_heliocentric_vlos_kms": -90.82717859798879,
+            "vlos_residual_kms": -42.82717859798879,
+            "vlos_residual_spectroscopic_sigma": -4.758575399776532,
+            "fate": "escaped",
+            "witness_time_H0": 4.776
+          },
+          "plus": {
+            "position_mpc": [
+              -1.4571040471291448,
+              1.86480392255779,
+              -1.2465443490935797
+            ],
+            "velocity_group_kms": [
+              -89.27111924777874,
+              110.94650780687023,
+              -68.38334171110687
+            ],
+            "sky_offset_arcsec": 31.02946075602496,
+            "distance_offset_mpc": 0.002329747682373373,
+            "predicted_heliocentric_vlos_kms": -90.60522915689184,
+            "vlos_residual_kms": -42.60522915689184,
+            "vlos_residual_spectroscopic_sigma": -4.73391435076576,
+            "fate": "escaped",
+            "witness_time_H0": 4.776
+          }
+        },
+        {
+          "name": "HIZSS 3 A+B",
+          "distance_mpc": 1.675,
+          "observed_vhel_kms": 305.3,
+          "vhel_error_kms": 17.359219452498447,
+          "cold_launch_q_mpc": [
+            -1.854562510438718,
+            -1.9359586493137069,
+            0.4091691067477698
+          ],
+          "minus": {
+            "position_mpc": [
+              -1.136731685551692,
+              -1.3356652331925252,
+              0.1470441873889307
+            ],
+            "velocity_group_kms": [
+              -40.48285432199301,
+              -59.14492935749875,
+              -1.3720490604404725
+            ],
+            "sky_offset_arcsec": 9.17024566086046e-10,
+            "distance_offset_mpc": -1.5765166949677223e-14,
+            "predicted_heliocentric_vlos_kms": 252.23404317112445,
+            "vlos_residual_kms": -53.06595682887556,
+            "vlos_residual_spectroscopic_sigma": -3.056932195257084,
+            "fate": "escaped",
+            "witness_time_H0": 5.64
+          },
+          "plus": {
+            "position_mpc": [
+              -1.1398170355918733,
+              -1.338344323926968,
+              0.14801815033516325
+            ],
+            "velocity_group_kms": [
+              -40.784050445884986,
+              -59.42308199099224,
+              -1.2970598895674903
+            ],
+            "sky_offset_arcsec": 122.17028136581685,
+            "distance_offset_mpc": 0.004081526183442152,
+            "predicted_heliocentric_vlos_kms": 252.7010183696452,
+            "vlos_residual_kms": -52.598981630354814,
+            "vlos_residual_spectroscopic_sigma": -3.030031492734222,
+            "fate": "escaped",
+            "witness_time_H0": 5.64
+          }
+        }
+      ],
+      "counts": {
+        "minus": {
+          "retained": 4,
+          "undecided": 0,
+          "escaped": 28
+        },
+        "plus": {
+          "retained": 4,
+          "undecided": 0,
+          "escaped": 28
+        }
+      },
+      "opposite": [],
+      "refinement": {
+        "max_velocity_difference_kms": 2.197759140627132e-07,
+        "max_position_difference_mpc": 1.1546786779035288e-10,
+        "future_label_changes": 0
+      },
+      "negative_history_shoot": {
+        "max_endpoint_error_mpc": 5.062273908664542e-13,
+        "min_jac_determinant": 0.5184923586384593,
+        "min_comoving_source_distance_mpc": 0.7914190729245076
+      }
+    },
+    {
+      "mass_1e12": 1.3644,
+      "rows": [
+        {
+          "name": "Leo A",
+          "distance_mpc": 0.798,
+          "observed_vhel_kms": 22.3,
+          "vhel_error_kms": 2.9,
+          "cold_launch_q_mpc": [
+            -0.6749548363560258,
+            -1.0820559119309776,
+            1.4985669548900926
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.2773028408691473,
+              -0.4529006899632754,
+              0.7763678977733961
+            ],
+            "velocity_group_kms": [
+              2.26310572396339,
+              5.183130533688595,
+              7.884181499603767
+            ],
+            "sky_offset_arcsec": 9.348312398711334e-09,
+            "distance_offset_mpc": -1.0402789740737717e-13,
+            "predicted_heliocentric_vlos_kms": 81.07337514337819,
+            "vlos_residual_kms": 58.77337514337819,
+            "vlos_residual_spectroscopic_sigma": 20.266681083923515,
+            "fate": "retained",
+            "witness_time_H0": 1.248
+          },
+          "plus": {
+            "position_mpc": [
+              -0.27902437109287137,
+              -0.45577324122641344,
+              0.7799297955144132
+            ],
+            "velocity_group_kms": [
+              2.070046423760417,
+              4.8500844939669,
+              8.367687302328687
+            ],
+            "sky_offset_arcsec": 580.3617674596832,
+            "distance_offset_mpc": 0.004339757663587962,
+            "predicted_heliocentric_vlos_kms": 82.46882014421189,
+            "vlos_residual_kms": 60.16882014421189,
+            "vlos_residual_spectroscopic_sigma": 20.74786901524548,
+            "fate": "retained",
+            "witness_time_H0": 1.272
+          }
+        },
+        {
+          "name": "Tucana",
+          "distance_mpc": 0.887,
+          "observed_vhel_kms": 194.0,
+          "vhel_error_kms": 4.3,
+          "cold_launch_q_mpc": [
+            0.8295614819658162,
+            -0.9102032440984618,
+            -0.9650179687042674
+          ],
+          "minus": {
+            "position_mpc": [
+              0.6674263191891077,
+              -0.6735184325625541,
+              -0.5087973538991312
+            ],
+            "velocity_group_kms": [
+              31.75608835568045,
+              -29.178434757558733,
+              -9.37491613451705
+            ],
+            "sky_offset_arcsec": 8.956627844736984e-09,
+            "distance_offset_mpc": -6.38378239159465e-14,
+            "predicted_heliocentric_vlos_kms": 146.160411452082,
+            "vlos_residual_kms": -47.839588547918,
+            "vlos_residual_spectroscopic_sigma": -11.12548570881814,
+            "fate": "escaped",
+            "witness_time_H0": 6.48
+          },
+          "plus": {
+            "position_mpc": [
+              0.6684858702961282,
+              -0.6748351018745472,
+              -0.5108351347114302
+            ],
+            "velocity_group_kms": [
+              31.923558064069844,
+              -29.36181708249584,
+              -9.58473694463304
+            ],
+            "sky_offset_arcsec": 103.3649179028203,
+            "distance_offset_mpc": 0.002609723319455526,
+            "predicted_heliocentric_vlos_kms": 146.55705848706182,
+            "vlos_residual_kms": -47.44294151293818,
+            "vlos_residual_spectroscopic_sigma": -11.033242212311205,
+            "fate": "escaped",
+            "witness_time_H0": 6.456
+          }
+        },
+        {
+          "name": "WLM",
+          "distance_mpc": 0.933,
+          "observed_vhel_kms": -130.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            0.3401547840284269,
+            0.037341095677533756,
+            -1.5070137346862007
+          ],
+          "minus": {
+            "position_mpc": [
+              0.2527398955977311,
+              -0.05587087345322404,
+              -0.7509191758695557
+            ],
+            "velocity_group_kms": [
+              5.9087115433413135,
+              -6.750066977305134,
+              5.885433831237718
+            ],
+            "sky_offset_arcsec": 2.888215282453124e-08,
+            "distance_offset_mpc": -2.544631172440859e-13,
+            "predicted_heliocentric_vlos_kms": -127.2558237972808,
+            "vlos_residual_kms": 2.7441762027192027,
+            "vlos_residual_spectroscopic_sigma": 2.7441762027192027,
+            "fate": "retained",
+            "witness_time_H0": 0.792
+          },
+          "plus": {
+            "position_mpc": [
+              0.25354367922261045,
+              -0.055610650648080524,
+              -0.7552055232789234
+            ],
+            "velocity_group_kms": [
+              6.092771584922837,
+              -6.7628725308455255,
+              5.221936856964419
+            ],
+            "sky_offset_arcsec": 233.08413671070096,
+            "distance_offset_mpc": 0.0042390958482805274,
+            "predicted_heliocentric_vlos_kms": -126.29808105595632,
+            "vlos_residual_kms": 3.7019189440436833,
+            "vlos_residual_spectroscopic_sigma": 3.7019189440436833,
+            "fate": "retained",
+            "witness_time_H0": 0.792
+          }
+        },
+        {
+          "name": "Sagittarius dIrr",
+          "distance_mpc": 1.067,
+          "observed_vhel_kms": -78.5,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            1.729863308941726,
+            0.5406779567687119,
+            -0.015800261277311396
+          ],
+          "minus": {
+            "position_mpc": [
+              1.1440148540881128,
+              0.05731813891931855,
+              -0.15535061604241782
+            ],
+            "velocity_group_kms": [
+              42.15070091096083,
+              -19.19912509981389,
+              -14.648747904473979
+            ],
+            "sky_offset_arcsec": 6.8518162656321155e-09,
+            "distance_offset_mpc": -4.8405723873656825e-14,
+            "predicted_heliocentric_vlos_kms": -73.02227825440423,
+            "vlos_residual_kms": 5.4777217455957725,
+            "vlos_residual_spectroscopic_sigma": 5.4777217455957725,
+            "fate": "escaped",
+            "witness_time_H0": 6.336
+          },
+          "plus": {
+            "position_mpc": [
+              1.1468885501614292,
+              0.05920401360307887,
+              -0.15497851607586155
+            ],
+            "velocity_group_kms": [
+              42.493988657925655,
+              -19.054776323669945,
+              -14.648129915906743
+            ],
+            "sky_offset_arcsec": 286.9259869808901,
+            "distance_offset_mpc": 0.0031214815088194126,
+            "predicted_heliocentric_vlos_kms": -72.89042537477367,
+            "vlos_residual_kms": 5.60957462522633,
+            "vlos_residual_spectroscopic_sigma": 5.60957462522633,
+            "fate": "escaped",
+            "witness_time_H0": 6.336
+          }
+        },
+        {
+          "name": "Aquarius (DDO 210)",
+          "distance_mpc": 0.9862794856312099,
+          "observed_vhel_kms": -142.2,
+          "vhel_error_kms": 1.8,
+          "cold_launch_q_mpc": [
+            1.5095758152622143,
+            0.659025725138412,
+            -0.4279095747566531
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8872248709680309,
+              0.15989255100844857,
+              -0.3682702800640023
+            ],
+            "velocity_group_kms": [
+              18.59019367990331,
+              -14.665768110414923,
+              -15.633417901354317
+            ],
+            "sky_offset_arcsec": 1.3008688064726228e-08,
+            "distance_offset_mpc": -1.0702549957386509e-13,
+            "predicted_heliocentric_vlos_kms": -146.81425124654206,
+            "vlos_residual_kms": -4.614251246542068,
+            "vlos_residual_spectroscopic_sigma": -2.5634729147455935,
+            "fate": "retained",
+            "witness_time_H0": 2.352
+          },
+          "plus": {
+            "position_mpc": [
+              0.8904741303961561,
+              0.16194978812539038,
+              -0.36894043082944095
+            ],
+            "velocity_group_kms": [
+              19.026012741131034,
+              -14.487767610653199,
+              -15.777385663144043
+            ],
+            "sky_offset_arcsec": 297.7236842966531,
+            "distance_offset_mpc": 0.0036338557099683255,
+            "predicted_heliocentric_vlos_kms": -146.40721834528105,
+            "vlos_residual_kms": -4.207218345281063,
+            "vlos_residual_spectroscopic_sigma": -2.3373435251561463,
+            "fate": "retained",
+            "witness_time_H0": 3.7680000000000002
+          }
+        },
+        {
+          "name": "NGC 3109",
+          "distance_mpc": 1.3,
+          "observed_vhel_kms": 403.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.6681770540535832,
+            -1.924658091757601,
+            1.1033507465553514
+          ],
+          "minus": {
+            "position_mpc": [
+              0.02421393104792525,
+              -1.4957784678542325,
+              0.6541590139606821
+            ],
+            "velocity_group_kms": [
+              35.96623529735391,
+              -82.75935573095309,
+              24.065946625804823
+            ],
+            "sky_offset_arcsec": 2.536369759578402e-09,
+            "distance_offset_mpc": -1.7763568394002505e-15,
+            "predicted_heliocentric_vlos_kms": 381.7399686794807,
+            "vlos_residual_kms": -21.260031320519317,
+            "vlos_residual_spectroscopic_sigma": -10.630015660259659,
+            "fate": "escaped",
+            "witness_time_H0": 5.424
+          },
+          "plus": {
+            "position_mpc": [
+              0.021447187990285832,
+              -1.4975407130572347,
+              0.6559284973360887
+            ],
+            "velocity_group_kms": [
+              35.73765298349316,
+              -82.92153214151244,
+              24.21561376914854
+            ],
+            "sky_offset_arcsec": 415.06057340922865,
+            "distance_offset_mpc": 0.0026522226654586145,
+            "predicted_heliocentric_vlos_kms": 381.71740692575696,
+            "vlos_residual_kms": -21.28259307424304,
+            "vlos_residual_spectroscopic_sigma": -10.64129653712152,
+            "fate": "escaped",
+            "witness_time_H0": 5.4
+          }
+        },
+        {
+          "name": "Antlia",
+          "distance_mpc": 1.349,
+          "observed_vhel_kms": 362.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.6667652155766863,
+            -1.9680695483545783,
+            1.0974708642232436
+          ],
+          "minus": {
+            "position_mpc": [
+              0.038621974778676876,
+              -1.5504272922652524,
+              0.6560071215806799
+            ],
+            "velocity_group_kms": [
+              37.87707877979731,
+              -87.56580950608254,
+              24.825306560208933
+            ],
+            "sky_offset_arcsec": 2.1984031230369407e-09,
+            "distance_offset_mpc": -6.661338147750939e-16,
+            "predicted_heliocentric_vlos_kms": 389.17240450331985,
+            "vlos_residual_kms": 27.172404503319854,
+            "vlos_residual_spectroscopic_sigma": 13.586202251659927,
+            "fate": "escaped",
+            "witness_time_H0": 5.352
+          },
+          "plus": {
+            "position_mpc": [
+              0.035787918977593966,
+              -1.5521190649001575,
+              0.6577309434384039
+            ],
+            "velocity_group_kms": [
+              37.64013048272952,
+              -87.71702320402841,
+              24.968545228141622
+            ],
+            "sky_offset_arcsec": 417.9524505716955,
+            "distance_offset_mpc": 0.002525807678044778,
+            "predicted_heliocentric_vlos_kms": 389.14291423286227,
+            "vlos_residual_kms": 27.142914232862267,
+            "vlos_residual_spectroscopic_sigma": 13.571457116431134,
+            "fate": "escaped",
+            "witness_time_H0": 5.352
+          }
+        },
+        {
+          "name": "Andromeda XVIII",
+          "distance_mpc": 1.17674,
+          "observed_vhel_kms": -337.2,
+          "vhel_error_kms": 1.4,
+          "cold_launch_q_mpc": [
+            -0.16870140002533054,
+            1.5525827098699958,
+            -0.5578584309965444
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.26759163272591685,
+              0.718018559143953,
+              -0.19796013691872444
+            ],
+            "velocity_group_kms": [
+              -15.53468807799917,
+              -9.188475430779716,
+              10.437770338892587
+            ],
+            "sky_offset_arcsec": 7.709700978516114e-09,
+            "distance_offset_mpc": -2.41140440948584e-13,
+            "predicted_heliocentric_vlos_kms": -297.8848436593143,
+            "vlos_residual_kms": 39.31515634068569,
+            "vlos_residual_spectroscopic_sigma": 28.08225452906121,
+            "fate": "retained",
+            "witness_time_H0": 0.8160000000000001
+          },
+          "plus": {
+            "position_mpc": [
+              -0.2677047245318247,
+              0.7224617147607214,
+              -0.19978347062421903
+            ],
+            "velocity_group_kms": [
+              -15.693349579329071,
+              -8.529949362050617,
+              10.21090692818169
+            ],
+            "sky_offset_arcsec": 311.48339260198503,
+            "distance_offset_mpc": 0.00446197533128756,
+            "predicted_heliocentric_vlos_kms": -297.3547627050256,
+            "vlos_residual_kms": 39.84523729497437,
+            "vlos_residual_spectroscopic_sigma": 28.46088378212455,
+            "fate": "retained",
+            "witness_time_H0": 0.8160000000000001
+          }
+        },
+        {
+          "name": "UGC 4879",
+          "distance_mpc": 1.361,
+          "observed_vhel_kms": -29.1,
+          "vhel_error_kms": 1.3,
+          "cold_launch_q_mpc": [
+            -1.0519892440576368,
+            -0.8672692309414312,
+            1.6400748107456085
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.7730892408794089,
+              -0.04827997531240566,
+              1.070581865029134
+            ],
+            "velocity_group_kms": [
+              -41.522082065580655,
+              37.06851439027424,
+              45.346407064466504
+            ],
+            "sky_offset_arcsec": 5.665510046426391e-09,
+            "distance_offset_mpc": -1.6653345369377348e-14,
+            "predicted_heliocentric_vlos_kms": 21.2964908545965,
+            "vlos_residual_kms": 50.3964908545965,
+            "vlos_residual_spectroscopic_sigma": 38.766531426612694,
+            "fate": "escaped",
+            "witness_time_H0": 5.784
+          },
+          "plus": {
+            "position_mpc": [
+              -0.7741456806054746,
+              -0.05153692616783884,
+              1.072955558452412
+            ],
+            "velocity_group_kms": [
+              -41.619667258988265,
+              36.81565042060094,
+              45.57784388570587
+            ],
+            "sky_offset_arcsec": 573.4935845857948,
+            "distance_offset_mpc": 0.0017379856541466232,
+            "predicted_heliocentric_vlos_kms": 22.280879174114176,
+            "vlos_residual_kms": 51.38087917411418,
+            "vlos_residual_spectroscopic_sigma": 39.52375321085706,
+            "fate": "escaped",
+            "witness_time_H0": 5.76
+          }
+        },
+        {
+          "name": "Sextans B",
+          "distance_mpc": 1.426,
+          "observed_vhel_kms": 304.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            -0.9653864801045462,
+            -1.6612683111056463,
+            1.7626385415773818
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.42796739575498993,
+              -1.1354958181893946,
+              1.1311169283152402
+            ],
+            "velocity_group_kms": [
+              -3.183605979577983,
+              -52.013014067241365,
+              46.956282002605334
+            ],
+            "sky_offset_arcsec": 1.3744885456854123e-09,
+            "distance_offset_mpc": -9.325873406851315e-15,
+            "predicted_heliocentric_vlos_kms": 266.4595117314685,
+            "vlos_residual_kms": -37.540488268531476,
+            "vlos_residual_spectroscopic_sigma": -37.540488268531476,
+            "fate": "escaped",
+            "witness_time_H0": 5.664
+          },
+          "plus": {
+            "position_mpc": [
+              -0.43012963641374236,
+              -1.137690285684934,
+              1.133708237831437
+            ],
+            "velocity_group_kms": [
+              -3.3708933219706703,
+              -52.22120533461847,
+              47.197715880893924
+            ],
+            "sky_offset_arcsec": 69.55237262485915,
+            "distance_offset_mpc": 0.003996748177876208,
+            "predicted_heliocentric_vlos_kms": 266.785124763004,
+            "vlos_residual_kms": -37.21487523699602,
+            "vlos_residual_spectroscopic_sigma": -37.21487523699602,
+            "fate": "escaped",
+            "witness_time_H0": 5.64
+          }
+        },
+        {
+          "name": "Sextans A",
+          "distance_mpc": 1.432,
+          "observed_vhel_kms": 324.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.8480797445660473,
+            -1.7796090626656071,
+            1.6803133174725733
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.256514932298941,
+              -1.315740565881588,
+              1.0626766347830816
+            ],
+            "velocity_group_kms": [
+              11.787731950521813,
+              -68.3988034074791,
+              43.3121558507152
+            ],
+            "sky_offset_arcsec": 1.0973643771485474e-09,
+            "distance_offset_mpc": 2.220446049250313e-16,
+            "predicted_heliocentric_vlos_kms": 313.5238073068732,
+            "vlos_residual_kms": -10.47619269312679,
+            "vlos_residual_spectroscopic_sigma": -5.238096346563395,
+            "fate": "escaped",
+            "witness_time_H0": 5.5200000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              -0.2589083397812621,
+              -1.3176462938850038,
+              1.0651830406179807
+            ],
+            "velocity_group_kms": [
+              11.582093778475391,
+              -68.57638120917109,
+              43.5384682269835
+            ],
+            "sky_offset_arcsec": 205.14532717597777,
+            "distance_offset_mpc": 0.003688986065714106,
+            "predicted_heliocentric_vlos_kms": 313.6608559120274,
+            "vlos_residual_kms": -10.339144087972613,
+            "vlos_residual_spectroscopic_sigma": -5.169572043986307,
+            "fate": "escaped",
+            "witness_time_H0": 5.496
+          }
+        },
+        {
+          "name": "Leo P",
+          "distance_mpc": 1.72,
+          "observed_vhel_kms": 264.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            -0.9973874130211429,
+            -1.5172225901363954,
+            2.29949513087886
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5829118331569784,
+              -0.9495807323895343,
+              1.5426540713769346
+            ],
+            "velocity_group_kms": [
+              -21.140285775317952,
+              -36.920727432226684,
+              70.60238209596541
+            ],
+            "sky_offset_arcsec": 9.002639665810402e-10,
+            "distance_offset_mpc": 0.0,
+            "predicted_heliocentric_vlos_kms": 221.57202303845384,
+            "vlos_residual_kms": -42.427976961546165,
+            "vlos_residual_spectroscopic_sigma": -21.213988480773082,
+            "fate": "escaped",
+            "witness_time_H0": 5.448
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5845238012423668,
+              -0.9519380251848564,
+              1.5456858501515496
+            ],
+            "velocity_group_kms": [
+              -21.274304299786746,
+              -37.1350165391102,
+              70.8718703324218
+            ],
+            "sky_offset_arcsec": 109.65959578215339,
+            "distance_offset_mpc": 0.0040631019493182485,
+            "predicted_heliocentric_vlos_kms": 222.08759599005856,
+            "vlos_residual_kms": -41.91240400994144,
+            "vlos_residual_spectroscopic_sigma": -20.95620200497072,
+            "fate": "escaped",
+            "witness_time_H0": 5.448
+          }
+        },
+        {
+          "name": "KKR 25",
+          "distance_mpc": 1.905,
+          "observed_vhel_kms": -139.5,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            0.9562167836882984,
+            1.443692531289819,
+            2.1720516543590738
+          ],
+          "minus": {
+            "position_mpc": [
+              0.33319860151485003,
+              1.0420049967564804,
+              1.4769794260540159
+            ],
+            "velocity_group_kms": [
+              -11.720700626795823,
+              52.62294423700887,
+              69.39610294763979
+            ],
+            "sky_offset_arcsec": 6.347813869546268e-10,
+            "distance_offset_mpc": 9.547918011776346e-15,
+            "predicted_heliocentric_vlos_kms": -114.486583756333,
+            "vlos_residual_kms": 25.013416243666995,
+            "vlos_residual_spectroscopic_sigma": 25.013416243666995,
+            "fate": "escaped",
+            "witness_time_H0": 5.4
+          },
+          "plus": {
+            "position_mpc": [
+              0.3359321442356249,
+              1.0436401631718548,
+              1.4797419896281903
+            ],
+            "velocity_group_kms": [
+              -11.460012838317176,
+              52.76794609111736,
+              69.63541846519456
+            ],
+            "sky_offset_arcsec": 283.3911515786078,
+            "distance_offset_mpc": 0.0033038705719012906,
+            "predicted_heliocentric_vlos_kms": -114.07114621046911,
+            "vlos_residual_kms": 25.42885378953089,
+            "vlos_residual_spectroscopic_sigma": 25.42885378953089,
+            "fate": "escaped",
+            "witness_time_H0": 5.4
+          }
+        },
+        {
+          "name": "NGC 55",
+          "distance_mpc": 1.932,
+          "observed_vhel_kms": 129.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            0.5336610547266823,
+            -0.535742265639895,
+            -1.9879736433258157
+          ],
+          "minus": {
+            "position_mpc": [
+              0.613377126825155,
+              -0.5287459839870091,
+              -1.7280176307020176
+            ],
+            "velocity_group_kms": [
+              46.27303932206451,
+              -36.492474697288735,
+              -106.36178421117434
+            ],
+            "sky_offset_arcsec": 2.2070964156874762e-10,
+            "distance_offset_mpc": -3.1086244689504383e-15,
+            "predicted_heliocentric_vlos_kms": 121.34096343160084,
+            "vlos_residual_kms": -7.659036568399159,
+            "vlos_residual_spectroscopic_sigma": -3.8295182841995796,
+            "fate": "escaped",
+            "witness_time_H0": 5.112
+          },
+          "plus": {
+            "position_mpc": [
+              0.6130933286500952,
+              -0.5287840838490938,
+              -1.7291590860901405
+            ],
+            "velocity_group_kms": [
+              46.253479625374254,
+              -36.497387013512885,
+              -106.47395199340923
+            ],
+            "sky_offset_arcsec": 57.13080060970036,
+            "distance_offset_mpc": 0.0010480473195939588,
+            "predicted_heliocentric_vlos_kms": 121.42022680016245,
+            "vlos_residual_kms": -7.579773199837547,
+            "vlos_residual_spectroscopic_sigma": -3.7898865999187734,
+            "fate": "escaped",
+            "witness_time_H0": 5.112
+          }
+        },
+        {
+          "name": "IC 5152",
+          "distance_mpc": 1.95,
+          "observed_vhel_kms": 122.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            1.4745991182995166,
+            -0.5393452040650646,
+            -1.5554261462489398
+          ],
+          "minus": {
+            "position_mpc": [
+              1.3878236221194047,
+              -0.6575070097977718,
+              -1.3540321086313218
+            ],
+            "velocity_group_kms": [
+              92.44755453438432,
+              -51.77959314966704,
+              -83.6457430526987
+            ],
+            "sky_offset_arcsec": 3.346186894995386e-10,
+            "distance_offset_mpc": 8.881784197001252e-16,
+            "predicted_heliocentric_vlos_kms": 167.09582930086452,
+            "vlos_residual_kms": 45.09582930086452,
+            "vlos_residual_spectroscopic_sigma": 22.54791465043226,
+            "fate": "escaped",
+            "witness_time_H0": 4.992
+          },
+          "plus": {
+            "position_mpc": [
+              1.388194529387835,
+              -0.6570392885936617,
+              -1.3549062939246475
+            ],
+            "velocity_group_kms": [
+              92.48273584390628,
+              -51.73996255951629,
+              -83.72997216382815
+            ],
+            "sky_offset_arcsec": 71.20497328581159,
+            "distance_offset_mpc": 0.0008168218395705473,
+            "predicted_heliocentric_vlos_kms": 167.05823336864592,
+            "vlos_residual_kms": 45.058233368645915,
+            "vlos_residual_spectroscopic_sigma": 22.529116684322958,
+            "fate": "escaped",
+            "witness_time_H0": 4.992
+          }
+        },
+        {
+          "name": "ESO 294- G 010",
+          "distance_mpc": 2.032,
+          "observed_vhel_kms": 117.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.501133272923652,
+            -0.6867819304011293,
+            -2.0428715882738824
+          ],
+          "minus": {
+            "position_mpc": [
+              0.6096088807377417,
+              -0.6596762011883607,
+              -1.8130255733567895
+            ],
+            "velocity_group_kms": [
+              47.582999450218765,
+              -44.73580257635203,
+              -114.1289623636709
+            ],
+            "sky_offset_arcsec": 1.7731328489520522e-10,
+            "distance_offset_mpc": -8.881784197001252e-16,
+            "predicted_heliocentric_vlos_kms": 150.1814130524403,
+            "vlos_residual_kms": 33.18141305244029,
+            "vlos_residual_spectroscopic_sigma": 6.636282610488058,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          },
+          "plus": {
+            "position_mpc": [
+              0.6092011073703085,
+              -0.6597905225346496,
+              -1.8140275119640887
+            ],
+            "velocity_group_kms": [
+              47.55136091704114,
+              -44.746625943132955,
+              -114.22634772760897
+            ],
+            "sky_offset_arcsec": 61.96659524626649,
+            "distance_offset_mpc": 0.0009002247969807087,
+            "predicted_heliocentric_vlos_kms": 150.25098748664038,
+            "vlos_residual_kms": 33.25098748664038,
+            "vlos_residual_spectroscopic_sigma": 6.650197497328077,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          }
+        },
+        {
+          "name": "NGC 300",
+          "distance_mpc": 2.08,
+          "observed_vhel_kms": 146.0,
+          "vhel_error_kms": 2.0,
+          "cold_launch_q_mpc": [
+            0.2134178953925847,
+            -0.6950685641304123,
+            -2.120759286190288
+          ],
+          "minus": {
+            "position_mpc": [
+              0.37522999549561653,
+              -0.6453554067852217,
+              -1.9003847638550213
+            ],
+            "velocity_group_kms": [
+              33.902961646621485,
+              -42.624262320897714,
+              -120.63442237284639
+            ],
+            "sky_offset_arcsec": 1.5725559926397312e-10,
+            "distance_offset_mpc": 0.0,
+            "predicted_heliocentric_vlos_kms": 145.55476636206396,
+            "vlos_residual_kms": -0.44523363793604176,
+            "vlos_residual_spectroscopic_sigma": -0.22261681896802088,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          },
+          "plus": {
+            "position_mpc": [
+              0.37460361804478143,
+              -0.6455596777445614,
+              -1.9013533187233003
+            ],
+            "velocity_group_kms": [
+              33.851750312840274,
+              -42.64277133502734,
+              -120.72952991670448
+            ],
+            "sky_offset_arcsec": 70.77637191334793,
+            "distance_offset_mpc": 0.0009287375288824506,
+            "predicted_heliocentric_vlos_kms": 145.6425608459705,
+            "vlos_residual_kms": -0.35743915402949256,
+            "vlos_residual_spectroscopic_sigma": -0.17871957701474628,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          }
+        },
+        {
+          "name": "GR 8",
+          "distance_mpc": 2.178,
+          "observed_vhel_kms": 213.9,
+          "vhel_error_kms": 2.5,
+          "cold_launch_q_mpc": [
+            0.4727846049301987,
+            -0.6907428534706248,
+            3.3613082175566653
+          ],
+          "minus": {
+            "position_mpc": [
+              0.5080570203571279,
+              -0.6828019125653887,
+              2.266298763478303
+            ],
+            "velocity_group_kms": [
+              37.991240326041606,
+              -48.67988527423845,
+              104.72089110396452
+            ],
+            "sky_offset_arcsec": 4.899731006718487e-10,
+            "distance_offset_mpc": 1.0658141036401503e-14,
+            "predicted_heliocentric_vlos_kms": 206.5810161781808,
+            "vlos_residual_kms": -7.3189838218192165,
+            "vlos_residual_spectroscopic_sigma": -2.9275935287276864,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          },
+          "plus": {
+            "position_mpc": [
+              0.5078759970360136,
+              -0.6827600861280626,
+              2.2706678716399056
+            ],
+            "velocity_group_kms": [
+              37.96883474785357,
+              -48.66662487903993,
+              105.09552155621063
+            ],
+            "sky_offset_arcsec": 107.19530673240187,
+            "distance_offset_mpc": 0.0042237353335017325,
+            "predicted_heliocentric_vlos_kms": 206.81044342904713,
+            "vlos_residual_kms": -7.08955657095288,
+            "vlos_residual_spectroscopic_sigma": -2.835822628381152,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          }
+        },
+        {
+          "name": "KKR 3 (KK 230)",
+          "distance_mpc": 2.188,
+          "observed_vhel_kms": 63.3,
+          "vhel_error_kms": 1.8,
+          "cold_launch_q_mpc": [
+            0.8546399111510072,
+            0.4207207783871442,
+            3.2296742374956984
+          ],
+          "minus": {
+            "position_mpc": [
+              0.4881390761924808,
+              0.29478163737560037,
+              2.225032420029856
+            ],
+            "velocity_group_kms": [
+              12.968664582201802,
+              15.323347898597827,
+              106.24150312501406
+            ],
+            "sky_offset_arcsec": 2.941035112146073e-10,
+            "distance_offset_mpc": 9.769962616701378e-15,
+            "predicted_heliocentric_vlos_kms": 54.76636130314682,
+            "vlos_residual_kms": -8.533638696853174,
+            "vlos_residual_spectroscopic_sigma": -4.740910387140652,
+            "fate": "escaped",
+            "witness_time_H0": 5.136
+          },
+          "plus": {
+            "position_mpc": [
+              0.48978115715103454,
+              0.2952329658605339,
+              2.2290437162560566
+            ],
+            "velocity_group_kms": [
+              13.129632696473902,
+              15.35425134190117,
+              106.58647615122146
+            ],
+            "sky_offset_arcsec": 120.67348901543008,
+            "distance_offset_mpc": 0.0041652039215041015,
+            "predicted_heliocentric_vlos_kms": 55.237690704426186,
+            "vlos_residual_kms": -8.062309295573812,
+            "vlos_residual_spectroscopic_sigma": -4.479060719763228,
+            "fate": "escaped",
+            "witness_time_H0": 5.136
+          }
+        },
+        {
+          "name": "UKS 2323-326 (UGCA 438)",
+          "distance_mpc": 2.208,
+          "observed_vhel_kms": 62.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.8881421432710357,
+            -0.057486111240770514,
+            -2.1139218973557026
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8955356381786044,
+              -0.16237707071480909,
+              -1.9423264356677776
+            ],
+            "velocity_group_kms": [
+              62.74641803286281,
+              -16.601349699703537,
+              -126.39918006459325
+            ],
+            "sky_offset_arcsec": 9.494105560675354e-11,
+            "distance_offset_mpc": 4.440892098500626e-16,
+            "predicted_heliocentric_vlos_kms": 87.42687789864618,
+            "vlos_residual_kms": 25.426877898646183,
+            "vlos_residual_spectroscopic_sigma": 5.085375579729236,
+            "fate": "escaped",
+            "witness_time_H0": 4.944
+          },
+          "plus": {
+            "position_mpc": [
+              0.8955237883035208,
+              -0.16195446816480688,
+              -1.9430756582919666
+            ],
+            "velocity_group_kms": [
+              62.74777944352665,
+              -16.56449262548515,
+              -126.47214304393316
+            ],
+            "sky_offset_arcsec": 42.098593934585445,
+            "distance_offset_mpc": 0.0007327435057571385,
+            "predicted_heliocentric_vlos_kms": 87.43625998337576,
+            "vlos_residual_kms": 25.436259983375763,
+            "vlos_residual_spectroscopic_sigma": 5.087251996675152,
+            "fate": "escaped",
+            "witness_time_H0": 4.92
+          }
+        },
+        {
+          "name": "IC 3104",
+          "distance_mpc": 2.27,
+          "observed_vhel_kms": 429.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            0.8729543014828751,
+            -2.22119702633495,
+            -0.9269349860697615
+          ],
+          "minus": {
+            "position_mpc": [
+              1.319579568270867,
+              -2.164257140232168,
+              -0.5195630073445459
+            ],
+            "velocity_group_kms": [
+              116.52277202291118,
+              -152.06092862407039,
+              -11.439579001219252
+            ],
+            "sky_offset_arcsec": 1.8454930030308195e-09,
+            "distance_offset_mpc": 1.4210854715202004e-14,
+            "predicted_heliocentric_vlos_kms": 440.43518852244864,
+            "vlos_residual_kms": 11.435188522448641,
+            "vlos_residual_spectroscopic_sigma": 2.8587971306121602,
+            "fate": "escaped",
+            "witness_time_H0": 4.5840000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              1.317672203507571,
+              -2.16428638876553,
+              -0.5214724982391722
+            ],
+            "velocity_group_kms": [
+              116.33897424652386,
+              -152.03194651233838,
+              -11.646332576443083
+            ],
+            "sky_offset_arcsec": 243.00054583385074,
+            "distance_offset_mpc": -0.0003666026334747663,
+            "predicted_heliocentric_vlos_kms": 440.32897641003876,
+            "vlos_residual_kms": 11.328976410038763,
+            "vlos_residual_spectroscopic_sigma": 2.8322441025096907,
+            "fate": "escaped",
+            "witness_time_H0": 4.5840000000000005
+          }
+        },
+        {
+          "name": "UGC 9128 (DDO 187)",
+          "distance_mpc": 2.291,
+          "observed_vhel_kms": 152.0,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            1.111513475791334,
+            0.2148438206870369,
+            3.3088935368576364
+          ],
+          "minus": {
+            "position_mpc": [
+              0.8782435040207097,
+              0.01907922980129694,
+              2.30371241846824
+            ],
+            "velocity_group_kms": [
+              48.83126869920028,
+              -9.075860538104381,
+              111.21264578116008
+            ],
+            "sky_offset_arcsec": 1.1621359022611071e-10,
+            "distance_offset_mpc": 8.881784197001252e-15,
+            "predicted_heliocentric_vlos_kms": 109.85030285773354,
+            "vlos_residual_kms": -42.14969714226646,
+            "vlos_residual_spectroscopic_sigma": -42.14969714226646,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          },
+          "plus": {
+            "position_mpc": [
+              0.8792402574932559,
+              0.019904893273999472,
+              2.3077553740896035
+            ],
+            "velocity_group_kms": [
+              48.92308602779346,
+              -9.000145210126929,
+              111.56410585394484
+            ],
+            "sky_offset_arcsec": 31.909910385665345,
+            "distance_offset_mpc": 0.004230233810734507,
+            "predicted_heliocentric_vlos_kms": 110.18564529511151,
+            "vlos_residual_kms": -41.81435470488849,
+            "vlos_residual_spectroscopic_sigma": -41.81435470488849,
+            "fate": "escaped",
+            "witness_time_H0": 5.016
+          }
+        },
+        {
+          "name": "IC 4662",
+          "distance_mpc": 2.443,
+          "observed_vhel_kms": 302.0,
+          "vhel_error_kms": 3.0,
+          "cold_launch_q_mpc": [
+            2.2513517738479574,
+            -1.1689059355873408,
+            -0.9279202453285729
+          ],
+          "minus": {
+            "position_mpc": [
+              2.171851163978863,
+              -1.526717888075453,
+              -0.6026928676488063
+            ],
+            "velocity_group_kms": [
+              149.1426087480946,
+              -127.20839762686792,
+              -22.146161974345304
+            ],
+            "sky_offset_arcsec": 9.793931355803971e-10,
+            "distance_offset_mpc": 8.881784197001252e-16,
+            "predicted_heliocentric_vlos_kms": 348.4143684894027,
+            "vlos_residual_kms": 46.414368489402705,
+            "vlos_residual_spectroscopic_sigma": 15.471456163134235,
+            "fate": "escaped",
+            "witness_time_H0": 4.5600000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              2.1721077871349617,
+              -1.5251317308705428,
+              -0.6042254481817875
+            ],
+            "velocity_group_kms": [
+              149.1549554493808,
+              -127.04786795052901,
+              -22.312679561732278
+            ],
+            "sky_offset_arcsec": 187.24646953396686,
+            "distance_offset_mpc": -0.0001112493508168555,
+            "predicted_heliocentric_vlos_kms": 348.1314572782372,
+            "vlos_residual_kms": 46.13145727823718,
+            "vlos_residual_spectroscopic_sigma": 15.377152426079059,
+            "fate": "escaped",
+            "witness_time_H0": 4.5600000000000005
+          }
+        },
+        {
+          "name": "KKH 98",
+          "distance_mpc": 2.523,
+          "observed_vhel_kms": -136.9,
+          "vhel_error_kms": 1.0,
+          "cold_launch_q_mpc": [
+            -0.5106166041255776,
+            2.394897989383345,
+            -1.0044768361739902
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5747124571917417,
+              1.8928568424430634,
+              -0.8173197971556906
+            ],
+            "velocity_group_kms": [
+              -43.92716657499858,
+              106.41879946189123,
+              -45.22748128467403
+            ],
+            "sky_offset_arcsec": 2.869503766297925e-10,
+            "distance_offset_mpc": 4.440892098500626e-16,
+            "predicted_heliocentric_vlos_kms": -171.11773189395575,
+            "vlos_residual_kms": -34.217731893955744,
+            "vlos_residual_spectroscopic_sigma": -34.217731893955744,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5744265712432471,
+              1.8949389441250029,
+              -0.8182267555794672
+            ],
+            "velocity_group_kms": [
+              -43.89983278605517,
+              106.60848938691274,
+              -45.326303960756796
+            ],
+            "sky_offset_arcsec": 78.38226488168813,
+            "distance_offset_mpc": 0.0020783343696320067,
+            "predicted_heliocentric_vlos_kms": -170.95569979052044,
+            "vlos_residual_kms": -34.055699790520435,
+            "vlos_residual_spectroscopic_sigma": -34.055699790520435,
+            "fate": "escaped",
+            "witness_time_H0": 5.064
+          }
+        },
+        {
+          "name": "DDO 125",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 194.9,
+          "vhel_error_kms": 0.2,
+          "cold_launch_q_mpc": [
+            -0.06183879626010815,
+            -0.08951423018602556,
+            3.849619861848194
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.37386211424440424,
+              0.19861941150867707,
+              2.6119783265853744
+            ],
+            "velocity_group_kms": [
+              -51.25062161891828,
+              35.11620106939921,
+              121.68607351411355
+            ],
+            "sky_offset_arcsec": 4.260501220268165e-09,
+            "distance_offset_mpc": 5.284661597215745e-14,
+            "predicted_heliocentric_vlos_kms": 102.99987190889931,
+            "vlos_residual_kms": -91.9001280911007,
+            "vlos_residual_spectroscopic_sigma": -459.50064045550346,
+            "fate": "escaped",
+            "witness_time_H0": 4.872
+          },
+          "plus": {
+            "position_mpc": [
+              -0.3720550157114569,
+              0.1970637844823076,
+              2.616913927276307
+            ],
+            "velocity_group_kms": [
+              -51.011846503719106,
+              34.92146568984217,
+              122.09043592010089
+            ],
+            "sky_offset_arcsec": 297.51463987251475,
+            "distance_offset_mpc": 0.004019212481825463,
+            "predicted_heliocentric_vlos_kms": 103.57941025069736,
+            "vlos_residual_kms": -91.32058974930264,
+            "vlos_residual_spectroscopic_sigma": -456.60294874651316,
+            "fate": "escaped",
+            "witness_time_H0": 4.848
+          }
+        },
+        {
+          "name": "UGC 8508",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 56.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            0.42144015421965586,
+            0.9001072532458281,
+            3.554929380242583
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.25780767399030025,
+              0.8454446717984536,
+              2.4089121570639245
+            ],
+            "velocity_group_kms": [
+              -66.53797102625192,
+              61.32005153287064,
+              113.01968624891475
+            ],
+            "sky_offset_arcsec": 6.7762412489584015e-09,
+            "distance_offset_mpc": 7.505107646466058e-14,
+            "predicted_heliocentric_vlos_kms": 24.98977194001128,
+            "vlos_residual_kms": -31.01022805998872,
+            "vlos_residual_spectroscopic_sigma": -6.202045611997744,
+            "fate": "escaped",
+            "witness_time_H0": 4.8
+          },
+          "plus": {
+            "position_mpc": [
+              -0.25422723969990957,
+              0.8453775980773304,
+              2.413415715964596
+            ],
+            "velocity_group_kms": [
+              -66.09734783996932,
+              61.26118886910288,
+              113.36912069735823
+            ],
+            "sky_offset_arcsec": 375.9814838660431,
+            "distance_offset_mpc": 0.003305542004393036,
+            "predicted_heliocentric_vlos_kms": 25.353735713753508,
+            "vlos_residual_kms": -30.646264286246492,
+            "vlos_residual_spectroscopic_sigma": -6.129252857249298,
+            "fate": "escaped",
+            "witness_time_H0": 4.8
+          }
+        },
+        {
+          "name": "KKH 86",
+          "distance_mpc": 2.582,
+          "observed_vhel_kms": 287.2,
+          "vhel_error_kms": 0.7,
+          "cold_launch_q_mpc": [
+            1.3049318252710889,
+            -0.4656074602247334,
+            3.5452205831496792
+          ],
+          "minus": {
+            "position_mpc": [
+              1.2978794399348947,
+              -0.7371846440931642,
+              2.43646008679825
+            ],
+            "velocity_group_kms": [
+              92.40482133725071,
+              -69.61761420863257,
+              114.26677057605377
+            ],
+            "sky_offset_arcsec": 1.1770442222602515e-09,
+            "distance_offset_mpc": 1.6431300764452317e-14,
+            "predicted_heliocentric_vlos_kms": 242.0292802326003,
+            "vlos_residual_kms": -45.170719767399675,
+            "vlos_residual_spectroscopic_sigma": -64.52959966771382,
+            "fate": "escaped",
+            "witness_time_H0": 4.704
+          },
+          "plus": {
+            "position_mpc": [
+              1.297795624454902,
+              -0.7358301283410847,
+              2.440978987214776
+            ],
+            "velocity_group_kms": [
+              92.37787682302037,
+              -69.4611457989644,
+              114.663315954029
+            ],
+            "sky_offset_arcsec": 228.15469671937197,
+            "distance_offset_mpc": 0.003754133332790399,
+            "predicted_heliocentric_vlos_kms": 242.04872037518265,
+            "vlos_residual_kms": -45.151279624817334,
+            "vlos_residual_spectroscopic_sigma": -64.50182803545334,
+            "fate": "escaped",
+            "witness_time_H0": 4.704
+          }
+        },
+        {
+          "name": "DDO 99",
+          "distance_mpc": 2.594,
+          "observed_vhel_kms": 251.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            -0.46169994214494675,
+            -0.5792217444569513,
+            3.833535499499493
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.5605579696938736,
+              -0.12735657616428925,
+              2.6207702762863354
+            ],
+            "velocity_group_kms": [
+              -51.57540891369863,
+              20.9519337280248,
+              123.5306372057413
+            ],
+            "sky_offset_arcsec": 3.750317589611936e-09,
+            "distance_offset_mpc": 4.1744385725905886e-14,
+            "predicted_heliocentric_vlos_kms": 142.1400913711091,
+            "vlos_residual_kms": -108.8599086288909,
+            "vlos_residual_spectroscopic_sigma": -27.214977157222727,
+            "fate": "escaped",
+            "witness_time_H0": 4.872
+          },
+          "plus": {
+            "position_mpc": [
+              -0.5597301080468313,
+              -0.12959776848099272,
+              2.6256087790387954
+            ],
+            "velocity_group_kms": [
+              -51.43841258422631,
+              20.697429662748696,
+              123.92970619435759
+            ],
+            "sky_offset_arcsec": 266.8374620551814,
+            "distance_offset_mpc": 0.004223731554444665,
+            "predicted_heliocentric_vlos_kms": 142.77248838557455,
+            "vlos_residual_kms": -108.22751161442545,
+            "vlos_residual_spectroscopic_sigma": -27.056877903606363,
+            "fate": "escaped",
+            "witness_time_H0": 4.872
+          }
+        },
+        {
+          "name": "DDO 190",
+          "distance_mpc": 2.793,
+          "observed_vhel_kms": 150.0,
+          "vhel_error_kms": 4.0,
+          "cold_launch_q_mpc": [
+            0.8071788979253194,
+            1.0655979102448465,
+            3.7206310204251904
+          ],
+          "minus": {
+            "position_mpc": [
+              0.35590988482599245,
+              0.8793566480051572,
+              2.665041461565227
+            ],
+            "velocity_group_kms": [
+              -4.410284096922048,
+              53.17727996947101,
+              133.51233848830552
+            ],
+            "sky_offset_arcsec": 1.551682678405682e-09,
+            "distance_offset_mpc": 1.687538997430238e-14,
+            "predicted_heliocentric_vlos_kms": 40.54313852394182,
+            "vlos_residual_kms": -109.45686147605818,
+            "vlos_residual_spectroscopic_sigma": -27.364215369014545,
+            "fate": "escaped",
+            "witness_time_H0": 4.824
+          },
+          "plus": {
+            "position_mpc": [
+              0.3581209349951208,
+              0.8800522367938606,
+              2.6693094364199648
+            ],
+            "velocity_group_kms": [
+              -4.164192297513701,
+              53.22642926901816,
+              133.87900558427214
+            ],
+            "sky_offset_arcsec": 169.10278206686417,
+            "distance_offset_mpc": 0.004282172061652378,
+            "predicted_heliocentric_vlos_kms": 41.046842608762475,
+            "vlos_residual_kms": -108.95315739123753,
+            "vlos_residual_spectroscopic_sigma": -27.23828934780938,
+            "fate": "escaped",
+            "witness_time_H0": 4.824
+          }
+        },
+        {
+          "name": "NGC 4163",
+          "distance_mpc": 2.858,
+          "observed_vhel_kms": 165.0,
+          "vhel_error_kms": 5.0,
+          "cold_launch_q_mpc": [
+            -0.3056790677710848,
+            -0.4467856974163232,
+            4.172760853678345
+          ],
+          "minus": {
+            "position_mpc": [
+              -0.3942894972071955,
+              -0.13538463780387552,
+              2.936517014112058
+            ],
+            "velocity_group_kms": [
+              -38.14405874033727,
+              11.572076653498566,
+              142.67252948866948
+            ],
+            "sky_offset_arcsec": 2.538105416540654e-09,
+            "distance_offset_mpc": 3.019806626980426e-14,
+            "predicted_heliocentric_vlos_kms": 160.54854430002632,
+            "vlos_residual_kms": -4.451455699973678,
+            "vlos_residual_spectroscopic_sigma": -0.8902911399947356,
+            "fate": "escaped",
+            "witness_time_H0": 4.776
+          },
+          "plus": {
+            "position_mpc": [
+              -0.3935759450178597,
+              -0.13695824078813465,
+              2.9415567271317413
+            ],
+            "velocity_group_kms": [
+              -38.02768763891044,
+              11.388193761970044,
+              143.10692213442866
+            ],
+            "sky_offset_arcsec": 183.22640174491426,
+            "distance_offset_mpc": 0.004682747492797734,
+            "predicted_heliocentric_vlos_kms": 161.1511137788798,
+            "vlos_residual_kms": -3.8488862211202104,
+            "vlos_residual_spectroscopic_sigma": -0.769777244224042,
+            "fate": "escaped",
+            "witness_time_H0": 4.776
+          }
+        },
+        {
+          "name": "NGC 404",
+          "distance_mpc": 3.06,
+          "observed_vhel_kms": -48.0,
+          "vhel_error_kms": 9.0,
+          "cold_launch_q_mpc": [
+            -1.6710717368828725,
+            2.1871339843353765,
+            -1.5364671949912712
+          ],
+          "minus": {
+            "position_mpc": [
+              -1.4560687790992537,
+              1.8632376005726123,
+              -1.245090166826961
+            ],
+            "velocity_group_kms": [
+              -91.68212294586115,
+              113.84915167846351,
+              -69.89553633271912
+            ],
+            "sky_offset_arcsec": 8.3357235323712e-11,
+            "distance_offset_mpc": 8.881784197001252e-16,
+            "predicted_heliocentric_vlos_kms": -86.56495279694917,
+            "vlos_residual_kms": -38.56495279694917,
+            "vlos_residual_spectroscopic_sigma": -4.284994755216575,
+            "fate": "escaped",
+            "witness_time_H0": 4.752
+          },
+          "plus": {
+            "position_mpc": [
+              -1.4569068339524947,
+              1.8645662341128222,
+              -1.2464209008885074
+            ],
+            "velocity_group_kms": [
+              -91.75147067663693,
+              113.96796839621804,
+              -70.03191016361723
+            ],
+            "sky_offset_arcsec": 33.2347757437817,
+            "distance_offset_mpc": 0.0019987999442276916,
+            "predicted_heliocentric_vlos_kms": -86.37657280651376,
+            "vlos_residual_kms": -38.376572806513764,
+            "vlos_residual_spectroscopic_sigma": -4.264063645168196,
+            "fate": "escaped",
+            "witness_time_H0": 4.752
+          }
+        },
+        {
+          "name": "HIZSS 3 A+B",
+          "distance_mpc": 1.675,
+          "observed_vhel_kms": 305.3,
+          "vhel_error_kms": 17.359219452498447,
+          "cold_launch_q_mpc": [
+            -1.779736885996554,
+            -1.8611304239174131,
+            0.3830592400923407
+          ],
+          "minus": {
+            "position_mpc": [
+              -1.1367316855516933,
+              -1.3356652331925345,
+              0.14704418738893135
+            ],
+            "velocity_group_kms": [
+              -45.49169064154751,
+              -64.53408790340599,
+              -0.16186483097881177
+            ],
+            "sky_offset_arcsec": 1.0847438852392448e-10,
+            "distance_offset_mpc": -8.881784197001252e-15,
+            "predicted_heliocentric_vlos_kms": 259.4948696278057,
+            "vlos_residual_kms": -45.8051303721943,
+            "vlos_residual_spectroscopic_sigma": -2.638663016936613,
+            "fate": "escaped",
+            "witness_time_H0": 5.5440000000000005
+          },
+          "plus": {
+            "position_mpc": [
+              -1.1394398956722738,
+              -1.3379441927955324,
+              0.14791852959805227
+            ],
+            "velocity_group_kms": [
+              -45.746687283746525,
+              -64.75931609718907,
+              -0.09470582154926632
+            ],
+            "sky_offset_arcsec": 108.20265132585328,
+            "distance_offset_mpc": 0.003538196582963282,
+            "predicted_heliocentric_vlos_kms": 259.8772829849839,
+            "vlos_residual_kms": -45.42271701501613,
+            "vlos_residual_spectroscopic_sigma": -2.616633607248891,
+            "fate": "escaped",
+            "witness_time_H0": 5.5200000000000005
+          }
+        }
+      ],
+      "counts": {
+        "minus": {
+          "retained": 4,
+          "undecided": 0,
+          "escaped": 28
+        },
+        "plus": {
+          "retained": 4,
+          "undecided": 0,
+          "escaped": 28
+        }
+      },
+      "opposite": [],
+      "refinement": {
+        "max_velocity_difference_kms": 2.0226145282920583e-07,
+        "max_position_difference_mpc": 7.02260568953813e-11,
+        "future_label_changes": 0
+      },
+      "negative_history_shoot": {
+        "max_endpoint_error_mpc": 2.8608374251368575e-13,
+        "min_jac_determinant": 0.5857133493511061,
+        "min_comoving_source_distance_mpc": 0.7914190729246803
+      }
+    }
+  ]
+}

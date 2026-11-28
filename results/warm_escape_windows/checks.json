@@ -1,0 +1,2579 @@
+{
+  "balanced": {
+    "0.003": {
+      "counts": [
+        0,
+        105
+      ],
+      "max_refinement_change": [
+        0.0021377027599290555,
+        0.0019077137850477266
+      ],
+      "max_work": [
+        0.16823767336853582,
+        0.5897842903661453
+      ]
+    },
+    "0.01": {
+      "counts": [
+        0,
+        122
+      ],
+      "max_refinement_change": [
+        0.0011250429182060734,
+        0.0008281867923829456
+      ],
+      "max_work": [
+        0.1101820521044262,
+        0.7014420952630451
+      ]
+    }
+  },
+  "cases": {
+    "coarse_A_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694603890735,
+        "max_energy_drift": 8.31812396739906e-11,
+        "max_total_mass_residual": 5.2361220363028e-35,
+        "min_sheet_jacobian": 0.990603787976596
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.17457598426933518,
+          "min_work": -0.19817399417784554,
+          "scaled_energy_residual": 5.848300399513562e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 101,
+          "max_work": 0.5626971080489044,
+          "min_work": -0.6076357531739295,
+          "scaled_energy_residual": 5.626496935029479e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0,
+      "source_dt": 0.004,
+      "streams": 1,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 1
+    },
+    "coarse_A_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694585815329,
+        "max_energy_drift": 8.13474843042172e-11,
+        "max_total_mass_residual": 1.35709481462771e-21,
+        "min_sheet_jacobian": 0.988415892207897
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.17127055527938,
+          "min_work": -0.19311474665157147,
+          "scaled_energy_residual": 5.755931897777344e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 101,
+          "max_work": 0.5601026235539162,
+          "min_work": -0.6063172510524433,
+          "scaled_energy_residual": 5.8609890274397e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.0003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694403052934,
+        "max_energy_drift": 1.02910346910789e-10,
+        "max_total_mass_residual": 3.3398146274365e-21,
+        "min_sheet_jacobian": 0.984284714626753
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.14042723295477685,
+          "min_work": -0.152424592310256,
+          "scaled_energy_residual": 5.81320080961234e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 102,
+          "max_work": 0.5369433975161869,
+          "min_work": -0.6028972532915433,
+          "scaled_energy_residual": 5.74289404919881e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.001,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.0022": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848693631835775,
+        "max_energy_drift": 2.07085570913534e-10,
+        "max_total_mass_residual": 2.60000488692796e-21,
+        "min_sheet_jacobian": 0.975894194767122
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.3242363672229911,
+          "min_work": -0.2812693100430686,
+          "scaled_energy_residual": 5.915821055246795e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 100,
+          "max_work": 0.6136929617886696,
+          "min_work": -0.669706906842948,
+          "scaled_energy_residual": 5.901400368379939e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.0022,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.0024": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848693447064996,
+        "max_energy_drift": 2.40975461807125e-10,
+        "max_total_mass_residual": 4.32250913148487e-21,
+        "min_sheet_jacobian": 0.974176694092321
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 7,
+          "max_work": 0.39928556379040697,
+          "min_work": -0.35863128476796163,
+          "scaled_energy_residual": 5.652060985905649e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 91,
+          "max_work": 0.6481236038886274,
+          "min_work": -0.6910079270243636,
+          "scaled_energy_residual": 5.727214202888575e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.0024,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848692796350526,
+        "max_energy_drift": 3.78779452248068e-10,
+        "max_total_mass_residual": 1.5557724731591e-20,
+        "min_sheet_jacobian": 0.970694352431067
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6633308891904188,
+          "min_work": -0.6317684954421504,
+          "scaled_energy_residual": 5.826747417891909e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.7791328327918279,
+          "min_work": -0.7711024663338412,
+          "scaled_energy_residual": 5.635303779172318e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.003_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848694603722788,
+        "max_energy_drift": 4.02560508261374e-08,
+        "max_total_mass_residual": 1.53723967985426e-20,
+        "min_sheet_jacobian": 0.826699657961214
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.17037537612846487,
+          "min_work": -0.1921201706062044,
+          "scaled_energy_residual": 5.1235371500979454e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 107,
+          "max_work": 0.591692004151193,
+          "min_work": -0.6404399021303494,
+          "scaled_energy_residual": 6.392102525065724e-08
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 10,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.003_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694603722787,
+        "max_energy_drift": 3.79040687725762e-10,
+        "max_total_mass_residual": 9.62331888920627e-21,
+        "min_sheet_jacobian": 0.970554652019615
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 156,
+          "max_work": 1.2523785082041223,
+          "min_work": -1.1673305212545613,
+          "scaled_energy_residual": 5.728672869409479e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 127,
+          "max_work": 0.8757955363275,
+          "min_work": -0.9238127066913359,
+          "scaled_energy_residual": 5.713167855470047e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": true,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.0044_direct_eps4": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848690707302801,
+        "max_energy_drift": 1.63736368907763e-09,
+        "max_total_mass_residual": 1.35137165675974e-20,
+        "min_sheet_jacobian": 0.946917884565934
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.3163415019763791,
+          "min_work": -0.2772815466068285,
+          "scaled_energy_residual": 1.2933765169975686e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.6396297378162045,
+          "min_work": -0.6946705612653895,
+          "scaled_energy_residual": 1.3543540733351733e-09
+        }
+      ],
+      "epsilon": 4e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.0044,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.0048_direct_eps4": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848689968219696,
+        "max_energy_drift": 1.49896672851924e-09,
+        "max_total_mass_residual": 1.35674914048036e-20,
+        "min_sheet_jacobian": 0.945285748208917
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 5,
+          "max_work": 0.38792569084499523,
+          "min_work": -0.35272412284904225,
+          "scaled_energy_residual": 1.2954333161729892e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 104,
+          "max_work": 0.6730792902416105,
+          "min_work": -0.7151893020818392,
+          "scaled_energy_residual": 1.2972783958176137e-09
+        }
+      ],
+      "epsilon": 4e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.0048,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.84867452011062,
+        "max_energy_drift": 4.23561641316184e-09,
+        "max_total_mass_residual": 4.7133532695827e-20,
+        "min_sheet_jacobian": 0.9152330840638
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 179,
+          "max_work": 8.119173984610574,
+          "min_work": -8.363315265589844,
+          "scaled_energy_residual": 5.701107141931061e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.561528703128772,
+          "min_work": -7.023480275788199,
+          "scaled_energy_residual": 5.7289382127123645e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.01_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848694602024656,
+        "max_energy_drift": 5.29429466933351e-09,
+        "max_total_mass_residual": 7.44878665621429e-20,
+        "min_sheet_jacobian": 0.879959377844557
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.10905700918622013,
+          "min_work": -0.13550086712387915,
+          "scaled_energy_residual": 5.693711002674462e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 122,
+          "max_work": 0.7017448440146474,
+          "min_work": -0.7389106570927529,
+          "scaled_energy_residual": 1.2769351798169737e-08
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 10,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_A_0.01_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694602024651,
+        "max_energy_drift": 4.23095780632821e-09,
+        "max_total_mass_residual": 3.35514613129338e-20,
+        "min_sheet_jacobian": 0.914055053217311
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 195,
+          "max_work": 11.819964927524946,
+          "min_work": -10.810435813568654,
+          "scaled_energy_residual": 5.874593256294247e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 194,
+          "max_work": 12.38205946094059,
+          "min_work": -11.266084171609782,
+          "scaled_energy_residual": 5.7581122092642545e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": true,
+      "level": "coarse",
+      "mode": "A",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_B_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694603902585,
+        "max_energy_drift": 6.60663745932766e-11,
+        "max_total_mass_residual": 5.2361220363028e-35,
+        "min_sheet_jacobian": 0.990561123713292
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 159,
+          "max_work": 1.4937933919169377,
+          "min_work": -1.4730302265403523,
+          "scaled_energy_residual": 5.706482397727086e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 164,
+          "max_work": 1.7363188289913665,
+          "min_work": -1.726637511052888,
+          "scaled_energy_residual": 5.635385047497721e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "B",
+      "radial_cells": 512,
+      "sigma": 0,
+      "source_dt": 0.004,
+      "streams": 1,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 1
+    },
+    "coarse_B_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694585827178,
+        "max_energy_drift": 5.85141934905664e-11,
+        "max_total_mass_residual": 1.64452880165956e-21,
+        "min_sheet_jacobian": 0.98837210564156
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 159,
+          "max_work": 1.4901333375828956,
+          "min_work": -1.4684257879654976,
+          "scaled_energy_residual": 5.941610980997325e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 164,
+          "max_work": 1.732648983505846,
+          "min_work": -1.7232259404719112,
+          "scaled_energy_residual": 5.8410258851893104e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "B",
+      "radial_cells": 512,
+      "sigma": 0.0003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_B_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694403064778,
+        "max_energy_drift": 8.78164208018006e-11,
+        "max_total_mass_residual": 2.55729443169833e-21,
+        "min_sheet_jacobian": 0.984252572877082
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 158,
+          "max_work": 1.4544706771178166,
+          "min_work": -1.4222456786742077,
+          "scaled_energy_residual": 5.785771639565951e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 164,
+          "max_work": 1.6968189397110485,
+          "min_work": -1.6887507259700347,
+          "scaled_energy_residual": 5.930078650351334e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "B",
+      "radial_cells": 512,
+      "sigma": 0.001,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_B_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848692796362368,
+        "max_energy_drift": 3.77788800243195e-10,
+        "max_total_mass_residual": 7.70250976658022e-21,
+        "min_sheet_jacobian": 0.971057636253931
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 143,
+          "max_work": 1.1756616169518446,
+          "min_work": -1.033763099607189,
+          "scaled_energy_residual": 5.7765532218700955e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 167,
+          "max_work": 1.4482528634390017,
+          "min_work": -1.3893679746967937,
+          "scaled_energy_residual": 5.940636649270914e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "B",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_B_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848674520122462,
+        "max_energy_drift": 4.2389513010832e-09,
+        "max_total_mass_residual": 2.19101149434126e-20,
+        "min_sheet_jacobian": 0.915575453027841
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 178,
+          "max_work": 7.308448499393685,
+          "min_work": -7.275610176736954,
+          "scaled_energy_residual": 5.922291101967403e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 178,
+          "max_work": 4.815099659705537,
+          "min_work": -5.560101200049388,
+          "scaled_energy_residual": 5.768045596710181e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "B",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694604448609,
+        "max_energy_drift": 0,
+        "max_total_mass_residual": 0,
+        "min_sheet_jacobian": 0.999999999999943
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.0,
+          "min_work": 0.0,
+          "scaled_energy_residual": 5.314873818829113e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.0,
+          "min_work": 0.0,
+          "scaled_energy_residual": 5.314873818829113e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0,
+      "source_dt": 0.004,
+      "streams": 1,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 1
+    },
+    "coarse_control_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.8486945863732,
+        "max_energy_drift": 6.30084873165515e-12,
+        "max_total_mass_residual": 7.77021606052323e-22,
+        "min_sheet_jacobian": 0.997438009386045
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.007415696472816679,
+          "min_work": -0.007656124016468964,
+          "scaled_energy_residual": 5.7540152087476315e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.0058073171562788095,
+          "min_work": -0.006281932886797138,
+          "scaled_energy_residual": 5.800981806025618e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.0003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694403610808,
+        "max_energy_drift": 5.41117151087178e-11,
+        "max_total_mass_residual": 3.93087207455323e-21,
+        "min_sheet_jacobian": 0.991466816604003
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.08239803095816914,
+          "min_work": -0.0850680532383167,
+          "scaled_energy_residual": 5.727641638753056e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.06451706584993847,
+          "min_work": -0.06979815447013832,
+          "scaled_energy_residual": 5.899328914260593e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.001,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848692796908404,
+        "max_energy_drift": 3.82253451114423e-10,
+        "max_total_mass_residual": 6.12374036394641e-21,
+        "min_sheet_jacobian": 0.974469977529822
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 145,
+          "max_work": 0.7416607947928113,
+          "min_work": -0.7655974779707446,
+          "scaled_energy_residual": 5.863674115702544e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 79,
+          "max_work": 0.5799221851788019,
+          "min_work": -0.6280620941587203,
+          "scaled_energy_residual": 5.988090245878652e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.003_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848694604280664,
+        "max_energy_drift": 4.09239642173986e-10,
+        "max_total_mass_residual": 2.4508526770743e-20,
+        "min_sheet_jacobian": 0.972348459514905
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.00019001365673115053,
+          "min_work": -0.0001917140286782288,
+          "scaled_energy_residual": 5.723989116024342e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.00015901680586997473,
+          "min_work": -0.00015382649648114927,
+          "scaled_energy_residual": 5.820483151008915e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 10,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.003_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694604280657,
+        "max_energy_drift": 3.82120446396073e-10,
+        "max_total_mass_residual": 7.96795462210436e-21,
+        "min_sheet_jacobian": 0.974317684407211
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 140,
+          "max_work": 1.0814948854738655,
+          "min_work": -0.9821215605930528,
+          "scaled_energy_residual": 5.804295030720219e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 147,
+          "max_work": 1.18249170056218,
+          "min_work": -1.0656682724667441,
+          "scaled_energy_residual": 5.7294307631572394e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": true,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.003,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848674520668498,
+        "max_energy_drift": 4.24689872158268e-09,
+        "max_total_mass_residual": 1.53901651727451e-20,
+        "min_sheet_jacobian": 0.916126676371647
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 180,
+          "max_work": 8.252321730484514,
+          "min_work": -8.503212389482284,
+          "scaled_energy_residual": 5.880597175877966e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.330893392863618,
+          "min_work": -6.964424161069686,
+          "scaled_energy_residual": 5.817820447617805e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.01_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848694602582521,
+        "max_energy_drift": 2.27199037361459e-09,
+        "max_total_mass_residual": 5.10846364605962e-20,
+        "min_sheet_jacobian": 0.907903436343531
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.005004164594862919,
+          "min_work": -0.005137842259575365,
+          "scaled_energy_residual": 5.914811862517411e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.0063018477271695955,
+          "min_work": -0.006292772324224563,
+          "scaled_energy_residual": 5.692037730042898e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": false,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 10,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "coarse_control_0.01_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694602582524,
+        "max_energy_drift": 4.23161650164872e-09,
+        "max_total_mass_residual": 2.54724060802544e-20,
+        "min_sheet_jacobian": 0.915080911636679
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 196,
+          "max_work": 11.740984453622088,
+          "min_work": -10.683607117256631,
+          "scaled_energy_residual": 5.870687047604406e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 193,
+          "max_work": 12.907991120517615,
+          "min_work": -11.632463267992344,
+          "scaled_energy_residual": 5.8939182423500824e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.008,
+      "jeans": true,
+      "level": "coarse",
+      "mode": "control",
+      "radial_cells": 512,
+      "sigma": 0.01,
+      "source_dt": 0.004,
+      "streams": 5,
+      "tracer_dt": 0.001,
+      "velocity_nodes": 5
+    },
+    "fine_A_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696269601806,
+        "max_energy_drift": 2.69768651861568e-11,
+        "max_total_mass_residual": 2.6180610181514e-35,
+        "min_sheet_jacobian": 0.990207413770179
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1755218570910841,
+          "min_work": -0.19910462993269523,
+          "scaled_energy_residual": 1.3651522690061313e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 101,
+          "max_work": 0.5625671855491374,
+          "min_work": -0.6074703210824005,
+          "scaled_energy_residual": 1.119288273176977e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0,
+      "source_dt": 0.002,
+      "streams": 1,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 1
+    },
+    "fine_A_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696251526408,
+        "max_energy_drift": 1.89374071979387e-11,
+        "max_total_mass_residual": 2.38155684708834e-22,
+        "min_sheet_jacobian": 0.98795268108077
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1722086989320283,
+          "min_work": -0.1940470599046915,
+          "scaled_energy_residual": 1.1371806829529874e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 101,
+          "max_work": 0.5600487510355007,
+          "min_work": -0.6062560541534632,
+          "scaled_energy_residual": 1.2198844157040867e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.0003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696068764003,
+        "max_energy_drift": 1.95389260326806e-11,
+        "max_total_mass_residual": 7.65268220889785e-22,
+        "min_sheet_jacobian": 0.98388584967239
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.14119723313815533,
+          "min_work": -0.1523307106443478,
+          "scaled_energy_residual": 1.1263152632778883e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 102,
+          "max_work": 0.5374741368924095,
+          "min_work": -0.603534784948649,
+          "scaled_energy_residual": 1.2726436571242061e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.001,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.0022": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848695297546835,
+        "max_energy_drift": 4.68307614909236e-11,
+        "max_total_mass_residual": 2.08012951348722e-21,
+        "min_sheet_jacobian": 0.974850727091194
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.3243503481750274,
+          "min_work": -0.2809925971514533,
+          "scaled_energy_residual": 1.2172109986607893e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 100,
+          "max_work": 0.6143876524077891,
+          "min_work": -0.6698373276568681,
+          "scaled_energy_residual": 1.2643896485364792e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.0022,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.0024": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.84869511277608,
+        "max_energy_drift": 5.60144153283204e-11,
+        "max_total_mass_residual": 3.20452185730992e-21,
+        "min_sheet_jacobian": 0.973303977502127
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 7,
+          "max_work": 0.39938602574100357,
+          "min_work": -0.3582894981916474,
+          "scaled_energy_residual": 1.2329797738352966e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 91,
+          "max_work": 0.6486467777316091,
+          "min_work": -0.6910710950436827,
+          "scaled_energy_residual": 1.0625703060485048e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.0024,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462061584,
+        "max_energy_drift": 8.86897222329708e-11,
+        "max_total_mass_residual": 3.09829897216105e-21,
+        "min_sheet_jacobian": 0.968740252049685
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6635468106640096,
+          "min_work": -0.6316150016976632,
+          "scaled_energy_residual": 1.2784273639709909e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.7789432881052678,
+          "min_work": -0.7701588717944756,
+          "scaled_energy_residual": 1.339332755811995e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.003_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696269559824,
+        "max_energy_drift": 6.02730088061776e-11,
+        "max_total_mass_residual": 9.51294997049672e-21,
+        "min_sheet_jacobian": 0.968322282947867
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.16823767336853582,
+          "min_work": -0.18997625207345917,
+          "scaled_energy_residual": 1.3501531004322942e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 105,
+          "max_work": 0.5897842903661453,
+          "min_work": -0.6349017119697482,
+          "scaled_energy_residual": 1.1722700588023827e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.003_direct": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462061584,
+        "max_energy_drift": 8.86434259328439e-11,
+        "max_total_mass_residual": 4.44536333230226e-21,
+        "min_sheet_jacobian": 0.968721992640695
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6635447217835928,
+          "min_work": -0.6316561202660409,
+          "scaled_energy_residual": 1.17772791519144e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.7789092655804251,
+          "min_work": -0.77018119514701,
+          "scaled_energy_residual": 1.2244466551791788e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.003_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696269559826,
+        "max_energy_drift": 8.87990792008964e-11,
+        "max_total_mass_residual": 4.48825433183038e-21,
+        "min_sheet_jacobian": 0.968624919698442
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 157,
+          "max_work": 1.2526705822735704,
+          "min_work": -1.1684545376599984,
+          "scaled_energy_residual": 1.2122050030427545e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 127,
+          "max_work": 0.8752712645897937,
+          "min_work": -0.9240078216620481,
+          "scaled_energy_residual": 1.1157006984952034e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": true,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.0044_direct_eps4": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848692373013377,
+        "max_energy_drift": 1.96608396230147e-10,
+        "max_total_mass_residual": 5.98484175237272e-21,
+        "min_sheet_jacobian": 0.944175285849269
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.31667306300882025,
+          "min_work": -0.27740748995529,
+          "scaled_energy_residual": 3.031209727666351e-10
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.6399595323845902,
+          "min_work": -0.6944008761271442,
+          "scaled_energy_residual": 2.611688643128218e-10
+        }
+      ],
+      "epsilon": 4e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.0044,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.0048_direct_eps4": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848691633930264,
+        "max_energy_drift": 2.04938954695422e-10,
+        "max_total_mass_residual": 3.00941301689901e-21,
+        "min_sheet_jacobian": 0.94201375241397
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 5,
+          "max_work": 0.38886434897890454,
+          "min_work": -0.3526878341450683,
+          "scaled_energy_residual": 3.028410855421271e-10
+        },
+        {
+          "cycle": 25,
+          "escapes": 103,
+          "max_work": 0.6734300798332455,
+          "min_work": -0.7154026344105537,
+          "scaled_energy_residual": 2.605028415203492e-10
+        }
+      ],
+      "epsilon": 4e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.0048,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848676185821686,
+        "max_energy_drift": 1.03349173663503e-09,
+        "max_total_mass_residual": 9.27989958899814e-21,
+        "min_sheet_jacobian": 0.909340737227495
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 179,
+          "max_work": 8.122835972808602,
+          "min_work": -8.362686281580006,
+          "scaled_energy_residual": 1.6881447351124734e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.543725398422455,
+          "min_work": -7.025585159461633,
+          "scaled_energy_residual": 1.2457705977908518e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.01_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696269135281,
+        "max_energy_drift": 5.43231459815274e-10,
+        "max_total_mass_residual": 2.26185626108334e-20,
+        "min_sheet_jacobian": 0.905316493914086
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1101820521044262,
+          "min_work": -0.13869587790884252,
+          "scaled_energy_residual": 1.3905459006480214e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 122,
+          "max_work": 0.7014420952630451,
+          "min_work": -0.7461362141420235,
+          "scaled_energy_residual": 1.179623065894475e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.01_direct": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848676185821686,
+        "max_energy_drift": 1.03346486923783e-09,
+        "max_total_mass_residual": 1.47733165735262e-20,
+        "min_sheet_jacobian": 0.909381180973128
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 179,
+          "max_work": 8.122662608810076,
+          "min_work": -8.36267018943708,
+          "scaled_energy_residual": 1.0500569302962504e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.543742352714577,
+          "min_work": -7.025690624424934,
+          "scaled_energy_residual": 1.0426166596744224e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_A_0.01_jeans_direct": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696269135279,
+        "max_energy_drift": 1.04042419124539e-09,
+        "max_total_mass_residual": 9.50214241089558e-21,
+        "min_sheet_jacobian": 0.908300701845235
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 196,
+          "max_work": 11.826352693911877,
+          "min_work": -10.823706771244906,
+          "scaled_energy_residual": 1.2073149147084905e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 194,
+          "max_work": 12.389726280874108,
+          "min_work": -11.284470531934163,
+          "scaled_energy_residual": 1.3221352901382488e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": true,
+      "level": "fine",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_B_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696269613648,
+        "max_energy_drift": 2.26063612274174e-11,
+        "max_total_mass_residual": 2.6180610181514e-35,
+        "min_sheet_jacobian": 0.99016515734192
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 159,
+          "max_work": 1.4940472953462918,
+          "min_work": -1.4733104245903805,
+          "scaled_energy_residual": 1.3460072778581633e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 164,
+          "max_work": 1.7365870731112278,
+          "min_work": -1.7268982568928566,
+          "scaled_energy_residual": 1.1119254406111168e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "B",
+      "radial_cells": 1024,
+      "sigma": 0,
+      "source_dt": 0.002,
+      "streams": 1,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 1
+    },
+    "fine_B_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696251538251,
+        "max_energy_drift": 1.96848093381163e-11,
+        "max_total_mass_residual": 4.89702896417934e-22,
+        "min_sheet_jacobian": 0.987914499289673
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 159,
+          "max_work": 1.4903999504659833,
+          "min_work": -1.468747337562522,
+          "scaled_energy_residual": 1.4764183209337034e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 163,
+          "max_work": 1.7329172489293638,
+          "min_work": -1.7235248452279315,
+          "scaled_energy_residual": 1.3975807178212563e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "B",
+      "radial_cells": 1024,
+      "sigma": 0.0003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_B_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.84869606877584,
+        "max_energy_drift": 1.81128445575496e-11,
+        "max_total_mass_residual": 8.97393508235801e-22,
+        "min_sheet_jacobian": 0.983479305611468
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 158,
+          "max_work": 1.4549979700823323,
+          "min_work": -1.4229975148883784,
+          "scaled_energy_residual": 1.1295497870378313e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 164,
+          "max_work": 1.6970395910317146,
+          "min_work": -1.6893089882041352,
+          "scaled_energy_residual": 1.6155441429077655e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "B",
+      "radial_cells": 1024,
+      "sigma": 0.001,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_B_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462073431,
+        "max_energy_drift": 8.94678775509306e-11,
+        "max_total_mass_residual": 2.24020345366202e-21,
+        "min_sheet_jacobian": 0.969289654164243
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 143,
+          "max_work": 1.176700123829684,
+          "min_work": -1.0355838486592894,
+          "scaled_energy_residual": 1.304649832611915e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 167,
+          "max_work": 1.4484890994050836,
+          "min_work": -1.3907634213383693,
+          "scaled_energy_residual": 1.2185215059190568e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "B",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_B_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848676185833523,
+        "max_energy_drift": 1.03122976824466e-09,
+        "max_total_mass_residual": 1.26554360655833e-20,
+        "min_sheet_jacobian": 0.909731074751363
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 178,
+          "max_work": 7.311815142203162,
+          "min_work": -7.2737818061093025,
+          "scaled_energy_residual": 1.5159531407960003e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 178,
+          "max_work": 4.795338413974964,
+          "min_work": -5.55419809711463,
+          "scaled_energy_residual": 1.4526693181693418e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "B",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696270159712,
+        "max_energy_drift": 0,
+        "max_total_mass_residual": 0,
+        "min_sheet_jacobian": 0.999999999999943
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.0,
+          "min_work": 0.0,
+          "scaled_energy_residual": 4.298925104784246e-10
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.0,
+          "min_work": 0.0,
+          "scaled_energy_residual": 4.298925104784246e-10
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0,
+      "source_dt": 0.002,
+      "streams": 1,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 1
+    },
+    "fine_control_0.0003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696252084301,
+        "max_energy_drift": 1.41509026718722e-12,
+        "max_total_mass_residual": 2.70736154315114e-22,
+        "min_sheet_jacobian": 0.997262982107401
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.007419853630392155,
+          "min_work": -0.007656114530979148,
+          "scaled_energy_residual": 1.2886583466986679e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.005795141322889791,
+          "min_work": -0.006280596664584111,
+          "scaled_energy_residual": 1.616904332646385e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.0003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696069321905,
+        "max_energy_drift": 1.0130896122007e-11,
+        "max_total_mass_residual": 7.449095333907e-22,
+        "min_sheet_jacobian": 0.990883440209132
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.0824437754357109,
+          "min_work": -0.0850676406353871,
+          "scaled_energy_residual": 1.0919763981931396e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.06438105810743229,
+          "min_work": -0.06978264112643748,
+          "scaled_energy_residual": 1.2130567106360957e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.001,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462619489,
+        "max_energy_drift": 9.25244325600261e-11,
+        "max_total_mass_residual": 3.36443095827215e-21,
+        "min_sheet_jacobian": 0.972721137712824
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 145,
+          "max_work": 0.7420521419132742,
+          "min_work": -0.7655751497989615,
+          "scaled_energy_residual": 1.0643451675562687e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 79,
+          "max_work": 0.5786577934883866,
+          "min_work": -0.6278809485925385,
+          "scaled_energy_residual": 1.2879809441201928e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.003_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696270117716,
+        "max_energy_drift": 6.43644026965262e-11,
+        "max_total_mass_residual": 6.24725207578573e-21,
+        "min_sheet_jacobian": 0.971780737753392
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 5.679141653583513e-05,
+          "min_work": -6.236486472128858e-05,
+          "scaled_energy_residual": 1.6084616971667742e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 6.260564319567172e-05,
+          "min_work": -6.82381844948661e-05,
+          "scaled_energy_residual": 1.180466557837434e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.003_direct": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462619489,
+        "max_energy_drift": 9.2532093098896e-11,
+        "max_total_mass_residual": 3.53071118681587e-21,
+        "min_sheet_jacobian": 0.972721138818002
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 145,
+          "max_work": 0.7420523281236993,
+          "min_work": -0.7655751623355961,
+          "scaled_energy_residual": 1.1948452227628081e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 79,
+          "max_work": 0.5786579973619237,
+          "min_work": -0.6278809383980521,
+          "scaled_energy_residual": 1.1448407230899016e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.003_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696270117738,
+        "max_energy_drift": 9.26086984875951e-11,
+        "max_total_mass_residual": 5.0886459437049e-21,
+        "min_sheet_jacobian": 0.972570829711259
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 140,
+          "max_work": 1.0820736587209117,
+          "min_work": -0.9833479807551261,
+          "scaled_energy_residual": 1.2281957673110355e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 147,
+          "max_work": 1.1834459349293596,
+          "min_work": -1.0675349923289454,
+          "scaled_energy_residual": 1.4168384243617993e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": true,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.01": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848676186379597,
+        "max_energy_drift": 1.03097430592669e-09,
+        "max_total_mass_residual": 9.40104713588476e-21,
+        "min_sheet_jacobian": 0.910331404667772
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 179,
+          "max_work": 8.256747656799204,
+          "min_work": -8.502860622700357,
+          "scaled_energy_residual": 1.4756027510998138e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.3125910499182964,
+          "min_work": -6.962285832483073,
+          "scaled_energy_residual": 1.4129022396502933e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.01_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696269693177,
+        "max_energy_drift": 5.25224641556576e-10,
+        "max_total_mass_residual": 2.44463414887177e-20,
+        "min_sheet_jacobian": 0.905982291631915
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.004189435888683304,
+          "min_work": -0.004194983432566389,
+          "scaled_energy_residual": 1.3987574432050565e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 0,
+          "max_work": 0.005697807675554509,
+          "min_work": -0.005562197575167329,
+          "scaled_energy_residual": 1.0582250076218713e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.01_direct": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848676186379597,
+        "max_energy_drift": 1.03097497206051e-09,
+        "max_total_mass_residual": 1.37656758146643e-20,
+        "min_sheet_jacobian": 0.910331417988459
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 179,
+          "max_work": 8.256747051601453,
+          "min_work": -8.502859768607708,
+          "scaled_energy_residual": 1.4839578454939328e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 179,
+          "max_work": 6.312588225993044,
+          "min_work": -6.9622818376520845,
+          "scaled_energy_residual": 1.2778278435376933e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "fine_control_0.01_jeans": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696269693179,
+        "max_energy_drift": 1.03888087021886e-09,
+        "max_total_mass_residual": 1.2736982385488e-20,
+        "min_sheet_jacobian": 0.909357613404467
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 196,
+          "max_work": 11.7474044148625,
+          "min_work": -10.696119401560905,
+          "scaled_energy_residual": 1.1842757885460742e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 193,
+          "max_work": 12.918497369665618,
+          "min_work": -11.65314836197419,
+          "scaled_energy_residual": 1.2113137159985854e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": true,
+      "level": "fine",
+      "mode": "control",
+      "radial_cells": 1024,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "radial_A_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696377229068,
+        "max_energy_drift": 9.35740374075067e-12,
+        "max_total_mass_residual": 8.36802012913115e-22,
+        "min_sheet_jacobian": 0.983528309526704
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1409082591992139,
+          "min_work": -0.1524132297917818,
+          "scaled_energy_residual": 1.1297709434643366e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 102,
+          "max_work": 0.5372441667132261,
+          "min_work": -0.6032956635669189,
+          "scaled_energy_residual": 1.1618443984673377e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "radial",
+      "mode": "A",
+      "radial_cells": 1536,
+      "sigma": 0.001,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "radial_A_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694770526665,
+        "max_energy_drift": 9.5880414718863e-11,
+        "max_total_mass_residual": 5.3707390842914e-19,
+        "min_sheet_jacobian": 0.968684860105213
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6636331549651105,
+          "min_work": -0.6317546089157694,
+          "scaled_energy_residual": 1.2603470489480628e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.7791344638767914,
+          "min_work": -0.7702931219783299,
+          "scaled_energy_residual": 1.5098389795353828e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "radial",
+      "mode": "A",
+      "radial_cells": 1536,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 9,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "radial_A_0.003_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696578048207,
+        "max_energy_drift": 2.71515032679304e-11,
+        "max_total_mass_residual": 3.53209422142165e-21,
+        "min_sheet_jacobian": 0.968300989459649
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1684198720882888,
+          "min_work": -0.19020065244171686,
+          "scaled_energy_residual": 1.0408789385962791e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 105,
+          "max_work": 0.5896216342385648,
+          "min_work": -0.6347123659376466,
+          "scaled_energy_residual": 1.2977486307796937e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "radial",
+      "mode": "A",
+      "radial_cells": 1536,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "radial_A_0.01_balanced_direct": {
+      "balanced": true,
+      "diagnostics": {
+        "initial_energy": -0.848696577859514,
+        "max_energy_drift": 2.50465093110108e-10,
+        "max_total_mass_residual": 1.61790678077551e-20,
+        "min_sheet_jacobian": 0.905315326098446
+      },
+      "direct": true,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1099144316962301,
+          "min_work": -0.13830879909547575,
+          "scaled_energy_residual": 1.2860593701091716e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 122,
+          "max_work": 0.7022702820554281,
+          "min_work": -0.74723466237888,
+          "scaled_energy_residual": 1.30067052961369e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "radial",
+      "mode": "A",
+      "radial_cells": 1536,
+      "sigma": 0.01,
+      "source_dt": 0.002,
+      "streams": 18,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 9
+    },
+    "time_A_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696068764003,
+        "max_energy_drift": 2.81962231341026e-11,
+        "max_total_mass_residual": 8.08655202008162e-22,
+        "min_sheet_jacobian": 0.98388681525833
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.14111443838863175,
+          "min_work": -0.1523301613900956,
+          "scaled_energy_residual": 1.4382073310059695e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 102,
+          "max_work": 0.5373116387816455,
+          "min_work": -0.6034215108444091,
+          "scaled_energy_residual": 1.580790054411807e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.003,
+      "jeans": false,
+      "level": "time",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.001,
+      "source_dt": 0.001,
+      "streams": 9,
+      "tracer_dt": 0.00025,
+      "velocity_nodes": 9
+    },
+    "time_A_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462061584,
+        "max_energy_drift": 4.51712001137139e-11,
+        "max_total_mass_residual": 3.03307557776854e-21,
+        "min_sheet_jacobian": 0.968740975137763
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6635911916486462,
+          "min_work": -0.6315203082197264,
+          "scaled_energy_residual": 1.4625175515092792e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 105,
+          "max_work": 0.7789269666909054,
+          "min_work": -0.7699995172488827,
+          "scaled_energy_residual": 1.6029245708537587e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.003,
+      "jeans": false,
+      "level": "time",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.001,
+      "streams": 9,
+      "tracer_dt": 0.00025,
+      "velocity_nodes": 9
+    },
+    "velocity_A_0.001": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848696068764011,
+        "max_energy_drift": 1.95196081520521e-11,
+        "max_total_mass_residual": 7.58463579078645e-22,
+        "min_sheet_jacobian": 0.983676855828577
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 0,
+          "max_work": 0.1411981768001594,
+          "min_work": -0.15233094089595764,
+          "scaled_energy_residual": 1.3684997024476786e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 102,
+          "max_work": 0.5374745285269328,
+          "min_work": -0.6035339460683442,
+          "scaled_energy_residual": 1.2252828612835387e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "velocity",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.001,
+      "source_dt": 0.002,
+      "streams": 17,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 17
+    },
+    "velocity_A_0.003": {
+      "balanced": false,
+      "diagnostics": {
+        "initial_energy": -0.848694462061607,
+        "max_energy_drift": 8.9108165290952e-11,
+        "max_total_mass_residual": 2.43156347939387e-21,
+        "min_sheet_jacobian": 0.968091661901127
+      },
+      "direct": false,
+      "epochs": [
+        {
+          "cycle": 17,
+          "escapes": 65,
+          "max_work": 0.6635543757664734,
+          "min_work": -0.6316099722056756,
+          "scaled_energy_residual": 1.1871669203245006e-09
+        },
+        {
+          "cycle": 25,
+          "escapes": 106,
+          "max_work": 0.7789411114858695,
+          "min_work": -0.77015395634772,
+          "scaled_energy_residual": 1.329656051929362e-09
+        }
+      ],
+      "epsilon": 1e-05,
+      "field_dt": 0.006,
+      "jeans": false,
+      "level": "velocity",
+      "mode": "A",
+      "radial_cells": 1024,
+      "sigma": 0.003,
+      "source_dt": 0.002,
+      "streams": 17,
+      "tracer_dt": 0.0005,
+      "velocity_nodes": 17
+    }
+  },
+  "deficit": 0.375,
+  "nominal_epsilon": 1e-05,
+  "primary": {
+    "0": {
+      "change_under_refinement": [
+        0.0009458728217489054,
+        0.00012992249976695458
+      ],
+      "counts": [
+        0,
+        101
+      ],
+      "max_work": [
+        0.1755218570910841,
+        0.5625671855491374
+      ]
+    },
+    "0.0003": {
+      "change_under_refinement": [
+        0.0009381436526482989,
+        5.387251841548757e-05
+      ],
+      "counts": [
+        0,
+        101
+      ],
+      "max_work": [
+        0.1722086989320283,
+        0.5600487510355007
+      ]
+    },
+    "0.001": {
+      "change_under_refinement": [
+        0.000770000183378472,
+        0.0005307393762226109
+      ],
+      "counts": [
+        0,
+        102
+      ],
+      "max_work": [
+        0.14119723313815533,
+        0.5374741368924095
+      ]
+    },
+    "0.0022": {
+      "change_under_refinement": [
+        0.00011398095203629666,
+        0.0006946906191195312
+      ],
+      "counts": [
+        0,
+        100
+      ],
+      "max_work": [
+        0.3243503481750274,
+        0.6143876524077891
+      ]
+    },
+    "0.0024": {
+      "change_under_refinement": [
+        0.00010046195059659757,
+        0.0005231738429816168
+      ],
+      "counts": [
+        7,
+        91
+      ],
+      "max_work": [
+        0.39938602574100357,
+        0.6486467777316091
+      ]
+    },
+    "0.003": {
+      "change_under_refinement": [
+        0.00021592147359073,
+        0.0001895446865600725
+      ],
+      "counts": [
+        65,
+        106
+      ],
+      "max_work": [
+        0.6635468106640096,
+        0.7789432881052678
+      ]
+    },
+    "0.01": {
+      "change_under_refinement": [
+        0.0036619881980275437,
+        0.017803304706316858
+      ],
+      "counts": [
+        179,
+        179
+      ],
+      "max_work": [
+        8.122835972808602,
+        6.543725398422455
+      ]
+    }
+  },
+  "production_runs": 66
+}

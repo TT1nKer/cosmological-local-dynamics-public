@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "number_of_checks": 10825,
+  "numerical_passages": 10674,
+  "independent_controls": 24,
+  "measured_exponents": [
+    {
+      "beta": 0,
+      "measured_slopes": [
+        0.9787191569361339,
+        0.9894187961841766,
+        0.994725569121732,
+        0.9973670097061046
+      ],
+      "prediction": 1
+    },
+    {
+      "beta": 1,
+      "measured_slopes": [
+        1.9611444395410904,
+        1.9806398613294314,
+        1.9903387968636221,
+        1.99517437579299
+      ],
+      "prediction": 2
+    },
+    {
+      "beta": 2,
+      "measured_slopes": [
+        2.944062475924415,
+        2.9720863655971503,
+        2.986059249569453,
+        2.9930339467482563
+      ],
+      "prediction": 3
+    }
+  ],
+  "independent_periods": [
+    {
+      "epsilon": 0.01,
+      "quadrature_period": "1.845490043740106647272585352240266739469250166985433426",
+      "difference": -7.846869249814135e-15
+    },
+    {
+      "epsilon": 0.005,
+      "quadrature_period": "1.843507470615352864522689272507078171648630163223076646",
+      "difference": -4.271034443733425e-15
+    },
+    {
+      "epsilon": 0.0025,
+      "quadrature_period": "1.842995805081004531018147050317086799441472345353831477",
+      "difference": 1.760469057839681e-14
+    },
+    {
+      "epsilon": 0.00125,
+      "quadrature_period": "1.842865762693872754561428472805061261739105912017449648",
+      "difference": 1.4487576325472326e-14
+    },
+    {
+      "epsilon": 0.000625,
+      "quadrature_period": "1.842832978124548787833722928635979609808182803298115456",
+      "difference": 4.7368219233578284e-14
+    }
+  ],
+  "max_work_error": 1.8149669267497615e-11,
+  "max_control_difference": 1.1961098778101587e-11,
+  "scope": "Numerical/model checks, not a proof of novel physics or an interval certificate."
+}

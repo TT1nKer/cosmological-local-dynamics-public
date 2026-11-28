@@ -1,0 +1,268 @@
+{
+  "original_single_center_endpoints_in_resolved_future": {
+    "labels": [
+      -1,
+      1
+    ],
+    "times_H0t": [
+      6.312,
+      9.276
+    ],
+    "mass_1e12": 1.3644042968749999
+  },
+  "assumptions": "Two equal MW and M31 Plummer masses plus three external groups in both histories. Before today all source centers have fixed comoving positions, both host masses and external masses grow as a_ref. From today the resolved host offsets contract as exp(-H0*t/.5), external groups recede. These prescribed paths are illustrative. The force on the tracer is continuous at the join. The past carriers' change of velocity at the join limits a literal dynamical interpretation.",
+  "selection": "Same target data-centered negative endpoint as the spherical witness, D=1.172 Mpc, vhel=-337.8 km/s. At each common mass, two missing transverse components are re-solved to match the observed direction in both histories. A coarse mass grid and bisection explore certified transitions.",
+  "samples": [
+    {
+      "mass_1e12": 0.6,
+      "labels": [
+        1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 0.8,
+      "labels": [
+        1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 1.0,
+      "labels": [
+        1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 1.2,
+      "labels": [
+        1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 1.4,
+      "labels": [
+        1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 1.45,
+      "labels": [
+        -1,
+        1
+      ]
+    },
+    {
+      "mass_1e12": 1.5,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 1.6,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 1.8,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 2.0,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 2.5,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 3.0,
+      "labels": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "mass_1e12": 4.0,
+      "labels": [
+        -1,
+        -1
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "mass_1e12": 1.45,
+      "details": {
+        "early_extension_to_a01_peculiar_speed_kms": 333.8236703176867,
+        "early_extension_sampled_approaches_mpc": [
+          0.4893069158336358,
+          0.5278211231573134,
+          0.4509022318798184,
+          0.2741420552475365,
+          0.4406117173094953,
+          0.9059943393946269
+        ],
+        "initial_peculiar_speed_kms": 128.1732830766169,
+        "separation_between_predicted_sky_positions_arcsec": 1.9983203481345822e-06,
+        "negative": {
+          "distance_mpc": 1.1720000000000008,
+          "group_x_mpc": [
+            -0.26549712869098513,
+            0.7138740776622413,
+            -0.19691892690557275
+          ],
+          "group_v_kms": [
+            13.558994192111545,
+            -39.44419884422807,
+            17.86850286823443
+          ],
+          "heliocentric_vlos_kms": -337.79999999999995,
+          "predicted_heliocentric_pm_masyr": [
+            0.022919245705156653,
+            -0.003969684335427929
+          ],
+          "sky_offset_arcsec": 7.443874028955448e-11
+        },
+        "positive": {
+          "distance_mpc": 1.18121774783855,
+          "group_x_mpc": [
+            -0.269068320491318,
+            0.7219375076865899,
+            -0.19960119471150622
+          ],
+          "group_v_kms": [
+            13.124167492395243,
+            -37.730096725352325,
+            17.538551829344964
+          ],
+          "heliocentric_vlos_kms": -336.0360757331803,
+          "predicted_heliocentric_pm_masyr": [
+            0.02268170309333322,
+            -0.003915657625942626
+          ],
+          "sky_offset_arcsec": 1.998241335697228e-06
+        },
+        "velocity_tangent_group_frame_equatorial_kms": [
+          2.51313724145596,
+          5.612159601472343
+        ],
+        "changed_future_potential_same_current_states": {
+          "mass_1": {
+            "labels": [
+              1,
+              1
+            ],
+            "times_H0t": [
+              7.896,
+              7.896
+            ]
+          },
+          "mass_4": {
+            "labels": [
+              -1,
+              -1
+            ],
+            "times_H0t": [
+              1.596,
+              1.62
+            ]
+          },
+          "half_neighbors": {
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              4.296,
+              9.252
+            ]
+          },
+          "double_neighbors": {
+            "labels": [
+              -1,
+              -1
+            ],
+            "times_H0t": [
+              3.984,
+              6.72
+            ]
+          }
+        },
+        "smallest_joint_max_pulls": {
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 0.14780168381665001,
+          "velocity_max_abs_sigma": 0.8313744763067835
+        },
+        "common_q_mpc": [
+          -1.1591252087789947,
+          2.1239297390614955,
+          -0.7041667963442564
+        ],
+        "common_P_mpc": [
+          0.35376266173209836,
+          -0.40728375715673354,
+          0.10352713741441971
+        ],
+        "refined_integrations": [
+          {
+            "step_H0t": 0.002,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              4.2,
+              10.32
+            ]
+          },
+          {
+            "step_H0t": 0.001,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              4.188,
+              10.32
+            ]
+          },
+          {
+            "step_H0t": 0.0005,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              4.188,
+              10.314
+            ]
+          }
+        ],
+        "approaches_mpc": [
+          0.7560059323083029,
+          0.8729172049413946,
+          0.4131881844266952,
+          0.5476343327676578,
+          1.017161602217715,
+          2.004888612743965
+        ]
+      }
+    }
+  ]
+}

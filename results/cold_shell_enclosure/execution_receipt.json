@@ -1,0 +1,47 @@
+{
+  "elapsed_seconds": 41.51983705301245,
+  "python": "3.14.8",
+  "source_sha256": {
+    "scripts/run_cold_shell_enclosure.py": "1056cbded61fa16f1506771a691f3e80a1ed0b3a6e38009c74978403ebd0490b",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "interval_runs": 16,
+  "numerical_reference_runs": 5,
+  "tracer_runs": 2,
+  "model": {
+    "core_mass": "0.5",
+    "shell_mass": "0.5",
+    "core_radius": "0.2",
+    "inner": "0.35",
+    "width": "0.1",
+    "alpha": "1",
+    "kick": ".015"
+  },
+  "output_sha256": {
+    "interval_runs.json": "2b7484d39afcd124a689b3447d5bafdf71274725ce3cbcc15bba0da0c9585900",
+    "kick.003_T4_s128_t256_o2_p128_cells.csv": "1fe9f29b94f679b2f17940d3587810f0d1041e09616b3c2e256e8cd06302b9c4",
+    "kick.006_T4_s128_t256_o2_p128_cells.csv": "0c304eae4677f111eab825f57e6a57a3309f426b030eca893281476ef811c333",
+    "kick.015_T4_s128_t256_o2_p128_cells.csv": "df39a0d4a3ff44d3f7f898a8cdc2a223c2efc6a959044bc8e8f08f9e1b44e5fa",
+    "kick.015_T4_s256_t512_o1_p128_cells.csv": "5267cec86e4ecb0cd070ed870957b795857372eb2c4c57c3e5e94028641b931d",
+    "kick.015_T4_s256_t512_o2_p128_cells.csv": "75f97e71970be2b978e0d2c534255999f7c0db8f48b4b1ae8def78f0c11993e4",
+    "kick.015_T4_s256_t512_o2_p192_cells.csv": "3501d01e252d8a6d6617a4a7d5949127a733706102c654cf741778e3804c66d6",
+    "kick.015_T4_s32_t64_o2_p128_cells.csv": "e71b324b4b9eb9d94cabf3f64a199b1061470ff4972c95931dcbe0e166e55311",
+    "kick.015_T4_s512_t1024_o2_p128_cells.csv": "684dbec3da0eaf7d7f88a9f32be5c5de65a01ebc215aaa22767360f527b30e9d",
+    "kick.015_T4_s64_t128_o2_p128_cells.csv": "2bb28b88c65d7dd885989e51af5daada7b92eb9bfd91c817213f47ade8363080",
+    "kick.01_T12_s256_t512_o2_p128_cells.csv": "82f32a9070fad2d2bcce7079d7b96362a3ca175ab3193cdfbcb6d7f2dd906f04",
+    "kick.01_T20_s256_t512_o2_p128_cells.csv": "1e40f86082686c2d7b9754acca51b26a424efc6072f4ee05bc693d3538ebd0dd",
+    "kick.01_T4_s128_t256_o2_p128_cells.csv": "bde0904450722452894c327142b97ec9c0e28c05455d407972ee93f7bd85eff3",
+    "kick.01_T8_s256_t512_o2_p128_cells.csv": "d5a31524dc765a14be961c32a20d5e1122bf155e52c7a388cd639f896d7acc15",
+    "kick.02_T4_s128_t256_o2_p128_cells.csv": "2f23a50c88fe683dc42a5d99c4c9a3f99de463105722ec131962f65e1f7fcc08",
+    "kick0_T4_s128_t256_o2_p128_cells.csv": "eecbd4c73d5caae10763d45467f1b72161188b42672e3da1f8a154da6dfbe36a",
+    "numerical_references.json": "9b04897c90069a5c77c5cc85f8b3ff6f4d4264c2f87c7274e5b1be156c57b268",
+    "reference_kick.015_T4_n128.csv": "d930c52a55e85e8371ad8eab67bc59171a3c946cc6bb5311fed359d81d3b82d0",
+    "reference_kick.015_T4_n256.csv": "0efaca730413f1c7f83c265ea5dea42c3c3f995433effb43c3d2d003703b8194",
+    "reference_kick.015_T4_n512.csv": "eb63db1b7d67932649309e7603dac4fa33e99077ee3193948554ccbcbdc475db",
+    "reference_kick.01_T12_n256.csv": "06ee412e0f7bf76a4a48df86aede17d96278ec614fbd988e631d3b0cf9362506",
+    "reference_kick.02_T4_n256.csv": "ad7fabe00f5fa93c274426da84d2ba5e2714530d6af4cbea2cbed1be2cdb875b",
+    "tracer_controls.json": "71008c65f1284f5b0e967c696bf3e715a54daf3bfc84a6020d143ed7d6389107",
+    "tracers_n257_dt0.002.csv": "b329453589a04d814f28e0a6034595682dde5762e3b23d95fd553b86a39936e2",
+    "tracers_n513_dt0.001.csv": "2cd97b075ed373a981e3e6425a7c00d7553130c7e970449a87d9d4e1d66af2b1"
+  }
+}

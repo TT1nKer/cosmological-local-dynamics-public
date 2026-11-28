@@ -1,0 +1,8 @@
+{
+  "question": "Can one fixed alternative radial kick delay both edges of a first-pass quiet interval when stellar radial dispersion increases?",
+  "equilibria": [0.01, 0.02, 0.03],
+  "held_fixed": "Previous stationary family, same mass profile and exterior tide, 70 percent eccentric component, same tracers with p^2/R^2=0.32, scaled energy deficit 0.375, impulse parameter 0.00001, windows 1..28, 384 fixed phases.",
+  "design": "Explore smooth radius-dependent velocity impulses using only the tangent dynamics and its linear superposition at 1 and 3 percent. Use the identical function of physical radius and overall scale at all dispersions. Prefer a kick with the same mass-weighted RMS speed as the original A. The 2 percent curve is a check of the trend between design endpoints.",
+  "outcome": "Use the first contiguous run of zero-count windows after an initially open window and before a subsequent reopening. Require >=2 consecutive quiet windows; report every quiet window and any earlier isolated zero or other gap. The primary endpoint comparison requires later closure AND later reopening at 3 percent than at 1 percent. Report separately whether the intermediate value is strictly ordered, all boundary errors, and whether the quiet trough itself moves.",
+  "chronology": "Commit coefficients, per-window forecasts and signed phase-resolved predictions before running any finite-impulse simulation of the new profile. No nonlinear searches or retuning. Verify independently with the folded-mass source/tracer solver at two or more resolutions and check unforced controls."
+}

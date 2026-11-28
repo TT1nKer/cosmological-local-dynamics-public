@@ -1,0 +1,9 @@
+{
+  "source_sha256": "012f8e64a0b82c056fc4550ac1e47271edff9de9b421f2fd68611be3d7943e52",
+  "input_sha256": "e2022c79a1807a6fc27284ee2a002088ae0e91f3b6a2ef54a5c77c3b68d565f4",
+  "output_sha256": {
+    "figures/classical_comparison.png": "2f27e183429d2c576b29b12e9c1eee5040af4b6ec2fc3f626e4ae21000455651",
+    "figures/classical_comparison.svg": "59b2ad95133807ca1c7c0ce02b9fd312d3d78eb7701b0f904caa270628d854c8"
+  },
+  "cost_scope": "Classifier timings only. Both consume the same precomputed source/work proof."
+}

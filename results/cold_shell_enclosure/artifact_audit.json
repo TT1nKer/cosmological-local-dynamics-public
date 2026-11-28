@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "artifact_consistency_checks": 181,
+  "scope": "Hashes, independent reference containment and label consistency; not a formal proof or new simulations."
+}

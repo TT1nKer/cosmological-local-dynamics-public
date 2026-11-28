@@ -1,0 +1,16 @@
+......F                                                                  [100%]
+=================================== FAILURES ===================================
+________________ test_critical_interior_crossing_is_transverse _________________
+
+    def test_critical_interior_crossing_is_transverse():
+        pytest.importorskip('flint')
+        answer = small_amplitude_coefficient()['values']
+        B = (answer['barrier']['lower']+answer['barrier']['upper'])/2
+        Vedge = .1/(2*.4**2)-1/.4-.4**2/2
+>       assert B-Vedge > 1
+E       assert (-1.448188192184878 - -2.2675) > 1
+
+tests/test_periodic_escape.py:82: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_periodic_escape.py::test_critical_interior_crossing_is_transverse
+1 failed, 6 passed in 2.65s

@@ -1,0 +1,26 @@
+{
+  "source_sha256": {
+    "scripts/analyze_local_work.py": "0ddf5cb7577bd878b67944f40dfdfd817d62a7d3324c22d55dc9ac554e735ba9"
+  },
+  "input_sha256": {
+    "main_4.2_source.json": "99f15b3ab5a908e42c6188691e0bc4bf0b24fe867ba83bacafcf018a154efaab",
+    "matched_2.6_source.json": "46a91d4ff17d35c8750601a839a256af16885210d9c4686913e83d28d42d6a3d",
+    "main_4.2_r2048_states.csv": "e19f7d15f2ce028e8408594bc1c0f3b532889882231f43a14e73744b7a8f8737",
+    "main_4.2_r1024_states.csv": "2f6ec2d6de517eb758f17a8a7d1b448c27ac94366f05cb3610bb75299d497338",
+    "matched_2.6_r2048_states.csv": "b18d2e7abeebae7b067189a07040777d89d1fe4ad95922163e7261709b24ed21",
+    "audit.json": "682630f347957c295e1af9c2a50928babe67b234a36ef5ad5375a3f9cf26c70b",
+    "numerical_runs.json": "a6ebc931e6f5c269d3f33517b12342682266a5bb4ca6ae7c9b165ed703b45460",
+    "affine_fine_final.npz": "fb45004a3046da6c948ec9b7628873bea91b407fd1fa431ddbe5a3f1c9d25049",
+    "affine_fine_timeseries.csv": "e67adbc9a25f5a98c89e23f40ec5a039228ba90935fae66af289ed4b0e1cc7fc"
+  },
+  "previous_input_sha256": {
+    "results/energy_bootstrap/extended_2.6_r2048_states.csv": "cea4554250841f1372d781dc87e16af94f3e2733e321f5be3bc250f5aebab7fb"
+  },
+  "output_sha256": {
+    "analysis.json": "7b2c4cd1e3588adf694bd39faf57b8fbd8da5774363f4f091155e9dce2456dc7"
+  },
+  "figure_sha256": {
+    "figures/local_work.png": "68687fd6438bd2f8508d8aa30d92e20286a76f0d0cb30b89d021b49d1d6c9a9f",
+    "figures/local_work.svg": "531a1166d572324de3444af3d91f686c2745958831937e098a2630310f7e4b6b"
+  }
+}

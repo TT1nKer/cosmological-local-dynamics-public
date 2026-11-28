@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "file": "main_2.4_source.json",
+      "byte_identical": true,
+      "sha256": "82ba9a244350b11a91ec18f419c5d34b93f6d1232be37c474be678d49de1f397"
+    },
+    {
+      "file": "extended_2.6_source.json",
+      "byte_identical": true,
+      "sha256": "93acd4b787f4df428cb54d9c1700cfc60881825fc2e77052d9531485f4b1ae0d"
+    },
+    {
+      "file": "extended_2.6_r2048_states.csv",
+      "byte_identical": true,
+      "sha256": "cea4554250841f1372d781dc87e16af94f3e2733e321f5be3bc250f5aebab7fb"
+    }
+  ],
+  "elapsed_seconds": 20.051464803997078,
+  "scope": "Full source JSONs and classical decisions recomputed; existing fixed-boundary flags retained."
+}

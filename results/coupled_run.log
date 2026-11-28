@@ -1,0 +1,131 @@
+coupled coverage {'scenario': 'isolated', 'states': 1024, 'amplitude': 878, 'coupled': 878, 'coupled_barrier': 878, 'union': 878, 'new_vs_amplitude': 0}
+coupled coverage {'scenario': 'far_equal', 'states': 1024, 'amplitude': 872, 'coupled': 872, 'coupled_barrier': 876, 'union': 876, 'new_vs_amplitude': 4}
+coupled coverage {'scenario': 'near_equal', 'states': 1024, 'amplitude': 608, 'coupled': 638, 'coupled_barrier': 830, 'union': 830, 'new_vs_amplitude': 222}
+coupled coverage {'scenario': 'near_massive', 'states': 1024, 'amplitude': 426, 'coupled': 455, 'coupled_barrier': 793, 'union': 793, 'new_vs_amplitude': 367}
+coupled coverage {'scenario': 'near_equal_long', 'states': 1024, 'amplitude': 33, 'coupled': 40, 'coupled_barrier': 658, 'union': 658, 'new_vs_amplitude': 625}
+coupled coverage {'scenario': 'uncertain_equal', 'states': 1024, 'amplitude': 481, 'coupled': 497, 'coupled_barrier': 738, 'union': 738, 'new_vs_amplitude': 257}
+coupled coverage {'scenario': 'evolving_equal', 'states': 1024, 'amplitude': 81, 'coupled': 89, 'coupled_barrier': 311, 'union': 311, 'new_vs_amplitude': 230}
+coupled stress completed far_equal 24
+coupled stress completed near_equal 48
+coupled stress completed near_massive 46
+coupled stress completed near_equal_long 48
+coupled stress completed uncertain_equal 48
+coupled stress completed evolving_equal 48
+{
+  "date": "2026-11-06",
+  "configs": {
+    "isolated": {
+      "mu": 0,
+      "d": 10,
+      "T": 1
+    },
+    "far_equal": {
+      "mu": 1,
+      "d": 10,
+      "T": 1
+    },
+    "near_equal": {
+      "mu": 1,
+      "d": 3,
+      "T": 1
+    },
+    "near_massive": {
+      "mu": 10,
+      "d": 5,
+      "T": 1
+    },
+    "near_equal_long": {
+      "mu": 1,
+      "d": 3,
+      "T": 5
+    },
+    "uncertain_equal": {
+      "mu": 1,
+      "d": 3,
+      "T": 1,
+      "error": true
+    },
+    "evolving_equal": {
+      "mu": 1,
+      "d": 3,
+      "T": 1,
+      "error": true,
+      "mass_loss": 0.05
+    }
+  },
+  "coverage": [
+    {
+      "scenario": "isolated",
+      "states": 1024,
+      "amplitude": 878,
+      "coupled": 878,
+      "coupled_barrier": 878,
+      "union": 878,
+      "new_vs_amplitude": 0
+    },
+    {
+      "scenario": "far_equal",
+      "states": 1024,
+      "amplitude": 872,
+      "coupled": 872,
+      "coupled_barrier": 876,
+      "union": 876,
+      "new_vs_amplitude": 4
+    },
+    {
+      "scenario": "near_equal",
+      "states": 1024,
+      "amplitude": 608,
+      "coupled": 638,
+      "coupled_barrier": 830,
+      "union": 830,
+      "new_vs_amplitude": 222
+    },
+    {
+      "scenario": "near_massive",
+      "states": 1024,
+      "amplitude": 426,
+      "coupled": 455,
+      "coupled_barrier": 793,
+      "union": 793,
+      "new_vs_amplitude": 367
+    },
+    {
+      "scenario": "near_equal_long",
+      "states": 1024,
+      "amplitude": 33,
+      "coupled": 40,
+      "coupled_barrier": 658,
+      "union": 658,
+      "new_vs_amplitude": 625
+    },
+    {
+      "scenario": "uncertain_equal",
+      "states": 1024,
+      "amplitude": 481,
+      "coupled": 497,
+      "coupled_barrier": 738,
+      "union": 738,
+      "new_vs_amplitude": 257
+    },
+    {
+      "scenario": "evolving_equal",
+      "states": 1024,
+      "amplitude": 81,
+      "coupled": 89,
+      "coupled_barrier": 311,
+      "union": 311,
+      "new_vs_amplitude": 230
+    }
+  ],
+  "states": 1024,
+  "positive_candidates": 8553,
+  "ball_validated": 8553,
+  "minimum_positive_margin": 0.000494537023048066,
+  "reused_companion_orbits": 704,
+  "reused_checks": 1408,
+  "stress_trajectories": 262,
+  "violations": 0,
+  "max_work_error": 8.992916411543206e-10,
+  "seconds": 86.04924106100225
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "labels": 257,
+    "dt": 0.002,
+    "horizon": 4.0,
+    "tracer_grid_count": 2907,
+    "certified_count": 1271,
+    "zero_work_count": 1336,
+    "certified_observed_boundary_crossings": 0,
+    "all_observed_boundary_crossings": 1564,
+    "max_certified_radius_sampled": 0.8152388133413888,
+    "min_source_p_sampled": 0.06431120977870676,
+    "status": "Labels use Arb theorem; sampled trajectory comparison is a numerical diagnostic. Grid counts are not source mass fractions."
+  },
+  {
+    "labels": 513,
+    "dt": 0.001,
+    "horizon": 4.0,
+    "tracer_grid_count": 2907,
+    "certified_count": 1271,
+    "zero_work_count": 1336,
+    "certified_observed_boundary_crossings": 0,
+    "all_observed_boundary_crossings": 1564,
+    "max_certified_radius_sampled": 0.8154263488614277,
+    "min_source_p_sampled": 0.06431120977870676,
+    "status": "Labels use Arb theorem; sampled trajectory comparison is a numerical diagnostic. Grid counts are not source mass fractions."
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "commit": "d748d5c74b0cba221768214a794ba1b9fc18629d",
+  "runs": [
+    {
+      "variant": "upstream",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-I",
+        "${PROJECT_ROOT}/tmp/kinetic/radVP",
+        "${PROJECT_ROOT}/scripts/radvp_mass_probe.cpp",
+        "${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp",
+        "${PROJECT_ROOT}/tmp/kinetic/radVP/rad_fct.cpp",
+        "-Wl,--gc-sections",
+        "-o",
+        "${PROJECT_ROOT}/tmp/kinetic/mass_probe/upstream"
+      ],
+      "build_exit_code": 0,
+      "output_sha256": "2964370d2b62287e9e6ddff11361ce4230a4e0d04c6cb356e3a398b6f71e8dfe",
+      "matched_saved_evidence": true
+    },
+    {
+      "variant": "origin_fixed",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-I",
+        "${PROJECT_ROOT}/tmp/kinetic/radVP",
+        "${PROJECT_ROOT}/scripts/radvp_mass_probe.cpp",
+        "${PROJECT_ROOT}/tmp/kinetic/mass_probe/PIC_general_fixed.cpp",
+        "${PROJECT_ROOT}/tmp/kinetic/radVP/rad_fct.cpp",
+        "-Wl,--gc-sections",
+        "-o",
+        "${PROJECT_ROOT}/tmp/kinetic/mass_probe/origin_fixed"
+      ],
+      "build_exit_code": 0,
+      "output_sha256": "fc0e6a9a957bb09d8e0c82610e08ecea476ddeb50110f3c9c721091b920c7bba",
+      "matched_saved_evidence": true
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "selected_ids": [
+    431,
+    43,
+    77,
+    142,
+    877,
+    716,
+    483,
+    153,
+    943,
+    333,
+    884,
+    112,
+    152,
+    101,
+    300,
+    84,
+    80,
+    916,
+    554,
+    329,
+    429,
+    630,
+    27,
+    997
+  ],
+  "new_challenges": 72,
+  "reused_challenges": 24,
+  "reused_counted_as_new": false,
+  "baseline_pericentre_integrations": 24,
+  "outcomes": {
+    "early_slow_reused": {
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    "early_fast": {
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    "pericentre_slow": {
+      "retained": 14,
+      "escape": 10,
+      "unresolved": 0
+    },
+    "pericentre_fast": {
+      "retained": 4,
+      "escape": 20,
+      "unresolved": 0
+    }
+  },
+  "paired_outcome_changes": [
+    {
+      "id": 43,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 43,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 142,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 142,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 877,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 877,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 716,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 716,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 153,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 153,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 943,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 943,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 333,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 884,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 884,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 112,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 112,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 101,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 101,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 300,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 84,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 84,
+      "duration": 0.1,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 80,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 916,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 554,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 329,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 429,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 630,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 27,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    },
+    {
+      "id": 997,
+      "duration": 0.002,
+      "early_outcome": "retained",
+      "pericentre_outcome": "escape"
+    }
+  ],
+  "terminal_ball_checks": 42,
+  "independent_radial_controls": 4,
+  "max_work_error": 4.520861129897469e-09,
+  "max_relative_work_error": 4.492888172613618e-09,
+  "elapsed_seconds": 128.0983815619984,
+  "scope": "Per-tracer targeted timing; prescribed profiles, no population frequency inference or interval ODE validation"
+}

@@ -1,0 +1,295 @@
+[
+  {
+    "arxiv": "0810.2712",
+    "url": "https://arxiv.org/pdf/0810.2712",
+    "sha256": "491a441264920baad41c06f22faf6b9878a52a4284d46983b10b72703bd0d990",
+    "bytes": 882562,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "1104.4458",
+    "url": "https://arxiv.org/pdf/1104.4458",
+    "sha256": "9652ddcf38265cfda88a3538a8daa86622a765fdc0af9ac91a0281a4e8e3efd3",
+    "bytes": 936305,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "astro-ph/0410309",
+    "url": "https://arxiv.org/pdf/astro-ph/0410309",
+    "sha256": "4a14d0fe04cd6da89c8e84c5f76c8f43d6d07313b582dfd9ce322b79901a2bf1",
+    "bytes": 378722,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "1408.0044",
+    "url": "https://arxiv.org/pdf/1408.0044",
+    "sha256": "5cdbf4378b0ba6c89d31b3dbf1dc89ebe2064408e3a2bc20a22eba119811fa08",
+    "bytes": 9864721,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "1603.02569",
+    "url": "https://arxiv.org/pdf/1603.02569",
+    "sha256": "4570f4f12c23094eedd535a425be8bd25ccb7ab6bea1ad46aaf0fd8e55a293fe",
+    "bytes": 442304,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "1104.4458v3",
+    "url": "https://arxiv.org/pdf/1104.4458v3",
+    "sha256": "9652ddcf38265cfda88a3538a8daa86622a765fdc0af9ac91a0281a4e8e3efd3",
+    "bytes": 936305,
+    "retrieved_date": "2026-11-06",
+    "note": "Same bytes as unversioned request"
+  },
+  {
+    "arxiv": "2107.13008v2",
+    "url": "https://arxiv.org/pdf/2107.13008v2",
+    "sha256": "8e359783673f4f0f392b67a2a719be84a1d4737a87f99d170cd82f1c4a7488ac",
+    "bytes": 3146457,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "arxiv": "2207.00604v2",
+    "url": "https://arxiv.org/pdf/2207.00604v2",
+    "sha256": "62171e9dbe7404880d08f392473db80b2db7cc56e8cc7a858b0077f805944d7b",
+    "bytes": 1633829,
+    "retrieved_date": "2026-11-06"
+  },
+  {
+    "url": "https://arxiv.org/html/1806.08869v1",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Abstract and section 2.1, energy/angular-momentum forbidden regions.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/abs/astro-ph/9902326",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Metadata and abstract only.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/html/astro-ph/0305211v1",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Sections II.2, IV.1 and IV.2; no numerical horizon-normalization audit.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://docs.galpy.org/en/stable/reference/dfplummer.html",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Isolated Plummer distribution function; page identified galpy v1.12.1.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://python-flint.readthedocs.io/en/latest/arb.html",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "python-flint 0.9.0 ball arithmetic, conversion and comparison documentation.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://flintlib.org/doc/arb/index.html",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Ball enclosure semantics; development documentation.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/html/2204.13203v1",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Sections 2-4; radial geodesics, freely falling tidal eigenvalues. Publisher DOI metadata verified.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/html/2207.00604v2",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Section 2.3, Appendix A and B.2; static effective potential and turning-radius construction. Earlier PDF already archived.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/abs/1901.11536",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Metadata and abstract only. Full HTML retrieval failed; no equation-level audit.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://link.springer.com/article/10.1007/s10569-023-10148-1",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Metadata, abstract and section 1; amended potential and scope of finite-density many-body model.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://web.mit.edu/~jadbabai/www/papers/hscc04_2.pdf",
+    "sha256": "94bb92a51adbb72ce9e973b9c8c448d569cc0d62d942bb9b9191a0c4a013c088",
+    "bytes": 195164,
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Section 3.3, Theorem 3 and proof, extending prior section 3.1 inspection.",
+    "retrieval": "Author PDF fetched directly after web-viewer timeouts; local pdftotext."
+  },
+  {
+    "url": "https://link.springer.com/article/10.1007/BF02022967",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Publisher metadata only; subscription full text not read. Issue 1956, online date 2005.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/html/1803.03035v2",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Abstract, setup and early barrier definitions; not a complete proof or implementation audit.",
+    "retrieval": "Web tool; no local content snapshot or hash"
+  },
+  {
+    "url": "https://arxiv.org/html/2403.09597v2",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Introduction and sections II.1, III.1 through III.2 equations 22-31, and IV.3 equations 36-46; not every section or figure inspected.",
+    "snapshot": "tmp/profile_evolution/sources/2403.09597v2.html",
+    "bytes": 605434,
+    "sha256": "5acc4440c74a473dbcc5cb0e146ee61e611bf3ce255a576d739a0bacbe5d1bc5"
+  },
+  {
+    "url": "https://arxiv.org/html/1106.0499v2",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Abstract and section 3, including equations 1-11 and the reversible/irreversible potential-cycle discussion; section 4 equations 12-14.",
+    "snapshot": "tmp/profile_evolution/sources/1106.0499v2.html",
+    "bytes": 177865,
+    "sha256": "4332564ebfb0703b7201f7a953ec1e7f0f94742641da08a46e0bca8224a87a4f"
+  },
+  {
+    "url": "https://arxiv.org/abs/1711.05276",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Metadata and abstract only; no full-text disruption proof checked.",
+    "retrieval": "Web tool, no local content snapshot"
+  },
+  {
+    "url": "https://arxiv.org/html/2107.01541v1",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Introduction through Theorem 1.1 and its following remarks; beginning of section 2. Density, potential, scaling, and period formulas checked. Not the full rigidity proof.",
+    "snapshot": "tmp/physical_profile/sources/kunze2021.html",
+    "bytes": 420978,
+    "sha256": "e5726859aaa08523e550cec530b1e6362aa1cf2ba94bb8ff23ce4dbaf856cb05"
+  },
+  {
+    "url": "https://accelconf.web.cern.ch/ipac2021/papers/wepab248.pdf",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Abstract, setup, and 6D Bunched Beam section equations 9-15 read from local raw PDF text. Numerical-results discussion inspected only in excerpt; author simulation not run.",
+    "snapshot": "tmp/physical_profile/sources/mitchell2021.pdf",
+    "bytes": 2578408,
+    "sha256": "35fc80f459b7dfea7337ace7058d2bcb59a5ba5e584f4badb8b9082c2b857f37"
+  },
+  {
+    "url": "https://www.scirp.org/journal/paperinformation?paperid=154837",
+    "retrieved_date": "2026-11-06",
+    "reading_scope": "Sections 1-2; section 3.1 global Jeans obstruction, sections 3.4-3.5 uniform-density equilibrium and isotropic scaling equations 15-17. Remaining existence and tidal-response arguments not fully audited.",
+    "snapshot": "tmp/physical_profile/sources/kurth_lambda.html",
+    "bytes": 414039,
+    "sha256": "47941f0522bcef538e06ea5eb6897a7d91dd33005dc4e5f6c56c2e843e611c15"
+  },
+  {
+    "url": "https://arxiv.org/html/2405.01235v1",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, introduction, appendix A.3 setup and numerical scheme, with numerical-method context; not every result or theoretical proof read.",
+    "snapshot": "tmp/kinetic/sources/straub2024.html",
+    "bytes": 594426,
+    "sha256": "387552c36c98eeb6aafdd84bcbc609eba713f49ce19e9dddb030f161fdbe2474"
+  },
+  {
+    "url": "https://arxiv.org/html/1602.07989v1",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Introduction, section 2 spherical formulation/perturbations/particle method, start of section 3 and Kurth benchmark table; not a replication of their 33-36 million particle runs.",
+    "snapshot": "tmp/kinetic/sources/ramming2016.html",
+    "bytes": 308571,
+    "sha256": "62b3aa4d506945850f4df15b9428196c4b22fbcf8b485a65a25f2c7ba562a9a7"
+  },
+  {
+    "url": "https://arxiv.org/html/2512.07746v1",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, introduction through Theorems 1.5-1.6, Proposition 10.2 and beginning of proof; not a full audit of the construction of bifurcating equilibria.",
+    "snapshot": "tmp/kinetic/sources/kunze_ortega2025.html",
+    "bytes": 834629,
+    "sha256": "7e62448783d28356a721226ccd6e86029a3ea2b8e89c6bf87a04811be6aeb987"
+  },
+  {
+    "url": "https://nonneutral.pppl.gov/pdfpapers2009/Lund.PRSTAB.12-114801%282009%29.pdf",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract and Appendix B equations B1-B7. Courant-Snyder coordinates and invariant checked; other distribution-construction results not audited.",
+    "snapshot": "tmp/kinetic/sources/lund2009.pdf",
+    "bytes": 2513623,
+    "sha256": "62cf0c099bac8aee5bcf246ce6a53f52c096d183b5f1d85d2c49006371631a85"
+  },
+  {
+    "url": "https://lup.lub.lu.se/search/publication/393269",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Author university bibliographic record and abstract only. Logarithmic-norm inequality rederived independently in our proof; article full text not read.",
+    "snapshot": "tmp/kinetic/sources/soderlind_record.html",
+    "bytes": 38536,
+    "sha256": "d0cf3fcd2f24c39de144b9cc73390e86a070d1401d4db1da771d1db2a07e0a86"
+  },
+  {
+    "url": "https://arxiv.org/html/1211.5047v2",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract and introduction, especially extended overlap and weak versus smooth convergence; numerical methods and results not fully audited.",
+    "snapshot": "tmp/variation_sampling/sources/ltpic2013.html",
+    "bytes": 481776,
+    "sha256": "6c675f3cef46471d6f1184e54980b8d49a0633c4149d2140fabe278d7015a72d"
+  },
+  {
+    "url": "https://arxiv.org/html/2202.11078v3",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, sections 1-3 and opening of section 4; reconstruction viewpoint and prior particle-noise work; method not implemented.",
+    "snapshot": "tmp/variation_sampling/sources/interpolating2022.html",
+    "bytes": 435816,
+    "sha256": "472d691905b1655ededcd0342af7371b5aba373b951553748b951e82762c6c7b"
+  },
+  {
+    "url": "https://arxiv.org/html/2607.19898",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, section 2.1.2 and section 2.1.3 stochastic framework; IID bias/variance distinction inspected, full convergence proof not audited.",
+    "snapshot": "tmp/variation_sampling/sources/sparse2026.html",
+    "bytes": 1032995,
+    "sha256": "a0dd7308b1ce6460d64f1b601346ce5c439ea3f6cdf73d4ccdcb68af054dc28a"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20256640/",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Bibliographic metadata verified through web-tool PubMed and publisher records; original article not fully read. The positive-part moment was independently derived and checked locally.",
+    "snapshot": "tmp/variation_sampling/sources/skellam1946_record.html",
+    "bytes": 5590,
+    "sha256": "0ccaa0685b28eec198db35eb51599bf7a24f1974c84efeac157afc5cf7f791ab",
+    "snapshot_status": "Direct local HTTP retrieval returned a bot-challenge page, not article metadata; retained only as a retrieval-failure record. No challenge bypass was attempted.",
+    "verified_publisher_url": "https://academic.oup.com/jrsssa/article/109/3/296/7097069"
+  },
+  {
+    "url": "https://arxiv.org/html/0705.1756v2",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, section 2 through equation (19), opening of section 3 and radial-perturbation setup. Non-radial stability proof and phenomenology not audited.",
+    "snapshot": "tmp/cold_shell_enclosure/sources/boehmer_harko2007.html",
+    "bytes": 253370,
+    "sha256": "0d8b2cac5aecc87902b837ed81a030c7f966549f05c2f19c8243e1999e352400",
+    "snapshot_status": "Article HTML retrieved; title and scientific body checked locally, matching the primary text read through the web tool."
+  },
+  {
+    "url": "https://arxiv.org/html/gr-qc/0110017v1",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Abstract, introduction/model, sections 2 and 3.1, shell-crossing discussion (equations 26-27), section 3.3 including oscillating cluster. Not a full relativistic solution audit.",
+    "snapshot": "tmp/cold_shell_enclosure/sources/gair2001.html",
+    "bytes": 547716,
+    "sha256": "3bf73decbbc64aa038a1f2658281fc60a14a22387cda664e330504c199d14753",
+    "snapshot_status": "Article HTML retrieved; title and scientific body checked locally, matching the primary text read through the web tool."
+  },
+  {
+    "url": "https://arxiv.org/html/2106.08065v1",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Read introduction, theorem 2.2 and sections 3.1-3.5. The stated theorem excludes external alpha and unbounded initial data; the bounded outer component and locally Lipschitz external field are treated separately in our adaptation.",
+    "snapshot": "tmp/warm_shell_enclosure/sources/koerner_rein2021.html",
+    "bytes": 334729,
+    "sha256": "6d061ed78d68fe1c6daaef7f8d18b48a9bd34dffae756ef204849f27d5d1a947",
+    "snapshot_status": "Article title and scientific body checked locally, matching the primary text read through the web tool."
+  },
+  {
+    "url": "https://link.springer.com/article/10.1007/s00205-021-01705-9",
+    "retrieved_date": "2026-11-07",
+    "reading_scope": "Read introduction, section 2.2 and section 3 through theorem 3.1 and its density assumptions. No use as a plug-in theorem for the warm annulus.",
+    "snapshot": "tmp/warm_shell_enclosure/sources/iacobelli2022.html",
+    "bytes": 492901,
+    "sha256": "1d3456c276e09e2b8b8f66b65d4e38a582b339980e987b83a4965ad3e35ec0da",
+    "snapshot_status": "Article title and scientific body checked locally, matching the primary text read through the web tool."
+  }
+]

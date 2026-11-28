@@ -1,0 +1,463 @@
+{
+  "passed": 145010,
+  "high_precision_flight_checks": [
+    {
+      "index": 150,
+      "certified": true,
+      "stored_lower": 1.0023672149897913,
+      "reference_time": "1.004761036184233329635392802176681603619"
+    },
+    {
+      "index": 158,
+      "certified": true,
+      "stored_lower": 1.2472336710023346,
+      "reference_time": "1.257450071274054202581690616112020601428"
+    },
+    {
+      "index": 166,
+      "certified": true,
+      "stored_lower": 1.0521806470058523,
+      "reference_time": "1.055566818000402229354938249404349903653"
+    },
+    {
+      "index": 448,
+      "certified": true,
+      "stored_lower": 1.1359986021104753,
+      "reference_time": "1.13975338688959801915846126773599700893"
+    },
+    {
+      "index": 473,
+      "certified": true,
+      "stored_lower": 1.295072993209575,
+      "reference_time": "1.306615828853990003406082350558709356916"
+    },
+    {
+      "index": 489,
+      "certified": true,
+      "stored_lower": 1.0008642056663521,
+      "reference_time": "1.003554259825007380334230099867229353386"
+    },
+    {
+      "index": 496,
+      "certified": true,
+      "stored_lower": 1.0402554334843732,
+      "reference_time": "1.043974893118195384644959510031128260726"
+    },
+    {
+      "index": 584,
+      "certified": true,
+      "stored_lower": 1.1514633183232035,
+      "reference_time": "1.154874807443813691128006446449365794077"
+    },
+    {
+      "index": 635,
+      "certified": true,
+      "stored_lower": 1.049579614598641,
+      "reference_time": "1.052560547828384297501157207173891029249"
+    },
+    {
+      "index": 643,
+      "certified": true,
+      "stored_lower": 1.2047218007730025,
+      "reference_time": "1.212383649386193948017147746181347532363"
+    },
+    {
+      "index": 658,
+      "certified": true,
+      "stored_lower": 1.023422241598471,
+      "reference_time": "1.026898647191306672338288881919894637407"
+    },
+    {
+      "index": 737,
+      "certified": true,
+      "stored_lower": 1.496051612505591,
+      "reference_time": "1.50470487321709592971621744861733424243"
+    },
+    {
+      "index": 746,
+      "certified": true,
+      "stored_lower": 1.0213297231194323,
+      "reference_time": "1.023569725638749608057523919885398887262"
+    },
+    {
+      "index": 797,
+      "certified": true,
+      "stored_lower": 1.1155872824657385,
+      "reference_time": "1.119514849647753326836609329754646032416"
+    },
+    {
+      "index": 813,
+      "certified": true,
+      "stored_lower": 1.1123463988524693,
+      "reference_time": "1.11748373923655964160354225898354090912"
+    },
+    {
+      "index": 890,
+      "certified": true,
+      "stored_lower": 1.6359180339003068,
+      "reference_time": "1.646493329533680318346414659746000296684"
+    },
+    {
+      "index": 899,
+      "certified": true,
+      "stored_lower": 1.1969034317717349,
+      "reference_time": "1.200702440199648715650267622443293735076"
+    },
+    {
+      "index": 925,
+      "certified": true,
+      "stored_lower": 1.741197407686403,
+      "reference_time": "1.760066274309073631481765191892780733603"
+    },
+    {
+      "index": 959,
+      "certified": true,
+      "stored_lower": 1.2899177270303277,
+      "reference_time": "1.298036030849155071096627634750879184692"
+    },
+    {
+      "index": 1034,
+      "certified": true,
+      "stored_lower": 1.2890586256882162,
+      "reference_time": "1.294414625608503864565274254069124811258"
+    },
+    {
+      "index": 1043,
+      "certified": true,
+      "stored_lower": 1.2461065848565611,
+      "reference_time": "1.25096019483615931044250628987871007559"
+    },
+    {
+      "index": 1052,
+      "certified": true,
+      "stored_lower": 1.1396050112198381,
+      "reference_time": "1.143348690822675746969498476662154369655"
+    },
+    {
+      "index": 1061,
+      "certified": true,
+      "stored_lower": 1.0108120781613639,
+      "reference_time": "1.013452670786729197529310606729599455293"
+    },
+    {
+      "index": 1087,
+      "certified": true,
+      "stored_lower": 1.2158834838946808,
+      "reference_time": "1.219950806479864821607646059553909400075"
+    },
+    {
+      "index": 1121,
+      "certified": true,
+      "stored_lower": 1.1601422864776159,
+      "reference_time": "1.164539414761130436899447976856168223413"
+    },
+    {
+      "index": 1231,
+      "certified": true,
+      "stored_lower": 2.5878300693473224,
+      "reference_time": "2.647309619765806488665226109846772741132"
+    },
+    {
+      "index": 1240,
+      "certified": true,
+      "stored_lower": 1.3189818772980846,
+      "reference_time": "1.324356201600560193618962354588278791245"
+    },
+    {
+      "index": 1249,
+      "certified": false,
+      "stored_lower": 0.9855360144908508,
+      "reference_time": "0.9877845776630700530861446863010688145479"
+    },
+    {
+      "index": 1266,
+      "certified": true,
+      "stored_lower": 1.1585343415757223,
+      "reference_time": "1.162201560592357138682409220847462815598"
+    },
+    {
+      "index": 1291,
+      "certified": true,
+      "stored_lower": 1.3201119827522276,
+      "reference_time": "1.331314311153965531558766822400336623798"
+    },
+    {
+      "index": 1299,
+      "certified": true,
+      "stored_lower": 1.365800179912393,
+      "reference_time": "1.397994405096265197965363923168742324906"
+    },
+    {
+      "index": 1375,
+      "certified": true,
+      "stored_lower": 1.3216238007583856,
+      "reference_time": "1.32785048307551166731878159870743760297"
+    },
+    {
+      "index": 1384,
+      "certified": true,
+      "stored_lower": 1.262868342354495,
+      "reference_time": "1.268299938096619303593109262200074068493"
+    },
+    {
+      "index": 1393,
+      "certified": true,
+      "stored_lower": 1.1249374739825722,
+      "reference_time": "1.128776341411107497798760521836487154198"
+    },
+    {
+      "index": 1419,
+      "certified": true,
+      "stored_lower": 1.4448695036463555,
+      "reference_time": "1.452645251798603778963935032362154574287"
+    },
+    {
+      "index": 1572,
+      "certified": true,
+      "stored_lower": 1.481854400730873,
+      "reference_time": "1.490152336165153790788612948086841801287"
+    },
+    {
+      "index": 1581,
+      "certified": true,
+      "stored_lower": 1.0351183158458146,
+      "reference_time": "1.037854307341464938406906135104120043853"
+    },
+    {
+      "index": 1598,
+      "certified": true,
+      "stored_lower": 1.146134313532492,
+      "reference_time": "1.150020648524633227143657191588527276205"
+    },
+    {
+      "index": 1716,
+      "certified": true,
+      "stored_lower": 1.268458333547004,
+      "reference_time": "1.274139457963528979255849534945547656672"
+    },
+    {
+      "index": 1725,
+      "certified": true,
+      "stored_lower": 1.1981932801069644,
+      "reference_time": "1.202974320783500976609656833614951485085"
+    },
+    {
+      "index": 1734,
+      "certified": true,
+      "stored_lower": 1.0421749810061256,
+      "reference_time": "1.045314383605973239780124117868488371284"
+    },
+    {
+      "index": 1751,
+      "certified": true,
+      "stored_lower": 2.403552780191558,
+      "reference_time": "2.478978449733606684284690503263825976524"
+    },
+    {
+      "index": 1904,
+      "certified": true,
+      "stored_lower": 3.312590623867581,
+      "reference_time": "3.611852859458800822132437865380781400804"
+    },
+    {
+      "index": 1913,
+      "certified": true,
+      "stored_lower": 1.2051599426015596,
+      "reference_time": "1.209920158215786191670756595568368685268"
+    },
+    {
+      "index": 1930,
+      "certified": true,
+      "stored_lower": 1.377214791388082,
+      "reference_time": "1.387206781774319559719839020946411651292"
+    },
+    {
+      "index": 2057,
+      "certified": true,
+      "stored_lower": 1.2469159253437452,
+      "reference_time": "1.252624906000459484376934395051474877435"
+    },
+    {
+      "index": 2066,
+      "certified": true,
+      "stored_lower": 1.1514620518468632,
+      "reference_time": "1.155934671314949999986811263072812070836"
+    },
+    {
+      "index": 2092,
+      "certified": true,
+      "stored_lower": 1.0971541581301925,
+      "reference_time": "1.101150975069605924039824808231842605356"
+    },
+    {
+      "index": 2245,
+      "certified": true,
+      "stored_lower": 1.9498843888501665,
+      "reference_time": "1.985618257040872674579056176760091824916"
+    },
+    {
+      "index": 2398,
+      "certified": true,
+      "stored_lower": 1.137243181569884,
+      "reference_time": "1.142207722246274047113113208372110549292"
+    },
+    {
+      "index": 2407,
+      "certified": true,
+      "stored_lower": 1.0228614784618224,
+      "reference_time": "1.026413640332266663792947167234198585303"
+    },
+    {
+      "index": 2586,
+      "certified": true,
+      "stored_lower": 1.0338898114397823,
+      "reference_time": "1.038519482882012873000357549466181432821"
+    }
+  ],
+  "numerical_controls": [
+    {
+      "case": "coarse",
+      "proof": "main_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244144806497185,
+      "crossings": 0
+    },
+    {
+      "case": "coarse",
+      "proof": "fine_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244144806497185,
+      "crossings": 0
+    },
+    {
+      "case": "medium",
+      "proof": "main_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244264458426769,
+      "crossings": 0
+    },
+    {
+      "case": "medium",
+      "proof": "fine_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244264458426769,
+      "crossings": 0
+    },
+    {
+      "case": "dt_control",
+      "proof": "main_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244266944788523,
+      "crossings": 0
+    },
+    {
+      "case": "dt_control",
+      "proof": "fine_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244266944788523,
+      "crossings": 0
+    },
+    {
+      "case": "fine",
+      "proof": "main_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244266548719897,
+      "crossings": 0
+    },
+    {
+      "case": "fine",
+      "proof": "fine_1_r2048_p128",
+      "count": 1307,
+      "max_radius": 0.8244266548719897,
+      "crossings": 0
+    },
+    {
+      "case": "warm_fine",
+      "proof": "same_horizon_.25_r2048_p128",
+      "count": 2417,
+      "max_radius": 0.8970749951187102,
+      "crossings": 0
+    }
+  ],
+  "timings": [
+    {
+      "name": "same_horizon_.25_r128_p128",
+      "old_seconds": 0.05779679100669455,
+      "classical_seconds": 1.5883169590088073
+    },
+    {
+      "name": "same_horizon_.25_r512_p128",
+      "old_seconds": 0.03189747899887152,
+      "classical_seconds": 6.06141686400224
+    },
+    {
+      "name": "same_horizon_.25_r2048_p128",
+      "old_seconds": 0.030155601998558268,
+      "classical_seconds": 23.473640939992038
+    },
+    {
+      "name": "horizon_.5_r128_p128",
+      "old_seconds": 0.03040699800476432,
+      "classical_seconds": 1.6339380119898124
+    },
+    {
+      "name": "horizon_.5_r512_p128",
+      "old_seconds": 0.03343031299300492,
+      "classical_seconds": 6.551528405994759
+    },
+    {
+      "name": "horizon_.5_r2048_p128",
+      "old_seconds": 0.03113898800802417,
+      "classical_seconds": 23.90002803200332
+    },
+    {
+      "name": "horizon_.75_r128_p128",
+      "old_seconds": 0.038763825010391884,
+      "classical_seconds": 1.6413334739918355
+    },
+    {
+      "name": "horizon_.75_r512_p128",
+      "old_seconds": 0.03360771200095769,
+      "classical_seconds": 6.29020361599396
+    },
+    {
+      "name": "horizon_.75_r2048_p128",
+      "old_seconds": 0.033069190991227515,
+      "classical_seconds": 24.44994467998913
+    },
+    {
+      "name": "main_1_r128_p128",
+      "old_seconds": 0.030519438005285338,
+      "classical_seconds": 1.7362498139991658
+    },
+    {
+      "name": "main_1_r512_p128",
+      "old_seconds": 0.033804713006247766,
+      "classical_seconds": 6.310497058002511
+    },
+    {
+      "name": "main_1_r2048_p128",
+      "old_seconds": 0.03176740799972322,
+      "classical_seconds": 24.82693378899421
+    },
+    {
+      "name": "main_1_r512_p192",
+      "old_seconds": 0.043154359998879954,
+      "classical_seconds": 7.150215208996087
+    },
+    {
+      "name": "fine_1_r2048_p128",
+      "old_seconds": 0.03171066599315964,
+      "classical_seconds": 24.913451170999906
+    }
+  ],
+  "source_sha256": "054e51bf0d7d3843fd36f20bb055b1a3c671abeb659fdf8c1180960868b22aba",
+  "numerical_input_sha256": {
+    "results/warm_volterra/coarse_tracers.csv": "586d70b87c5dd8124898dc3a5461ec80de86ac5b70747b0a9232f072a523189f",
+    "results/warm_volterra/medium_tracers.csv": "5f70e912dd969d1ff6d46c0e02a73e8aebfff214663b61ee1ca9eee5e3f7f88c",
+    "results/warm_volterra/dt_control_tracers.csv": "9be8af4fe649e1a32f26eb07f448157ffcbfe4a8382932c8eeb798d25e42e7ea",
+    "results/warm_volterra/fine_tracers.csv": "30d759772db5e0eb21aff97bc694b5edd629d7711a7e4c5865657387fb7c062b",
+    "results/warm_shell_enclosure/warm_fine_tracers.csv": "2c14b00d6456b5586b1f774ceafbe4a1f0042f17a4ed28dd62a3173af6f06d75"
+  },
+  "scope": "Independent formulas, high-precision checks and numerical counterexample search; no external peer review."
+}

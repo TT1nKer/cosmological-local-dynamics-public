@@ -1,0 +1,51 @@
+{
+  "R": 0.4,
+  "C": 0.3744,
+  "alpha": 1.0,
+  "plummer_scale": 0.2,
+  "outer_radius": 0.6,
+  "particles": 32768,
+  "rows": [
+    {
+      "time": 0.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 1.0
+    },
+    {
+      "time": 0.25,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 0.5,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 1.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 2.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 4.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 8.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    },
+    {
+      "time": 16.0,
+      "static_energy_candidate_mass": 0.973846435546875,
+      "coherent_candidate_mass": 0.0
+    }
+  ],
+  "scope": "Analytical static-potential control on common initial states; not an evolved self-consistent galaxy. Positive energy-barrier margins imply all-future radial confinement; absence of a coherent candidate is inconclusive."
+}

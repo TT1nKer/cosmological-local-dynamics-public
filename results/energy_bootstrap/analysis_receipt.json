@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "scripts/analyze_energy_bootstrap.py": "af6cd7fa6e31eb3537544e37b0ad874745c5e76349e7d8b3b54ba7a9ae3e56df",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59"
+  },
+  "input_sha256": {
+    "sources.json": "25c84a5a5187f8bce022135062304767ff4e8e8e08231e0984e7a688d2b6e66a",
+    "matched_1_r2048_states.csv": "f591e66b4831025fb23a201f511df859a0bfcb8a67912d2a43de3ae85b71c43d",
+    "main_2.4_r2048_states.csv": "e55f559bc62aa16214b5ba4967da80de45a97dd41af0ce83810ba41025a4dfef",
+    "extended_2.6_r2048_states.csv": "cea4554250841f1372d781dc87e16af94f3e2733e321f5be3bc250f5aebab7fb",
+    "affine_fine_timeseries.csv": "4944d4102a55edb6a0d10ec50ee7caa97ee801b3a84240c4f44b7b2206688568",
+    "audit.json": "d560bcd887ebfd6511eee314a204b78e5110ab0ebb4be0406ef36a0ad6ba09b0"
+  },
+  "previous_input_sha256": {
+    "results/classical_comparison/main_1_r2048_p128_states.csv": "33176e9b2cd4bf43d5959816f11f4795ed7494e7b11aed9edf12ccc7140de84b",
+    "results/warm_volterra/interval_runs.json": "3ff10f53bbc7b1100346c8e674021e1a9f2945044ed1e0c5deb88a3b5b342f1d"
+  },
+  "output_sha256": {
+    "analysis.json": "b1a35afb0364c6dfd2c8d8593119228c05f027303c83baf09c67695f14b10a41"
+  },
+  "figure_sha256": {
+    "figures/energy_bootstrap.png": "9d607c944953fefbfb22afa61bd2e0a8af3b4d3e4f7580eb1ee4218413471842",
+    "figures/energy_bootstrap.svg": "df0e6d6df786c16a687f5e8e7a2703cf8d8efbd6472f0732f6c44951fa9062aa"
+  }
+}

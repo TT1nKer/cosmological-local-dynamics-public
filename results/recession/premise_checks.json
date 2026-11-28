@@ -1,0 +1,23 @@
+[
+  {
+    "scenario": "pair_near",
+    "positive": true,
+    "acceleration_gap_ball": "[1.3908440306182460827337860e-12 +/- 4.31e-38]",
+    "initial_speed_gap_ball": "[1.1229790599568221232118503394303843 +/- 3.80e-35]",
+    "precision_bits": 128
+  },
+  {
+    "scenario": "pair_massive",
+    "positive": true,
+    "acceleration_gap_ball": "[1.3638688835430727188421707e-12 +/- 2.62e-38]",
+    "initial_speed_gap_ball": "[1.9122146361598236774526071712898556 +/- 1.44e-35]",
+    "precision_bits": 128
+  },
+  {
+    "scenario": "pair_uncertain",
+    "positive": true,
+    "acceleration_gap_ball": "[1.3834440002833622869222294e-12 +/- 4.41e-38]",
+    "initial_speed_gap_ball": "[1.1297545496018357447098878765245900 +/- 4.42e-35]",
+    "precision_bits": 128
+  }
+]

@@ -1,0 +1,355 @@
+{
+  "passed": true,
+  "checks": 353711,
+  "precision_decimal_digits": 80,
+  "quartic_maxima": [
+    {
+      "name": "coarse_2.4",
+      "independent_polynomial_maximum": "0.0368421046656612175024191060569",
+      "enclosed_rate": 0.03694870409511351
+    },
+    {
+      "name": "main_2.4",
+      "independent_polynomial_maximum": "0.036805809230714146584215084355",
+      "enclosed_rate": 0.0368188561524365
+    },
+    {
+      "name": "precision_2.4",
+      "independent_polynomial_maximum": "0.036805809230714146584215084355",
+      "enclosed_rate": 0.03681885615243491
+    },
+    {
+      "name": "fine_2.4",
+      "independent_polynomial_maximum": "0.036802037092008785018643944114",
+      "enclosed_rate": 0.03680854824251837
+    },
+    {
+      "name": "extended_2.6",
+      "independent_polynomial_maximum": "0.036802037092008785018643944114",
+      "enclosed_rate": 0.03680854824251837
+    },
+    {
+      "name": "fine_2.6",
+      "independent_polynomial_maximum": "0.0368014105269049623686516377908",
+      "enclosed_rate": 0.03680466440179259
+    },
+    {
+      "name": "rejected_2.7",
+      "independent_polynomial_maximum": "0.036802037092008785018643944114",
+      "enclosed_rate": 0.03680854824251837
+    },
+    {
+      "name": "rejected_double_kick",
+      "independent_polynomial_maximum": "0.0701529816814531076206551091902",
+      "enclosed_rate": 0.07016913279622367
+    },
+    {
+      "name": "matched_1",
+      "independent_polynomial_maximum": "0.036805809230714146584215084355",
+      "enclosed_rate": 0.0368188561524365
+    },
+    {
+      "name": "matched_.25",
+      "independent_polynomial_maximum": "0.036805809230714146584215084355",
+      "enclosed_rate": 0.0368188561524365
+    }
+  ],
+  "independently_integrated_certified_flights": [
+    {
+      "file": "main_2.4_r512_states.csv",
+      "index": 881,
+      "independent_time": 4.266814737837346
+    },
+    {
+      "file": "main_2.4_r512_states.csv",
+      "index": 1563,
+      "independent_time": 3.1559762302132173
+    },
+    {
+      "file": "main_2.4_r2048_states.csv",
+      "index": 881,
+      "independent_time": 4.266814737837346
+    },
+    {
+      "file": "main_2.4_r2048_states.csv",
+      "index": 1563,
+      "independent_time": 3.1559762302132173
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 150,
+      "independent_time": 1.1866254229666682
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 431,
+      "independent_time": 1.081921950304266
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 448,
+      "independent_time": 1.5849390696199648
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 465,
+      "independent_time": 1.0254414367425475
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 584,
+      "independent_time": 1.3833672291692334
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 610,
+      "independent_time": 1.0517541214947874
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 635,
+      "independent_time": 1.4569494220508399
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 651,
+      "independent_time": 1.1846004293815466
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 746,
+      "independent_time": 1.133473478792962
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 772,
+      "independent_time": 1.0187734533942914
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 899,
+      "independent_time": 1.403862822640184
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 908,
+      "independent_time": 1.058219441965887
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 934,
+      "independent_time": 1.0205801930286273
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 983,
+      "independent_time": 1.0474981365309208
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1034,
+      "independent_time": 1.5468840115656106
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1043,
+      "independent_time": 1.4728882925926328
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1052,
+      "independent_time": 1.3034436483117924
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1061,
+      "independent_time": 1.118980069622991
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1087,
+      "independent_time": 1.5180930134625814
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1145,
+      "independent_time": 1.2111168673182011
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1205,
+      "independent_time": 1.0367704175829835
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1214,
+      "independent_time": 1.0097476192848602
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1240,
+      "independent_time": 1.7222282925122085
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1249,
+      "independent_time": 1.1065922692607235
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1266,
+      "independent_time": 1.5112452167587207
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1283,
+      "independent_time": 1.1594826470727018
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1307,
+      "independent_time": 1.0190215449228457
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1375,
+      "independent_time": 1.7224990932371091
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1384,
+      "independent_time": 1.5967232715499375
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1393,
+      "independent_time": 1.340480835131883
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1402,
+      "independent_time": 1.0985875461859669
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1428,
+      "independent_time": 1.0401166106849509
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1453,
+      "independent_time": 1.1973434948987316
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1461,
+      "independent_time": 1.3525440630856573
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1546,
+      "independent_time": 1.027001876950864
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1572,
+      "independent_time": 3.6738453497665287
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1581,
+      "independent_time": 1.2429834527586796
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1598,
+      "independent_time": 1.7775249618353501
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1623,
+      "independent_time": 1.0077884544353932
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1716,
+      "independent_time": 1.837474466304548
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1725,
+      "independent_time": 1.6357126390827508
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1734,
+      "independent_time": 1.2895747442916063
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1743,
+      "independent_time": 1.0126469494883126
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1760,
+      "independent_time": 1.1828916012396378
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1887,
+      "independent_time": 1.04683029524901
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1913,
+      "independent_time": 2.121366166596186
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 1922,
+      "independent_time": 1.0239918423357126
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2057,
+      "independent_time": 2.7857222029658653
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2066,
+      "independent_time": 1.93445344954623
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2075,
+      "independent_time": 1.2746006237571779
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2228,
+      "independent_time": 1.0697322764609898
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2254,
+      "independent_time": 1.5295739532274613
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2416,
+      "independent_time": 1.1701598320075477
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2569,
+      "independent_time": 1.0301752400898194
+    },
+    {
+      "file": "matched_1_r2048_states.csv",
+      "index": 2603,
+      "independent_time": 1.0722562489746301
+    }
+  ],
+  "scope": "Independent formulas and numerical challenges inside the project; not external peer review."
+}

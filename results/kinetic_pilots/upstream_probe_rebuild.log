@@ -1,0 +1,57 @@
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp: In constructor ‘ChessPlotData::ChessPlotData()’:
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:868:26: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  868 |     vector<Fields> fields();
+      |                          ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:868:26: note: remove parentheses to default-initialize a variable
+  868 |     vector<Fields> fields();
+      |                          ^~
+      |                          --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:869:22: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  869 |     vector<double> ts();
+      |                      ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:869:22: note: remove parentheses to default-initialize a variable
+  869 |     vector<double> ts();
+      |                      ^~
+      |                      --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:871:32: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  871 |     vector<vector<double>> rho1();
+      |                                ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:871:32: note: remove parentheses to default-initialize a variable
+  871 |     vector<vector<double>> rho1();
+      |                                ^~
+      |                                --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:872:32: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  872 |     vector<vector<double>> rho2();
+      |                                ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:872:32: note: remove parentheses to default-initialize a variable
+  872 |     vector<vector<double>> rho2();
+      |                                ^~
+      |                                --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:873:30: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  873 |     vector<vector<double>> m1();
+      |                              ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:873:30: note: remove parentheses to default-initialize a variable
+  873 |     vector<vector<double>> m1();
+      |                              ^~
+      |                              --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:874:31: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  874 |     vector<vector<double>> Up2();
+      |                               ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:874:31: note: remove parentheses to default-initialize a variable
+  874 |     vector<vector<double>> Up2();
+      |                               ^~
+      |                               --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:875:30: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  875 |     vector<vector<double>> U1();
+      |                              ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:875:30: note: remove parentheses to default-initialize a variable
+  875 |     vector<vector<double>> U1();
+      |                              ^~
+      |                              --
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:876:30: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+  876 |     vector<vector<double>> U2();
+      |                              ^~
+${PROJECT_ROOT}/tmp/kinetic/radVP/PIC_general.cpp:876:30: note: remove parentheses to default-initialize a variable
+  876 |     vector<vector<double>> U2();
+      |                              ^~
+      |                              --

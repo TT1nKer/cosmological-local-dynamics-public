@@ -1,0 +1,12 @@
+{
+  "output_sha256": {
+    "same_horizon_.25_r2048_p128_states.csv": "f7c6dd79cc58d9be489a1404d855e5b38d2765ed74a61a5405682a07d7b65aaf",
+    "main_1_r2048_p128_states.csv": "33176e9b2cd4bf43d5959816f11f4795ed7494e7b11aed9edf12ccc7140de84b"
+  },
+  "elapsed_seconds": 48.93845860900183,
+  "source_sha256": {
+    "scripts/reproduce_classical_headlines.py": "cca81c32623725842743cbe19b0929ca6e3107130051a4f708a72ce19a5d20a0",
+    "src/cosmolocal/classical_comparison.py": "e89c0af698e35bb0ad0c5faa35d24f58f50c5a3da755ab1a2d7d1ec5ae0fe814"
+  },
+  "scope": "Both headline CSVs reproduced byte for byte; other runs have refinement and precision checks."
+}

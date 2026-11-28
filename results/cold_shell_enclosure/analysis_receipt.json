@@ -1,0 +1,7 @@
+{
+  "scripts/analyze_cold_shell_enclosure.py": "1db77a0168a0d116ad41eb4101f6bf6d2776eea1ba513633e2f9932bcbc46eb4",
+  "results/cold_shell_enclosure/grid_classifications.json": "c340075f978ad1d90ab7f2dec2a559a254853b2dafbe20a17eb56d4c0d302fec",
+  "results/cold_shell_enclosure/dynamic_region_counts.json": "1fc71e4f3b1402f6e944f12f7fd154aa1501ecc64e237339880377850920d8e4",
+  "figures/cold_shell_enclosure.png": "2718805bd14ccd414ae1050f5eea395c00652f1aec78cf036e041be642fae283",
+  "figures/cold_shell_enclosure.svg": "ace9921f4a8760b7bb6b199fa4f0aa5ed8e3628feaaf2354352413c1c085ef2f"
+}

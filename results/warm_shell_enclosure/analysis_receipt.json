@@ -1,0 +1,17 @@
+{
+  "input_sha256": {
+    "interval_runs.json": "bbd1bad2f7f25b8653eab471f4c797bbb2471ca6b65921974cafff0575e63aca",
+    "numerical_controls.json": "6cfd8a549af4d98456d26649b76e2d2e6cc720fda6e1512ca99e34dfad02de1b",
+    "transport_scan.csv": "e2324f22066093af83d1430a7e8f3d66340a8de95595bcb6491ce8bba4c7d4b8",
+    "warm_fine_timeseries.csv": "abf17695e84b4a310bf48b4ac2c4ee72389be133073e27a86bf2513b0f322bd1",
+    "long_medium_timeseries.csv": "d4bf9a6baaccf067a2ff367ba52c6f8c8c68abd5c2b98aee8f0940626561198c",
+    "warm_fine_tracers.csv": "2c14b00d6456b5586b1f774ceafbe4a1f0042f17a4ed28dd62a3173af6f06d75"
+  },
+  "source_sha256": "bde866362df93b9e393779346f395260622fe5a9c982ea38ecac1d2dcdb3612a",
+  "output_sha256": {
+    "figures/warm_shell_enclosure.png": "0ddbeb59e0c1ae21253f8119bd60981fae6716e2f736ef110db41481c4c3e38c",
+    "figures/warm_shell_enclosure.svg": "362d64815a5ff88b41d97391745668b840220678f7f3a5f4e543db59161f9678",
+    "results/warm_shell_enclosure/baseline_comparison.csv": "cb95b8e5244cd762b89b587f827c94abec694510734fe12db763230286f71a4e",
+    "results/warm_shell_enclosure/analysis.json": "a2e554c3300c042d096f37c2fdf0cb349b626d27686b0c5bfe8a0382251a94a7"
+  }
+}

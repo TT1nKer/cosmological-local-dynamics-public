@@ -1,0 +1,18 @@
+[
+  {
+    "labels": 256,
+    "velocity_nodes_per_axis": 5,
+    "zero_weight_endpoint_probes": true,
+    "dt": 0.0005,
+    "horizon": 4.2,
+    "source_min_radius": 0.34580448369821654,
+    "source_max_radius": 0.45312234898493803,
+    "min_numerical_band_margin": 0.055727042253084225,
+    "gross_plus_sampled_quadrature": 0.04120758632082115,
+    "gross_minus_sampled_quadrature": 0.04130824578328959,
+    "max_energy_drift": 1.84141975001495e-08,
+    "scope": "Numerical affine-label/discrete-velocity field; sampled current quadrature is not a certificate.",
+    "name": "medium",
+    "solver": "affine"
+  }
+]

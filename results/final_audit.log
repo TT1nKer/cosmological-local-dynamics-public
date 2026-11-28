@@ -1,0 +1,35 @@
+rechecked uncertainty 30131
+rechecked companion 9038
+rechecked coupled 8634
+rechecked recession 4941
+Radau audit ideal 438 exit True
+Radau audit loss10 438 exit True
+Radau audit fast_tide 120 exit True
+Radau audit fast_tide 161 exit True
+Radau audit combined_moderate 20 exit True
+Radau audit combined_moderate 44 exit True
+Radau audit combined_long 48 exit True
+Radau audit combined_long 97 exit True
+Radau audit growth50 746 exit False
+Radau audit fast_tide 410 exit False
+Radau audit combined_long 324 exit False
+{
+  "date": "2026-11-06",
+  "counts": {
+    "uncertainty": 30131,
+    "companion": 9038,
+    "coupled": 8634,
+    "recession": 4941,
+    "dense_search_gains": 12
+  },
+  "validated_total": 52756,
+  "failures": [],
+  "additional_radau_cases": 11,
+  "exit_cases": 8,
+  "exit_disagreements": 0,
+  "max_exit_time_difference": 4.6458259461701346e-10,
+  "max_radial_extremum_difference": 2.1738428279682864e-09,
+  "max_new_work_error": 1.9051427102567686e-13,
+  "seconds": 69.50309778699011,
+  "reason": "Revalidate after explicit custom-envelope guards and threshold-crossing checks; cover actual exit events absent from the first 18 selections"
+}

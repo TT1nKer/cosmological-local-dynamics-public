@@ -1,0 +1,7 @@
+{
+  "first_session_reported_exit_code": 143,
+  "first_run_artifacts_complete": true,
+  "reason": "First session returned 143 despite having emitted the final summary and figures; rerun to verify a clean process exit.",
+  "rerun_exit_code": 0,
+  "identical_numerical_summary_fields": true
+}

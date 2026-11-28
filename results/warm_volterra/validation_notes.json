@@ -1,0 +1,22 @@
+{
+  "full_test_count": 119,
+  "full_test_seconds": 17.45,
+  "artifact_check_count": 1749,
+  "initial_audit_failure": "The first artifact audit incorrectly required positive same-stream radial slopes for every numerical control. The fine control has minimum -0.0017436510542268024. Both the theorem and affine reconstruction permit folds; the audit was corrected to retain this observation instead of imposing an unsupported assumption.",
+  "figure_review": "PNG inspected: four panels, legible labels and legends, no clipping. SVG also saved.",
+  "limitations": [
+    "No full-period proof",
+    "No verified continuum error for reconstructed current",
+    "No optimized external baseline",
+    "No completed published-configuration radVP impact study",
+    "No external mathematical peer review or novelty determination"
+  ],
+  "logs_sha256": {
+    "execution.log": "9b79f915ef5364e34702f2a026cdb410d51d48eb7488c7b05390fc88d859715b",
+    "execution_first.log": "6f16c78cd26f85d494adec0ac10fbe5d98827eb0d935c123162a5ca3132e18bc",
+    "full_tests.log": "cfbcea67b53dbfc194a9ee732d080cec2c8d94b9436726eb244d23f5d3f2b62c"
+  },
+  "reproduction_seconds": 142.12946651399943,
+  "reproduction_outputs_identical": true,
+  "receipt_fix": "Limit runner outputs to its own 18 scientific artifacts so downstream analysis does not enter the next execution receipt. Full rerun leaves all scientific output hashes unchanged."
+}

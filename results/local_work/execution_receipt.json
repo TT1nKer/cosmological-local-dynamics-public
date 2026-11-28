@@ -1,0 +1,29 @@
+{
+  "elapsed_seconds": 224.46838242700323,
+  "source_sha256": {
+    "scripts/run_local_work.py": "08b22831c7ecfe66ade3bbed92ebcbbcf0538591a0609d924d1f1f92ffabd40e",
+    "src/cosmolocal/local_work.py": "c5c05f48f00bc97abcc2967ee5b97997b52cb89d037f7e883fa6694b7e244aec",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59",
+    "src/cosmolocal/classical_comparison.py": "e89c0af698e35bb0ad0c5faa35d24f58f50c5a3da755ab1a2d7d1ec5ae0fe814",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a"
+  },
+  "input_sha256": {
+    "trial_bands.json": "fa0009d4c7d1ba28196babc28f3ab95731e3fe23e46d64ecf7630aca2b385d04"
+  },
+  "output_sha256": {
+    "coarse_4.2_source.json": "29f7c6eee3b6f9ddde137002072422249415792222c6d9ecda6a5aa852af7b43",
+    "main_4.2_source.json": "99f15b3ab5a908e42c6188691e0bc4bf0b24fe867ba83bacafcf018a154efaab",
+    "precision_4.2_source.json": "a7a01f963d4301d0656a1fb65fa73d14e1205528e69ac7c6500bf6d6336767eb",
+    "fine_4.2_source.json": "18f922ede6364ad7fec7d903a59dc290d8303d337ca637feccfac4ef46607808",
+    "rejected_4.5_source.json": "c0f567692286b57e70873067e98c0baaf9e260f640101140e1822c367f08ad1f",
+    "rejected_4.8_source.json": "40d896c85c55f262a7c50eca082bbf4e018f356dc06ea60ac5b2fb3cc9134cff",
+    "wider_4.2_source.json": "5a688193f2cec315f57274bf1084000ca1601b2fe90e4c2b0411b06d0e4779d4",
+    "larger_kick_4.2_source.json": "9b46093dc0df65f0c6f801acd8f30f35265050579bd0026fbca26332e2e6c34d",
+    "matched_2.6_source.json": "46a91d4ff17d35c8750601a839a256af16885210d9c4686913e83d28d42d6a3d",
+    "sources.json": "54ab89babd2bda261003ee335fc615c4bb8f50d28284b33d25532c81ad52cff8",
+    "main_4.2_r1024_states.csv": "2f6ec2d6de517eb758f17a8a7d1b448c27ac94366f05cb3610bb75299d497338",
+    "main_4.2_r2048_states.csv": "e19f7d15f2ce028e8408594bc1c0f3b532889882231f43a14e73744b7a8f8737",
+    "matched_2.6_r2048_states.csv": "b18d2e7abeebae7b067189a07040777d89d1fe4ad95922163e7261709b24ed21",
+    "classifications.json": "931db166f6af7545d7332f983f9bb5bb0f81319c19b455b7ed1ad61d5a2840a0"
+  }
+}

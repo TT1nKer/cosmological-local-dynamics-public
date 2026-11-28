@@ -1,0 +1,8 @@
+{
+  "question": "Does the original A impulse yield a closed window 17 and an open window 25 in a self-consistent stellar system with pre-existing radial dispersion?",
+  "equilibrium": "Keep the old target mass profile, total mass, tide and edge. Put 70 percent of the mass on mildly eccentric orbits populated uniformly in orbital time. Put the positive residual density on circular orbits; prove that the sum generates the constructing potential. Calibrate the true density-weighted radial RMS at the tracer pericentre.",
+  "target_sigma_over_circular_speed": [0.003,0.01,0.03],
+  "fixed": {"eta":0.05,"epsilon":0.00001,"p2_over_R2":0.32,"deficit_over_epsilon":0.375,"windows":[17,25],"launch_phases":384},
+  "prediction": "For 0.3% and 1% the no-impulse equilibrium gives zero escapes and A is closed at 17 and open at 25. At 3% the direction is exploratory. No clock retuning and no subtraction of the no-impulse work.",
+  "checks": "Require positive residual density, an unforced run at each width with no escape and max absolute scaled work below 0.0375, and recovery of archived cold A counts. Compare spatial, phase and temporal resolution. For a robust binary outcome require peak-work distance from threshold to exceed change under refinement. Report equilibrium field drift, even if counts agree. Record unresolved cases and fix numerical discretization before interpreting them."
+}

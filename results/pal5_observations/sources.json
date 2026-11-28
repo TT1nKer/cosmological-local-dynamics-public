@@ -1,0 +1,32 @@
+{
+  "rr-readme": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/158/223/ReadMe",
+    "sha256": "6fd0de58a238c2324d74c985724f013e1a0780b2b166a2d2c740e297561355ff",
+    "bytes": 8717
+  },
+  "rr-table2.dat": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/158/223/table2.dat",
+    "sha256": "691fb72729aa1c59e5403d0c130f0179aa51a1ab9ca72c4d8e7597ecb04ad6b2",
+    "bytes": 1013100
+  },
+  "rv-readme": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/842/120/ReadMe",
+    "sha256": "a4e20efcbd9d882644215802447586d167fedd371ee3d47a5d25f6e0eb292e12",
+    "bytes": 7093
+  },
+  "rv-table2.dat": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/842/120/table2.dat",
+    "sha256": "828c0031053ad60979b4bafc9a8f7b2506149fd5eb2b8be120c7fc8482da0848",
+    "bytes": 9240
+  },
+  "phot-readme": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/819/1/ReadMe",
+    "sha256": "36036a8da33fa420851c1480a91bef1d37e2b1955e84a608b75b49906454f4ed",
+    "bytes": 8658
+  },
+  "cfht-table3.dat.gz": {
+    "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/819/1/table3.dat.gz",
+    "sha256": "78878a298bed552f696dd7b02a1b1ef9fce3c200deac87df00d9e86dd90c52ab",
+    "bytes": 21838401
+  }
+}

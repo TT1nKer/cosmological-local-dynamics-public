@@ -1,0 +1,147 @@
+{
+  "amplitude": 1.0156590782315549,
+  "cutoff_ratio": 20,
+  "total_mass": 1.0118622243254671,
+  "selected_ids": [
+    431,
+    43,
+    77,
+    142,
+    877,
+    716,
+    483,
+    153,
+    943,
+    333,
+    884,
+    112,
+    152,
+    101,
+    300,
+    84,
+    80,
+    916,
+    554,
+    329,
+    429,
+    630,
+    27,
+    997
+  ],
+  "trajectories": 240,
+  "solver_controls": 4,
+  "terminal_ball_checks": 164,
+  "outcomes": [
+    {
+      "configuration": "previous_fast",
+      "phase": "early",
+      "duration": 0.002,
+      "peak_bulk_fraction": 51.997696457475534,
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    {
+      "configuration": "previous_fast",
+      "phase": "pericentre",
+      "duration": 0.002,
+      "peak_bulk_fraction": 51.997696457475534,
+      "retained": 4,
+      "escape": 20,
+      "unresolved": 0
+    },
+    {
+      "configuration": "previous_slow",
+      "phase": "early",
+      "duration": 0.1,
+      "peak_bulk_fraction": 0.020799078582990203,
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    {
+      "configuration": "previous_slow",
+      "phase": "pericentre",
+      "duration": 0.1,
+      "peak_bulk_fraction": 0.020799078582990203,
+      "retained": 14,
+      "escape": 10,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_0.01",
+      "phase": "early",
+      "duration": 0.14421885654445535,
+      "peak_bulk_fraction": 0.010000000000000009,
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_0.01",
+      "phase": "pericentre",
+      "duration": 0.14421885654445535,
+      "peak_bulk_fraction": 0.010000000000000009,
+      "retained": 15,
+      "escape": 9,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_0.1",
+      "phase": "early",
+      "duration": 0.04560600682255594,
+      "peak_bulk_fraction": 0.10000000000000012,
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_0.1",
+      "phase": "pericentre",
+      "duration": 0.04560600682255594,
+      "peak_bulk_fraction": 0.10000000000000012,
+      "retained": 7,
+      "escape": 17,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_1",
+      "phase": "early",
+      "duration": 0.014421885654445533,
+      "peak_bulk_fraction": 1.000000000000001,
+      "retained": 24,
+      "escape": 0,
+      "unresolved": 0
+    },
+    {
+      "configuration": "bulk_fraction_1",
+      "phase": "pericentre",
+      "duration": 0.014421885654445533,
+      "peak_bulk_fraction": 1.000000000000001,
+      "retained": 4,
+      "escape": 20,
+      "unresolved": 0
+    }
+  ],
+  "closed_counterexample": [
+    {
+      "history": "fixed",
+      "peak_bulk_fraction": 0.0,
+      "final_scale": 0.05,
+      "exited": false,
+      "end_time": 8.0,
+      "energy_work_error": 2.0592416660747404e-11
+    },
+    {
+      "history": "five_percent_closed",
+      "peak_bulk_fraction": 0.13202983113540892,
+      "final_scale": 0.05,
+      "exited": true,
+      "end_time": 4.357295388775385,
+      "energy_work_error": 2.4867746750700803e-12
+    }
+  ],
+  "max_work_error": 9.783099774729465e-09,
+  "max_control_radius_difference": 4.154483423945976e-10,
+  "scope": "Necessary minimum bulk kinetic energy only; arbitrary scale histories are not self-consistent Vlasov solutions. Per-tracer timing and numerical endpoints, not population frequencies or interval ODE validation."
+}

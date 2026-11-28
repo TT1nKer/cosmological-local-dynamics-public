@@ -1,0 +1,31 @@
+{
+  "model": {
+    "core_mass": "0.5",
+    "shell_mass": "0.5",
+    "core_radius": "0.2",
+    "inner": "0.35",
+    "width": "0.1",
+    "alpha": "1",
+    "kick": ".015"
+  },
+  "horizon": "1",
+  "radial_width": ".005",
+  "angular_width": ".0005",
+  "transport_tube": ".005",
+  "s_cells": 128,
+  "time_cells": 128,
+  "precision_bits": 128,
+  "certified_source": false,
+  "outer_absolutely_continuous": true,
+  "scope": "Finite-time spherical waterbag; warm streams may cross. Not C-infinity or all-future.",
+  "cold_p_lower": 0.06268991971038199,
+  "force_position_coefficient": 144.63714618752766,
+  "force_angular_term": 0.01217622652651831,
+  "cold_mass_lipschitz": 7.9757639236088504,
+  "radius_error_upper": 41.7764136239499,
+  "velocity_error_upper": 502.4258219720319,
+  "annulus_lower": 0.3449999999999999,
+  "annulus_upper": 0.45500000000000007,
+  "radial_stiffness_lower": 5.083369887179675,
+  "reason": "warm_transport_tube_not_verified"
+}

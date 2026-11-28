@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-06",
+  "seconds": 115.37402779800323,
+  "versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "assumptions": {
+    "reference_mass": "Fixed first-cycle M_ref; profiles may have different total masses",
+    "launch_radius": 0.49,
+    "radial_speeds": [
+      -0.05,
+      0.05
+    ],
+    "original_J": 0.46,
+    "tides": "Constant inertial, symmetric, trace-free K in H_Lambda^2 units",
+    "grid_horizon": 20,
+    "long_horizon": 80,
+    "guard": 1e-09,
+    "rigor": "Analytical sufficient conditions; ordinary floating-point evaluations",
+    "population": "Designed stress-test grid, not an astronomical population"
+  },
+  "profiles": {
+    "configurations": 21,
+    "phase_windows_positive": 21,
+    "width_min": 0.0014994123520388758,
+    "width_max": 0.0031634004073584354,
+    "cartesian_controls": 42,
+    "boundary_audits": 18,
+    "boundary_bracket_disagreements": 0
+  },
+  "tides": {
+    "states": 288,
+    "counts": {
+      "escape": 123,
+      "bound": 10,
+      "unresolved": 155
+    },
+    "max_work_error": 4.263979377916449e-10,
+    "max_axial_lz_error": 1.7362777882112823e-10,
+    "long_subset": 32,
+    "long_counts": {
+      "unresolved": 32
+    },
+    "tight_audits": 34,
+    "label_disagreements": 0
+  },
+  "symmetry_control": [
+    {
+      "delta": 0,
+      "label": "bound",
+      "mode": "axial_Lz",
+      "time": 60.0,
+      "max_radius": 0.6215891077701269,
+      "max_position_difference": 0.0,
+      "work_error": 1.1560197243909442e-14,
+      "lz_change": 4.9960036108132044e-15,
+      "barrier_energy": -1.2188825618903962,
+      "initial_energy": -1.1935282945993226,
+      "final_energy": -1.2237200803735688
+    },
+    {
+      "delta": 1e-08,
+      "label": "unresolved",
+      "mode": "energy_only",
+      "time": 60.0,
+      "max_radius": 0.6215891122139076,
+      "max_position_difference": 7.955605784301108e-07,
+      "work_error": 4.773959005888173e-15,
+      "lz_change": 1.4207499621221586e-09,
+      "barrier_energy": -1.5293380919649349,
+      "initial_energy": -1.1935282937629261,
+      "final_energy": -1.223720079582598
+    },
+    {
+      "delta": 1e-06,
+      "label": "unresolved",
+      "mode": "energy_only",
+      "time": 60.0,
+      "max_radius": 0.6215895517585841,
+      "max_position_difference": 7.955588169937884e-05,
+      "work_error": 1.3922890618189854e-14,
+      "lz_change": 1.4207469734017764e-07,
+      "barrier_energy": -1.5293380919649346,
+      "initial_energy": -1.193528210959682,
+      "final_energy": -1.2237200012772689
+    },
+    {
+      "delta": 0.0001,
+      "label": "unresolved",
+      "mode": "energy_only",
+      "time": 60.0,
+      "max_radius": 0.6216440795555811,
+      "max_position_difference": 0.007957329141511756,
+      "work_error": 1.0959982921221467e-14,
+      "lz_change": 1.420550171971069e-05,
+      "barrier_energy": -1.5293380919649349,
+      "initial_energy": -1.1935199306352768,
+      "final_energy": -1.2237121707537502
+    },
+    {
+      "delta": 0.01,
+      "label": "unresolved",
+      "mode": "energy_only",
+      "time": 60.0,
+      "max_radius": 0.6271055878063062,
+      "max_position_difference": 0.7280954420667315,
+      "work_error": 1.10397802011164e-14,
+      "lz_change": 0.0014462714926501974,
+      "barrier_energy": -1.5293380919649349,
+      "initial_energy": -1.1926918981947512,
+      "final_energy": -1.2229292230422868
+    },
+    {
+      "delta": 0.03,
+      "label": "unresolved",
+      "mode": "energy_only",
+      "time": 60.0,
+      "max_radius": 0.6381579136204135,
+      "max_position_difference": 1.2035133506512041,
+      "work_error": 1.235470059590682e-14,
+      "lz_change": 0.00444900925797953,
+      "barrier_energy": -1.5293380919649349,
+      "initial_energy": -1.1910191053856087,
+      "final_energy": -1.2213481387514777
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+kick0_T4_s128_t256_o2_p128 True 0.0
+kick.003_T4_s128_t256_o2_p128 True 0.008140902669368719
+kick.006_T4_s128_t256_o2_p128 True 0.01640824398310341
+kick.01_T4_s128_t256_o2_p128 True 0.027851364688162916
+kick.015_T4_s128_t256_o2_p128 True 0.043425900752283385
+kick.02_T4_s128_t256_o2_p128 False None
+kick.03_T4_s128_t256_o2_p128 False None
+kick.01_T8_s256_t512_o2_p128 True 0.056663583569748606
+kick.01_T12_s256_t512_o2_p128 True 0.09176648522893285
+kick.01_T20_s256_t512_o2_p128 False None
+kick.015_T4_s32_t64_o2_p128 True 0.055092943993420074
+kick.015_T4_s64_t128_o2_p128 True 0.04699430324303596
+kick.015_T4_s256_t512_o2_p128 True 0.04173360246679353
+kick.015_T4_s512_t1024_o2_p128 True 0.040907686408824986
+kick.015_T4_s256_t512_o1_p128 True 0.056324661655177626
+kick.015_T4_s256_t512_o2_p192 True 0.04173360246634025
+reference .015 4.0 128 0.03778849965786917
+reference .015 4.0 256 0.037785030896917746
+reference .015 4.0 512 0.03778416061283159
+reference .01 12.0 256 0.07711687670975662
+reference .02 4.0 256 0.050378994188429733
+tracers {'labels': 257, 'dt': 0.002, 'horizon': 4.0, 'tracer_grid_count': 2907, 'certified_count': 1271, 'zero_work_count': 1336, 'certified_observed_boundary_crossings': 0, 'all_observed_boundary_crossings': 1564, 'max_certified_radius_sampled': 0.8152388133413888, 'min_source_p_sampled': 0.06431120977870676, 'status': 'Labels use Arb theorem; sampled trajectory comparison is a numerical diagnostic. Grid counts are not source mass fractions.'}
+tracers {'labels': 513, 'dt': 0.001, 'horizon': 4.0, 'tracer_grid_count': 2907, 'certified_count': 1271, 'zero_work_count': 1336, 'certified_observed_boundary_crossings': 0, 'all_observed_boundary_crossings': 1564, 'max_certified_radius_sampled': 0.8154263488614277, 'min_source_p_sampled': 0.06431120977870676, 'status': 'Labels use Arb theorem; sampled trajectory comparison is a numerical diagnostic. Grid counts are not source mass fractions.'}
+seconds 46.541056905000005

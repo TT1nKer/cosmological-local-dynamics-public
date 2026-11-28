@@ -1,0 +1,31 @@
+{
+  "upstream_commit": "d748d5c74b0cba221768214a794ba1b9fc18629d",
+  "provenance": "Repository README associates Parameters/2 with thesis Section 8.4; not an exact journal-figure manifest.",
+  "nonlinear": true,
+  "polytropic_exponent": 1,
+  "angular_exponent": 0,
+  "L0": 0,
+  "Rmax": 1,
+  "steady_radial_step": 1e-07,
+  "particle_radial_step": 0.001,
+  "dt_over_dr": 2,
+  "time_step": 0.002,
+  "final_time": 200,
+  "initial_u_steps": 100,
+  "initial_angle_steps": 25,
+  "minimum_particles": 40000000,
+  "amplitude": 1.01,
+  "minimum_particle_steps": 4000000000000,
+  "cached_preprint_url": "https://arxiv.org/html/2405.01235v1",
+  "cached_preprint_sha256": "387552c36c98eeb6aafdd84bcbc609eba713f49ce19e9dddb030f161fdbe2474",
+  "preprint_figure_4_7_amplitude": 1.001,
+  "status": "Inputs inspected and pinned; no published-configuration dynamical reproduction completed.",
+  "sha256": {
+    "README.md": "adb7ba19d46e2319e9980904f3721c0a5df488067b6787fbd5890a44b23e041b",
+    "Parameters/2/in_basic.txt": "404589bf5564c45b48f98fb819329a6224c53b90dccc3c4d9d97acd805522507",
+    "Parameters/2/in_equili.txt": "7977cff8a1467872be863149c01514e4bc0d205c98411887aa54b8a87328b617",
+    "Parameters/2/in_picParams.txt": "0e7b996e10a5058212e1108b1c4de287235bddf75cefb1a4959ca48bead08a45",
+    "Parameters/2/in_initParams.txt": "dc4eee8f4559e626e224e2258f7efbd4fbbab1f8113c3aa69154abf8f2436968",
+    "Parameters/2/in_pert.txt": "4ac1aa77e39f759c77cb679a09bb2495feef1f24b03d66e1face9ca377bec465"
+  }
+}

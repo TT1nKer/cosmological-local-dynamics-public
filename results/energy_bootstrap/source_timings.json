@@ -1,0 +1,46 @@
+[
+  {
+    "name": "coarse_2.4",
+    "seconds": 0.058065513003384694
+  },
+  {
+    "name": "main_2.4",
+    "seconds": 0.04532445599033963
+  },
+  {
+    "name": "precision_2.4",
+    "seconds": 0.04845797599409707
+  },
+  {
+    "name": "fine_2.4",
+    "seconds": 0.15253439999651164
+  },
+  {
+    "name": "extended_2.6",
+    "seconds": 0.14945299898681697
+  },
+  {
+    "name": "fine_2.6",
+    "seconds": 0.30375883499800693
+  },
+  {
+    "name": "rejected_2.7",
+    "seconds": 0.15272201399784535
+  },
+  {
+    "name": "rejected_wide_annulus",
+    "seconds": 0.00011935400834772736
+  },
+  {
+    "name": "rejected_double_kick",
+    "seconds": 0.04257795300509315
+  },
+  {
+    "name": "matched_1",
+    "seconds": 0.043588902000919916
+  },
+  {
+    "name": "matched_.25",
+    "seconds": 0.04335089300002437
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "flint": "0.9.0",
+  "elapsed_seconds": 161.38809384299384,
+  "source_sha256": {
+    "src/cosmolocal/classical_comparison.py": "e89c0af698e35bb0ad0c5faa35d24f58f50c5a3da755ab1a2d7d1ec5ae0fe814",
+    "src/cosmolocal/cold_shells.py": "4ed2b7ab736c74fdc360811dedc751c633b1ba6b0656e756bc154e066cbafb59",
+    "scripts/run_classical_comparison.py": "f40aee6e743fd5534fcab3c6a7fe70235a8779b86d15f410c41ff12a0e016c9c",
+    "scripts/run_warm_shell_enclosure.py": "52f4c81577ddf5fbd7fde891cdf4a1e0ab67038b9f98caea2b111e82fd7e039a"
+  },
+  "input_sha256": {
+    "results/warm_volterra/interval_runs.json": "3ff10f53bbc7b1100346c8e674021e1a9f2945044ed1e0c5deb88a3b5b342f1d"
+  },
+  "output_sha256": {
+    "same_horizon_.25_r128_p128_states.csv": "1b5377dce633f87aeadf22112552bf0bc0751a73bd2e567fd85a88c02a4f18ba",
+    "same_horizon_.25_r512_p128_states.csv": "7652fc3c9f76cc265991c0227c2494dd4486491f93cc9a8895b1c87cf4d7a090",
+    "same_horizon_.25_r2048_p128_states.csv": "f7c6dd79cc58d9be489a1404d855e5b38d2765ed74a61a5405682a07d7b65aaf",
+    "horizon_.5_r128_p128_states.csv": "3586ecfbdd79c4c884e551c5c87384a3d1f090501aff280115dddac8e9e4e7dd",
+    "horizon_.5_r512_p128_states.csv": "606fc2d8b0c0fd856d749f54395a0f3a38aa478bf18ec8042dd2ba8417286662",
+    "horizon_.5_r2048_p128_states.csv": "334677ac7fc0d12e9ea36cc7bf4cb56fdb7a6ca5167c73043f6be78419bcf2f4",
+    "horizon_.75_r128_p128_states.csv": "27a2fc1b9eff276b0c64ffdd51a8bc8b80065c221d9ca243cea4e220552b47c6",
+    "horizon_.75_r512_p128_states.csv": "a55f5503f7819e64206ad9ad62dcce54d5181f29dd5b326e70323b5d06fbf9d7",
+    "horizon_.75_r2048_p128_states.csv": "3c23fb4a5028e5da872d093b1448b5ff9c43b53ef1901b5b553492f6fda36c03",
+    "main_1_r128_p128_states.csv": "eac3a8597137b5db10aa1976fd4b1874b842c5671360911aabd39998986d3ad7",
+    "main_1_r512_p128_states.csv": "bd2f7e7003a60bb6131b94ef103ac11424cf7e7c2d33ac12345850d754c8cc21",
+    "main_1_r2048_p128_states.csv": "33176e9b2cd4bf43d5959816f11f4795ed7494e7b11aed9edf12ccc7140de84b",
+    "main_1_r512_p192_states.csv": "159d5de497fe5a48ccce93e09bda90430b4c34fe447430e34c132f3baa2c41dd",
+    "fine_1_r2048_p128_states.csv": "af7873f3da466d84a92ed319bb7fb1274719b574525ab7ed1ea1451575889b42",
+    "scientific_summary.json": "dd5c2ffb4622f7032c240ea260828791a98f0c5dc88ec6792bbdddc8a0c008fa"
+  },
+  "scope": "Same 2907 initial states, model, horizon and source work bound. No particle trajectories used as proof inputs."
+}

@@ -1,0 +1,15 @@
+{
+  "comparisons": [
+    {
+      "file": "main_4.2_source.json",
+      "byte_identical": true,
+      "sha256": "99f15b3ab5a908e42c6188691e0bc4bf0b24fe867ba83bacafcf018a154efaab"
+    },
+    {
+      "file": "main_4.2_r2048_states.csv",
+      "byte_identical": true,
+      "sha256": "e19f7d15f2ce028e8408594bc1c0f3b532889882231f43a14e73744b7a8f8737"
+    }
+  ],
+  "script_sha256": "e0b4080a45e0a10f9aef70db1c02fd0a1c76310c934c8a4dbdae8c4f38d56d7f"
+}

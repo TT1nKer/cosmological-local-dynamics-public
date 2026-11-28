@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-06",
+  "configs": {
+    "isolated": {
+      "mu": 0,
+      "d": 10,
+      "T": 1
+    },
+    "far_equal": {
+      "mu": 1,
+      "d": 10,
+      "T": 1
+    },
+    "near_equal": {
+      "mu": 1,
+      "d": 3,
+      "T": 1
+    },
+    "near_massive": {
+      "mu": 10,
+      "d": 5,
+      "T": 1
+    },
+    "near_equal_long": {
+      "mu": 1,
+      "d": 3,
+      "T": 5
+    },
+    "uncertain_equal": {
+      "mu": 1,
+      "d": 3,
+      "T": 1,
+      "error": true
+    }
+  },
+  "coverage": [
+    {
+      "scenario": "isolated",
+      "states": 1024,
+      "hessian_Lz": 834,
+      "hessian_fullL": 878,
+      "sharp_fullL": 878
+    },
+    {
+      "scenario": "far_equal",
+      "states": 1024,
+      "hessian_Lz": 827,
+      "hessian_fullL": 870,
+      "sharp_fullL": 872
+    },
+    {
+      "scenario": "near_equal",
+      "states": 1024,
+      "hessian_Lz": 441,
+      "hessian_fullL": 516,
+      "sharp_fullL": 608
+    },
+    {
+      "scenario": "near_massive",
+      "states": 1024,
+      "hessian_Lz": 291,
+      "hessian_fullL": 355,
+      "sharp_fullL": 426
+    },
+    {
+      "scenario": "near_equal_long",
+      "states": 1024,
+      "hessian_Lz": 0,
+      "hessian_fullL": 0,
+      "sharp_fullL": 33
+    },
+    {
+      "scenario": "uncertain_equal",
+      "states": 1024,
+      "hessian_Lz": 335,
+      "hessian_fullL": 393,
+      "sharp_fullL": 481
+    }
+  ],
+  "retention_radius": 1,
+  "physics": "Full point-companion differential acceleration in an accelerated host-centred frame; prescribed paths",
+  "scope": "No quadrupole expansion; no fitted observations or self-consistent halo deformation",
+  "positive_candidates": 9038,
+  "ball_validated": 9038,
+  "challenges": 704,
+  "violations": 0,
+  "max_work_error": 1.791460861426397e-08,
+  "seconds": 136.16925633698702
+}

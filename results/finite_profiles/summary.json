@@ -1,0 +1,256 @@
+{
+  "cutoff": {
+    "amplitude": 1.0156590782315549,
+    "cutoff_ratio": 20,
+    "total_mass": 1.0118622243254671,
+    "selected_ids": [
+      431,
+      43,
+      77,
+      142,
+      877,
+      716,
+      483,
+      153,
+      943,
+      333,
+      884,
+      112,
+      152,
+      101,
+      300,
+      84,
+      80,
+      916,
+      554,
+      329,
+      429,
+      630,
+      27,
+      997
+    ],
+    "trajectories": 240,
+    "solver_controls": 4,
+    "terminal_ball_checks": 164,
+    "outcomes": [
+      {
+        "configuration": "previous_fast",
+        "phase": "early",
+        "duration": 0.002,
+        "peak_bulk_fraction": 51.997696457475534,
+        "retained": 24,
+        "escape": 0,
+        "unresolved": 0
+      },
+      {
+        "configuration": "previous_fast",
+        "phase": "pericentre",
+        "duration": 0.002,
+        "peak_bulk_fraction": 51.997696457475534,
+        "retained": 4,
+        "escape": 20,
+        "unresolved": 0
+      },
+      {
+        "configuration": "previous_slow",
+        "phase": "early",
+        "duration": 0.1,
+        "peak_bulk_fraction": 0.020799078582990203,
+        "retained": 24,
+        "escape": 0,
+        "unresolved": 0
+      },
+      {
+        "configuration": "previous_slow",
+        "phase": "pericentre",
+        "duration": 0.1,
+        "peak_bulk_fraction": 0.020799078582990203,
+        "retained": 14,
+        "escape": 10,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_0.01",
+        "phase": "early",
+        "duration": 0.14421885654445535,
+        "peak_bulk_fraction": 0.010000000000000009,
+        "retained": 24,
+        "escape": 0,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_0.01",
+        "phase": "pericentre",
+        "duration": 0.14421885654445535,
+        "peak_bulk_fraction": 0.010000000000000009,
+        "retained": 15,
+        "escape": 9,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_0.1",
+        "phase": "early",
+        "duration": 0.04560600682255594,
+        "peak_bulk_fraction": 0.10000000000000012,
+        "retained": 24,
+        "escape": 0,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_0.1",
+        "phase": "pericentre",
+        "duration": 0.04560600682255594,
+        "peak_bulk_fraction": 0.10000000000000012,
+        "retained": 7,
+        "escape": 17,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_1",
+        "phase": "early",
+        "duration": 0.014421885654445533,
+        "peak_bulk_fraction": 1.000000000000001,
+        "retained": 24,
+        "escape": 0,
+        "unresolved": 0
+      },
+      {
+        "configuration": "bulk_fraction_1",
+        "phase": "pericentre",
+        "duration": 0.014421885654445533,
+        "peak_bulk_fraction": 1.000000000000001,
+        "retained": 4,
+        "escape": 20,
+        "unresolved": 0
+      }
+    ],
+    "closed_counterexample": [
+      {
+        "history": "fixed",
+        "peak_bulk_fraction": 0.0,
+        "final_scale": 0.05,
+        "exited": false,
+        "end_time": 8.0,
+        "energy_work_error": 2.0592416660747404e-11
+      },
+      {
+        "history": "five_percent_closed",
+        "peak_bulk_fraction": 0.13202983113540892,
+        "final_scale": 0.05,
+        "exited": true,
+        "end_time": 4.357295388775385,
+        "energy_work_error": 2.4867746750700803e-12
+      }
+    ],
+    "max_work_error": 9.783099774729465e-09,
+    "max_control_radius_difference": 4.154483423945976e-10,
+    "scope": "Necessary minimum bulk kinetic energy only; arbitrary scale histories are not self-consistent Vlasov solutions. Per-tracer timing and numerical endpoints, not population frequencies or interval ODE validation."
+  },
+  "kurth": {
+    "mass": 1,
+    "C": 0.3744,
+    "initial_scale": 0.4,
+    "initial_scale_rate": 0.21893682498230815,
+    "envelope_energy": -1.3860333333333335,
+    "exact_inner_turning_radius": 0.34571296071971697,
+    "exact_outer_turning_radius": 0.48,
+    "outer_barrier": 0.81448866848395,
+    "envelope_barrier_gap": 0.10875945972195944,
+    "erosion_per_complete_expansion": 1.2138596044454022,
+    "sample_size": 64,
+    "seed": 6021,
+    "support_radius_bound": 0.9999853962009603,
+    "backgrounds": {
+      "constant_lambda": {
+        "min_scale": 0.34571296071971497,
+        "max_scale": 0.4800000000000009,
+        "turning_times": [
+          0.6129182031095349,
+          1.5987558444891157,
+          2.584593485868695,
+          3.570431127248273,
+          4.556268768627852,
+          5.542106410007432,
+          6.527944051387012,
+          7.513781692766588,
+          8.499619334146171,
+          9.48545697552575,
+          10.471294616905329,
+          11.45713225828491,
+          12.442969899664488,
+          13.428807541044067,
+          14.414645182423644,
+          15.400482823803221,
+          16.3863204651828,
+          17.372158106562374,
+          18.357995747941956,
+          19.343833389321535
+        ],
+        "max_normalized_radius": 0.9999848393345981,
+        "max_position_error": 3.968278455825546e-14,
+        "max_velocity_error": 1.6458041568685364e-13,
+        "total_energy_work_error": 1.9984014443252818e-15,
+        "initial_total_energy": -0.83162,
+        "measured_cumulative_erosion": 12.590123483335091
+      },
+      "lcdm": {
+        "min_scale": 0.34921080115630654,
+        "max_scale": 0.4725191388534965,
+        "turning_times": [
+          0.5720042108549257,
+          1.5390231814476676,
+          2.514616188522127,
+          3.490176779381547,
+          4.465762243795667,
+          5.441347615409298,
+          6.416933058407292,
+          7.392518501138963,
+          8.3681039440755,
+          9.343689387011272,
+          10.31927482994763,
+          11.294860272883984,
+          12.270445715820342,
+          13.2460311587567,
+          14.22161660169306,
+          15.197202044629421,
+          16.17278748756578,
+          17.14837293050214,
+          18.1239583734385,
+          19.09954381637486
+        ],
+        "max_normalized_radius": 0.9999853182536982,
+        "max_position_error": 2.8107967724767824e-14,
+        "max_velocity_error": 1.1328655031190841e-13,
+        "total_energy_work_error": 1.3322676295501878e-15,
+        "initial_total_energy": -0.8205835036496351,
+        "measured_cumulative_erosion": 11.766471393809212
+      }
+    },
+    "solver_controls": [
+      {
+        "background": "constant_lambda",
+        "max_scale_state_difference": 6.419864639894968e-14,
+        "min_scale": 0.3457129607197176,
+        "max_scale": 0.4800000000000059,
+        "max_normalized_radius": 0.9980053357390845,
+        "max_position_error": 8.340218530450583e-14,
+        "max_velocity_error": 1.1710954590294788e-13,
+        "total_energy_work_error": 1.6653345369377348e-15,
+        "initial_total_energy": -0.83162
+      },
+      {
+        "background": "lcdm",
+        "max_scale_state_difference": 5.505318423359995e-14,
+        "min_scale": 0.3492108011563077,
+        "max_scale": 0.47251640630468955,
+        "max_normalized_radius": 0.9980053673216984,
+        "max_position_error": 9.896774513571171e-14,
+        "max_velocity_error": 2.3005943496914167e-13,
+        "total_energy_work_error": 2.2100377083944522e-15,
+        "initial_total_energy": -0.8205835036496351
+      }
+    ],
+    "scope": "Known exact weak Kurth scaling family. Analytic density supplies self-gravity; finite particles verify characteristics, not an N-body or generic stability experiment."
+  },
+  "elapsed_seconds": 135.6074505180004
+}

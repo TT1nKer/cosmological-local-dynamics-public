@@ -1,0 +1,557 @@
+{
+  "sources": {
+    "table6": {
+      "citation": "Kashibadze & Karachentsev (2018), A&A 609 A11, table 6",
+      "doi": "https://doi.org/10.1051/0004-6361/201731645",
+      "url": "https://arxiv.org/src/1709.09420v2",
+      "file": "paper.tar.gz",
+      "member": "table6.tex",
+      "member_sha256": "f141e24c0fd9f94c60da5a8c964547b15ef800559fafccaf79d73f172aa61055"
+    },
+    "suite_masses": {
+      "citation": "Karachentsev & Kudrya (2014), AJ 148 50, Basic properties of the nearby galaxy suites",
+      "doi": "https://doi.org/10.1088/0004-6256/148/3/50",
+      "url": "https://arxiv.org/src/1405.7496v1",
+      "file": "masses.tar.gz",
+      "member": "Karachentsev.tex",
+      "member_sha256": "d58c8cf308881140659e86a6e3f7630b0ce6b0d5f0cf935210ae66b2b62761df"
+    },
+    "maffei_distance": {
+      "citation": "Anand et al. (2019), ApJL 872 L4, section II.2",
+      "url": "https://arxiv.org/html/1901.05981v2#S2.SS2",
+      "doi": "https://doi.org/10.3847/2041-8213/aafee6",
+      "distance_mpc": 5.73,
+      "uncertainty_mpc": 0.4
+    },
+    "wempe_tracers": {
+      "citation": "Wempe et al. (2026), Nature Astronomy 10, 548, Supplementary Code 1",
+      "doi": "https://doi.org/10.1038/s41550-025-02770-w",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41550-025-02770-w/MediaObjects/41550_2025_2770_MOESM1_ESM.zip",
+      "file": "wempe_supp.zip",
+      "member": "galaxy_sample.csv",
+      "member_sha256": "562245f134b28955b5ccedc5b1e88b85465d38f173cb9831e3b6df4bad8e5942"
+    }
+  },
+  "coordinate_frame": "Observer at MW. Galactic l,b and equatorial J2000 RA,Dec rotated from rounded supergalactic table positions. Distances in Mpc.",
+  "mass_definition": "Group orbital mass inferred from relative motions of satellites, in solar masses. Each mass acts at the catalog central galaxy position.",
+  "literature": "One source per external main-galaxy row with an orbital mass in table 6. Skips the MW/M31 system. Secondary galaxies without a separately tabulated mass in that table are included in the group template only via the main row.",
+  "updated": "Sensitivity scenario. Split Cen A and M83 using individual suite masses. Split IC 342 and Maffei at their individual distances. The IC 342 mass is the 2014 suite estimate. Assign the remaining old group mass to Maffei ('assumed_remainder') without rescaling it with distance. This assumption is not a measured Maffei mass. Other centers and masses retain table 6 values.",
+  "limitations": "A bright-group catalog with incomplete angular and mass coverage. It omits the diffuse density, voids, large-scale tides and evolution of external galaxies. Table 6 omits NGC 2903 and NGC 6946 for distance-quality reasons.",
+  "variants": {
+    "literature": [
+      {
+        "name": "M 81",
+        "sgl_deg": 41.12,
+        "sgb_deg": 0.59,
+        "l_deg": 142.0868543,
+        "b_deg": 40.8999681,
+        "ra_deg": 148.8940717,
+        "dec_deg": 69.0684105,
+        "distance_mpc": 3.7,
+        "distance_source": "table6",
+        "mass_msun": 4897788193684,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 5128",
+        "sgl_deg": 159.75,
+        "sgb_deg": -5.25,
+        "l_deg": 309.5152509,
+        "b_deg": 19.4204513,
+        "ra_deg": 201.3636327,
+        "dec_deg": -43.0160508,
+        "distance_mpc": 3.68,
+        "distance_source": "table6",
+        "mass_msun": 7762471166287,
+        "mass_source": "table6"
+      },
+      {
+        "name": "Maffei 2",
+        "sgl_deg": 359.58,
+        "sgb_deg": 0.83,
+        "l_deg": 136.4987966,
+        "b_deg": -0.3260375,
+        "ra_deg": 40.4797121,
+        "dec_deg": 59.60364,
+        "distance_mpc": 3.48,
+        "distance_source": "table6",
+        "mass_msun": 3235936569296,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 253",
+        "sgl_deg": 271.57,
+        "sgb_deg": -5.01,
+        "l_deg": 97.4703803,
+        "b_deg": -87.9611594,
+        "ra_deg": 11.8902653,
+        "dec_deg": -25.284124,
+        "distance_mpc": 3.7,
+        "distance_source": "table6",
+        "mass_msun": 1513561248436,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4826",
+        "sgl_deg": 95.61,
+        "sgb_deg": 6.13,
+        "l_deg": 315.7247009,
+        "b_deg": 84.4198712,
+        "ra_deg": 194.1871427,
+        "dec_deg": 21.6805114,
+        "distance_mpc": 4.41,
+        "distance_source": "table6",
+        "mass_msun": 60255958607,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4736",
+        "sgl_deg": 76.24,
+        "sgb_deg": 9.5,
+        "l_deg": 123.3474166,
+        "b_deg": 76.0072621,
+        "ra_deg": 192.7261172,
+        "dec_deg": 41.1205576,
+        "distance_mpc": 4.41,
+        "distance_source": "table6",
+        "mass_msun": 2691534803927,
+        "mass_source": "table6"
+      },
+      {
+        "name": "M 101",
+        "sgl_deg": 63.58,
+        "sgb_deg": 22.61,
+        "l_deg": 102.0435068,
+        "b_deg": 59.7714363,
+        "ra_deg": 210.7976848,
+        "dec_deg": 54.3505153,
+        "distance_mpc": 6.95,
+        "distance_source": "table6",
+        "mass_msun": 1479108388168,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4258",
+        "sgl_deg": 68.74,
+        "sgb_deg": 5.55,
+        "l_deg": 138.3196213,
+        "b_deg": 68.8414211,
+        "ra_deg": 184.7396148,
+        "dec_deg": 47.3046385,
+        "distance_mpc": 7.66,
+        "distance_source": "table6",
+        "mass_msun": 3162277660168,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 5055",
+        "sgl_deg": 76.2,
+        "sgb_deg": 14.25,
+        "l_deg": 105.9841683,
+        "b_deg": 74.2868985,
+        "ra_deg": 198.960266,
+        "dec_deg": 42.0287256,
+        "distance_mpc": 9.04,
+        "distance_source": "table6",
+        "mass_msun": 3090295432514,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4594",
+        "sgl_deg": 126.69,
+        "sgb_deg": -6.68,
+        "l_deg": 298.4601812,
+        "b_deg": 51.1500006,
+        "ra_deg": 189.9974314,
+        "dec_deg": -11.6223228,
+        "distance_mpc": 9.3,
+        "distance_source": "table6",
+        "mass_msun": 28183829312644,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 6744",
+        "sgl_deg": 208.1,
+        "sgb_deg": 10.38,
+        "l_deg": 332.2211048,
+        "b_deg": -26.1456059,
+        "ra_deg": 287.4392719,
+        "dec_deg": -63.8599791,
+        "distance_mpc": 9.51,
+        "distance_source": "table6",
+        "mass_msun": 524807460250,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 3115",
+        "sgl_deg": 112.4,
+        "sgb_deg": -42.86,
+        "l_deg": 247.7805011,
+        "b_deg": 36.7776948,
+        "ra_deg": 151.3047468,
+        "dec_deg": -7.7196371,
+        "distance_mpc": 9.68,
+        "distance_source": "table6",
+        "mass_msun": 3467368504525,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 2683",
+        "sgl_deg": 55.87,
+        "sgb_deg": -33.42,
+        "l_deg": 190.4594062,
+        "b_deg": 38.7608806,
+        "ra_deg": 133.1731009,
+        "dec_deg": 33.4182286,
+        "distance_mpc": 9.82,
+        "distance_source": "table6",
+        "mass_msun": 1348962882592,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 3379",
+        "sgl_deg": 93.64,
+        "sgb_deg": -25.85,
+        "l_deg": 233.4971723,
+        "b_deg": 57.63634,
+        "ra_deg": 161.9617764,
+        "dec_deg": 12.5802523,
+        "distance_mpc": 11.32,
+        "distance_source": "table6",
+        "mass_msun": 16982436524617,
+        "mass_source": "table6"
+      }
+    ],
+    "updated": [
+      {
+        "name": "M 81",
+        "sgl_deg": 41.12,
+        "sgb_deg": 0.59,
+        "l_deg": 142.0868543,
+        "b_deg": 40.8999681,
+        "ra_deg": 148.8940717,
+        "dec_deg": 69.0684105,
+        "distance_mpc": 3.7,
+        "distance_source": "table6",
+        "mass_msun": 4897788193684,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 5128",
+        "sgl_deg": 159.75,
+        "sgb_deg": -5.25,
+        "l_deg": 309.5152509,
+        "b_deg": 19.4204513,
+        "ra_deg": 201.3636327,
+        "dec_deg": -43.0160508,
+        "distance_mpc": 3.68,
+        "distance_source": "table6",
+        "mass_msun": 6710000000000,
+        "mass_source": "suite_masses",
+        "mass_error_msun": 2090000000000
+      },
+      {
+        "name": "NGC 5236",
+        "sgl_deg": 147.93,
+        "sgb_deg": 0.99,
+        "l_deg": 314.5816049,
+        "b_deg": 31.9751444,
+        "ra_deg": 204.2513653,
+        "dec_deg": -29.863718,
+        "distance_mpc": 4.9,
+        "distance_source": "table6",
+        "mass_msun": 1060000000000,
+        "mass_error_msun": 280000000000,
+        "mass_source": "suite_masses"
+      },
+      {
+        "name": "Maffei 2",
+        "sgl_deg": 359.58,
+        "sgb_deg": 0.83,
+        "l_deg": 136.4987966,
+        "b_deg": -0.3260375,
+        "ra_deg": 40.4797121,
+        "dec_deg": 59.60364,
+        "distance_mpc": 5.73,
+        "distance_source": "maffei_distance",
+        "mass_msun": 1425936569296,
+        "mass_source": "assumed_remainder",
+        "distance_error_mpc": 0.4
+      },
+      {
+        "name": "IC 342",
+        "sgl_deg": 10.6,
+        "sgb_deg": 0.37,
+        "l_deg": 138.1761646,
+        "b_deg": 10.5760499,
+        "ra_deg": 56.7031151,
+        "dec_deg": 68.0909318,
+        "distance_mpc": 3.28,
+        "distance_source": "table6",
+        "mass_msun": 1810000000000,
+        "mass_error_msun": 820000000000,
+        "mass_source": "suite_masses"
+      },
+      {
+        "name": "NGC 253",
+        "sgl_deg": 271.57,
+        "sgb_deg": -5.01,
+        "l_deg": 97.4703803,
+        "b_deg": -87.9611594,
+        "ra_deg": 11.8902653,
+        "dec_deg": -25.284124,
+        "distance_mpc": 3.7,
+        "distance_source": "table6",
+        "mass_msun": 1513561248436,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4826",
+        "sgl_deg": 95.61,
+        "sgb_deg": 6.13,
+        "l_deg": 315.7247009,
+        "b_deg": 84.4198712,
+        "ra_deg": 194.1871427,
+        "dec_deg": 21.6805114,
+        "distance_mpc": 4.41,
+        "distance_source": "table6",
+        "mass_msun": 60255958607,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4736",
+        "sgl_deg": 76.24,
+        "sgb_deg": 9.5,
+        "l_deg": 123.3474166,
+        "b_deg": 76.0072621,
+        "ra_deg": 192.7261172,
+        "dec_deg": 41.1205576,
+        "distance_mpc": 4.41,
+        "distance_source": "table6",
+        "mass_msun": 2691534803927,
+        "mass_source": "table6"
+      },
+      {
+        "name": "M 101",
+        "sgl_deg": 63.58,
+        "sgb_deg": 22.61,
+        "l_deg": 102.0435068,
+        "b_deg": 59.7714363,
+        "ra_deg": 210.7976848,
+        "dec_deg": 54.3505153,
+        "distance_mpc": 6.95,
+        "distance_source": "table6",
+        "mass_msun": 1479108388168,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4258",
+        "sgl_deg": 68.74,
+        "sgb_deg": 5.55,
+        "l_deg": 138.3196213,
+        "b_deg": 68.8414211,
+        "ra_deg": 184.7396148,
+        "dec_deg": 47.3046385,
+        "distance_mpc": 7.66,
+        "distance_source": "table6",
+        "mass_msun": 3162277660168,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 5055",
+        "sgl_deg": 76.2,
+        "sgb_deg": 14.25,
+        "l_deg": 105.9841683,
+        "b_deg": 74.2868985,
+        "ra_deg": 198.960266,
+        "dec_deg": 42.0287256,
+        "distance_mpc": 9.04,
+        "distance_source": "table6",
+        "mass_msun": 3090295432514,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 4594",
+        "sgl_deg": 126.69,
+        "sgb_deg": -6.68,
+        "l_deg": 298.4601812,
+        "b_deg": 51.1500006,
+        "ra_deg": 189.9974314,
+        "dec_deg": -11.6223228,
+        "distance_mpc": 9.3,
+        "distance_source": "table6",
+        "mass_msun": 28183829312644,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 6744",
+        "sgl_deg": 208.1,
+        "sgb_deg": 10.38,
+        "l_deg": 332.2211048,
+        "b_deg": -26.1456059,
+        "ra_deg": 287.4392719,
+        "dec_deg": -63.8599791,
+        "distance_mpc": 9.51,
+        "distance_source": "table6",
+        "mass_msun": 524807460250,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 3115",
+        "sgl_deg": 112.4,
+        "sgb_deg": -42.86,
+        "l_deg": 247.7805011,
+        "b_deg": 36.7776948,
+        "ra_deg": 151.3047468,
+        "dec_deg": -7.7196371,
+        "distance_mpc": 9.68,
+        "distance_source": "table6",
+        "mass_msun": 3467368504525,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 2683",
+        "sgl_deg": 55.87,
+        "sgb_deg": -33.42,
+        "l_deg": 190.4594062,
+        "b_deg": 38.7608806,
+        "ra_deg": 133.1731009,
+        "dec_deg": 33.4182286,
+        "distance_mpc": 9.82,
+        "distance_source": "table6",
+        "mass_msun": 1348962882592,
+        "mass_source": "table6"
+      },
+      {
+        "name": "NGC 3379",
+        "sgl_deg": 93.64,
+        "sgb_deg": -25.85,
+        "l_deg": 233.4971723,
+        "b_deg": 57.63634,
+        "ra_deg": 161.9617764,
+        "dec_deg": 12.5802523,
+        "distance_mpc": 11.32,
+        "distance_source": "table6",
+        "mass_msun": 16982436524617,
+        "mass_source": "table6"
+      }
+    ]
+  },
+  "coverage_method": "Use all 31 angular positions and distances supplied by Wempe et al. Direction vectors run from the stated origin to each tracer. The midpoint origin is half the table 6 M31 displacement. The least-sampled axis minimizes the mean squared directional cosine. The compression axis is the most negative eigenvector of the unsmoothed point-mass gradient at that origin. This geometry uses no measured velocities. The 31 objects can overlap with other Local Group tracer lists.",
+  "coverage": {
+    "milky_way": {
+      "n": 31,
+      "within_30deg_of_supergalactic_plane": 26,
+      "above_45deg_abs_supergalactic_latitude": 3,
+      "max_abs_supergalactic_latitude_deg": 55.518545565639926,
+      "direction_second_moment_eigenvalues": [
+        0.13549611744431825,
+        0.3127423758853258,
+        0.5517615066703558
+      ],
+      "least_sampled_axis_galactic_l_b_deg": [
+        38.31664243834604,
+        8.83373832598894
+      ],
+      "point_mass_tides": {
+        "literature": {
+          "eigenvalues_km2_s2_mpc2": [
+            -1888.9708062424766,
+            163.15106991254342,
+            1725.8197363299332
+          ],
+          "compression_axis_galactic_l_b_deg": [
+            43.16028305965104,
+            7.431699517715948
+          ],
+          "angle_to_least_sampled_axis_deg": 4.9955538465217115,
+          "angle_range_omit_one_group_deg": [
+            3.8273885476422076,
+            6.326623592374448
+          ],
+          "angle_range_omit_one_tracer_deg": [
+            1.467860266265788,
+            8.528799811533144
+          ]
+        },
+        "updated": {
+          "eigenvalues_km2_s2_mpc2": [
+            -1759.5592330180305,
+            322.7773615540746,
+            1436.7818714639557
+          ],
+          "compression_axis_galactic_l_b_deg": [
+            43.1734227763728,
+            7.453935127402667
+          ],
+          "angle_to_least_sampled_axis_deg": 5.001735441548393,
+          "angle_range_omit_one_group_deg": [
+            4.242660342295722,
+            6.329069231538567
+          ],
+          "angle_range_omit_one_tracer_deg": [
+            1.493126987047298,
+            8.534443831800136
+          ]
+        }
+      }
+    },
+    "mw_m31_midpoint": {
+      "n": 31,
+      "within_30deg_of_supergalactic_plane": 26,
+      "above_45deg_abs_supergalactic_latitude": 0,
+      "max_abs_supergalactic_latitude_deg": 44.04022395164948,
+      "direction_second_moment_eigenvalues": [
+        0.11737809177532452,
+        0.3654053866818755,
+        0.5172165215427998
+      ],
+      "least_sampled_axis_galactic_l_b_deg": [
+        42.822180835453814,
+        6.591591554832073
+      ],
+      "point_mass_tides": {
+        "literature": {
+          "eigenvalues_km2_s2_mpc2": [
+            -1876.2454205122797,
+            298.4575360386361,
+            1577.7878844736438
+          ],
+          "compression_axis_galactic_l_b_deg": [
+            44.22840568610387,
+            7.881003174261907
+          ],
+          "angle_to_least_sampled_axis_deg": 1.8996283273206729,
+          "angle_range_omit_one_group_deg": [
+            0.5775811061908636,
+            3.490203428971315
+          ],
+          "angle_range_omit_one_tracer_deg": [
+            0.7463684301036365,
+            4.6550242037659695
+          ]
+        },
+        "updated": {
+          "eigenvalues_km2_s2_mpc2": [
+            -1724.4011821460579,
+            354.53134645768745,
+            1369.869835688371
+          ],
+          "compression_axis_galactic_l_b_deg": [
+            44.00231602566538,
+            8.060904639919086
+          ],
+          "angle_to_least_sampled_axis_deg": 1.8785295515580016,
+          "angle_range_omit_one_group_deg": [
+            0.256435889385336,
+            3.5144349296740414
+          ],
+          "angle_range_omit_one_tracer_deg": [
+            0.831961653125452,
+            4.514977447805119
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fine",
+  "scale": 1.0,
+  "horizon": 2.4,
+  "dt": 0.00025,
+  "final_radius_error": 0.00018172532858629076,
+  "final_bulk_radius_error": 4.575698872061329e-05,
+  "final_velocity_error": 0.0003492966918587767,
+  "max_reference_energy_drift": 9.495970012922406e-10,
+  "min_crossing_energy": 4.336808689942018e-19,
+  "certified_source": false,
+  "scope": "Paired numerical reference comparison at the final time; no nonlinear error enclosure."
+}
+elapsed 83.283800899997

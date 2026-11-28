@@ -1,0 +1,816 @@
+{
+  "sample": "Twelve distinct Table 7 field galaxies attached to NGC 5128 in Kashibadze & Karachentsev (2018). None are Local Group test tracers. NGC 5128 and NGC 5236 are centers. Nearby groups share large-scale environment and distance calibrations.",
+  "inputs": [
+    "results/group_flow/other_group.json",
+    "results/group_flow/neighbors.json",
+    "results/group_flow/galaxies.json"
+  ],
+  "method": "First compare the two published velocities per tracer; they reconstruct the same heliocentric data using alternative transverse-motion assumptions. The published projected velocities do not supply independent likelihoods or random errors. Compare the same transient histories at the published radii. For a heliocentric sensitivity check, use the observed distance moduli and the equal-weighted NGC 5128/M83 Cartesian midpoint. Differences in midpoint radii relative to the published values reflect the independent choice of distances and center.",
+  "shell_model": "Cold comoving shells at a_ref=0.1 with M_excess(t)=M0 a_ref(t), fixed-age flat reference with H0=70 km/s/Mpc. Four and twelve trillion solar masses bracket the Table 6 orbital mass 10^12.89 solar masses used solely to set a scale. These are assumed point-mass excesses above homogeneous matter, not individually measured force-law parameters.",
+  "mass_scale_reference": {
+    "citation": "Faucher, Benisty & Mota (2026), A&A 705, A112",
+    "doi": "https://doi.org/10.1051/0004-6361/202556283",
+    "virial_estimate_1e12_msun": [
+      7.3,
+      2.0
+    ],
+    "local_flow_estimate_1e12_msun": [
+      2.6,
+      1.4
+    ],
+    "use": "The flow estimate also motivates a 2.6-trillion-solar-mass sensitivity case. The quoted pairs give estimates and uncertainties."
+  },
+  "sensitivity": "Expected Gaussian separation between two fixed means with independent measurement errors. Derivative of heliocentric velocity with distance propagates modulus errors at first order. This calculation holds the central distances fixed and omits intrinsic scatter, calibration covariance and environmental gravity. A second number removes the best linear change in systemic space velocity and log mass. It measures possible discrimination under these choices, not a detection from the observed signs of velocities.",
+  "n": 12,
+  "viewing_geometry": {
+    "published_angle_range_deg": [
+      12,
+      45
+    ],
+    "published_radius_range_mpc": [
+      1.28,
+      3.5
+    ],
+    "new_midpoint_radius_range_mpc": [
+      0.8332697727333394,
+      3.516416870826397
+    ],
+    "new_midpoint_positive_dot_count": 12
+  },
+  "published_velocity_projection": {
+    "median_absolute_difference_kms": 15.5,
+    "rms_difference_kms": 18.650290435629504,
+    "signed_difference_minmax_kms": [
+      -34,
+      7
+    ]
+  },
+  "numerical_audit": {
+    "double_temporal_and_label_resolution_max_speed_difference_kms": 0.0006921285447845094,
+    "all_speed_points_within_nonextrapolated_branch": true
+  },
+  "rows": [
+    {
+      "name": "NGC3621",
+      "published_radius_mpc": 3.5,
+      "published_angle_deg": 34,
+      "published_minor_kms": 219,
+      "published_major_kms": 204,
+      "major_minus_minor_kms": -15,
+      "new_midpoint_radius_mpc": 3.516416870826397,
+      "new_midpoint_angle_deg": 34.77797648523932
+    },
+    {
+      "name": "ESO320-014",
+      "published_radius_mpc": 2.66,
+      "published_angle_deg": 38,
+      "published_minor_kms": 134,
+      "published_major_kms": 100,
+      "major_minus_minor_kms": -34,
+      "new_midpoint_radius_mpc": 2.7018318232176473,
+      "new_midpoint_angle_deg": 38.439848742256416
+    },
+    {
+      "name": "ESO379-007",
+      "published_radius_mpc": 2.07,
+      "published_angle_deg": 45,
+      "published_minor_kms": 129,
+      "published_major_kms": 111,
+      "major_minus_minor_kms": -18,
+      "new_midpoint_radius_mpc": 1.8983471986162817,
+      "new_midpoint_angle_deg": 51.488334785156766
+    },
+    {
+      "name": "ESO381-018",
+      "published_radius_mpc": 1.45,
+      "published_angle_deg": 29,
+      "published_minor_kms": 81,
+      "published_major_kms": 74,
+      "major_minus_minor_kms": -7,
+      "new_midpoint_radius_mpc": 1.2979145374577306,
+      "new_midpoint_angle_deg": 33.971759528409905
+    },
+    {
+      "name": "ESO381-020",
+      "published_radius_mpc": 1.47,
+      "published_angle_deg": 29,
+      "published_minor_kms": 55,
+      "published_major_kms": 39,
+      "major_minus_minor_kms": -16,
+      "new_midpoint_radius_mpc": 1.4027544736329356,
+      "new_midpoint_angle_deg": 31.157147429521704
+    },
+    {
+      "name": "ESO443-009",
+      "published_radius_mpc": 1.97,
+      "published_angle_deg": 24,
+      "published_minor_kms": 124,
+      "published_major_kms": 119,
+      "major_minus_minor_kms": -5,
+      "new_midpoint_radius_mpc": 1.9160509190800907,
+      "new_midpoint_angle_deg": 24.77726520443305
+    },
+    {
+      "name": "KK182",
+      "published_radius_mpc": 1.8,
+      "published_angle_deg": 16,
+      "published_minor_kms": 66,
+      "published_major_kms": 62,
+      "major_minus_minor_kms": -4,
+      "new_midpoint_radius_mpc": 1.5974829729113234,
+      "new_midpoint_angle_deg": 19.33791444407141
+    },
+    {
+      "name": "ESO270-017",
+      "published_radius_mpc": 2.86,
+      "published_angle_deg": 15,
+      "published_minor_kms": 282,
+      "published_major_kms": 289,
+      "major_minus_minor_kms": 7,
+      "new_midpoint_radius_mpc": 2.810676569914608,
+      "new_midpoint_angle_deg": 15.426064347525996
+    },
+    {
+      "name": "HIPASS J1348-37",
+      "published_radius_mpc": 1.45,
+      "published_angle_deg": 12,
+      "published_minor_kms": 56,
+      "published_major_kms": 54,
+      "major_minus_minor_kms": -2,
+      "new_midpoint_radius_mpc": 1.4896689260207798,
+      "new_midpoint_angle_deg": 11.689864742279008
+    },
+    {
+      "name": "HIPASS J1351-47",
+      "published_radius_mpc": 1.8,
+      "published_angle_deg": 29,
+      "published_minor_kms": 20,
+      "published_major_kms": -11,
+      "major_minus_minor_kms": -31,
+      "new_midpoint_radius_mpc": 1.7590784651565976,
+      "new_midpoint_angle_deg": 30.51717951229406
+    },
+    {
+      "name": "NGC5408",
+      "published_radius_mpc": 1.28,
+      "published_angle_deg": 29,
+      "published_minor_kms": 0,
+      "published_major_kms": -25,
+      "major_minus_minor_kms": -25,
+      "new_midpoint_radius_mpc": 0.8332697727333394,
+      "new_midpoint_angle_deg": 48.86518954690618
+    },
+    {
+      "name": "ESO223-009",
+      "published_radius_mpc": 2.78,
+      "published_angle_deg": 33,
+      "published_minor_kms": 142,
+      "published_major_kms": 120,
+      "major_minus_minor_kms": -22,
+      "new_midpoint_radius_mpc": 2.891476593283538,
+      "new_midpoint_angle_deg": 31.77067618034233
+    }
+  ],
+  "history_response": [
+    {
+      "excess_mass_1e12_msun": 2.6,
+      "delta": -0.03,
+      "published_radii_radial_shift_rms_kms": 0.11900393912677622,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.13294091514651996,
+        -0.07897349671725351
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.09827072295996281,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.06443773311891077,
+        -0.0845102985215338,
+        -0.08238441116121098,
+        -0.09681099853468497,
+        -0.10565266566314517,
+        -0.11994030291373386,
+        -0.12351910615756495,
+        -0.09994189827174399,
+        -0.1248964535583266,
+        -0.11450844418201113,
+        -0.040217745658979856,
+        -0.08549595101703808
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        24.847153258827262,
+        49.34662808372947,
+        30.192975936076138,
+        49.19175759250539,
+        33.1708295117868,
+        48.37515623687977,
+        39.941293925897334,
+        53.94712426795989,
+        71.3190932172895,
+        62.35422474198807,
+        27.824110623127208,
+        36.190729238360575
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.008023351197999455,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00207033898608257
+    },
+    {
+      "excess_mass_1e12_msun": 2.6,
+      "delta": -0.003,
+      "published_radii_radial_shift_rms_kms": 0.011926709452402005,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.013324414408472762,
+        -0.00784391483705349
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.009855490684016347,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.006399944636642941,
+        -0.008415344174397823,
+        -0.008248716342742162,
+        -0.009779385539746468,
+        -0.010649982610500503,
+        -0.012006892612897179,
+        -0.012411614550957207,
+        -0.009947337227682346,
+        -0.012570996773825067,
+        -0.011482423243340794,
+        -0.004157666107565392,
+        -0.008506812758959672
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        24.847153258827262,
+        49.34662808372947,
+        30.192975936076138,
+        49.19175759250539,
+        33.1708295117868,
+        48.37515623687977,
+        39.941293925897334,
+        53.94712426795989,
+        71.3190932172895,
+        62.35422474198807,
+        27.824110623127208,
+        36.190729238360575
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0008046090349061828,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.0002064504057311836
+    },
+    {
+      "excess_mass_1e12_msun": 2.6,
+      "delta": 0.003,
+      "published_radii_radial_shift_rms_kms": 0.011932193082669258,
+      "published_radii_radial_shift_minmax_kms": [
+        0.007832037747931508,
+        0.01333075638395087
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.009861843487664609,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.006390203530474903,
+        0.008407303672974807,
+        0.008250768805086049,
+        0.00980210467074739,
+        0.010669082457414086,
+        0.012009415700611514,
+        0.012424355380930098,
+        0.009936814748523521,
+        0.012588838321966738,
+        0.011489058566581079,
+        0.004190127082983465,
+        0.008497224470067807
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        24.847153258827262,
+        49.34662808372947,
+        30.192975936076138,
+        49.19175759250539,
+        33.1708295117868,
+        48.37515623687977,
+        39.941293925897334,
+        53.94712426795989,
+        71.3190932172895,
+        62.35422474198807,
+        27.824110623127208,
+        36.190729238360575
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0008051302738095677,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00020626709626509444
+    },
+    {
+      "excess_mass_1e12_msun": 2.6,
+      "delta": 0.03,
+      "published_radii_radial_shift_rms_kms": 0.11955830867293221,
+      "published_radii_radial_shift_minmax_kms": [
+        0.07778590441324695,
+        0.13357280920553194
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.09887474730753688,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.06346375755206873,
+        0.08370638628320379,
+        0.08258787278265976,
+        0.09898098137533663,
+        0.10750500764139094,
+        0.12019033203401876,
+        0.12480322139474943,
+        0.09888994339021587,
+        0.1266565624472579,
+        0.11517079230471294,
+        0.04302720148910265,
+        0.08453724027820886
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        24.847153258827262,
+        49.34662808372947,
+        30.192975936076138,
+        49.19175759250539,
+        33.1708295117868,
+        48.37515623687977,
+        39.941293925897334,
+        53.94712426795989,
+        71.3190932172895,
+        62.35422474198807,
+        27.824110623127208,
+        36.190729238360575
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.008071280739061342,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.002060863351166767
+    },
+    {
+      "excess_mass_1e12_msun": 4.0,
+      "delta": -0.03,
+      "published_radii_radial_shift_rms_kms": 0.1372459866605321,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.1534797607813374,
+        -0.10995737699897745
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.1125239392574725,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.08981316068557964,
+        -0.10973403213410428,
+        -0.09476695032359904,
+        -0.09657702758110828,
+        -0.10860010855317143,
+        -0.13843528688793932,
+        -0.13332681990914533,
+        -0.1313403985874127,
+        -0.1313338918630152,
+        -0.12809186850406393,
+        -0.03235138844873278,
+        -0.11329783932825088
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        25.287943976290766,
+        50.295394794006334,
+        29.713567514574937,
+        51.63774199926617,
+        35.336049794708416,
+        51.51991875469792,
+        43.41519662709364,
+        56.27102139294815,
+        78.28631112972215,
+        65.60808494459899,
+        25.509801919253615,
+        37.254862225357876
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.008948270571145594,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.0023242613682498267
+    },
+    {
+      "excess_mass_1e12_msun": 4.0,
+      "delta": -0.003,
+      "published_radii_radial_shift_rms_kms": 0.013782547432152558,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.015384262451604513,
+        -0.010935256413944217
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.011305997129848842,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.0089314950495963,
+        -0.010948333525528549,
+        -0.009516448164510399,
+        -0.00980606383106711,
+        -0.010994716730562676,
+        -0.013898787895732343,
+        -0.013445152567781055,
+        -0.013096523882354324,
+        -0.013271110569012971,
+        -0.012885114325396746,
+        -0.0033935995611545527,
+        -0.011292977359625481
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        25.287943976290766,
+        50.295394794006334,
+        29.713567514574937,
+        51.63774199926617,
+        35.336049794708416,
+        51.51991875469792,
+        43.41519662709364,
+        56.27102139294815,
+        78.28631112972215,
+        65.60808494459899,
+        25.509801919253615,
+        37.254862225357876
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0008985120527659364,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00023261252332263668
+    },
+    {
+      "excess_mass_1e12_msun": 4.0,
+      "delta": 0.003,
+      "published_radii_radial_shift_rms_kms": 0.013794824969224044,
+      "published_radii_radial_shift_minmax_kms": [
+        0.010921737331074155,
+        0.015391756766248932
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.011317874040796008,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.008920361122722069,
+        0.010942533848062902,
+        0.009525006820764594,
+        0.009836767237337155,
+        0.011022459720957493,
+        0.013910457645580823,
+        0.013468862915113275,
+        0.013087939453104507,
+        0.013300022915731853,
+        0.012901858343881443,
+        0.0034555624797734403,
+        0.011284604182109779
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        25.287943976290766,
+        50.295394794006334,
+        29.713567514574937,
+        51.63774199926617,
+        35.336049794708416,
+        51.51991875469792,
+        43.41519662709364,
+        56.27102139294815,
+        78.28631112972215,
+        65.60808494459899,
+        25.509801919253615,
+        37.254862225357876
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0008994411085108889,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.000232021066673356
+    },
+    {
+      "excess_mass_1e12_msun": 4.0,
+      "delta": 0.03,
+      "published_radii_radial_shift_rms_kms": 0.1384905902851422,
+      "published_radii_radial_shift_minmax_kms": [
+        0.10860575980134968,
+        0.15423497640436779
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.1136763907054097,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.08870002610429811,
+        0.1091543876904568,
+        0.09561626560425021,
+        0.099775227497176,
+        0.11152946066044703,
+        0.13961222847079088,
+        0.13576935474938912,
+        0.13048243991490305,
+        0.13432332225935112,
+        0.1297389818361506,
+        0.03572351984856976,
+        0.11246071519631257
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        25.287943976290766,
+        50.295394794006334,
+        29.713567514574937,
+        51.63774199926617,
+        35.336049794708416,
+        51.51991875469792,
+        43.41519662709364,
+        56.27102139294815,
+        78.28631112972215,
+        65.60808494459899,
+        25.509801919253615,
+        37.254862225357876
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.009027271348917518,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.0023300131255939815
+    },
+    {
+      "excess_mass_1e12_msun": 7.762471166287,
+      "delta": -0.03,
+      "published_radii_radial_shift_rms_kms": 0.16093123128537618,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.1911508911510964,
+        -0.1006074112951012
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.1314195389446976,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.1392722649746862,
+        -0.1494694122035294,
+        -0.10598758922428737,
+        -0.0856827038216963,
+        -0.10141185671675425,
+        -0.15565293347922213,
+        -0.13482991679975215,
+        -0.1826744396182047,
+        -0.12733015338993708,
+        -0.13708848042683672,
+        -0.01728754019015609,
+        -0.1599188625724678
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        26.25687630748781,
+        52.14900735615562,
+        28.267077080643134,
+        56.121709286022984,
+        39.40017954862585,
+        57.725685774610035,
+        50.28250018104314,
+        61.288047405273375,
+        92.24957844457923,
+        71.85256123217658,
+        20.996897044124406,
+        39.47706249015816
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.010263648887000714,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.0025915870842811283
+    },
+    {
+      "excess_mass_1e12_msun": 7.762471166287,
+      "delta": -0.003,
+      "published_radii_radial_shift_rms_kms": 0.016214162765536003,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.01914896300368696,
+        -0.010313701017580001
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.013244551199713107,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.013886853512173144,
+        -0.01496895073373651,
+        -0.010703218185996207,
+        -0.008802259419738633,
+        -0.010354854467661866,
+        -0.015714302605569608,
+        -0.013696707484590355,
+        -0.018280719737842295,
+        -0.012965418385965806,
+        -0.013875190374118064,
+        -0.0019088308882096972,
+        -0.015995354204770756
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        26.25687630748781,
+        52.14900735615562,
+        28.267077080643134,
+        56.121709286022984,
+        39.40017954862585,
+        57.725685774610035,
+        50.28250018104314,
+        61.288047405273375,
+        92.24957844457923,
+        71.85256123217658,
+        20.996897044124406,
+        39.47706249015816
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0010324279681182991,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.0002604950656305558
+    },
+    {
+      "excess_mass_1e12_msun": 7.762471166287,
+      "delta": 0.003,
+      "published_radii_radial_shift_rms_kms": 0.016240441432335558,
+      "published_radii_radial_shift_minmax_kms": [
+        0.010399447090598812,
+        0.01915581575116221
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.013263101592583806,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.013877621547249686,
+        0.014973350106473146,
+        0.010726101906543448,
+        0.008853729974403701,
+        0.010393000441360063,
+        0.0157470888854465,
+        0.013739661228128608,
+        0.018283169086457947,
+        0.013010693029158164,
+        0.013913500538087608,
+        0.0017112159440098235,
+        0.015995663696642085
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        26.25687630748781,
+        52.14900735615562,
+        28.267077080643134,
+        56.121709286022984,
+        39.40017954862585,
+        57.725685774610035,
+        50.28250018104314,
+        61.288047405273375,
+        92.24957844457923,
+        71.85256123217658,
+        20.996897044124406,
+        39.47706249015816
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0010327264200133185,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00026574039401595977
+    },
+    {
+      "excess_mass_1e12_msun": 7.762471166287,
+      "delta": 0.03,
+      "published_radii_radial_shift_rms_kms": 0.1635973445292263,
+      "published_radii_radial_shift_minmax_kms": [
+        0.10659260184579011,
+        0.19184302160667244
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.1336601300067785,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.13834957970523165,
+        0.14991133216159097,
+        0.10825359718183047,
+        0.09058792056661336,
+        0.10619890072152716,
+        0.1588881582807941,
+        0.1394471482244237,
+        0.18291670664435944,
+        0.13251929821876235,
+        0.1407413145036475,
+        0.021446998011372325,
+        0.15995061758088608
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        26.25687630748781,
+        52.14900735615562,
+        28.267077080643134,
+        56.121709286022984,
+        39.40017954862585,
+        57.725685774610035,
+        50.28250018104314,
+        61.288047405273375,
+        92.24957844457923,
+        71.85256123217658,
+        20.996897044124406,
+        39.47706249015816
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.010397053691998646,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.002616322844100578
+    },
+    {
+      "excess_mass_1e12_msun": 12.0,
+      "delta": -0.03,
+      "published_radii_radial_shift_rms_kms": 0.17166245783926615,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.22096187870187123,
+        -0.08422373102533243
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.1404812399860434,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.1754488127390568,
+        -0.1714151613010422,
+        -0.10634590385124061,
+        -0.07227498723689757,
+        -0.08925096851490473,
+        -0.15675139804751717,
+        -0.1260675952767125,
+        -0.21256346184486793,
+        -0.11537184551049433,
+        -0.13343760019752457,
+        -0.006280172800718111,
+        -0.18802255311624683
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        27.110743786555584,
+        53.60507781237407,
+        26.63551599260125,
+        59.61022766213824,
+        42.64081686722713,
+        62.87528709590451,
+        56.034268004495814,
+        65.72991519036881,
+        104.10408038861021,
+        76.90506015959103,
+        18.41563254479313,
+        41.36228129993957
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.010984208328790226,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.002817789836851137
+    },
+    {
+      "excess_mass_1e12_msun": 12.0,
+      "delta": -0.003,
+      "published_radii_radial_shift_rms_kms": 0.017340422755634285,
+      "published_radii_radial_shift_minmax_kms": [
+        -0.022168014251434442,
+        -0.008729628820461244
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.01418954484362459,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        -0.01753332858425074,
+        -0.01721863566640804,
+        -0.010791756382578748,
+        -0.007514680507596627,
+        -0.009193788504968426,
+        -0.01590124887990294,
+        -0.012887388184953287,
+        -0.021333276618550032,
+        -0.011843436648647484,
+        -0.013583458747706442,
+        -0.0005263237113186989,
+        -0.018859041641732424
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        27.110743786555584,
+        53.60507781237407,
+        26.63551599260125,
+        59.61022766213824,
+        42.64081686722713,
+        62.87528709590451,
+        56.034268004495814,
+        65.72991519036881,
+        104.10408038861021,
+        76.90506015959103,
+        18.41563254479313,
+        41.36228129993957
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.0011058994549629963,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00028853980515771414
+    },
+    {
+      "excess_mass_1e12_msun": 12.0,
+      "delta": 0.003,
+      "published_radii_radial_shift_rms_kms": 0.01737811100885443,
+      "published_radii_radial_shift_minmax_kms": [
+        0.00874178912977186,
+        0.022183071896392903
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.014215718010025654,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.01753031594121821,
+        0.01723513320424253,
+        0.010826158528112808,
+        0.00760117759277614,
+        0.009220034156129991,
+        0.01594780231701218,
+        0.012932012876881135,
+        0.02134944054719193,
+        0.011882171385844192,
+        0.013636773747193626,
+        0.00024192362377717662,
+        0.018870907244329247
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        27.110743786555584,
+        53.60507781237407,
+        26.63551599260125,
+        59.61022766213824,
+        42.64081686722713,
+        62.87528709590451,
+        56.034268004495814,
+        65.72991519036881,
+        104.10408038861021,
+        76.90506015959103,
+        18.41563254479313,
+        41.36228129993957
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.001107067753461636,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.00029461049893013944
+    },
+    {
+      "excess_mass_1e12_msun": 12.0,
+      "delta": 0.03,
+      "published_radii_radial_shift_rms_kms": 0.17548509885570812,
+      "published_radii_radial_shift_minmax_kms": [
+        0.09149877206361623,
+        0.2224802991212016
+      ],
+      "midpoint_radial_shift_projected_to_sightline_rms_kms": 0.14359169520780415,
+      "midpoint_radial_shift_projected_to_sightline_kms": [
+        0.17514707676499278,
+        0.17306300513963818,
+        0.10974613847329917,
+        0.07831001878981571,
+        0.09529158810099946,
+        0.1616389320444305,
+        0.13224195770741567,
+        0.21419801923780724,
+        0.12208238259941127,
+        0.1386094052222487,
+        0.011040841675967885,
+        0.18921942160035177
+      ],
+      "midpoint_first_order_total_errors_kms": [
+        27.110743786555584,
+        53.60507781237407,
+        26.63551599260125,
+        59.61022766213824,
+        42.64081686722713,
+        62.87528709590451,
+        56.034268004495814,
+        65.72991519036881,
+        104.10408038861021,
+        76.90506015959103,
+        18.41563254479313,
+        41.36228129993957
+      ],
+      "conditional_fixed_parameters_separation_sigma": 0.011160913663306248,
+      "conditional_after_free_bulk_and_local_mass_separation_sigma": 0.002837679821334106
+    }
+  ]
+}

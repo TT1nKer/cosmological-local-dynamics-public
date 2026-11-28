@@ -1,0 +1,32 @@
+{
+  "upstream_commit": "d748d5c74b0cba221768214a794ba1b9fc18629d",
+  "function": "Fields::compmass",
+  "file": "PIC_general.cpp",
+  "tested_density_profiles": 8,
+  "dr": [
+    0.04,
+    0.04,
+    0.02,
+    0.02,
+    0.01,
+    0.01,
+    0.005,
+    0.005
+  ],
+  "ratios": [
+    31.25,
+    31.249999999999996,
+    62.5,
+    62.49999999999999,
+    125.0,
+    124.99999999999999,
+    250.0,
+    249.99999999999997
+  ],
+  "symbolic_upstream_mass": "5*pi*h**2*rho/3",
+  "symbolic_expected_mass": "4*pi*h**3*rho/3",
+  "symbolic_ratio": "5/(4*h)",
+  "corrected_max_relative_mass_error": 2.220446049250313e-16,
+  "full_grid_mass_offset_identity_passed": true,
+  "scope": "Direct execution of upstream C++ on prescribed grid densities, independently checked with exact symbolic identities. This proves a local quadrature inconsistency, not invalidity of all published simulations."
+}

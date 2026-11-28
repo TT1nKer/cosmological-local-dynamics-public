@@ -1,0 +1,12 @@
+{
+  "pages": 8,
+  "math_glyph_text_check": true,
+  "all_pages_visually_inspected": true,
+  "corrected_layout_issues": [
+    "Added mathematical font fallback after first rendering dropped unsupported glyphs.",
+    "Removed overlapping log-axis minor tick labels and enlarged figure fonts.",
+    "Moved static-control legend away from both data curves."
+  ],
+  "pdf_sha256": "6afe0ef9f6eefc179cb85928c027b4653861e12b693387805370201dcea9aff8",
+  "scope": "PDF visual and text-layer verification, not an independent physics validation."
+}

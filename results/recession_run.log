@@ -1,0 +1,110 @@
+recession coverage {'scenario': 'isolated', 'states': 1024, 'certified': 874, 'rate': 1, 'scope': 'all_future_conditional', 'recession_premise': 'prescribed'}
+recession coverage {'scenario': 'prescribed_near', 'states': 1024, 'certified': 859, 'rate': 1, 'scope': 'all_future_conditional', 'recession_premise': 'prescribed'}
+recession coverage {'scenario': 'pair_near', 'states': 1024, 'certified': 858, 'rate': 0.8339178333414132, 'scope': 'all_future_conditional', 'recession_premise': 'pair_comparison'}
+recession coverage {'scenario': 'pair_massive', 'states': 1024, 'certified': 843, 'rate': 0.8258012594283891, 'scope': 'all_future_conditional', 'recession_premise': 'pair_comparison'}
+recession coverage {'scenario': 'pair_uncertain', 'states': 1024, 'certified': 768, 'rate': 0.8316593367930754, 'scope': 'all_future_conditional', 'recession_premise': 'pair_comparison'}
+recession coverage {'scenario': 'slow_recession', 'states': 1024, 'certified': 739, 'rate': 0.1, 'scope': 'all_future_conditional', 'recession_premise': 'prescribed'}
+recession finite challenges prescribed_near 24
+recession finite challenges pair_near 24
+recession finite challenges pair_massive 24
+recession finite challenges pair_uncertain 24
+recession finite challenges slow_recession 24
+{
+  "date": "2026-11-06",
+  "configs": {
+    "isolated": {
+      "mu": 0,
+      "d": 3,
+      "rate": 1
+    },
+    "prescribed_near": {
+      "mu": 1,
+      "d": 3,
+      "rate": 1
+    },
+    "pair_near": {
+      "mu": 1,
+      "d": 3,
+      "pair": true,
+      "rate": 0.8339178333414132
+    },
+    "pair_massive": {
+      "mu": 10,
+      "d": 5,
+      "pair": true,
+      "rate": 0.8258012594283891
+    },
+    "pair_uncertain": {
+      "mu": 1,
+      "d": 3,
+      "pair": true,
+      "error": true,
+      "rate": 0.8316593367930754
+    },
+    "slow_recession": {
+      "mu": 1,
+      "d": 3,
+      "rate": 0.1
+    }
+  },
+  "coverage": [
+    {
+      "scenario": "isolated",
+      "states": 1024,
+      "certified": 874,
+      "rate": 1,
+      "scope": "all_future_conditional",
+      "recession_premise": "prescribed"
+    },
+    {
+      "scenario": "prescribed_near",
+      "states": 1024,
+      "certified": 859,
+      "rate": 1,
+      "scope": "all_future_conditional",
+      "recession_premise": "prescribed"
+    },
+    {
+      "scenario": "pair_near",
+      "states": 1024,
+      "certified": 858,
+      "rate": 0.8339178333414132,
+      "scope": "all_future_conditional",
+      "recession_premise": "pair_comparison"
+    },
+    {
+      "scenario": "pair_massive",
+      "states": 1024,
+      "certified": 843,
+      "rate": 0.8258012594283891,
+      "scope": "all_future_conditional",
+      "recession_premise": "pair_comparison"
+    },
+    {
+      "scenario": "pair_uncertain",
+      "states": 1024,
+      "certified": 768,
+      "rate": 0.8316593367930754,
+      "scope": "all_future_conditional",
+      "recession_premise": "pair_comparison"
+    },
+    {
+      "scenario": "slow_recession",
+      "states": 1024,
+      "certified": 739,
+      "rate": 0.1,
+      "scope": "all_future_conditional",
+      "recession_premise": "prescribed"
+    }
+  ],
+  "positive_candidates": 4941,
+  "ball_validated": 4941,
+  "pair_premises": 3,
+  "positive_pair_premises": 3,
+  "finite_challenges": 120,
+  "challenge_horizon": 12,
+  "violations": 0,
+  "max_work_error": 8.251343358578467e-10,
+  "scope": "All-future theorem in declared Newtonian model; finite integrations are falsification checks only",
+  "seconds": 103.3466725640028
+}

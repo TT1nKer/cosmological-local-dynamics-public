@@ -1,0 +1,9 @@
+scenario,maximum_scale,expansion_legs,states,certified
+core_0.05,0.05,0,1024,874
+core_0.0525,0.0525,1,1024,766
+core_0.06,0.06,1,1024,374
+core_0.075,0.075,1,1024,119
+core_0.1,0.1,1,1024,6
+core_0.15,0.15,1,1024,0
+two_expansions,0.06,2,1024,175
+core_mass_force,0.06,1,1024,300

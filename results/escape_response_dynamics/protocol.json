@@ -1,0 +1,9 @@
+{
+  "blind_width":0.025,
+  "selection":"Between the 2% and 3% equilibria, where the old variance interpolation was least informative. No held-out interacting orbits will be run before the numerical forecast is committed.",
+  "fixed":"Same mass density, 70% eccentric component, initial radial impulse A, p^2/R^2=0.32, epsilon=1e-5, scaled deficit 0.375, 384 uniform clocks in each of reference windows 1 through 28.",
+  "predictor":"Solve the displacement equations from first variation of spherical Vlasov-Poisson along stationary background characteristics. Evaluate first-order tracer work on a static critical orbit. No timing/count fitting to nonlinear results at any width.",
+  "primary":"Predict the full zero-count interval, reopening window, and counts at 17 and 25. Report errors and any phase/energy threshold sensitivity without redefining the window.",
+  "validation":"Nonlinear sheet evolution of the full source and tracer in at least two resolutions. Matched unforced control. Compare full signed work and peak work, as well as integer counts.",
+  "mechanism":"Compare cold and warm coherent response with the same applied impulse. Test whether background orbital-frequency shifts alone suffice and investigate relative timing of spatially distinct contributions. Treat numerical mechanisms as model specific."
+}

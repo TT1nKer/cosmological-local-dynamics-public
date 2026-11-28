@@ -1,0 +1,219 @@
+{
+  "method": "Exploratory fixed-distance selection after the catalog screen. Condition both Gaussian velocity priors on the same measured LOS and available PM. Couple by the same standardized velocity residual. Search along the signed history shift for a pair with opposite certified fates. This is a tuned posterior coupling. The two inferred present velocities and past initial states may differ. The shared future cannot give distinct fates for the same full present state.",
+  "model": "Primary common future with 2e12 solar masses, three receding neighbors, softened halos, classified with sufficient inequalities. Fixed distance chosen at short-distance study's measured mean; horizon 25/H0. Two histories have identical futures. No population rate is estimated.",
+  "candidates": [
+    {
+      "name": "Aquarius (DDO 210)",
+      "found": true,
+      "measured_proper_motion": true,
+      "distance_mpc": 0.9862794856312099,
+      "distance_source": "Higgs 2021",
+      "distance_error_mpc": 0.04173681249526309,
+      "position_mpc": [
+        0.8872248709681435,
+        0.15989255100844962,
+        -0.36827028006405405
+      ],
+      "mean_cartesian_kms": [
+        [
+          16.766697740514463,
+          4.0683524166879454,
+          -9.658797977913757
+        ],
+        [
+          16.770233260372017,
+          4.102765357629372,
+          -9.62244835475974
+        ]
+      ],
+      "z_basis": "LOS plus two eigenvectors of the measured PM covariance (or Galactic transverse axes if PM missing)",
+      "shared_z": [
+        -0.03641544213821238,
+        1.0325090061369946,
+        -1.5333749710573048
+      ],
+      "norm_z": 1.8489563905200999,
+      "history_delta": [
+        -0.003,
+        0.003
+      ],
+      "velocities_galactic_kms": [
+        [
+          13.089017476617553,
+          -31.728305167478517,
+          -47.47001020684112
+        ],
+        [
+          13.09255299647511,
+          -31.69389222653709,
+          -47.4336605836871
+        ]
+      ],
+      "difference_kms": [
+        0.00353551985755729,
+        0.034412940941425774,
+        0.0363496231540168
+      ],
+      "velocity_separation_kms": 0.05018013061302525,
+      "los_difference_kms": 6.291710684263804e-05,
+      "tangential_separation_kms": 0.05018009116948613,
+      "separation_in_conditional_sigma": 0.0017774851442662577,
+      "conditional_sd_kms": [
+        1.7972307680018227,
+        28.23642523757194,
+        28.23642523757194
+      ],
+      "angular_pm_error_kms": [
+        57.507773875805896,
+        57.507773875805896
+      ],
+      "observation_residuals": [
+        {
+          "los_sigmas": -0.06891827565136548,
+          "proper_motion_mahalanobis": 1.8820349713963833,
+          "modeled_pm_masyr": [
+            -0.006921597901435268,
+            -0.06808019342801654
+          ],
+          "pm_residuals_masyr": [
+            0.010978402098564731,
+            -0.020380193428016537
+          ]
+        },
+        {
+          "los_sigmas": -0.06888332170311805,
+          "proper_motion_mahalanobis": 1.88116662447156,
+          "modeled_pm_masyr": [
+            -0.006927592518269408,
+            -0.06807129084667352
+          ],
+          "pm_residuals_masyr": [
+            0.010972407481730591,
+            -0.020371290846673516
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "step_H0_time": 0.002,
+          "outcomes": [
+            "escaped",
+            "retained"
+          ],
+          "witness_H0_time": [
+            12.0,
+            3.744
+          ]
+        },
+        {
+          "step_H0_time": 0.001,
+          "outcomes": [
+            "escaped",
+            "retained"
+          ],
+          "witness_H0_time": [
+            12.0,
+            3.744
+          ]
+        },
+        {
+          "step_H0_time": 0.0005,
+          "outcomes": [
+            "escaped",
+            "retained"
+          ],
+          "witness_H0_time": [
+            12.0,
+            3.744
+          ]
+        }
+      ],
+      "offset_controls": [
+        {
+          "common_velocity_offset_kms": [
+            -0.00353551985755729,
+            -0.034412940941425774,
+            -0.0363496231540168
+          ],
+          "outcomes": [
+            "escaped",
+            "escaped"
+          ]
+        },
+        {
+          "common_velocity_offset_kms": [
+            0.00353551985755729,
+            0.034412940941425774,
+            0.0363496231540168
+          ],
+          "outcomes": [
+            "retained",
+            "retained"
+          ]
+        }
+      ],
+      "boundary_brackets": [
+        {
+          "step": 0.001,
+          "distance_from_negative_state_kms": [
+            0.025037364123384233,
+            0.025038439657733794
+          ],
+          "distance_from_positive_state_kms": [
+            0.025141690955291462,
+            0.025142766489641023
+          ],
+          "bracket_width_kms": 1.0755343495586296e-06
+        },
+        {
+          "step": 0.0005,
+          "distance_from_negative_state_kms": [
+            0.025037364123384233,
+            0.025038439657733794
+          ],
+          "distance_from_positive_state_kms": [
+            0.025141690955291462,
+            0.025142766489641023
+          ],
+          "bracket_width_kms": 1.0755343495586296e-06
+        }
+      ],
+      "potential_controls_same_states": [
+        {
+          "mass_1e12": 1.8,
+          "neighbor_scale": 1.0,
+          "outcomes": [
+            "escaped",
+            "escaped"
+          ]
+        },
+        {
+          "mass_1e12": 2.2,
+          "neighbor_scale": 1.0,
+          "outcomes": [
+            "retained",
+            "retained"
+          ]
+        },
+        {
+          "mass_1e12": 2.0,
+          "neighbor_scale": 0.5,
+          "outcomes": [
+            "retained",
+            "retained"
+          ]
+        },
+        {
+          "mass_1e12": 2.0,
+          "neighbor_scale": 2.0,
+          "outcomes": [
+            "escaped",
+            "escaped"
+          ]
+        }
+      ],
+      "along_line_search_spacing_kms": 0.0038473529310740157,
+      "resolved_brackets_tried": 1
+    }
+  ]
+}

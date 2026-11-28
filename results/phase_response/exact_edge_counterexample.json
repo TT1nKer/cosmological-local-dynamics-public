@@ -1,0 +1,29 @@
+{
+  "scope": "Kinematic shifted uniform slab, not a dynamical solution.",
+  "rows": [
+    {
+      "shift": "1/100",
+      "exact_edge_mass_residual": "1/80",
+      "residual_over_shift": "5/4",
+      "residual_over_shift_squared": "125"
+    },
+    {
+      "shift": "1/200",
+      "exact_edge_mass_residual": "1/160",
+      "residual_over_shift": "5/4",
+      "residual_over_shift_squared": "250"
+    },
+    {
+      "shift": "1/400",
+      "exact_edge_mass_residual": "1/320",
+      "residual_over_shift": "5/4",
+      "residual_over_shift_squared": "500"
+    },
+    {
+      "shift": "1/800",
+      "exact_edge_mass_residual": "1/640",
+      "residual_over_shift": "5/4",
+      "residual_over_shift_squared": "1000"
+    }
+  ]
+}

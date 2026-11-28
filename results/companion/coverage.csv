@@ -1,0 +1,7 @@
+scenario,states,hessian_Lz,hessian_fullL,sharp_fullL
+isolated,1024,834,878,878
+far_equal,1024,827,870,872
+near_equal,1024,441,516,608
+near_massive,1024,291,355,426
+near_equal_long,1024,0,0,33
+uncertain_equal,1024,335,393,481

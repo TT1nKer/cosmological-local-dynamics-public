@@ -1,0 +1,18 @@
+{
+  "status": "Selected after inspecting the linear curves, before running the two new nonlinear windows",
+  "eta": 0.05,
+  "band": 0.32,
+  "phases": 384,
+  "epsilon": 1e-05,
+  "deficit": 0.375,
+  "predicted_counts": {
+    "17": [
+      0,
+      159
+    ],
+    "25": [
+      101,
+      164
+    ]
+  }
+}

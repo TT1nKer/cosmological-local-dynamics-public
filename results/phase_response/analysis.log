@@ -1,0 +1,27 @@
+{
+  "certified_source": false,
+  "horizon": 2.4,
+  "physical_final_timestep_radius_difference": 5.291328025736064e-08,
+  "reference_final_timestep_radius_difference": 6.208235558968767e-08,
+  "linear_reference_amplitude_bound": 0.006744688820646162,
+  "conditional_same_configuration_force_bounds": [
+    0.06508350391871792,
+    0.015068483929463765,
+    0.003631732890525837,
+    0.0008918003212107124
+  ],
+  "reference_final_errors": {
+    "medium": 0.00016855199329735004,
+    "dt_control": 0.00016854116050024626,
+    "edge_resolved": 0.0001932893754882925,
+    "scale_0.5": 4.660354295032976e-05,
+    "scale_0.25": 1.1380185449383351e-05,
+    "scale_0.125": 2.751996850014482e-06,
+    "fine": 0.00018172532858629076
+  },
+  "conclusions": [
+    "Bulk phase modes are positive; sharp edges obstruct a global quadratic bulk remainder.",
+    "Keeping full rank rearrangement has approximately quadratic final-time errors in the tested scaling family.",
+    "The force bound assumes a tube; neither it nor the reference energy proves the physical tube."
+  ]
+}

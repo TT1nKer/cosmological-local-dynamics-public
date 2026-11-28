@@ -1,0 +1,15 @@
+same_horizon_.25_r128_p128 prior 1320 classical 2414 barriers 1326 flight 1088 seconds 1.59
+same_horizon_.25_r512_p128 prior 1320 classical 2417 barriers 1326 flight 1091 seconds 6.06
+same_horizon_.25_r2048_p128 prior 1320 classical 2417 barriers 1326 flight 1091 seconds 23.47
+horizon_.5_r128_p128 prior 1298 classical 1700 barriers 1302 flight 398 seconds 1.63
+horizon_.5_r512_p128 prior 1298 classical 1705 barriers 1302 flight 403 seconds 6.55
+horizon_.5_r2048_p128 prior 1298 classical 1710 barriers 1302 flight 408 seconds 23.9
+horizon_.75_r128_p128 prior 1287 classical 1421 barriers 1291 flight 130 seconds 1.64
+horizon_.75_r512_p128 prior 1287 classical 1430 barriers 1291 flight 139 seconds 6.29
+horizon_.75_r2048_p128 prior 1287 classical 1432 barriers 1291 flight 141 seconds 24.45
+main_1_r128_p128 prior 1254 classical 1297 barriers 1256 flight 41 seconds 1.74
+main_1_r512_p128 prior 1254 classical 1305 barriers 1256 flight 49 seconds 6.31
+main_1_r2048_p128 prior 1254 classical 1307 barriers 1256 flight 51 seconds 24.83
+main_1_r512_p192 prior 1254 classical 1305 barriers 1256 flight 49 seconds 7.15
+fine_1_r2048_p128 prior 1255 classical 1307 barriers 1258 flight 49 seconds 24.91
+elapsed 161.39

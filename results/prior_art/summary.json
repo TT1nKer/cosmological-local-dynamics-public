@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-06",
+  "mass": 1.0156590782315549,
+  "scale": 0.05,
+  "static": [
+    {
+      "scenario": "initial_frozen",
+      "alpha": 0.7700729927007299,
+      "states": 1024,
+      "energy_only": 876,
+      "classical_bound": 921,
+      "optimized_joint": 921,
+      "grid_joint": 921,
+      "independent_polynomial": 921,
+      "disagreements": 0
+    },
+    {
+      "scenario": "de_sitter",
+      "alpha": 1.0,
+      "states": 1024,
+      "energy_only": 832,
+      "classical_bound": 895,
+      "optimized_joint": 895,
+      "grid_joint": 895,
+      "independent_polynomial": 895,
+      "disagreements": 0
+    }
+  ],
+  "max_algebraic_identity_error": 1.7763568394002505e-15,
+  "challenged_states": 47,
+  "integrations": 94,
+  "outcomes": {
+    "escape": 26,
+    "retained": 21,
+    "unresolved": 0
+  },
+  "integrator_disagreements": 0,
+  "max_work_error": 4.704836104041377e-10,
+  "max_audit_work_error": 2.4426988209924616e-13,
+  "max_exit_time_difference": 2.6348176973556292e-09,
+  "seconds": 362.6882459549961,
+  "interpretation": "Static G is algebraically the classical barrier. Frozen labels are exact only for the frozen model; their evolving failures are not errors in the published static method.",
+  "static_final_overlap": {
+    "initial_frozen_bound": 921,
+    "initial_robust_within_frozen": 874,
+    "known_evolving_retained": 895,
+    "fixed_de_sitter_retained": 895,
+    "fixed_de_sitter_only": [
+      291,
+      420,
+      653
+    ],
+    "evolving_only": [
+      167,
+      488,
+      995
+    ],
+    "other_initial_states_not_dynamically_classified": 103,
+    "scope": "Known evolving labels cover the initially frozen-bound subset. Equal aggregate counts do not imply equal membership or a complete evolving population classification."
+  }
+}

@@ -1,0 +1,1232 @@
+{
+  "target": "Andromeda XVIII",
+  "observational_inputs": {
+    "vhel_kms": -337.2,
+    "vhel_error_kms": 1.4,
+    "distance": {
+      "source": "INT 2026",
+      "distance_mpc": 1.17674,
+      "distance_error_minus_mpc": 0.03207,
+      "distance_error_plus_mpc": 0.03297,
+      "distance_error_mpc": 0.03297,
+      "notes": "TRGB statistical-only interval; new November report repeats March survey value.",
+      "to_m31_mpc": 0.41775,
+      "to_lg_midpoint_mpc": 0.79142
+    },
+    "negative_history_tangent_reference_galactic_kms": [
+      -3.384367248203601,
+      -45.00000730398881,
+      21.663229062889055
+    ]
+  },
+  "method": "Post-screen physical counterfactual. Search across unmeasured tangential velocity about a negative-history cold-flow prediction at the updated catalog distance and LOS velocity. Find a boundary in the specified common future; rewind that present state on the negative history to the start of the pulse and launch exactly those six phase coordinates under both histories. At the start a and its first derivative match. In the past the central and three neighboring excess masses grow as a_ref(t), external sources have fixed comoving locations, central and external Plummer radii are comoving 0.12 and 0.22 Mpc. From today onward these lengths and masses are fixed physical values in both models. Positive and negative histories run from a_ref=.3 to .9 and are identical thereafter. All velocities relative to Local Group barycenter in Galactic Cartesian coordinates unless labelled heliocentric. Future signed labels -1 retained and +1 escaped are analytic sufficient criteria checked on finite numerical trajectories.",
+  "scope": "The endpoint of the negative branch is on the published sightline by construction. Compare predicted sky position of the positive branch independently, along with distance and velocity; a fitted finite change of eventual fate does not establish an observationally common present sky position, initial state, or missing proper motion. Initial phase coordinates at a=.3 are constructed by rewinding and are not observed; unlike the primary statistical inference this search does not impose cold initial momentum at a=.1. This selected witness test does not give the probability of a flip.",
+  "trials": [
+    {
+      "axis": [
+        -0.9143391366344071,
+        -0.4049493094433511,
+        0.0
+      ],
+      "speed_kms": 41.68977783203125,
+      "offset_from_boundary_kms": -0.02,
+      "negative_label": -1,
+      "positive_label": 1
+    }
+  ],
+  "witness": {
+    "tangent_search_axis": [
+      -0.9143391366344071,
+      -0.4049493094433511,
+      0.0
+    ],
+    "axis_offset_from_negative_mean_kms": 41.68977783203125,
+    "negative_boundary_bracket_kms": [
+      41.709716796875,
+      41.7098388671875
+    ],
+    "offset_from_boundary_kms": -0.02,
+    "initial_at_reference_a_0p3": {
+      "comoving_q_mpc": [
+        0.6102880028700368,
+        3.1547577078764624,
+        -0.9829011048540279
+      ],
+      "P_mpc": [
+        -0.31779232885384606,
+        -0.8083754665049515,
+        0.2870832462356165
+      ]
+    },
+    "state_today_at_negative": {
+      "group_x_mpc": [
+        -0.26733352619317563,
+        0.7180204981339297,
+        -0.19829821711649043
+      ],
+      "group_v_kms": [
+        -41.50296271762337,
+        -61.882254047916085,
+        21.663229062888934
+      ],
+      "heliocentric_D_mpc": 1.176740000000003,
+      "sky_unit": [
+        -0.3874256333736321,
+        0.874772251410497,
+        -0.29098949597408175
+      ],
+      "heliocentric_vlos_kms": -337.1999999999997
+    },
+    "state_today_at_positive": {
+      "group_x_mpc": [
+        -0.2646966401844272,
+        0.729106355646722,
+        -0.2018561863906633
+      ],
+      "group_v_kms": [
+        -41.67743495757839,
+        -60.39978038707154,
+        21.189857465395406
+      ],
+      "heliocentric_D_mpc": 1.1864716468672438,
+      "sky_unit": [
+        -0.3820254407293534,
+        0.8769407675141878,
+        -0.29160153104394126
+      ],
+      "heliocentric_vlos_kms": -336.7080467342997
+    },
+    "present_position_difference_kpc": 11.937694499903488,
+    "present_velocity_difference_kms": 1.5659659596959103,
+    "heliocentric_sky_separation_arcsec": 1206.9439740982775,
+    "sampled_minimum_physical_approach_mpc": {
+      "LG": 0.7914182414368194,
+      "IC 342": 1.0715939304833075,
+      "M81": 1.4057091634991428,
+      "Cen A": 2.0782646076919966
+    },
+    "negative_roundtrip_pos_mpc": 3.611212654972683e-15,
+    "negative_roundtrip_v_kms": 5.235885233486369e-13,
+    "refined_positive_change_kms": 6.450695010409507e-13,
+    "future_refinements": [
+      {
+        "step_H0t": 0.002,
+        "labels": [
+          -1,
+          1
+        ],
+        "witness_times_H0t": [
+          3.6,
+          11.064
+        ]
+      },
+      {
+        "step_H0t": 0.001,
+        "labels": [
+          -1,
+          1
+        ],
+        "witness_times_H0t": [
+          3.6,
+          11.064
+        ]
+      },
+      {
+        "step_H0t": 0.0005,
+        "labels": [
+          -1,
+          1
+        ],
+        "witness_times_H0t": [
+          3.594,
+          11.064
+        ]
+      }
+    ]
+  },
+  "matched_sky": {
+    "central_mass_1e12": 2.0,
+    "distance_grid_step_mpc": 0.0020000000000000018,
+    "vlos_grid_sigma": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "center_icrs_deg": [
+      0.5604166666666667,
+      45.08888888888889
+    ],
+    "centroid_error_per_coordinate_arcsec": 10,
+    "center_source": "McConnachie et al. 2008 Table 1, https://pure.southwales.ac.uk/files/534792/McConnachie_2008_ApJ_688_1009.pdf",
+    "method": "Post-hoc grid over heliocentric distance and line-of-sight velocity; solve two tangential components so both histories arrive on the same precise observed sky direction from the same past state. Distance step is given separately. Offsets from systemic LOS velocity in standard errors are given separately. Common central and external masses. For any proposed flip re-integrate independently with DOP853 and use three future step sizes.",
+    "distance_grid_mpc": [
+      1.1,
+      1.5300000000000005
+    ],
+    "grid_count": 648,
+    "max_offset_arcsec": 1.0036353085960283e-09,
+    "distinct_fate_pairs": {
+      "-1,-1": 342,
+      "-1,1": 3,
+      "1,1": 303
+    },
+    "passing_rows": [
+      {
+        "negative_distance_mpc": 1.3180000000000003,
+        "negative_los_kms": -338.59999999999997,
+        "negative_label": -1,
+        "positive_label": 1,
+        "distance_source": "Makarova 2017",
+        "distance_max_abs_sigma": 0.133333333333331,
+        "velocity_max_abs_sigma": 0.9999999999999838
+      },
+      {
+        "negative_distance_mpc": 1.3280000000000003,
+        "negative_los_kms": -337.2,
+        "negative_label": -1,
+        "positive_label": 1,
+        "distance_source": "Makarova 2017",
+        "distance_max_abs_sigma": 0.15834653572588028,
+        "velocity_max_abs_sigma": 0.9819499773266217
+      },
+      {
+        "negative_distance_mpc": 1.3380000000000003,
+        "negative_los_kms": -335.8,
+        "negative_label": -1,
+        "positive_label": 1,
+        "distance_source": "Makarova 2017",
+        "distance_max_abs_sigma": 0.3238549623809539,
+        "velocity_max_abs_sigma": 1.9678081419400786
+      }
+    ],
+    "witness": {
+      "early_extension_to_a01_peculiar_speed_kms": 615.4686127053676,
+      "early_extension_sampled_approaches_mpc": [
+        0.7978997095171562,
+        0.5855870299697552,
+        0.7287337813086411,
+        1.2114971655337465
+      ],
+      "initial_peculiar_speed_kms": 218.74975936119992,
+      "separation_between_predicted_sky_positions_arcsec": 2.3325293530004373e-06,
+      "negative": {
+        "distance_mpc": 1.328000000000001,
+        "group_x_mpc": [
+          -0.3259355274972725,
+          0.8503385488822783,
+          -0.24231328827753046
+        ],
+        "group_v_kms": [
+          13.899989760053298,
+          -38.147564070330645,
+          19.250510473649275
+        ],
+        "heliocentric_vlos_kms": -337.1999999999999,
+        "predicted_heliocentric_pm_masyr": [
+          0.02004541551302451,
+          -0.0032763858962909266
+        ],
+        "sky_offset_arcsec": 9.817370793148457e-11
+      },
+      "positive": {
+        "distance_mpc": 1.3395007921097108,
+        "group_x_mpc": [
+          -0.33039122915359326,
+          0.8603991226906035,
+          -0.24565989798705312
+        ],
+        "group_v_kms": [
+          13.392849510215399,
+          -36.92469327933059,
+          18.877585000904883
+        ],
+        "heliocentric_vlos_kms": -335.825270037719,
+        "predicted_heliocentric_pm_masyr": [
+          0.019867561088510288,
+          -0.0032448648767544742
+        ],
+        "sky_offset_arcsec": 2.3325408253764853e-06
+      },
+      "velocity_tangent_group_frame_equatorial_kms": [
+        1.370474496177293,
+        7.04107757889896
+      ],
+      "changed_future_potential_same_current_states": {
+        "mass_1": {
+          "labels": [
+            1,
+            1
+          ],
+          "times_H0t": [
+            8.064,
+            8.124
+          ]
+        },
+        "mass_4": {
+          "labels": [
+            -1,
+            -1
+          ],
+          "times_H0t": [
+            0.72,
+            0.732
+          ]
+        },
+        "half_neighbors": {
+          "labels": [
+            1,
+            1
+          ],
+          "times_H0t": [
+            12.912,
+            10.164
+          ]
+        },
+        "double_neighbors": {
+          "labels": [
+            1,
+            1
+          ],
+          "times_H0t": [
+            12.48,
+            11.76
+          ]
+        }
+      },
+      "smallest_joint_max_pulls": {
+        "distance_source": "Makarova 2017",
+        "distance_max_abs_sigma": 0.15834653572588028,
+        "velocity_max_abs_sigma": 0.9819499773266217
+      },
+      "common_q_mpc": [
+        -1.4993428575686834,
+        3.193372728847732,
+        -0.9754037332625438
+      ],
+      "common_P_mpc": [
+        0.4615691125008742,
+        -0.7869324821286204,
+        0.2158599991949966
+      ],
+      "refined_integrations": [
+        {
+          "step_H0t": 0.002,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            3.6,
+            11.136000000000001
+          ]
+        },
+        {
+          "step_H0t": 0.001,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            3.588,
+            11.124
+          ]
+        },
+        {
+          "step_H0t": 0.0005,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            3.588,
+            11.118
+          ]
+        }
+      ],
+      "approaches_mpc": [
+        0.9423509672494709,
+        0.6911696283647039,
+        1.1870541216021209,
+        2.3379073954990357
+      ]
+    }
+  },
+  "short_distance_mass_search": [
+    {
+      "central_mass_1e12": 1.0,
+      "distance_grid_step_mpc": 0.0004999999999999449,
+      "vlos_grid_sigma": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "center_icrs_deg": [
+        0.5604166666666667,
+        45.08888888888889
+      ],
+      "centroid_error_per_coordinate_arcsec": 10,
+      "center_source": "McConnachie et al. 2008 Table 1, https://pure.southwales.ac.uk/files/534792/McConnachie_2008_ApJ_688_1009.pdf",
+      "method": "Post-hoc grid over heliocentric distance and line-of-sight velocity; solve two tangential components so both histories arrive on the same precise observed sky direction from the same past state. Distance step is given separately. Offsets from systemic LOS velocity in standard errors are given separately. Common central and external masses. For any proposed flip re-integrate independently with DOP853 and use three future step sizes.",
+      "distance_grid_mpc": [
+        1.1446699999999999,
+        1.2096699999999927
+      ],
+      "grid_count": 393,
+      "max_offset_arcsec": 9.496922507492198e-10,
+      "distinct_fate_pairs": {
+        "1,1": 393
+      },
+      "passing_rows": [],
+      "witness": null
+    },
+    {
+      "central_mass_1e12": 1.2500000000000002,
+      "distance_grid_step_mpc": 0.0004999999999999449,
+      "vlos_grid_sigma": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "center_icrs_deg": [
+        0.5604166666666667,
+        45.08888888888889
+      ],
+      "centroid_error_per_coordinate_arcsec": 10,
+      "center_source": "McConnachie et al. 2008 Table 1, https://pure.southwales.ac.uk/files/534792/McConnachie_2008_ApJ_688_1009.pdf",
+      "method": "Post-hoc grid over heliocentric distance and line-of-sight velocity; solve two tangential components so both histories arrive on the same precise observed sky direction from the same past state. Distance step is given separately. Offsets from systemic LOS velocity in standard errors are given separately. Common central and external masses. For any proposed flip re-integrate independently with DOP853 and use three future step sizes.",
+      "distance_grid_mpc": [
+        1.1446699999999999,
+        1.2096699999999927
+      ],
+      "grid_count": 393,
+      "max_offset_arcsec": 8.055476581490144e-10,
+      "distinct_fate_pairs": {
+        "-1,-1": 18,
+        "-1,1": 3,
+        "1,1": 372
+      },
+      "passing_rows": [
+        {
+          "negative_distance_mpc": 1.1446699999999999,
+          "negative_los_kms": -337.2,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.0000000000000013,
+          "velocity_max_abs_sigma": 0.9172989057416154
+        },
+        {
+          "negative_distance_mpc": 1.1536699999999989,
+          "negative_los_kms": -335.8,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 0.7193638914874035,
+          "velocity_max_abs_sigma": 1.9018547295057229
+        },
+        {
+          "negative_distance_mpc": 1.1541699999999988,
+          "negative_los_kms": -335.8,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 0.703772996570037,
+          "velocity_max_abs_sigma": 1.9016971715605078
+        }
+      ],
+      "witness": {
+        "early_extension_to_a01_peculiar_speed_kms": 544.7036013208224,
+        "early_extension_sampled_approaches_mpc": [
+          0.7003722725046188,
+          0.4879391804296111,
+          0.6350334832727634,
+          1.114468730041478
+        ],
+        "initial_peculiar_speed_kms": 196.29018012308512,
+        "separation_between_predicted_sky_positions_arcsec": 3.6646101832559588e-06,
+        "negative": {
+          "distance_mpc": 1.1446699999999994,
+          "group_x_mpc": [
+            -0.2549087861308839,
+            0.6899665520311908,
+            -0.18896618398060075
+          ],
+          "group_v_kms": [
+            14.381904803681822,
+            -38.03452981110327,
+            18.94868855638357
+          ],
+          "heliocentric_vlos_kms": -337.20000000000005,
+          "predicted_heliocentric_pm_masyr": [
+            0.02317954184152039,
+            -0.00387587866934916
+          ],
+          "sky_offset_arcsec": 9.817370793148454e-11
+        },
+        "positive": {
+          "distance_mpc": 1.15491887610351,
+          "group_x_mpc": [
+            -0.2588794634593857,
+            0.6989319844543995,
+            -0.19194849925617302
+          ],
+          "group_v_kms": [
+            13.91296490406515,
+            -36.88626008483146,
+            18.61168453549729
+          ],
+          "heliocentric_vlos_kms": -335.91578153797093,
+          "predicted_heliocentric_pm_masyr": [
+            0.02296597136883408,
+            -0.0038359288930414574
+          ],
+          "sky_offset_arcsec": 3.664692121018551e-06
+        },
+        "velocity_tangent_group_frame_equatorial_kms": [
+          0.9562254434118441,
+          6.635475501661309
+        ],
+        "changed_future_potential_same_current_states": {
+          "mass_1": {
+            "labels": [
+              1,
+              1
+            ],
+            "times_H0t": [
+              8.412,
+              8.436
+            ]
+          },
+          "mass_4": {
+            "labels": [
+              -1,
+              -1
+            ],
+            "times_H0t": [
+              0.432,
+              0.444
+            ]
+          },
+          "half_neighbors": {
+            "labels": [
+              1,
+              1
+            ],
+            "times_H0t": [
+              11.772,
+              10.152000000000001
+            ]
+          },
+          "double_neighbors": {
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              5.088,
+              12.06
+            ]
+          }
+        },
+        "smallest_joint_max_pulls": {
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.0000000000000013,
+          "velocity_max_abs_sigma": 0.9172989057416154
+        },
+        "common_q_mpc": [
+          -1.3025966457339855,
+          2.7607580831284326,
+          -0.838366878457045
+        ],
+        "common_P_mpc": [
+          0.42692948936428643,
+          -0.7020620140386186,
+          0.18036347483550216
+        ],
+        "refined_integrations": [
+          {
+            "step_H0t": 0.002,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              3.192,
+              11.256
+            ]
+          },
+          {
+            "step_H0t": 0.001,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              3.192,
+              11.244
+            ]
+          },
+          {
+            "step_H0t": 0.0005,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              3.192,
+              11.238
+            ]
+          }
+        ],
+        "approaches_mpc": [
+          0.7594343624413642,
+          0.615263447696373,
+          1.1040328631075964,
+          2.1909621339358316
+        ]
+      }
+    },
+    {
+      "central_mass_1e12": 1.5,
+      "distance_grid_step_mpc": 0.0004999999999999449,
+      "vlos_grid_sigma": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "center_icrs_deg": [
+        0.5604166666666667,
+        45.08888888888889
+      ],
+      "centroid_error_per_coordinate_arcsec": 10,
+      "center_source": "McConnachie et al. 2008 Table 1, https://pure.southwales.ac.uk/files/534792/McConnachie_2008_ApJ_688_1009.pdf",
+      "method": "Post-hoc grid over heliocentric distance and line-of-sight velocity; solve two tangential components so both histories arrive on the same precise observed sky direction from the same past state. Distance step is given separately. Offsets from systemic LOS velocity in standard errors are given separately. Common central and external masses. For any proposed flip re-integrate independently with DOP853 and use three future step sizes.",
+      "distance_grid_mpc": [
+        1.1446699999999999,
+        1.2096699999999927
+      ],
+      "grid_count": 393,
+      "max_offset_arcsec": 7.054144123885749e-10,
+      "distinct_fate_pairs": {
+        "-1,-1": 376,
+        "-1,1": 3,
+        "1,1": 14
+      },
+      "passing_rows": [
+        {
+          "negative_distance_mpc": 1.2016699999999936,
+          "negative_los_kms": -338.59999999999997,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.0829187512494767,
+          "velocity_max_abs_sigma": 0.9999999999999838
+        },
+        {
+          "negative_distance_mpc": 1.2021699999999935,
+          "negative_los_kms": -338.59999999999997,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.0982750781992243,
+          "velocity_max_abs_sigma": 0.9999999999999838
+        },
+        {
+          "negative_distance_mpc": 1.2026699999999935,
+          "negative_los_kms": -338.59999999999997,
+          "negative_label": -1,
+          "positive_label": 1,
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.1136312244511264,
+          "velocity_max_abs_sigma": 0.9999999999999838
+        }
+      ],
+      "witness": {
+        "early_extension_to_a01_peculiar_speed_kms": 572.0726353718643,
+        "early_extension_sampled_approaches_mpc": [
+          0.7369433904809612,
+          0.5244708600590032,
+          0.6699681435944416,
+          1.1508746433066896
+        ],
+        "initial_peculiar_speed_kms": 205.06915737204713,
+        "separation_between_predicted_sky_positions_arcsec": 1.1171413201471756e-06,
+        "negative": {
+          "distance_mpc": 1.2016699999999927,
+          "group_x_mpc": [
+            -0.2769920472331788,
+            0.7398285703615831,
+            -0.20555258525112152
+          ],
+          "group_v_kms": [
+            14.726323104050778,
+            -39.30345584100619,
+            19.486653822993954
+          ],
+          "heliocentric_vlos_kms": -338.59999999999997,
+          "predicted_heliocentric_pm_masyr": [
+            0.02210952603879762,
+            -0.0036616255646267646
+          ],
+          "sky_offset_arcsec": 1.621549589241372e-10
+        },
+        "positive": {
+          "distance_mpc": 1.212443831186513,
+          "group_x_mpc": [
+            -0.2811661056077316,
+            0.749253218925382,
+            -0.20868765695211133
+          ],
+          "group_v_kms": [
+            14.235560871188992,
+            -38.108260157336765,
+            19.131588999356428
+          ],
+          "heliocentric_vlos_kms": -337.26102197789714,
+          "predicted_heliocentric_pm_masyr": [
+            0.02190579931524111,
+            -0.003624143193687612
+          ],
+          "sky_offset_arcsec": 1.1172252962720947e-06
+        },
+        "velocity_tangent_group_frame_equatorial_kms": [
+          1.1241708087534583,
+          6.808675436227441
+        ],
+        "changed_future_potential_same_current_states": {
+          "mass_1": {
+            "labels": [
+              1,
+              1
+            ],
+            "times_H0t": [
+              8.1,
+              8.148
+            ]
+          },
+          "mass_4": {
+            "labels": [
+              -1,
+              -1
+            ],
+            "times_H0t": [
+              0.516,
+              0.528
+            ]
+          },
+          "half_neighbors": {
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              2.46,
+              10.788
+            ]
+          },
+          "double_neighbors": {
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              3.192,
+              12.36
+            ]
+          }
+        },
+        "smallest_joint_max_pulls": {
+          "distance_source": "INT 2026",
+          "distance_max_abs_sigma": 1.0829187512494767,
+          "velocity_max_abs_sigma": 0.9999999999999838
+        },
+        "common_q_mpc": [
+          -1.3745605816165556,
+          2.9175081938194207,
+          -0.8884527814817552
+        ],
+        "common_P_mpc": [
+          0.441213587916412,
+          -0.7350161432549168,
+          0.193624583391887
+        ],
+        "refined_integrations": [
+          {
+            "step_H0t": 0.002,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              2.616,
+              12.096
+            ]
+          },
+          {
+            "step_H0t": 0.001,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              2.616,
+              12.096
+            ]
+          },
+          {
+            "step_H0t": 0.0005,
+            "labels": [
+              -1,
+              1
+            ],
+            "times_H0t": [
+              2.616,
+              12.09
+            ]
+          }
+        ],
+        "approaches_mpc": [
+          0.8162859627955827,
+          0.6398568087637071,
+          1.1326576008731621,
+          2.2443273578055365
+        ]
+      }
+    },
+    {
+      "central_mass_1e12": 1.7500000000000002,
+      "distance_grid_step_mpc": 0.0004999999999999449,
+      "vlos_grid_sigma": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "center_icrs_deg": [
+        0.5604166666666667,
+        45.08888888888889
+      ],
+      "centroid_error_per_coordinate_arcsec": 10,
+      "center_source": "McConnachie et al. 2008 Table 1, https://pure.southwales.ac.uk/files/534792/McConnachie_2008_ApJ_688_1009.pdf",
+      "method": "Post-hoc grid over heliocentric distance and line-of-sight velocity; solve two tangential components so both histories arrive on the same precise observed sky direction from the same past state. Distance step is given separately. Offsets from systemic LOS velocity in standard errors are given separately. Common central and external masses. For any proposed flip re-integrate independently with DOP853 and use three future step sizes.",
+      "distance_grid_mpc": [
+        1.1446699999999999,
+        1.2096699999999927
+      ],
+      "grid_count": 393,
+      "max_offset_arcsec": 5.807931222575591e-10,
+      "distinct_fate_pairs": {
+        "-1,-1": 393
+      },
+      "passing_rows": [],
+      "witness": null
+    }
+  ],
+  "fixed_measurement_mass_search": {
+    "description": "Exploratory parameter search. Fixed negative-history distance 1.172 Mpc and velocity -337.8 km/s. Vary the common past and future group mass, shooting the two tangential velocities separately at each mass to match the precise sky direction under both histories. Report local escape-to-retention brackets and a tested interior witness; do not interpret test counts or interval width as posterior probabilities. Brackets use RK4 on the past paths and finite future witness tests, not interval arithmetic.",
+    "coarse_mass_1e12": [
+      1.2,
+      1.25,
+      1.3,
+      1.3499999999999999,
+      1.4,
+      1.45,
+      1.5,
+      1.5499999999999998,
+      1.5999999999999999,
+      1.65
+    ],
+    "coarse_labels": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "negative_transition_mass_1e12": [
+      1.36181640625,
+      1.3619140625
+    ],
+    "positive_transition_mass_1e12": [
+      1.3668945312499998,
+      1.3669921875
+    ],
+    "mass_1e12": 1.3644042968749999,
+    "witness": {
+      "early_extension_to_a01_peculiar_speed_kms": 557.4208033339467,
+      "early_extension_sampled_approaches_mpc": [
+        0.7174969607162628,
+        0.505029181571577,
+        0.6513511523423416,
+        1.1315172065819867
+      ],
+      "initial_peculiar_speed_kms": 200.38439286088177,
+      "separation_between_predicted_sky_positions_arcsec": 2.4227406941990008e-06,
+      "negative": {
+        "distance_mpc": 1.1719999999999995,
+        "group_x_mpc": [
+          -0.26549712869098413,
+          0.71387407766224,
+          -0.19691892690557336
+        ],
+        "group_v_kms": [
+          14.516499725540346,
+          -38.58040273938739,
+          19.19041544915482
+        ],
+        "heliocentric_vlos_kms": -337.80000000000007,
+        "predicted_heliocentric_pm_masyr": [
+          0.02265379959726437,
+          -0.003769622376146022
+        ],
+        "sky_offset_arcsec": 1.7629370188266396e-10
+      },
+      "positive": {
+        "distance_mpc": 1.182493881754566,
+        "group_x_mpc": [
+          -0.2695627274845425,
+          0.7230538342307826,
+          -0.19997253625697084
+        ],
+        "group_v_kms": [
+          14.03747870766191,
+          -37.410778291187896,
+          18.845099197581867
+        ],
+        "heliocentric_vlos_kms": -336.4907765645876,
+        "predicted_heliocentric_pm_masyr": [
+          0.022445210363500664,
+          -0.003730913306047442
+        ],
+        "sky_offset_arcsec": 2.422577858195579e-06
+      },
+      "velocity_tangent_group_frame_equatorial_kms": [
+        1.0383634246737563,
+        6.723670113439707
+      ],
+      "changed_future_potential_same_current_states": {
+        "mass_1": {
+          "labels": [
+            1,
+            1
+          ],
+          "times_H0t": [
+            8.232,
+            8.268
+          ]
+        },
+        "mass_4": {
+          "labels": [
+            -1,
+            -1
+          ],
+          "times_H0t": [
+            0.48,
+            0.492
+          ]
+        },
+        "half_neighbors": {
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            2.7600000000000002,
+            10.416
+          ]
+        },
+        "double_neighbors": {
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            3.36,
+            12.24
+          ]
+        }
+      },
+      "smallest_joint_max_pulls": {
+        "distance_source": "INT 2026",
+        "distance_max_abs_sigma": 0.174518707810142,
+        "velocity_max_abs_sigma": 0.506588172765906
+      },
+      "common_q_mpc": [
+        -1.3365843577366514,
+        2.8347495586151314,
+        -0.8619068220362305
+      ],
+      "common_P_mpc": [
+        0.4336752390587665,
+        -0.7174175557807368,
+        0.1864364234012916
+      ],
+      "refined_integrations": [
+        {
+          "step_H0t": 0.002,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            2.7840000000000003,
+            11.568
+          ]
+        },
+        {
+          "step_H0t": 0.001,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            2.7840000000000003,
+            11.568
+          ]
+        },
+        {
+          "step_H0t": 0.0005,
+          "labels": [
+            -1,
+            1
+          ],
+          "times_H0t": [
+            2.778,
+            11.568
+          ]
+        }
+      ],
+      "approaches_mpc": [
+        0.786690528654638,
+        0.6263892879910145,
+        1.1172837147262586,
+        2.216142640055248
+      ]
+    },
+    "tests": [
+      {
+        "mass_1e12": 1.2,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.25,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3499999999999999,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3562499999999997,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3593749999999998,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3609375,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3617187499999999,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.36181640625,
+        "labels": [
+          1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3619140625,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3621093749999997,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3624999999999998,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3644042968749999,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3656249999999999,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3664062499999998,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.366796875,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3668945312499998,
+        "labels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "mass_1e12": 1.3669921875,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.3671875,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.36875,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.375,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.4,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.45,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.5,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.5499999999999998,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.5999999999999999,
+        "labels": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "mass_1e12": 1.65,
+        "labels": [
+          -1,
+          -1
+        ]
+      }
+    ]
+  }
+}

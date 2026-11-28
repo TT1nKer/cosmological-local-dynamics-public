@@ -1,0 +1,103 @@
+{
+  "repository": "https://github.com/c-straub/radVP",
+  "commit": "d748d5c74b0cba221768214a794ba1b9fc18629d",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-pthread",
+    "PIC_LVP.cpp",
+    "PIC_VP.cpp",
+    "PIC_general.cpp",
+    "XV.cpp",
+    "ansatz.cpp",
+    "per_analyzer.cpp",
+    "rad_fct.cpp",
+    "radvp_driver.cpp",
+    "steadystate.cpp",
+    "-o",
+    "radvp_cosmolocal"
+  ],
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "exit_code": 0,
+  "thread_count": 1,
+  "source_hashes": {
+    "PIC_LVP.cpp": {
+      "upstream_sha256": "7b256aaebe757b4bb02ba5948e3e4d5ea4071095dccf7348495ce0620869b91c",
+      "adapted_sha256": "61763a4ab281ac88707ddb6825f02e7968d19b5429589f724a57fac9780ff44e"
+    },
+    "PIC_LVP.h": {
+      "upstream_sha256": "861b97df14e8a0c05e0e85ebf0da3cdf54abf327f2572c706b8d07b1918631bd",
+      "adapted_sha256": "7cfd8488eedab1f8edce5edf99179807d78c08610c4ea719513898a19f0380ed"
+    },
+    "PIC_VP.cpp": {
+      "upstream_sha256": "214dfd672a1aba407fc636c9cea2488426daf2af612a96a01be0da50a63d0564",
+      "adapted_sha256": "d20b649a9e7250eb5d6767efcfea5f07668a7c204411a859ca569f178cdea5e7"
+    },
+    "PIC_VP.h": {
+      "upstream_sha256": "1ce30d3e560468139cf786bcc9d28d3488a4d05d1a85fd069dea788721816857",
+      "adapted_sha256": "1ce30d3e560468139cf786bcc9d28d3488a4d05d1a85fd069dea788721816857"
+    },
+    "PIC_general.cpp": {
+      "upstream_sha256": "e0b4336a444f318f2354c40d88484f2b2bc98e9d5cb8d60f323e0dbcfac926a6",
+      "adapted_sha256": "93c0c2f8860cf438a11da9489f10a602233f1ca64993f33bf6012d4597b936f5"
+    },
+    "PIC_general.h": {
+      "upstream_sha256": "ecd065361fcb4c8edb1ceb3cdb0d1b68457f42627e3f691550da0a653eb94fc8",
+      "adapted_sha256": "e2ecaed154280a564d0b14242fc1d1120599efd2948158ddba777f322aac80cd"
+    },
+    "XV.cpp": {
+      "upstream_sha256": "3eaca24386999b6c5eb8b33ee534f39e7803ad92f266171445511f25ea92bb1a",
+      "adapted_sha256": "3eaca24386999b6c5eb8b33ee534f39e7803ad92f266171445511f25ea92bb1a"
+    },
+    "XV.h": {
+      "upstream_sha256": "d887d7a4847318b3c472ebef2a6c58eed028ed99ba995a02dc22ff6e3fa0b328",
+      "adapted_sha256": "d887d7a4847318b3c472ebef2a6c58eed028ed99ba995a02dc22ff6e3fa0b328"
+    },
+    "ansatz.cpp": {
+      "upstream_sha256": "88b96e2a132f76534574ef139c84a9acf700103b51ff1e18f75dfeb06d8ae3cd",
+      "adapted_sha256": "60d13902baf063a4d1d61abec3c5b7f81bc4d7f9ec7417ec1c9045956e86f5b0"
+    },
+    "ansatz.h": {
+      "upstream_sha256": "8cb5794c8a17350ec17b5b24d23559d050f11e23c9ebf5f9e9d3707629c5b0e7",
+      "adapted_sha256": "921f8767fa778148fedd7679a3aba855c70f493893ffda47f45a74f50fb3bd52"
+    },
+    "lvp_barrier.h": {
+      "upstream_sha256": "51e45ed3420ccd54b8e3ef9c6a7314e1f860e935a0e759147301852aaab43ade",
+      "adapted_sha256": "8caa27897a530c363995d51bcc683de44ed19a55100057ccc4a33b3171fd2705"
+    },
+    "main.cpp": {
+      "upstream_sha256": "5d4fa154162ab25a6cb8da7065b6bb1ee10d9772e690d662ec33ed4a7371df0a",
+      "adapted_sha256": "5d4fa154162ab25a6cb8da7065b6bb1ee10d9772e690d662ec33ed4a7371df0a"
+    },
+    "per_analyzer.cpp": {
+      "upstream_sha256": "cc155c095c264eaeb8e71450c2e32166b3965efea17f9ef20c35b54699952557",
+      "adapted_sha256": "cc155c095c264eaeb8e71450c2e32166b3965efea17f9ef20c35b54699952557"
+    },
+    "per_analyzer.h": {
+      "upstream_sha256": "19efd2a0c7b0143f4bfd41ac3ce9c8c9ab4a4ef5c351578812eed167b37d5a2c",
+      "adapted_sha256": "19efd2a0c7b0143f4bfd41ac3ce9c8c9ab4a4ef5c351578812eed167b37d5a2c"
+    },
+    "rad_fct.cpp": {
+      "upstream_sha256": "e5f24975351d3a11c2fa5ab076e91da4a941a3aba408391b418110e5f02cd1bb",
+      "adapted_sha256": "91d632fb77f103522445b6a490e564233ba975914db071e6afc7c56240745c8c"
+    },
+    "rad_fct.h": {
+      "upstream_sha256": "304cc3bed26cc3bbd17f285f3db7187597687fbddfa8b0f4be583b9fad4b0b94",
+      "adapted_sha256": "3e0ed3e95770a112c08fce1f5e83643d1987949e5c2e692e8a697d7a533301a0"
+    },
+    "steadystate.cpp": {
+      "upstream_sha256": "d1e8dc6a20632b881cb61f9f552154cb5a89f62e0fd5c0152286571bc2c6313f",
+      "adapted_sha256": "d1e8dc6a20632b881cb61f9f552154cb5a89f62e0fd5c0152286571bc2c6313f"
+    },
+    "steadystate.h": {
+      "upstream_sha256": "ac11d812dc1aae3feea77c07b70301947c984e98049e1c816b13ad9da61c1d07",
+      "adapted_sha256": "ac11d812dc1aae3feea77c07b70301947c984e98049e1c816b13ad9da61c1d07"
+    },
+    "vp_barrier.h": {
+      "upstream_sha256": "be097d961beb5be10f88bce437409f8d05676ff6078652370c182aec660d8c28",
+      "adapted_sha256": "6c0818db8abe3e08b4f10ec1b26a22d3fa8350cad3a8a147ed518e11e4004efd"
+    }
+  },
+  "scope": "Author force deposition and RK4; explicit constant-alpha force addition and observer hooks. Alpha=0 recovers the upstream force. Lower particle counts than published experiments; not a reproduction of their claimed precision."
+}

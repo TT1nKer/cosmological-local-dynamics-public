@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmolocal-research"
+version = "0.1.0"
+description = "Reproducible experiments on future orbital confinement in evolving cosmological tides"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "scipy>=1.13", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "sympy>=1.12"]
+validation = ["python-flint>=0.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

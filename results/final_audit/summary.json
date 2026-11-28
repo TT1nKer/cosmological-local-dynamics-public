@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-06",
+  "counts": {
+    "uncertainty": 30131,
+    "companion": 9038,
+    "coupled": 8634,
+    "recession": 4941,
+    "dense_search_gains": 12
+  },
+  "validated_total": 52756,
+  "failures": [],
+  "additional_radau_cases": 11,
+  "exit_cases": 8,
+  "exit_disagreements": 0,
+  "max_exit_time_difference": 4.6458259461701346e-10,
+  "max_radial_extremum_difference": 2.1738428279682864e-09,
+  "max_new_work_error": 1.9051427102567686e-13,
+  "seconds": 69.50309778699011,
+  "reason": "Revalidate after explicit custom-envelope guards and threshold-crossing checks; cover actual exit events absent from the first 18 selections"
+}

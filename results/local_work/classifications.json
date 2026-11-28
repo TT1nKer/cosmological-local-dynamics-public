@@ -1,0 +1,20 @@
+[
+  {
+    "name": "main_4.2",
+    "radial_cells": 1024,
+    "certified_count": 1196,
+    "total": 2907
+  },
+  {
+    "name": "main_4.2",
+    "radial_cells": 2048,
+    "certified_count": 1196,
+    "total": 2907
+  },
+  {
+    "name": "matched_2.6",
+    "radial_cells": 2048,
+    "certified_count": 1255,
+    "total": 2907
+  }
+]

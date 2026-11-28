@@ -1,0 +1,12 @@
+exec(open('tmp/warm_extension/cold_probe_angle.py').read().split('for n in range')[0])
+for n in range(N+1):
+ e=np.max(.005*kernel[:,n]+.0005/r**3*(1-np.cos(w*n*dt))/w**2+dt*np.sum(kernel[:,1:n+1]*forcing[:,n-1::-1],axis=1)) if n else 0.
+ E[n]=e
+ if e>.149:
+  print('fail',n*dt,e);break
+ lo=np.maximum(r-D-e,.35-e)
+ H=lambda xx:-3*j/xx**4+2*m/xx**3+1-L/xx**2
+ A=np.maximum(abs(H(r-D)+w*w),abs(H(r+D)+w*w))
+ B=12*j/lo**5-6*m/lo**4+4*L/lo**3+6*L*e/lo**4
+ forcing[:,n]=A*e+B*e**2/2+L*e/lo**2+3*.0005*(D+e)/lo**4
+ if n%100==0:print(n*dt,e)

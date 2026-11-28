@@ -1,0 +1,12 @@
+{
+  "gross_loss_at_half_radius": 0.4330127018922193,
+  "gross_work_per_period": 1.5707963267948966,
+  "consistent_path_log_slope_last_four": -0.24643092536464653,
+  "iid_poisson_comparison": {
+    "groups": 84,
+    "min_n": 4096,
+    "max_delta_theta": 0.02,
+    "rmse_as_fraction_of_gross": 0.0014756687737169248,
+    "max_absolute_error_as_fraction_of_gross": 0.00452912066035558
+  }
+}

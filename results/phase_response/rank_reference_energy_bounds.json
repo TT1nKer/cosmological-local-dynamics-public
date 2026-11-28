@@ -1,0 +1,23 @@
+{
+  "certified_reference_energy_bound": true,
+  "certified_source": false,
+  "scope": "Mass-normalized L2 bounds for sufficiently regular energy-conserving full-rank reference solutions; not L-infinity or physical-source bounds.",
+  "model": {
+    "core_mass": "0.5",
+    "shell_mass": "0.5",
+    "core_radius": "0.2",
+    "inner": "0.35",
+    "width": "0.1",
+    "alpha": "1",
+    "kick": ".015"
+  },
+  "radial_width": ".005",
+  "angular_width": ".0005",
+  "cells": 256,
+  "precision_bits": 128,
+  "initial_energy_upper": 4.930404670537235e-06,
+  "forcing_square_shift_upper": 1.1292937049248512e-07,
+  "quadratic_coefficient_lower": 0.9337867681744884,
+  "reference_rms_displacement_upper": 0.005343508022726163,
+  "reference_rms_velocity_upper": 0.01283278205290252
+}

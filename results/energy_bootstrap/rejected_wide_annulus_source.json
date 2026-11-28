@@ -1,0 +1,24 @@
+{
+  "model": {
+    "core_mass": "0.5",
+    "shell_mass": "0.5",
+    "core_radius": "0.2",
+    "inner": "0.35",
+    "width": "0.1",
+    "alpha": "1",
+    "kick": ".015"
+  },
+  "horizon": "2.4",
+  "radial_width": ".005",
+  "angular_width": ".0005",
+  "inner_boundary": ".25",
+  "outer_boundary": ".9",
+  "s_cells": 1024,
+  "q_cells": 1024,
+  "precision_bits": 128,
+  "certified_source": false,
+  "scope": "Finite-time physical warm continuum; radial stream folds permitted. No numerical reference enters the certificate.",
+  "reason": "positive_energy_coefficient_not_verified",
+  "failed_label_cell": 0,
+  "name": "rejected_wide_annulus"
+}

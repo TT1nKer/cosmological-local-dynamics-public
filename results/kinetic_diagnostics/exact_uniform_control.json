@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "time": 0.0,
+      "erosion_from_origin": 0.0,
+      "variation_candidate_mass": 1.0,
+      "coherent_candidate_mass": 1.0
+    },
+    {
+      "time": 0.5,
+      "erosion_from_origin": 0.6052102799715302,
+      "variation_candidate_mass": 0.6826171875,
+      "coherent_candidate_mass": 1.0
+    },
+    {
+      "time": 1.0,
+      "erosion_from_origin": 0.6249999999999998,
+      "variation_candidate_mass": 0.6458740234375,
+      "coherent_candidate_mass": 1.0
+    },
+    {
+      "time": 2.0,
+      "erosion_from_origin": 1.2710241981530224,
+      "variation_candidate_mass": 0.032623291015625,
+      "coherent_candidate_mass": 1.0
+    },
+    {
+      "time": 4.0,
+      "erosion_from_origin": 2.53985368185396,
+      "variation_candidate_mass": 0.0,
+      "coherent_candidate_mass": 1.0
+    }
+  ],
+  "turning_times": [
+    0.6129182031095325,
+    1.5987558444891095,
+    2.584593485868687,
+    3.570431127248265
+  ],
+  "scope": "Exact uniform-ball source formulas, evaluated with high-accuracy numerical scale extrema. No particle-deposited field or time-sampled variation; old-condition coverage uses the same 80 inner barriers as the kinetic diagnostic. Exact coherent amplitudes remain below one for all sampled states."
+}

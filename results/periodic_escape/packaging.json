@@ -1,0 +1,19 @@
+{
+  "artifact_hashes_and_sizes_verified_before_this_note": 813,
+  "receipt_hashes_compared": 415,
+  "receipt_hashes_matching_current_files": 414,
+  "historical_receipt_exception": {
+    "receipt": "results/warm_volterra/execution_first_receipt.json",
+    "path": "scripts/run_warm_volterra.py",
+    "explanation": "Preserved first execution precedes a runner-output ownership fix. The warm_volterra validation_notes.json already records the fix and an identical-scientific-output rerun. Current execution_receipt.json matches; no file from that study was changed by this work."
+  },
+  "current_study_audit_checks": 222,
+  "complete_test_count": 159,
+  "byte_identical_regenerations": [
+    "point_128.json",
+    "box_4096.json",
+    "small_amplitude_128.json"
+  ],
+  "figure_visual_check": "PNG inspected; labels and legends legible without clipping; SVG parses.",
+  "new_report_links_checked": true
+}
