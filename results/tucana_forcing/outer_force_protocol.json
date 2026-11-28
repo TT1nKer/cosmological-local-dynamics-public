@@ -1,0 +1,7 @@
+{
+  "question": "Could unlimited external forces confined near M31 supply the Tucana passage, or must a definite fraction be delivered while the two objects are already very far apart?",
+  "known_before_this_calculation": "The 300 kpc thresholds, standard-background totals, 3D witnesses and all three FIRE samples have been examined. No force floor at 600–1040 kpc has yet been computed for Tucana.",
+  "derivation": "Replace the aperture plane by any intermediate plane d between the aperture and the observed X. Before first contact of that plane every trajectory has physical separation >= d. The same ordered comparison bounds the cumulative helpful forcing restricted to separations >= d. Floors at different d are nested and must not be added.",
+  "prediction": "At the HST central geometry, in 11 Gyr both conventional flat matter–Lambda backgrounds with the 3e12 solar-mass, c=7.8 NFW reference require more than 50 km/s of helpful external impulse while the dwarf is at least 1000 kpc from M31. A stronger force confined entirely inside that radius cannot replace a positive exterior requirement.",
+  "checks": "Publish radii 300,600,800,900,1000,1025 and 1040 kpc, the static and rolling controls, the positive solid angle/distance error effects (give zero to an ineligible sightline), and a separate physical-coordinate Cartesian shooting check at the 1000 kpc boundary. Distinguish a conditional floor on acceleration at the dwarf–M31 separation from a claim about where a putative perturber is located."
+}
