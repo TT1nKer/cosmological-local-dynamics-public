@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "6ece21ad8ae592e2feb64098e91e21d25fef4abfec69f11cfc952716d9e6bb37",
-    "bytes": 33385
+    "sha256": "7313501524a6d7e85aba1f82e5fabd5f198289cc37b92553bfbad96d2d555058",
+    "bytes": 35200
   },
   "docs/classical_comparison.md": {
     "sha256": "7a40f4d432f9f050f3388f8b733559188d10cc5fee028a51956de8d5adbe9cf2",
@@ -108,8 +108,8 @@
     "bytes": 19718
   },
   "docs/opportunities.md": {
-    "sha256": "ddab865e2c3507de0f48d8dba1c12e89a154fb4a980342f0cb8e6abbfbdfe903",
-    "bytes": 31451
+    "sha256": "63e830a2dcf2315d9b732e6f419e64d766caa83dba6c82e136a97b4195f0b580",
+    "bytes": 32261
   },
   "docs/outreach/radvp_impact_inputs.md": {
     "sha256": "06d4a64188e39e45f0f5281e5910a812e0716372698ffbb23742b2eec238f0f7",
@@ -148,12 +148,16 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "1b9090998e48868f04aeb9be546f658dd1224925041b228433637f42e25d40e3",
-    "bytes": 118846
+    "sha256": "3a6a2c16670ffb48940528ef1d786641d2d7b1b24fc1a3fe24ea4da5b7fbc2be",
+    "bytes": 121460
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
     "bytes": 23158
+  },
+  "docs/tucana_forcing.md": {
+    "sha256": "5ecdb69e2db05a63145a1ceae305406a717186ab48b284290828773a99dc4d9a",
+    "bytes": 27073
   },
   "docs/tucana_passage.md": {
     "sha256": "703f91fa65723c7191fb2bc5fe3e2d3daf297b1740e80621277c55cd329fc1dc",
@@ -391,6 +395,10 @@
     "sha256": "91f601b2d892916c541e484cf6699785e8101ba74dcbc8e482587dd0bec44077",
     "bytes": 80303
   },
+  "figures/tucana_forcing.png": {
+    "sha256": "6776ada9fbad88cf7c1f36b63d01bb1af2d7c0b0c9185264b4ec77ce4e60f533",
+    "bytes": 158053
+  },
   "figures/tucana_passage.png": {
     "sha256": "d563e581a6c080bf88b7448a004b936bc3cba4d57998cedb0054cb0b9a537912",
     "bytes": 76071
@@ -468,8 +476,8 @@
     "bytes": 15249
   },
   "references/related_work.md": {
-    "sha256": "ac8afb1be5848abef54404292788f6b49d1e449612b3397640951165afa69f89",
-    "bytes": 42297
+    "sha256": "f6d7edd46213c36455efa455d66e2df509d3e6e3f0fd77e698397df059afce8e",
+    "bytes": 43996
   },
   "references/source_manifest.json": {
     "sha256": "f462bc408a7094028bbdef0ad1696d4c48a6b5eb6164e3253faa00c943118cd9",
@@ -2779,6 +2787,98 @@
     "sha256": "960f3d9fe46a7c3cb80c0761733b9adc499553ba3cf3883adf33a5a643c49f74",
     "bytes": 702
   },
+  "results/tucana_forcing/RomulusRemus/fire_checks.json": {
+    "sha256": "df30d5a607bf3bef2f73714d5802d67fdba8aa214aec003229d1762e31062746",
+    "bytes": 234419
+  },
+  "results/tucana_forcing/RomulusRemus/fire_selection.json": {
+    "sha256": "41418d6bdc84cfbcac40367a22b43fe9dbc0c1e1909ccec6cbf754cab46a938b",
+    "bytes": 61159
+  },
+  "results/tucana_forcing/RomulusRemus/fire_tracks.npz": {
+    "sha256": "e48f05bd56218e95f6a2047217a6371c69ad34469125fdb9c24d804dc4067d90",
+    "bytes": 1002326
+  },
+  "results/tucana_forcing/ThelmaLouise/fire_checks.json": {
+    "sha256": "4d97b3cc031c5f0fded39fdcaa9118c6548c46a4487743837739d8d6835ccf4f",
+    "bytes": 282390
+  },
+  "results/tucana_forcing/ThelmaLouise/fire_selection.json": {
+    "sha256": "d037abb08b9b4897f70d672703a40aa00745b1f7e80a988d332740579d3b709d",
+    "bytes": 73441
+  },
+  "results/tucana_forcing/ThelmaLouise/fire_tracks.npz": {
+    "sha256": "6e0ab27238e08b699c6037372d7c98eb611844d2a96c707959e7548273b77fa4",
+    "bytes": 1199447
+  },
+  "results/tucana_forcing/blind_prediction.json": {
+    "sha256": "7f9d35874bff9cb24ada5fc94c81c7e596c262a3be3142ce0802631eb54e7aab",
+    "bytes": 747
+  },
+  "results/tucana_forcing/directional_errors.json": {
+    "sha256": "d540d29775703d64247bdf05222dcf0b53801bdf823e3d639ffbbc6e1732b62f",
+    "bytes": 2339
+  },
+  "results/tucana_forcing/fire_checks.json": {
+    "sha256": "8cb1a8e1ffbb52fab679fb4b1042cf8a5a11d67a0747b7c8873f8d15289c0d85",
+    "bytes": 197148
+  },
+  "results/tucana_forcing/fire_holdout_protocol.json": {
+    "sha256": "7d18766631ddbad725a36cea97805e171dd4459f8ffc8c45473b0ba5a688ba31",
+    "bytes": 2099
+  },
+  "results/tucana_forcing/fire_holdout_scores.json": {
+    "sha256": "b7ff264685acbc94405b81b22fbd42bcb71d1331f8aa0dd4513287a2ac15f520",
+    "bytes": 9297
+  },
+  "results/tucana_forcing/fire_protocol.json": {
+    "sha256": "8382598a797e61faff96b3f9828c71add582c99e043a5be5d17438a0c95f7bdf",
+    "bytes": 1818
+  },
+  "results/tucana_forcing/fire_selection.json": {
+    "sha256": "68f427f9c52e468aea4bb66b674dde888dcacba312d4de1572f07da8016178c1",
+    "bytes": 51314
+  },
+  "results/tucana_forcing/fire_tracks.npz": {
+    "sha256": "6e4a2e2c961706615e350cda0686d1effe08a715e433f64c3ca9578c31ebd74a",
+    "bytes": 851112
+  },
+  "results/tucana_forcing/full_velocity.json": {
+    "sha256": "6020bdd66236552581707835088369773aef60ed09e4ffffba1bfed632502e1c",
+    "bytes": 3169
+  },
+  "results/tucana_forcing/moving_sources.json": {
+    "sha256": "99cc8ee2c40847e83ac5f01b610b2377ee40494e5a7ae69b7ebae493f1b62a19",
+    "bytes": 77382
+  },
+  "results/tucana_forcing/outer_force_protocol.json": {
+    "sha256": "70a8efc965990cbdc33bcbbe74eabbde8a854a51dd94a5d1965d5cbcbda63c8d",
+    "bytes": 1526
+  },
+  "results/tucana_forcing/outer_radius_costs.json": {
+    "sha256": "39a462d8a46c0c0edd652a88ba2e0df2fdaa79723ff890686110e8eed0b5b0da",
+    "bytes": 10715
+  },
+  "results/tucana_forcing/passage_witnesses.json": {
+    "sha256": "aaa8eb45136bde75deae0b823a7c48ea0934fd6f1e8745fc85fca0dbabfd6822",
+    "bytes": 8673
+  },
+  "results/tucana_forcing/protocol.json": {
+    "sha256": "5fa71b31fc18c4c123f54f2cb122a9c08e39d7da784a6e84117ee50203bd979b",
+    "bytes": 3228
+  },
+  "results/tucana_forcing/standard_backgrounds.json": {
+    "sha256": "8a1fcd6a7fe9a5601b1276fb01c1b76203f53d245da7523eca48d6b9f52c204f",
+    "bytes": 1962
+  },
+  "results/tucana_forcing/thresholds.json": {
+    "sha256": "637cbfd6be50b26c3807d1b9aa5013bb472a9a43d20a1dbdb33132f4b597aafe",
+    "bytes": 100298
+  },
+  "results/tucana_forcing/validation.json": {
+    "sha256": "c7c31c7efc2ffe52559b20902f707f7a60dbf44d8b69a453504bc66cea9a3db8",
+    "bytes": 1255
+  },
   "results/tucana_passage/bounds.json": {
     "sha256": "088d8d6146ce5cacde2c20c0d5e78263b370e5ca079b87863bbb484a181f76cc",
     "bytes": 29535
@@ -3359,6 +3459,18 @@
     "sha256": "011710975848b936e23faf1ffd6dd1c3bc1f8939dfa93d2d0da1827c4df34b5a",
     "bytes": 10335
   },
+  "scripts/check_fire_passage_forcing.py": {
+    "sha256": "e8547bb7963241e8e0d454214641ddd657163e4f75ffbebc3305c2c90dcf208d",
+    "bytes": 6414
+  },
+  "scripts/check_forcing_errors.py": {
+    "sha256": "d3432d091b2402fd29300f3b603e25cab61d19206d5a40634af50873b0b9e360",
+    "bytes": 3323
+  },
+  "scripts/check_full_velocity_forcing.py": {
+    "sha256": "d752b1016923cd03e5615084ec2e0a00b067c52661d10c0aabd8914267d267a1",
+    "bytes": 3995
+  },
   "scripts/check_group_flow_3d.py": {
     "sha256": "7e1289a3f6f8d0e2b2e52ee726fe8ba67b6e950b5ab7a3c864d042f7d641b025",
     "bytes": 14610
@@ -3383,9 +3495,17 @@
     "sha256": "137943dd364a648cc57917d37d33fe68465bb8a3c5c2888e970618868695fb1b",
     "bytes": 3075
   },
+  "scripts/check_outer_passage_forcing.py": {
+    "sha256": "15d345d7afad1c5659f1a8b17cca5cbd26e6b09a2ab58cd7676f740e1eaf3625",
+    "bytes": 4793
+  },
   "scripts/check_pal5_epicycles.py": {
     "sha256": "7a0d80926b05e7dbe546651d9ea3aad9ee358e40801dfdcdfbcc43ee0618c157",
     "bytes": 2870
+  },
+  "scripts/check_passage_forcing.py": {
+    "sha256": "f9e0ffe6c06d79eb217adf941c547f59f116ace2278125760ad1b7b802fbc04e",
+    "bytes": 7477
   },
   "scripts/check_periodic_escape.py": {
     "sha256": "40437e2eaa1e4fe8c806131ad08f1e3df6f35154f726a94e9a19f43c2d5884bb",
@@ -3398,6 +3518,10 @@
   "scripts/check_reversal_design.py": {
     "sha256": "d368bdd268b2a619b56cb2f3b02a306f08b0adabc0b8bdb75ea480d25d2a6752",
     "bytes": 2516
+  },
+  "scripts/check_standard_background_forcing.py": {
+    "sha256": "a5b3c6b23ee65a98e3192f7e2ae5d8a8bf23df77fad4cc499d6cd00fbcb6cb9d",
+    "bytes": 1323
   },
   "scripts/check_symbolic.py": {
     "sha256": "514ee569804e29cc3ca3fc67af101136918a6e3f7c74c53c0e0b0dbfe5e8e763",
@@ -3414,6 +3538,10 @@
   "scripts/condition_escape_edge_histories.py": {
     "sha256": "79ee2ec588392fbb2047ba01e8be69a041f9ce6ba7e9352923e6323588ce45f7",
     "bytes": 14451
+  },
+  "scripts/construct_forced_passage.py": {
+    "sha256": "bedc6b5804de8eb305f7b495caf945c27d30f0106cab7d78638f8cf639e892b3",
+    "bytes": 5351
   },
   "scripts/design_escape_reversal.py": {
     "sha256": "f6b764de276f5197fa0fe5c544588091fea1495146f5512d73d9d0f30ec372ff",
@@ -3451,9 +3579,17 @@
     "sha256": "08e5972c33944bfe148ea49652450485c8bc785280575553a3b738127840f286",
     "bytes": 997
   },
+  "scripts/fetch_fire_passage_tracks.py": {
+    "sha256": "c35ded945334701072d08c71f5a399ae8fd1197ca9ea569fb19ed3ec387c870e",
+    "bytes": 6195
+  },
   "scripts/find_edge_conditional_pair.py": {
     "sha256": "935ac6f3f9c195b5a4a0981ccfb2372302e19def2680a03fe640ce051b1d9bb0",
     "bytes": 10791
+  },
+  "scripts/fire_tree_reader.py": {
+    "sha256": "3b76f0c92f7e82cd55d439b6d9a26ea29b1a2097b86ed250061ac2d21c01251d",
+    "bytes": 3220
   },
   "scripts/fit_expansion_geometry.py": {
     "sha256": "56c17d065e4bad46a8d81f208b9192f05bb881839ab5cac2d11261ac712517d9",
@@ -3487,13 +3623,25 @@
     "sha256": "39b632f5f1fc1e98558d55efa65d0a8d1140fed07fa2503c663d77f42cb559cb",
     "bytes": 4398
   },
+  "scripts/measure_external_forces.py": {
+    "sha256": "ad1f5c15cddfdd5e5d0944c54a152831813f3d3469f6620b04f0a79a3e3bdca5",
+    "bytes": 6097
+  },
   "scripts/measure_pal5_stream.py": {
     "sha256": "d6ff44712a2d8710abbfb8f5472823a1cbd20094eb90c8af593ebdd32c1f54dc",
     "bytes": 3472
   },
+  "scripts/measure_passage_forcing.py": {
+    "sha256": "e5ed82732aa080c3f8e5b9f4c06173711b20681e158374d21ba11326bce3e9fd",
+    "bytes": 5552
+  },
   "scripts/pal5_catalogs.py": {
     "sha256": "b9614a7bc83fc149883742284664b23a859ea6f54db13964a7572635520c1591",
     "bytes": 7601
+  },
+  "scripts/passage_forcing.py": {
+    "sha256": "a1f192b78dced72915f35556f6175ac7007b8f1e2d219865a1f5f2619389cd1e",
+    "bytes": 8843
   },
   "scripts/plot_cosmological_history_pair.py": {
     "sha256": "f780309371b7fc48868f7892ac32b65ebd695557f90c58e5362edd3d998b5849",
@@ -3526,6 +3674,10 @@
   "scripts/plot_pal5_observations.py": {
     "sha256": "424851729ab29d6df78db567b8e2d3ca4d0b5538d6a74b357d3145fd38fb7de7",
     "bytes": 3532
+  },
+  "scripts/plot_passage_forcing.py": {
+    "sha256": "038e2627067fd8bf884d3915970634a162aefe28b85765fdfa8abe0c223463ca",
+    "bytes": 3213
   },
   "scripts/plot_periodic_escape.py": {
     "sha256": "086f82392a249bc2971f509aa94547bb5ce584e2eb49049e75757ebd902b5494",
@@ -3742,6 +3894,10 @@
   "scripts/simulate_escape_counts.cpp": {
     "sha256": "71b8bdd2211314e7dce913a478c491bc99cf518580b3a17fb9cc77dba6ea41b0",
     "bytes": 3189
+  },
+  "scripts/summarize_fire_holdout.py": {
+    "sha256": "021c91793daa6ec2aa43a3bd4b085c169279750228cc29420a04c8ab5a2183eb",
+    "bytes": 2759
   },
   "scripts/summarize_warm_escape_windows.py": {
     "sha256": "fdddc730df273cc2b4ef8e253f5f9a139bb39303d4306e83bdfc29aa7e8aaaaf",
@@ -3990,6 +4146,10 @@
   "tests/test_pal5_observations.py": {
     "sha256": "36e75e9228f85c6d911da8891700ac1cdfd6a6450bb86029c3777c76257518f4",
     "bytes": 2519
+  },
+  "tests/test_passage_forcing.py": {
+    "sha256": "482da07920a978cd46852c73b6e4d7fa9d1723ed7f1520c897617f30472f2d3e",
+    "bytes": 6444
   },
   "tests/test_periodic_escape.py": {
     "sha256": "019d0e6e38377c2e8602c0b0606cc79d4237869b4d6965da022163982db73cef",

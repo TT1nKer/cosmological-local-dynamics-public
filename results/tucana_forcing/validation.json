@@ -1,0 +1,50 @@
+{
+  "blind": {
+    "prediction_commit": "e2b7f9b",
+    "observed_threshold_kms": 264.53528453100074,
+    "observed_minus_predicted_kms": -1.3875478543923236e-10,
+    "trials": [
+      {
+        "kick_kms": 263.0352845311395,
+        "entered": false,
+        "last_radius_kpc": 288.96549806664444,
+        "final_or_hit_lookback_gyr": 8.5
+      },
+      {
+        "kick_kms": 266.0352845311395,
+        "entered": true,
+        "last_radius_kpc": 275.00000000000017,
+        "final_or_hit_lookback_gyr": 8.460095087786819
+      }
+    ]
+  },
+  "analytic": {
+    "free_error_kms": 0.0,
+    "kepler_zero_apocenter_speed_kms": -1.385306050104494e-10
+  },
+  "cancellation": {
+    "units": "time in kpc/(km/s), distance in kpc",
+    "required_kms": 76.66666666666667,
+    "signed_unweighted_net_kms": 0.0,
+    "first_crossing_useful_order": 4.75,
+    "positions_useful_order_kpc": [
+      1000.0,
+      960.0,
+      330.0,
+      250.0
+    ],
+    "positions_reversed_order_kpc": [
+      1000.0,
+      960.0,
+      1350.0,
+      1270.0
+    ],
+    "maximum_weighted_kms": 127.5
+  },
+  "arbitrary_3d": {
+    "paths": 64,
+    "smallest_margin_kms": 48.00595373224468,
+    "largest_number_of_radial_reversals": 11,
+    "paths_with_at_least_three_reversals": 53
+  }
+}

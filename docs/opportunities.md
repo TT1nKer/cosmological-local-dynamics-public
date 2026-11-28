@@ -471,3 +471,7 @@ specialized Newtonian guarantee is original and useful. The current status is
 research prototype / candidate methods theorem, not confirmed discovery or
 submission-ready original paper. See the latest assessment for exact scopes
 and reproducible evidence.
+
+## 2026-11-28 — Inverting a proposed encounter
+
+The signed force bound and the nominal 11 Gyr impulse bracket are candidates for a short methods paper. The NGC 3109 minimum-kick precedent narrows the originality claim to arbitrary time-dependent differential forces, an observable finite-aperture constraint and its application. The two held-out FIRE forecasts both failed, and three Local Group pairs give little leverage on a rare object's origin. A genuinely new next test would match distances to both primaries before inspecting independent hydrodynamical volumes, require luminous tracers, and measure the matter forces directly. This would distinguish a nearby companion's physical pull from the residual induced by a reference halo. [Evidence, limitations and published protocol](tucana_forcing.md)

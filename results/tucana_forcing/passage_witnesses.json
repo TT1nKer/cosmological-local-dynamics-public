@@ -1,0 +1,302 @@
+[
+  {
+    "background": "static",
+    "halo": "nfw",
+    "deadline_gyr": 6.0,
+    "launch_lookback_gyr": 6.0,
+    "impulse_limit_terminal_kick_kms": 237.53253565311297,
+    "smooth_impulse_kms": 238.71990426543687,
+    "weighted_positive_impulse_kms": 238.71990426543684,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 7499.606975059552,
+    "aperture_crossing_lookback_gyr": 5.995672266196991,
+    "launch_xy_vxy": [
+      178.26299027920203,
+      -240.04854987422257,
+      325.93476542525866,
+      -39.25570543139108
+    ],
+    "present_xy_vxy": [
+      1323.2498010806341,
+      -2.969007419979442e-11,
+      -74.87525452365284,
+      199.7396448601733
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 4.032323222767519e-11,
+    "sightline_error_kms": -5.400124791776761e-13
+  },
+  {
+    "background": "static",
+    "halo": "nfw",
+    "deadline_gyr": 11.0,
+    "launch_lookback_gyr": 11.0,
+    "impulse_limit_terminal_kick_kms": 151.73295675642257,
+    "smooth_impulse_kms": 152.2298704000392,
+    "weighted_positive_impulse_kms": 152.2298704000392,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 4782.4424250568945,
+    "aperture_crossing_lookback_gyr": 10.994992929102143,
+    "launch_xy_vxy": [
+      82.33378657905673,
+      -287.4406853379569,
+      282.7993737740349,
+      -122.0120909038817
+    ],
+    "present_xy_vxy": [
+      1323.249801080657,
+      -4.889977311961502e-12,
+      -115.77285154830521,
+      147.0748320643935
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 6.524962887421347e-12,
+    "sightline_error_kms": -1.7053025658242404e-13
+  },
+  {
+    "background": "rolling_minus",
+    "halo": "nfw",
+    "deadline_gyr": 6.0,
+    "launch_lookback_gyr": 6.0,
+    "impulse_limit_terminal_kick_kms": 242.72476564630483,
+    "smooth_impulse_kms": 243.9665370375673,
+    "weighted_positive_impulse_kms": 243.53014307125468,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 7664.434804789636,
+    "aperture_crossing_lookback_gyr": 5.995608702236974,
+    "launch_xy_vxy": [
+      176.0834921411683,
+      -241.65182348861165,
+      323.6392653778288,
+      -39.5590193501705
+    ],
+    "present_xy_vxy": [
+      1323.2498010806096,
+      -3.171906113899544e-11,
+      -72.39975581261392,
+      202.92740369390856
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 6.077506601990751e-11,
+    "sightline_error_kms": 1.1738165994756855e-11
+  },
+  {
+    "background": "rolling_minus",
+    "halo": "nfw",
+    "deadline_gyr": 11.0,
+    "launch_lookback_gyr": 11.0,
+    "impulse_limit_terminal_kick_kms": 157.54759534705676,
+    "smooth_impulse_kms": 158.08931280902763,
+    "weighted_positive_impulse_kms": 157.80653131331067,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 4966.522237319,
+    "aperture_crossing_lookback_gyr": 10.995166186601127,
+    "launch_xy_vxy": [
+      73.12274019308553,
+      -289.920790676789,
+      288.17343412054566,
+      -135.81263823142325
+    ],
+    "present_xy_vxy": [
+      1323.2498010808283,
+      -1.2689077566463425e-10,
+      -111.60871338813939,
+      152.4370922609233
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 2.096528114045009e-10,
+    "sightline_error_kms": -2.8478552849264815e-11
+  },
+  {
+    "background": "rolling_plus",
+    "halo": "nfw",
+    "deadline_gyr": 6.0,
+    "launch_lookback_gyr": 6.0,
+    "impulse_limit_terminal_kick_kms": 242.8054405907585,
+    "smooth_impulse_kms": 244.0480512831713,
+    "weighted_positive_impulse_kms": 243.61151150864504,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 7666.99565034116,
+    "aperture_crossing_lookback_gyr": 5.99560965468636,
+    "launch_xy_vxy": [
+      176.04290457000735,
+      -241.68139305820648,
+      323.66123265690555,
+      -39.6526588009815
+    ],
+    "present_xy_vxy": [
+      1323.249801080606,
+      -3.042665265699884e-11,
+      -72.36130199744674,
+      202.97692159042467
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 6.327495753629132e-11,
+    "sightline_error_kms": 1.4154011296341196e-11
+  },
+  {
+    "background": "rolling_plus",
+    "halo": "nfw",
+    "deadline_gyr": 11.0,
+    "launch_lookback_gyr": 11.0,
+    "impulse_limit_terminal_kick_kms": 157.5467561448571,
+    "smooth_impulse_kms": 158.08851226817998,
+    "weighted_positive_impulse_kms": 157.8057322044266,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 4966.497087586541,
+    "aperture_crossing_lookback_gyr": 10.995165844215999,
+    "launch_xy_vxy": [
+      73.2355553225349,
+      -289.89231351762317,
+      288.22275165036615,
+      -135.68658868818616
+    ],
+    "present_xy_vxy": [
+      1323.2498010811896,
+      3.1535551947570184e-11,
+      -111.60909259370757,
+      152.43660394833037
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 5.291296263879883e-10,
+    "sightline_error_kms": -3.4924596548080444e-10
+  },
+  {
+    "background": "lcdm70",
+    "halo": "nfw",
+    "deadline_gyr": 6.0,
+    "launch_lookback_gyr": 6.0,
+    "impulse_limit_terminal_kick_kms": 243.04850497308428,
+    "smooth_impulse_kms": 244.2936739341113,
+    "weighted_positive_impulse_kms": 243.85670582860973,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 7674.712113498643,
+    "aperture_crossing_lookback_gyr": 5.995604175717475,
+    "launch_xy_vxy": [
+      175.9100543514269,
+      -241.77810649038932,
+      323.47587939545525,
+      -39.60579333014823
+    ],
+    "present_xy_vxy": [
+      1323.2498010806316,
+      -3.232646978177023e-11,
+      -72.24542681536957,
+      203.12613683079988
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 4.3956837401058674e-11,
+    "sightline_error_kms": -3.694822225952521e-13
+  },
+  {
+    "background": "lcdm70",
+    "halo": "nfw",
+    "deadline_gyr": 11.0,
+    "launch_lookback_gyr": 11.0,
+    "impulse_limit_terminal_kick_kms": 158.08283666097304,
+    "smooth_impulse_kms": 158.62475065239076,
+    "weighted_positive_impulse_kms": 158.34101855379814,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 4983.343513270635,
+    "aperture_crossing_lookback_gyr": 10.995356869884207,
+    "launch_xy_vxy": [
+      89.43001592732627,
+      -285.3125869134381,
+      290.3227334688408,
+      -129.6030381676925
+    ],
+    "present_xy_vxy": [
+      1323.2498010806585,
+      -7.524425527094536e-12,
+      -112.74299346866336,
+      150.97645270156463
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 8.084186708190456e-12,
+    "sightline_error_kms": -5.684341886080801e-13
+  },
+  {
+    "background": "lcdm674",
+    "halo": "nfw",
+    "deadline_gyr": 6.0,
+    "launch_lookback_gyr": 6.0,
+    "impulse_limit_terminal_kick_kms": 242.40756603988876,
+    "smooth_impulse_kms": 243.64596335821966,
+    "weighted_positive_impulse_kms": 243.2263222385538,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 7654.363685629907,
+    "aperture_crossing_lookback_gyr": 5.995612964741648,
+    "launch_xy_vxy": [
+      176.204265133622,
+      -241.5637740819601,
+      323.78661062716424,
+      -39.57218230107665
+    ],
+    "present_xy_vxy": [
+      1323.2498010806319,
+      -3.2732671459279444e-11,
+      -72.55099400719408,
+      202.732650657412
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 4.410371076077684e-11,
+    "sightline_error_kms": -6.821210263296962e-13
+  },
+  {
+    "background": "lcdm674",
+    "halo": "nfw",
+    "deadline_gyr": 11.0,
+    "launch_lookback_gyr": 11.0,
+    "impulse_limit_terminal_kick_kms": 157.36759361355683,
+    "smooth_impulse_kms": 157.90773562108424,
+    "weighted_positive_impulse_kms": 157.635764856346,
+    "force_duration_gyr": 0.05,
+    "peak_kms_per_gyr": 4960.817821721976,
+    "aperture_crossing_lookback_gyr": 10.99507179770345,
+    "launch_xy_vxy": [
+      70.90847046850017,
+      -290.47028904144025,
+      286.2078151849511,
+      -134.234868244407
+    ],
+    "present_xy_vxy": [
+      1323.2498010806567,
+      -4.591438340639797e-12,
+      -111.69472986872027,
+      152.3263267838586
+    ],
+    "host_sightline_xy": [
+      -0.7898165784231121,
+      0.6133431115191625
+    ],
+    "positional_error_kpc": 6.624233666575324e-12,
+    "sightline_error_kms": 1.1368683772161603e-13
+  }
+]

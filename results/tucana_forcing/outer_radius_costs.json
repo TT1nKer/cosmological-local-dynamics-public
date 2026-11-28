@@ -1,0 +1,295 @@
+{
+  "deadline_gyr": 11.0,
+  "M200_solar": 3000000000000.0,
+  "concentration": 7.8,
+  "observed_X_kpc": 1045.1246302885918,
+  "observed_B_kms": 181.64665260870288,
+  "registration": "32e533d",
+  "cases": [
+    {
+      "background": "static",
+      "exterior_costs": [
+        {
+          "outer_radius_kpc": 300.0,
+          "central_floor_kms": 121.73844080486343,
+          "independent_p05_kms": 74.27395660925362,
+          "geometric_zero_probability": 1.5590633630811677e-199,
+          "sobol_check_p05_kms": 74.29928186389883
+        },
+        {
+          "outer_radius_kpc": 600.0,
+          "central_floor_kms": 108.80225946941883,
+          "independent_p05_kms": 61.361134564485866,
+          "geometric_zero_probability": 1.16766781268697e-72,
+          "sobol_check_p05_kms": 61.38189598135766
+        },
+        {
+          "outer_radius_kpc": 800.0,
+          "central_floor_kms": 98.65056734442825,
+          "independent_p05_kms": 51.224955920083914,
+          "geometric_zero_probability": 1.9435887926539374e-23,
+          "sobol_check_p05_kms": 51.256271515694316
+        },
+        {
+          "outer_radius_kpc": 900.0,
+          "central_floor_kms": 93.20713169356588,
+          "independent_p05_kms": 45.789029693200575,
+          "geometric_zero_probability": 2.241711481952803e-09,
+          "sobol_check_p05_kms": 45.82213653007886
+        },
+        {
+          "outer_radius_kpc": 1000.0,
+          "central_floor_kms": 87.54869003287486,
+          "independent_p05_kms": 26.136249269766314,
+          "geometric_zero_probability": 0.03409592813835477,
+          "sobol_check_p05_kms": 26.079167615696583,
+          "physical_coordinate_floor_kms": 87.54869003295674
+        },
+        {
+          "outer_radius_kpc": 1025.0,
+          "central_floor_kms": 86.10276256100894,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.20800926157377592,
+          "sobol_check_p05_kms": 0.0
+        },
+        {
+          "outer_radius_kpc": 1040.0,
+          "central_floor_kms": 85.22944501801138,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.4179601139426271,
+          "sobol_check_p05_kms": 0.0
+        }
+      ]
+    },
+    {
+      "background": "rolling_minus",
+      "exterior_costs": [
+        {
+          "outer_radius_kpc": 300.0,
+          "central_floor_kms": 127.81734656705649,
+          "independent_p05_kms": 80.33134705482166,
+          "geometric_zero_probability": 1.5590633630811677e-199,
+          "sobol_check_p05_kms": 80.33889546421622
+        },
+        {
+          "outer_radius_kpc": 600.0,
+          "central_floor_kms": 114.50391360497046,
+          "independent_p05_kms": 67.04286948348202,
+          "geometric_zero_probability": 1.16766781268697e-72,
+          "sobol_check_p05_kms": 67.06588512759592
+        },
+        {
+          "outer_radius_kpc": 800.0,
+          "central_floor_kms": 104.05500331334025,
+          "independent_p05_kms": 56.61049445876678,
+          "geometric_zero_probability": 1.9435887926539374e-23,
+          "sobol_check_p05_kms": 56.63012938267232
+        },
+        {
+          "outer_radius_kpc": 900.0,
+          "central_floor_kms": 98.45237434872035,
+          "independent_p05_kms": 51.01585827399226,
+          "geometric_zero_probability": 2.241711481952803e-09,
+          "sobol_check_p05_kms": 51.03855390813866
+        },
+        {
+          "outer_radius_kpc": 1000.0,
+          "central_floor_kms": 92.6288176591101,
+          "independent_p05_kms": 31.20961174800943,
+          "geometric_zero_probability": 0.03409592813835477,
+          "sobol_check_p05_kms": 31.145171045307478,
+          "physical_coordinate_floor_kms": 92.6288176557002
+        },
+        {
+          "outer_radius_kpc": 1025.0,
+          "central_floor_kms": 91.14077407218323,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.20800926157377592,
+          "sobol_check_p05_kms": 0.0
+        },
+        {
+          "outer_radius_kpc": 1040.0,
+          "central_floor_kms": 90.2420358755262,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.4179601139426271,
+          "sobol_check_p05_kms": 0.0
+        }
+      ]
+    },
+    {
+      "background": "rolling_plus",
+      "exterior_costs": [
+        {
+          "outer_radius_kpc": 300.0,
+          "central_floor_kms": 127.8157021239222,
+          "independent_p05_kms": 80.32965187379891,
+          "geometric_zero_probability": 1.5590633630811677e-199,
+          "sobol_check_p05_kms": 80.33719680744083
+        },
+        {
+          "outer_radius_kpc": 600.0,
+          "central_floor_kms": 114.49337756196125,
+          "independent_p05_kms": 67.03229960720238,
+          "geometric_zero_probability": 1.16766781268697e-72,
+          "sobol_check_p05_kms": 67.05524589640432
+        },
+        {
+          "outer_radius_kpc": 800.0,
+          "central_floor_kms": 104.03787852612884,
+          "independent_p05_kms": 56.59334525622694,
+          "geometric_zero_probability": 1.9435887926539374e-23,
+          "sobol_check_p05_kms": 56.612986054797204
+        },
+        {
+          "outer_radius_kpc": 900.0,
+          "central_floor_kms": 98.4318117261423,
+          "independent_p05_kms": 50.99527533298155,
+          "geometric_zero_probability": 2.241711481952803e-09,
+          "sobol_check_p05_kms": 51.0183718591021
+        },
+        {
+          "outer_radius_kpc": 1000.0,
+          "central_floor_kms": 92.60473673032757,
+          "independent_p05_kms": 31.185525577550163,
+          "geometric_zero_probability": 0.03409592813835477,
+          "sobol_check_p05_kms": 31.12100948393577,
+          "physical_coordinate_floor_kms": 92.60473672139561
+        },
+        {
+          "outer_radius_kpc": 1025.0,
+          "central_floor_kms": 91.11580206042363,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.20800926157377592,
+          "sobol_check_p05_kms": 0.0
+        },
+        {
+          "outer_radius_kpc": 1040.0,
+          "central_floor_kms": 90.2165271196262,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.4179601139426271,
+          "sobol_check_p05_kms": 0.0
+        }
+      ]
+    },
+    {
+      "background": "lcdm70",
+      "exterior_costs": [
+        {
+          "outer_radius_kpc": 300.0,
+          "central_floor_kms": 128.35102015421174,
+          "independent_p05_kms": 80.86328024225428,
+          "geometric_zero_probability": 1.5590633630811677e-199,
+          "sobol_check_p05_kms": 80.8665151994939
+        },
+        {
+          "outer_radius_kpc": 600.0,
+          "central_floor_kms": 115.08637242169202,
+          "independent_p05_kms": 67.62359416018951,
+          "geometric_zero_probability": 1.16766781268697e-72,
+          "sobol_check_p05_kms": 67.64779306080037
+        },
+        {
+          "outer_radius_kpc": 800.0,
+          "central_floor_kms": 104.67473015475846,
+          "independent_p05_kms": 57.22850196338523,
+          "geometric_zero_probability": 1.9435887926539374e-23,
+          "sobol_check_p05_kms": 57.25152147613339
+        },
+        {
+          "outer_radius_kpc": 900.0,
+          "central_floor_kms": 99.09177875316142,
+          "independent_p05_kms": 51.653553518840624,
+          "geometric_zero_probability": 2.241711481952803e-09,
+          "sobol_check_p05_kms": 51.67501129498536
+        },
+        {
+          "outer_radius_kpc": 1000.0,
+          "central_floor_kms": 93.28847194327942,
+          "independent_p05_kms": 31.868585240802496,
+          "geometric_zero_probability": 0.03409592813835477,
+          "sobol_check_p05_kms": 31.805112751985316,
+          "physical_coordinate_floor_kms": 93.2884719432989
+        },
+        {
+          "outer_radius_kpc": 1025.0,
+          "central_floor_kms": 91.80557113771725,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.20800926157377592,
+          "sobol_check_p05_kms": 0.0
+        },
+        {
+          "outer_radius_kpc": 1040.0,
+          "central_floor_kms": 90.90993300627551,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.4179601139426271,
+          "sobol_check_p05_kms": 0.0
+        }
+      ],
+      "no_external_force_mass_sensitivity": {
+        "exterior_plane_kpc": 1000.0,
+        "necessary_global_enclosed_mass_cap_solar": 14114962355296.535,
+        "necessary_NFW_force_normalization_at_fixed_scale": 2.3467220991106568
+      }
+    },
+    {
+      "background": "lcdm674",
+      "exterior_costs": [
+        {
+          "outer_radius_kpc": 300.0,
+          "central_floor_kms": 127.59964743111709,
+          "independent_p05_kms": 80.11463248057404,
+          "geometric_zero_probability": 1.5590633630811677e-199,
+          "sobol_check_p05_kms": 80.12340814203081
+        },
+        {
+          "outer_radius_kpc": 600.0,
+          "central_floor_kms": 114.40063934127345,
+          "independent_p05_kms": 66.94035846067091,
+          "geometric_zero_probability": 1.16766781268697e-72,
+          "sobol_check_p05_kms": 66.96416294329714
+        },
+        {
+          "outer_radius_kpc": 800.0,
+          "central_floor_kms": 104.04067070024155,
+          "independent_p05_kms": 56.59679678028698,
+          "geometric_zero_probability": 1.9435887926539374e-23,
+          "sobol_check_p05_kms": 56.61659753791276
+        },
+        {
+          "outer_radius_kpc": 900.0,
+          "central_floor_kms": 98.485370365919,
+          "independent_p05_kms": 51.04943254100685,
+          "geometric_zero_probability": 2.241711481952803e-09,
+          "sobol_check_p05_kms": 51.07131809348389
+        },
+        {
+          "outer_radius_kpc": 1000.0,
+          "central_floor_kms": 92.710723945833,
+          "independent_p05_kms": 31.29171151188397,
+          "geometric_zero_probability": 0.03409592813835477,
+          "sobol_check_p05_kms": 31.227763004828056,
+          "physical_coordinate_floor_kms": 92.71072393932585
+        },
+        {
+          "outer_radius_kpc": 1025.0,
+          "central_floor_kms": 91.23513052579352,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.20800926157377592,
+          "sobol_check_p05_kms": 0.0
+        },
+        {
+          "outer_radius_kpc": 1040.0,
+          "central_floor_kms": 90.34390245534068,
+          "independent_p05_kms": 0.0,
+          "geometric_zero_probability": 0.4179601139426271,
+          "sobol_check_p05_kms": 0.0
+        }
+      ],
+      "no_external_force_mass_sensitivity": {
+        "exterior_plane_kpc": 1000.0,
+        "necessary_global_enclosed_mass_cap_solar": 14047120072695.63,
+        "necessary_NFW_force_normalization_at_fixed_scale": 2.3359125048339373
+      }
+    }
+  ]
+}

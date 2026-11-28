@@ -20,6 +20,25 @@ OUT = MEASUREMENTS.parent/"tucana_forcing"
 H0 = .070
 AMP = json.loads((PRIOR/"background.json").read_text())["control_amplitude"]
 CASES = ("static", "rolling_minus", "rolling_plus")
+LCDM = {"lcdm70":(.070,.30),"lcdm674":(.0674,.315)}
+
+
+class FlatLCDM:
+    def __init__(self,h0,omega):
+        self.h0=h0
+        self.omega=omega
+        self.rate=1.5*h0*np.sqrt(1-omega)
+        self.phase=np.arcsinh(np.sqrt((1-omega)/omega))
+        self.age=self.phase/self.rate
+
+    def lookback(self,a):
+        return (self.phase-np.arcsinh(np.sqrt((1-self.omega)/self.omega)*a**1.5))/self.rate
+
+    def at(self,t):
+        a=(np.sqrt(self.omega/(1-self.omega))*np.sinh(self.phase-self.rate*t))**(2/3)
+        h=self.h0*np.sqrt(self.omega/a**3+(1-self.omega))
+        k=self.h0**2*(1-self.omega-.5*self.omega/a**3)
+        return a,h,k
 
 
 class Expansion:
@@ -45,6 +64,8 @@ class Expansion:
 
 @lru_cache
 def expansion(name):
+    if name in LCDM:
+        return FlatLCDM(*LCDM[name])
     return Expansion(name)
 
 
@@ -65,7 +86,7 @@ class Halo:
 
 
 def observation(row,host,values):
-    """X is positive away from the observer's M31 sightline, w is backward speed."""
+    """X increases towards the observer along the axis through M31. B is its backward speed."""
     d,me,mn,los,h,hlos = values
     c,east,north = basis(row["center_deg"]) @ basis(host["center_deg"])[0]
     return h-d*c, c*los+K*d*(east*me+north*mn)-hlos
@@ -148,8 +169,8 @@ def boundary_table(s0,s1,b,model,sky,steps=640,launches=2401):
     # The monotone extension makes the map globally ordered. A trajectory
     # ending above b cannot have re-entered it, since the boundary accelerates inward.
     assert np.all(np.diff(x)>0)
-    eligible = x>b*.98
-    return PchipInterpolator(x[eligible],w[eligible],extrapolate=False)
+    first = max(0,np.searchsorted(x,b)-2)
+    return PchipInterpolator(x[first:],w[first:],extrapolate=False)
 
 
 def confidence_box(row,host,curve,b):
@@ -164,7 +185,13 @@ def confidence_box(row,host,curve,b):
         return 0.
     mu = e*mean[1]+n*mean[2]-z*(abs(e)*err[1]+abs(n)*err[2])
     wmin = c*mean[3]-mean[5]-z*(abs(c)*err[3]+err[5])+K*np.minimum(mu*edges[:-1],mu*edges[1:])
-    return max(0.,float(np.min(wmin-curve(xmin))))
+    # At fixed starting speed, increasing the present distance increases both
+    # initial comoving position and momentum. The limiting speed therefore falls
+    # with X. A knot strictly to the left upper-bounds it on the whole cell.
+    left = np.searchsorted(curve.x,xmin,side="right")-1
+    if min(left)<0 or max(xmin)>curve.x[-1]:
+        raise ValueError("Boundary table does not cover the error box")
+    return max(0.,float(np.min(wmin-curve(curve.x[left]))))
 
 
 def primary():

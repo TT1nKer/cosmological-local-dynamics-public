@@ -539,3 +539,10 @@ small-amplitude coefficient were derived directly in
 [periodic_escape.md](../docs/periodic_escape.md). This is not a discovery of
 gravitational heating, a new Kurth solution, or evidence of new cosmological
 physics. No external correspondence or submission was initiated.
+
+## Arbitrary forcing and the Tucana encounter test
+
+- Santos-Santos, Navarro and McConnachie proposed an early Tucana–M33–M31 encounter. Bennet, Patel and collaborators measured isolated-dwarf proper motions and integrated orbits in a moving Local Group. The earlier near-rest question and the finding of no recent passage are established precedents. [Historical hypothesis](https://arxiv.org/html/2207.02229) · [HST analysis](https://arxiv.org/html/2509.11299v2)
+- Banik et al. varied an imposed single effective velocity impulse to get NGC 3109 to large distance within a Hubble time. Banik and Zhao discussed the redshift suppression of past impulses and Tucana's velocity in a timing model. These are direct priority precedents for the broad minimum-kick question. [NGC 3109 minimum-kick calculation](https://academic.oup.com/mnras/article/503/4/6170/6169725) · [Local Group timing](https://arxiv.org/abs/1609.04377)
+- Cosmic scale and time transformations and optimal impulse transfers have independent prior literature. [Martel and Shapiro](https://academic.oup.com/mnras/article/297/2/467/988380) · [NASA orbital transfer study](https://ntrs.nasa.gov/citations/20100024385)
+- The paired FIRE-2 simulations, catalog and main-progenitor data are external. Main-branch distances at real snapshots supply independent passage labels. The new analysis compares these with the HST-based projection and reconstructs signed force residuals relative to a declared central field. [DR1](https://arxiv.org/abs/2202.06969) · [DR2](https://arxiv.org/abs/2508.06608) · [Paired volumes](https://doi.org/10.1093/mnras/stz1317) · [Romulus and Remus simulation](https://doi.org/10.1093/mnras/stz2507)

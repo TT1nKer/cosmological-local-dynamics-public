@@ -1,0 +1,83 @@
+{
+  "error_probabilities": {
+    "target_distance_two_sided": 0.004,
+    "host_distance_lower": 0.004,
+    "proper_motions": 0.037,
+    "line_of_sight_speeds": 0.005
+  },
+  "scope": "Supplementary sensitivity analysis. Gaussian marginal errors with the quoted scales; arbitrary dependence. Coverage applies to a fixed risk allocation and input scenario.",
+  "cases": [
+    {
+      "background": "static",
+      "deadline_gyr": 6.0,
+      "lower_kms": {
+        "HST": 106.22265408603303,
+        "distance": 100.65223991182238,
+        "spectroscopy": 113.04997019553218,
+        "both": 107.47955602132153,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.2926367018483802
+    },
+    {
+      "background": "static",
+      "deadline_gyr": 11.0,
+      "lower_kms": {
+        "HST": 16.56059515766901,
+        "distance": 9.782282314858978,
+        "spectroscopy": 23.38791126716816,
+        "both": 16.60959842435813,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.6019012508696591
+    },
+    {
+      "background": "rolling_minus",
+      "deadline_gyr": 6.0,
+      "lower_kms": {
+        "HST": 111.42568834343625,
+        "distance": 105.97211651024064,
+        "spectroscopy": 118.2530044529354,
+        "both": 112.79943261973979,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.2850057882789656
+    },
+    {
+      "background": "rolling_minus",
+      "deadline_gyr": 11.0,
+      "lower_kms": {
+        "HST": 22.321079416191278,
+        "distance": 16.051312306504098,
+        "spectroscopy": 29.14839552569043,
+        "both": 22.87862841600325,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.6024540857793284
+    },
+    {
+      "background": "rolling_plus",
+      "deadline_gyr": 6.0,
+      "lower_kms": {
+        "HST": 111.6157264522613,
+        "distance": 106.04153421040554,
+        "spectroscopy": 118.44304256176045,
+        "both": 112.8688503199047,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.17402853842534682
+    },
+    {
+      "background": "rolling_plus",
+      "deadline_gyr": 11.0,
+      "lower_kms": {
+        "HST": 22.441038117852752,
+        "distance": 16.183430225309177,
+        "spectroscopy": 29.268354227351903,
+        "both": 23.010746334808328,
+        "Leo T": 0.0
+      },
+      "max_grid_change_kms": 0.6013860975332079
+    }
+  ]
+}

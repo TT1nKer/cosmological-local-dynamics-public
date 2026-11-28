@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[How much extra gravity would an encounter require?](docs/tucana_forcing.md)** derives a force bound for arbitrary tidal histories, brackets the cost of a Tucana passage, and tests two frozen forecasts on previously unopened FIRE-2 simulations.
 - **[Could Tucana have passed close to Andromeda?](docs/tucana_passage.md)** uses Hubble measurements to test the published near-rest forecast, derive a lower bound on the relative speed and constrain a past passage in spherical and moving-host models.
 - **[Physical and observational audit of Andromeda XVIII](docs/physical_history_audit.md)** withdraws the astrophysical interpretation of the tuned fate switch. It reconstructs the required dark energy, tests the early orbit, fits DESI DR2 and Pantheon+, and checks transverse-velocity predictions against nine measured galaxies.
 - **[Galaxies near the escape boundary](docs/observed_escape_edge.md)** examines Andromeda XVIII and Aquarius with observed distances, spectroscopy, proper motions where available and nearby gravitational forces.
@@ -76,6 +77,14 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 - [Verified related work](references/related_work.md).
 
 ## Latest result
+
+If Tucana entered 300 kpc of M31 in the last 11 Gyr, **at least 92.7 km/s of extra differential impulse must have been delivered while the separation was at least 1 Mpc** under the nominal HST data, adopted halo and flat Planck background. Independent quoted errors give a one-sided 95% lower value of 31.3 km/s for this exterior contribution. An arbitrarily strong kick confined to the inner halo cannot supply it. [Distance-resolved bound and verification](docs/tucana_forcing.md#where-the-extra-acceleration-must-act)
+
+For the full orbit, the nominal HST astrometry and adopted expanding NFW model require **at least 127.8 km/s** of directionally helpful impulse per unit mass. A three-dimensional orbit compatible with an unconstrained host transverse motion makes the passage with **158.1 km/s**. Requiring the most recent 4 Gyr to be free of extra force raises the floor to **260.8 km/s**. Independent quoted errors give a one-sided 95% lower value of 80.3 km/s for the unrestricted timing.
+
+Across all three FIRE-2 paired volumes we followed **327 distinct dwarf halos**. Of 75 assignments with approximately Tucana's projected and host distances, three exceed its lower velocity reference and three enter 300 kpc. The two sets do not overlap. The fastest example reaches 213 km/s and stays at least 674 kpc from the primary at stored epochs. Both empirical extrapolations registered for the two held-out volumes failed. [Mathematical result, HST data, blind forecasts and independent orbit histories](docs/tucana_forcing.md)
+
+## Earlier Tucana passage test
 
 The measured Tucana–M31 relative velocity has a **181.65 km/s component** along our sightline to M31. Unknown M31 transverse motion and the common solar velocity cancel. Independent quoted errors give a one-sided 95% lower bound of **134.4 km/s**. At the measured central geometry the extended halos in the 2023 ejection forecast allow at most **43.6 km/s** on this component after an outward crossing of 300 kpc in the last 11 Gyr, including a possible return. Past 6 Gyr moving-host integrations across 72 settings give a minimum sampled M31 separation of 772 kpc. Older multiple-host encounters and the cause of star-formation shutdown remain open. [Derivation, HST sources, uncertainty tests and reproducible results](docs/tucana_passage.md)
 
