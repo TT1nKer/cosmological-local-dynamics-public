@@ -198,7 +198,7 @@ by itself replace the missing long-time support proof.
 
 ### 3. Quantify radVP impact on a bounded selection of published cases
 
-The [all-node audit](outreach/straub_2026-11-08_followup.md) establishes a
+The [all-node audit](https://github.com/c-straub/radVP/issues/1) establishes a
 propagated mass offset, `O(h^2)` force error at a fixed positive radius, and
 a nonvanishing first-node force error for a constant central density. It does
 not measure changes in the original paper's oscillation or damping results.
