@@ -1,0 +1,22 @@
+{
+  "aperture_kpc": 275.0,
+  "deadline_gyr": 8.5,
+  "quiet_recent_gyr": 2.3,
+  "halo": "nfw_strong",
+  "background": "rolling_plus",
+  "sign": "In forward physical time the helpful velocity kick points along the M31 sightline.",
+  "initial_projection_kpc": 1045.1246302885918,
+  "initial_backward_speed_kms": 181.64665260870288,
+  "at_first_allowed_kick_kpc": 1429.348668808167,
+  "at_first_allowed_kick_backward_speed_kms": 148.55677454131742,
+  "ideal_projected_transition_kms": 264.5352845311395,
+  "test_kicks_kms": [
+    263.0352845311395,
+    266.0352845311395
+  ],
+  "predicted_hits": [
+    false,
+    true
+  ],
+  "scope": "Scalar projected extremal orbit, using an instantaneous kick. An arbitrarily oriented 3D orbit can require more."
+}
