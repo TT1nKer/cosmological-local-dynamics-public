@@ -1,0 +1,284 @@
+{
+  "dust_fraction": 0.3,
+  "archived": {
+    "-0.003": {
+      "X": {
+        "min": {
+          "value": 0.6244335859732089,
+          "reference_scale": 0.5018591095462368
+        },
+        "max": {
+          "value": 0.7422678775314375,
+          "reference_scale": 0.7007779263826414
+        }
+      },
+      "Y": {
+        "min": {
+          "value": -0.19181589124592774,
+          "reference_scale": 0.6015975935225726
+        },
+        "max": {
+          "value": 0.10009152862532521,
+          "reference_scale": 0.7724412704130401
+        }
+      },
+      "w": {
+        "min": {
+          "value": -1.280362440689165,
+          "reference_scale": 0.596657369171003
+        },
+        "max": {
+          "value": -0.8524413689631964,
+          "reference_scale": 0.4335149134468778
+        }
+      },
+      "total_enthalpy": {
+        "min": {
+          "value": 0.4115226337448559,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 11.111111111111112,
+          "reference_scale": 0.3
+        }
+      },
+      "dust_ceiling_enthalpy": {
+        "min": {
+          "value": 0.25682767728671896,
+          "reference_scale": 0.6183397830796509
+        },
+        "max": {
+          "value": 0.34703285297218994,
+          "reference_scale": 0.7830776691211075
+        }
+      },
+      "dust_ceiling_density": {
+        "min": {
+          "value": 0.31889999999999996,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.8103,
+          "reference_scale": 0.9
+        }
+      },
+      "dust_ceiling_all_times": 0.25682767728671896,
+      "negative_Y_reference_intervals": [
+        [
+          0.5018591095835719,
+          0.7007779264058989
+        ]
+      ],
+      "integral_Y_dln_actual_a": 3.8163916471489756e-17
+    },
+    "0.003": {
+      "X": {
+        "min": {
+          "value": 0.6583913982708931,
+          "reference_scale": 0.7007695616784436
+        },
+        "max": {
+          "value": 0.7761901764366158,
+          "reference_scale": 0.5018806658794522
+        }
+      },
+      "Y": {
+        "min": {
+          "value": -0.1000925332913243,
+          "reference_scale": 0.7724397075089645
+        },
+        "max": {
+          "value": 0.19170430390310994,
+          "reference_scale": 0.6016072426304138
+        }
+      },
+      "w": {
+        "min": {
+          "value": -1.1478674865248732,
+          "reference_scale": 0.7709398779114348
+        },
+        "max": {
+          "value": -0.7304152086407223,
+          "reference_scale": 0.6062827722049476
+        }
+      },
+      "total_enthalpy": {
+        "min": {
+          "value": 0.4115226337448559,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 11.111111111111112,
+          "reference_scale": 0.3
+        }
+      },
+      "dust_ceiling_enthalpy": {
+        "min": {
+          "value": 0.252880816096326,
+          "reference_scale": 0.7829196059925155
+        },
+        "max": {
+          "value": 0.34392128908142877,
+          "reference_scale": 0.6182402573126587
+        }
+      },
+      "dust_ceiling_density": {
+        "min": {
+          "value": 0.31889999999999996,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.8103,
+          "reference_scale": 0.9
+        }
+      },
+      "dust_ceiling_all_times": 0.252880816096326,
+      "negative_Y_reference_intervals": [
+        [
+          0.3,
+          0.5018806658453807
+        ],
+        [
+          0.7007695616492476,
+          0.9
+        ]
+      ],
+      "integral_Y_dln_actual_a": -3.469446951953614e-17
+    }
+  },
+  "rolling_reference_coefficient": 0.02,
+  "symmetric_amplitude_ceiling": 0.0005696912954113181,
+  "control_amplitude": 0.0004557530363290545,
+  "control": {
+    "-1": {
+      "X": {
+        "min": {
+          "value": 0.7056414259692948,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 0.8138011695906432,
+          "reference_scale": 0.3
+        }
+      },
+      "Y": {
+        "min": {
+          "value": 0.007354898058072577,
+          "reference_scale": 0.6081184169800463
+        },
+        "max": {
+          "value": 0.05319612707669314,
+          "reference_scale": 0.43948034953298487
+        }
+      },
+      "w": {
+        "min": {
+          "value": -0.9900374476417843,
+          "reference_scale": 0.6080735961720407
+        },
+        "max": {
+          "value": -0.9308119068260367,
+          "reference_scale": 0.44304378191534294
+        }
+      },
+      "total_enthalpy": {
+        "min": {
+          "value": 0.43151396809101045,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 11.1344836872884,
+          "reference_scale": 0.3
+        }
+      },
+      "dust_ceiling_enthalpy": {
+        "min": {
+          "value": 0.30063105955678676,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.31994227518581714,
+          "reference_scale": 0.7909949080083244
+        }
+      },
+      "dust_ceiling_density": {
+        "min": {
+          "value": 0.3219726315789474,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.814412599531616,
+          "reference_scale": 0.9
+        }
+      },
+      "dust_ceiling_all_times": 0.3,
+      "negative_Y_reference_intervals": [],
+      "integral_Y_dln_actual_a": 0.03605324787378157
+    },
+    "1": {
+      "X": {
+        "min": {
+          "value": 0.7056414259692948,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 0.8138011695906432,
+          "reference_scale": 0.3
+        }
+      },
+      "Y": {
+        "min": {
+          "value": 0.011076725286887914,
+          "reference_scale": 0.7835496660847191
+        },
+        "max": {
+          "value": 0.06674322652476485,
+          "reference_scale": 0.5961305304961162
+        }
+      },
+      "w": {
+        "min": {
+          "value": -0.9844500629058979,
+          "reference_scale": 0.7834230463761714
+        },
+        "max": {
+          "value": -0.9102795879394094,
+          "reference_scale": 0.5995985477031184
+        }
+      },
+      "total_enthalpy": {
+        "min": {
+          "value": 0.43151396809101045,
+          "reference_scale": 0.9
+        },
+        "max": {
+          "value": 11.1344836872884,
+          "reference_scale": 0.3
+        }
+      },
+      "dust_ceiling_enthalpy": {
+        "min": {
+          "value": 0.30063105955678676,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.31549620972968967,
+          "reference_scale": 0.6316443164235989
+        }
+      },
+      "dust_ceiling_density": {
+        "min": {
+          "value": 0.3219726315789474,
+          "reference_scale": 0.3
+        },
+        "max": {
+          "value": 0.814412599531616,
+          "reference_scale": 0.9
+        }
+      },
+      "dust_ceiling_all_times": 0.3,
+      "negative_Y_reference_intervals": [],
+      "integral_Y_dln_actual_a": 0.03605324787378388
+    }
+  }
+}

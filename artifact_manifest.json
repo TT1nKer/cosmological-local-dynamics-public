@@ -2523,6 +2523,30 @@
     "sha256": "16c28a676b31b50c4208bcd1149fa3253bf43d9d36c7997ef9a306c384e1facb",
     "bytes": 252301
   },
+  "results/physical_history_audit/astrometry_protocol.json": {
+    "sha256": "d9d8425c2d5455f3d246ffddc1a9a2a702eddb504e1ea6b36e7cf6baa6ff6d55",
+    "bytes": 2295
+  },
+  "results/physical_history_audit/background.json": {
+    "sha256": "cc0288128a7153c4a6c292a3f9bc582ec44d3883d5e48061523a8336b60b998f",
+    "bytes": 6986
+  },
+  "results/physical_history_audit/geometry.json": {
+    "sha256": "157f97e52a6b652261a8895b8ef03d8d913667c77f825f5b31a31516855a1c06",
+    "bytes": 22633
+  },
+  "results/physical_history_audit/geometry_inputs.json": {
+    "sha256": "e1361a403aa8acd549ab0f36d7d13fc1e5d2943ab3f4bb32e57bee67f70caa1c",
+    "bytes": 1266
+  },
+  "results/physical_history_audit/growing_screen.json": {
+    "sha256": "f69b2a044a57d243f806bd379ec7d6972518341de7528f561717ef9433d22511",
+    "bytes": 898456
+  },
+  "results/physical_history_audit/orbits.json": {
+    "sha256": "bd593f54ead5628a5857376d0fa354fa70b852816d8cc7cd7f2241e1c8999810",
+    "bytes": 24749
+  },
   "results/physical_history_audit/protocol.json": {
     "sha256": "606ef9aae9a852a2c306df884bdad8521babf438debdfd9e2ce52bbd5664cf1b",
     "bytes": 3910
@@ -3167,6 +3191,10 @@
     "sha256": "16cdaaf3ffbb78c4dc8c61b3151316df3d9147b6a48a7d0be2fd152e2a8608a1",
     "bytes": 10500
   },
+  "scripts/audit_escape_initial_state.py": {
+    "sha256": "281549dbd25acd81bf4328d3a7e200a0d7cc73aecedc9717429fb907dbb8b98d",
+    "bytes": 7864
+  },
   "scripts/audit_escape_population.py": {
     "sha256": "1c586d7c3d03681ca9d5249ce2f75468ca8d49049d53b67b07c9b3d30da80b79",
     "bytes": 5032
@@ -3178,6 +3206,10 @@
   "scripts/audit_escape_reversal.py": {
     "sha256": "5ae99d18f5ec14cf1ea2e54e520ef3b6ef47ff771ed27e64fb13527bf36c1b45",
     "bytes": 8433
+  },
+  "scripts/audit_expansion_history.py": {
+    "sha256": "9179a8e2e2adf5e25d40a6c75cf1bdfb01c9a4ba81b27aa2a31c99f63d09d8b5",
+    "bytes": 5389
   },
   "scripts/audit_kinetic_artifacts.py": {
     "sha256": "fd3e17d2c0f9e85b5280bce4ac7e623bf65570e132e2fcb03355a6a475d922c5",
@@ -3347,9 +3379,17 @@
     "sha256": "035a8139d989acb65b3ed46e20f2a441d1dd6d328c929435abe6102bc03397c7",
     "bytes": 3506
   },
+  "scripts/fetch_expansion_geometry.py": {
+    "sha256": "08e5972c33944bfe148ea49652450485c8bc785280575553a3b738127840f286",
+    "bytes": 997
+  },
   "scripts/find_edge_conditional_pair.py": {
     "sha256": "935ac6f3f9c195b5a4a0981ccfb2372302e19def2680a03fe640ce051b1d9bb0",
     "bytes": 10791
+  },
+  "scripts/fit_expansion_geometry.py": {
+    "sha256": "56c17d065e4bad46a8d81f208b9192f05bb881839ab5cac2d11261ac712517d9",
+    "bytes": 7508
   },
   "scripts/fit_observed_group_flow.py": {
     "sha256": "dff32374e7833e563ba725a2df30b4c0f25518122907aff946186621bc150efc",
@@ -3619,6 +3659,10 @@
     "sha256": "d365fb060b7c303f6de798b82f7e57a19278f28f9c02a039cb3a86e81fff7411",
     "bytes": 9829
   },
+  "scripts/screen_growing_and18.py": {
+    "sha256": "83fa0cd1480b16307bf3c8402cf21cf7510867a33e9a6d186a63ad32b5307e78",
+    "bytes": 10695
+  },
   "scripts/simulate_escape_counts.cpp": {
     "sha256": "71b8bdd2211314e7dce913a478c491bc99cf518580b3a17fb9cc77dba6ea41b0",
     "bytes": 3189
@@ -3636,8 +3680,8 @@
     "bytes": 890
   },
   "scripts/validate_common_past_edge.py": {
-    "sha256": "230f3702a224f1299b5c396068c5708b5f771837410c0d2fc4ce30ce59c43c06",
-    "bytes": 11976
+    "sha256": "1ce3d13774e8ddeafee8d17a7394c2bb82c9300cddf9d551da28e31a1f4cb54c",
+    "bytes": 12249
   },
   "scripts/validate_uncertainty.py": {
     "sha256": "d6927ca55085cd00ff75bd448a06a6927e71693da13cd32063caad5259132585",
@@ -3846,6 +3890,10 @@
   "tests/test_periodic_escape.py": {
     "sha256": "019d0e6e38377c2e8602c0b0606cc79d4237869b4d6965da022163982db73cef",
     "bytes": 3615
+  },
+  "tests/test_physical_history_audit.py": {
+    "sha256": "e84aaf40a413da9e2a97874e1fcc310200a0bcd7632e805799a6fa27ae3de2e4",
+    "bytes": 3812
   },
   "tests/test_physics.py": {
     "sha256": "8ec46d1f86d5b30b7a205ae77fd9e5510c62ded34d74b7db17ee0a9cedb7a801",

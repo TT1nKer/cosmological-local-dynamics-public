@@ -1,0 +1,760 @@
+{
+  "central_host": {
+    "mass_1e12": 1.3644042968749999,
+    "early": {
+      "force_upper_mpc_per_Hubble_time_squared": 126.05168928616824,
+      "refinement_max_H0_P_difference_kms": 1.7027205748989913e-10,
+      "cutoffs": [
+        {
+          "cutoff_a": 0.1,
+          "peculiar_speed_kms": 557.4208033339511,
+          "H0_P_vector_kms": [
+            28.636065750999265,
+            -45.911917890835824,
+            13.388467193232803
+          ],
+          "H0_P_norm_kms": 55.742080333395116,
+          "H0_remaining_impulse_upper_kms": 339.48928835776655,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            395.23136869116166
+          ]
+        },
+        {
+          "cutoff_a": 0.05,
+          "peculiar_speed_kms": 1110.3573061129332,
+          "H0_P_vector_kms": [
+            28.298934790835144,
+            -45.67316592687438,
+            13.977323492578499
+          ],
+          "H0_P_norm_kms": 55.51786530564666,
+          "H0_remaining_impulse_upper_kms": 120.06839936666732,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            175.58626467231397
+          ]
+        },
+        {
+          "cutoff_a": 0.03,
+          "peculiar_speed_kms": 1849.851753366724,
+          "H0_P_vector_kms": [
+            28.21288627397165,
+            -45.638765489179136,
+            14.173654828808353
+          ],
+          "H0_P_norm_kms": 55.49555260100172,
+          "H0_remaining_impulse_upper_kms": 55.80487580712191,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            111.30042840812362
+          ]
+        },
+        {
+          "cutoff_a": 0.02,
+          "peculiar_speed_kms": 2774.6634927386103,
+          "H0_P_vector_kms": [
+            28.181288167955262,
+            -45.63043392839996,
+            14.254174682357458
+          ],
+          "H0_P_norm_kms": 55.49326985477221,
+          "H0_remaining_impulse_upper_kms": 30.37655130515346,
+          "H0_P0_norm_interval_kms": [
+            25.11671854961875,
+            85.86982115992566
+          ]
+        },
+        {
+          "cutoff_a": 0.01,
+          "peculiar_speed_kms": 5549.453086789245,
+          "H0_P_vector_kms": [
+            28.15814028407315,
+            -45.62643399174667,
+            14.317493257784665
+          ],
+          "H0_P_norm_kms": 55.49453086789246,
+          "H0_remaining_impulse_upper_kms": 10.739761944221259,
+          "H0_P0_norm_interval_kms": [
+            44.7547689236712,
+            66.23429281211372
+          ]
+        },
+        {
+          "cutoff_a": 0.005,
+          "peculiar_speed_kms": 11099.150211888415,
+          "H0_P_vector_kms": [
+            28.15029856669347,
+            -45.62564407780098,
+            14.340142214894774
+          ],
+          "H0_P_norm_kms": 55.49575105944208,
+          "H0_remaining_impulse_upper_kms": 3.797080541604701,
+          "H0_P0_norm_interval_kms": [
+            51.69867051783738,
+            59.29283160104678
+          ]
+        },
+        {
+          "cutoff_a": 0.002,
+          "peculiar_speed_kms": 27748.20338351306,
+          "H0_P_vector_kms": [
+            28.147167943253386,
+            -45.62544855219629,
+            14.349444074123635
+          ],
+          "H0_P_norm_kms": 55.49640676702612,
+          "H0_remaining_impulse_upper_kms": 0.9605938813531433,
+          "H0_P0_norm_interval_kms": [
+            54.53581288567298,
+            56.457000648379264
+          ]
+        }
+      ]
+    },
+    "transfers": {
+      "archived": {
+        "negative": {
+          "delta": -0.003,
+          "observables": {
+            "distance_mpc": 1.171999999997582,
+            "vhel_kms": -337.80000000033465,
+            "predicted_pmra_pmdec_masyr": [
+              0.022653799597305534,
+              -0.003769622376152039
+            ],
+            "ra_dec_deg": [
+              0.5604166666586238,
+              45.08888888889123
+            ],
+            "sky_offset_east_north_arcsec": [
+              -2.0442161720796567e-08,
+              8.44124770082999e-09
+            ],
+            "distance_sigma": -0.1478016838920427,
+            "vhel_sigma": -0.4285714288104714
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.1495018757310487,
+            "enclosing_barrier_mpc": 1.1864463643333785,
+            "energy_margin_kms2": 0.2516356189087299,
+            "elapsed_gyr": 39.033429849154835
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "retained",
+            "radius_mpc": 1.0874445486431004,
+            "enclosing_barrier_mpc": 1.194251214826834,
+            "energy_margin_kms2": 1.7163611685104385,
+            "elapsed_gyr": 28.469394196989203
+          },
+          "archive_comparison": {
+            "position_mpc": 2.4205832175689208e-12,
+            "velocity_kms": 3.2160661534067967e-10
+          }
+        },
+        "positive": {
+          "delta": 0.003,
+          "observables": {
+            "distance_mpc": 1.1824938817520578,
+            "vhel_kms": -336.49077656493216,
+            "predicted_pmra_pmdec_masyr": [
+              0.022445210363782924,
+              -0.003730913305492587
+            ],
+            "ra_dec_deg": [
+              0.5604166670049388,
+              45.088888889518394
+            ],
+            "sky_offset_east_north_arcsec": [
+              8.597631527553856e-07,
+              2.2662192122879787e-06
+            ],
+            "distance_sigma": 0.17451870646217568,
+            "vhel_sigma": 0.5065881679055906
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 135.01447941500786,
+            "radial_acceleration_lower_H0sq_mpc": 0.9057688970811739,
+            "elapsed_gyr": 161.74448933504658
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "retained",
+            "radius_mpc": 1.1028655559433742,
+            "enclosing_barrier_mpc": 1.194251214826834,
+            "energy_margin_kms2": 0.9312884006418942,
+            "elapsed_gyr": 30.1587625701598
+          },
+          "archive_comparison": {
+            "position_mpc": 2.512010095160807e-12,
+            "velocity_kms": 3.3113250256909125e-10
+          }
+        }
+      },
+      "rolling": {
+        "negative": {
+          "delta": -0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.185722551472067,
+            "vhel_kms": -336.29122063084276,
+            "predicted_pmra_pmdec_masyr": [
+              0.022351777535976974,
+              -0.003761394427658997
+            ],
+            "ra_dec_deg": [
+              0.5378499040508218,
+              45.05955719102263
+            ],
+            "sky_offset_east_north_arcsec": [
+              -57.38585520231215,
+              -105.59411231854199
+            ],
+            "distance_sigma": 0.272446207827333,
+            "vhel_sigma": 0.649128120826593
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.1237553822862092,
+            "enclosing_barrier_mpc": 1.194251214826834,
+            "energy_margin_kms2": 0.04408553717667463,
+            "elapsed_gyr": 32.69364758217733
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "escape",
+            "radius_mpc": 135.8704444215521,
+            "radial_acceleration_lower_H0sq_mpc": 1.5049452183216658,
+            "elapsed_gyr": 150.47502456580798
+          }
+        },
+        "positive": {
+          "delta": 0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.1873017201924352,
+            "vhel_kms": -336.09624334852845,
+            "predicted_pmra_pmdec_masyr": [
+              0.022321058654399973,
+              -0.003755582251568175
+            ],
+            "ra_dec_deg": [
+              0.5379692426613503,
+              45.05962065389242
+            ],
+            "sky_offset_east_north_arcsec": [
+              -57.08232127818982,
+              -105.36564598727409
+            ],
+            "distance_sigma": 0.3203433482691928,
+            "vhel_sigma": 0.7883976081939588
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.128703599577913,
+            "enclosing_barrier_mpc": 1.1966638435436558,
+            "energy_margin_kms2": 0.8679363899293469,
+            "elapsed_gyr": 33.53877325346856
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "escape",
+            "radius_mpc": 135.52384524575723,
+            "radial_acceleration_lower_H0sq_mpc": 1.262325461815749,
+            "elapsed_gyr": 149.64024939771647
+          }
+        }
+      },
+      "archived_small_amplitude": {
+        "negative": {
+          "delta": -0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.17646631898153,
+            "vhel_kms": -337.241000748377,
+            "predicted_pmra_pmdec_masyr": [
+              0.02256449895219685,
+              -0.0037530193426456395
+            ],
+            "ra_dec_deg": [
+              0.560380118483401,
+              45.08889835236646
+            ],
+            "sky_offset_east_north_arcsec": [
+              -0.09289202116759909,
+              0.03406851926968102
+            ],
+            "distance_sigma": -0.00853386399968216,
+            "vhel_sigma": -0.029286248840735753
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.1724862266209577,
+            "enclosing_barrier_mpc": 1.1864463643333785,
+            "energy_margin_kms2": 0.026577907146707602,
+            "elapsed_gyr": 49.049988810356226
+          }
+        },
+        "positive": {
+          "delta": 0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.1780605037561798,
+            "vhel_kms": -337.0421156915579,
+            "predicted_pmra_pmdec_masyr": [
+              0.0225328129073035,
+              -0.0037471393335808097
+            ],
+            "ra_dec_deg": [
+              0.5603802937287238,
+              45.088898311243895
+            ],
+            "sky_offset_east_north_arcsec": [
+              -0.09244661216629513,
+              0.0339204780232194
+            ],
+            "distance_sigma": 0.04005167595328691,
+            "vhel_sigma": 0.11277450603005588
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 133.8061708148118,
+            "radial_acceleration_lower_H0sq_mpc": 0.05995168769798909,
+            "elapsed_gyr": 180.109543033067
+          }
+        }
+      },
+      "rolling_large_amplitude": {
+        "negative": {
+          "delta": -0.003,
+          "observables": {
+            "distance_mpc": 1.1812984958694073,
+            "vhel_kms": -336.8391615452631,
+            "predicted_pmra_pmdec_masyr": [
+              0.022438337099965882,
+              -0.0037778020339032854
+            ],
+            "ra_dec_deg": [
+              0.5375491666274868,
+              45.059369757616395
+            ],
+            "sky_offset_east_north_arcsec": [
+              -58.15080214316893,
+              -106.26887258097781
+            ],
+            "distance_sigma": 0.13826193113155522,
+            "vhel_sigma": 0.25774175338349486
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.1170271070282323,
+            "enclosing_barrier_mpc": 1.194251214826834,
+            "energy_margin_kms2": 1.429619288579742,
+            "elapsed_gyr": 31.848595652073048
+          }
+        },
+        "positive": {
+          "delta": 0.003,
+          "observables": {
+            "distance_mpc": 1.1916935283037497,
+            "vhel_kms": -335.5556646003955,
+            "predicted_pmra_pmdec_masyr": [
+              0.022236115259456398,
+              -0.003739539684442101
+            ],
+            "ra_dec_deg": [
+              0.5383336771414631,
+              45.059787770678014
+            ],
+            "sky_offset_east_north_arcsec": [
+              -56.1554242574836,
+              -104.76402555914888
+            ],
+            "distance_sigma": 0.4535495390885609,
+            "vhel_sigma": 1.1745252854317658
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 1.1387396823624951,
+            "enclosing_barrier_mpc": 1.1966638435436558,
+            "energy_margin_kms2": 0.5604404074548874,
+            "elapsed_gyr": 35.229206221151976
+          }
+        }
+      }
+    }
+  },
+  "resolved_hosts": {
+    "mass_1e12": 1.45,
+    "early": {
+      "force_upper_mpc_per_Hubble_time_squared": 128.05986569068475,
+      "refinement_max_H0_P_difference_kms": 1.3188623405598998e-10,
+      "cutoffs": [
+        {
+          "cutoff_a": 0.1,
+          "peculiar_speed_kms": 333.8236703176808,
+          "H0_P_vector_kms": [
+            23.676438679103665,
+            -23.1900306751383,
+            4.003892781339872
+          ],
+          "H0_P_norm_kms": 33.382367031768084,
+          "H0_remaining_impulse_upper_kms": 344.8978186386929,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            378.280185670461
+          ]
+        },
+        {
+          "cutoff_a": 0.05,
+          "peculiar_speed_kms": 654.1869627547036,
+          "H0_P_vector_kms": [
+            23.168340994288975,
+            -22.681426227146424,
+            4.32230673025685
+          ],
+          "H0_P_norm_kms": 32.709348137735184,
+          "H0_remaining_impulse_upper_kms": 121.98125375125876,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            154.69060188899394
+          ]
+        },
+        {
+          "cutoff_a": 0.03,
+          "peculiar_speed_kms": 1086.3524124238925,
+          "H0_P_vector_kms": [
+            23.044732864150692,
+            -22.60384746263333,
+            4.489072809303452
+          ],
+          "H0_P_norm_kms": 32.59057237271677,
+          "H0_remaining_impulse_upper_kms": 56.69392406571699,
+          "H0_P0_norm_interval_kms": [
+            0.0,
+            89.28449643843376
+          ]
+        },
+        {
+          "cutoff_a": 0.02,
+          "peculiar_speed_kms": 1627.9252634223417,
+          "H0_P_vector_kms": [
+            23.003002749739828,
+            -22.58512543720722,
+            4.56401564376781
+          ],
+          "H0_P_norm_kms": 32.55850526844684,
+          "H0_remaining_impulse_upper_kms": 30.860491456428274,
+          "H0_P0_norm_interval_kms": [
+            1.6980138120185622,
+            63.418996724875115
+          ]
+        },
+        {
+          "cutoff_a": 0.01,
+          "peculiar_speed_kms": 3254.1231549978393,
+          "H0_P_vector_kms": [
+            22.974881127144126,
+            -22.576387758873768,
+            4.625289584867118
+          ],
+          "H0_P_norm_kms": 32.54123154997839,
+          "H0_remaining_impulse_upper_kms": 10.91086109131437,
+          "H0_P0_norm_interval_kms": [
+            21.63037045866402,
+            43.452092641292765
+          ]
+        },
+        {
+          "cutoff_a": 0.005,
+          "peculiar_speed_kms": 6507.425781233428,
+          "H0_P_vector_kms": [
+            22.966126229827083,
+            -22.574785826985966,
+            4.647671279027714
+          ],
+          "H0_P_norm_kms": 32.53712890616714,
+          "H0_remaining_impulse_upper_kms": 3.8575732457713876,
+          "H0_P0_norm_interval_kms": [
+            28.679555660395753,
+            36.39470215193853
+          ]
+        },
+        {
+          "cutoff_a": 0.002,
+          "peculiar_speed_kms": 16267.936737527314,
+          "H0_P_vector_kms": [
+            22.962814614535272,
+            -22.57443650074979,
+            4.656932943135875
+          ],
+          "H0_P_norm_kms": 32.53587347505463,
+          "H0_remaining_impulse_upper_kms": 0.975897460208615,
+          "H0_P0_norm_interval_kms": [
+            31.559976014846015,
+            33.51177093526324
+          ]
+        }
+      ]
+    },
+    "transfers": {
+      "archived": {
+        "negative": {
+          "delta": -0.003,
+          "observables": {
+            "distance_mpc": 1.171999999999525,
+            "vhel_kms": -337.80000000018254,
+            "predicted_pmra_pmdec_masyr": [
+              0.02291924570518006,
+              -0.003969684335404478
+            ],
+            "ra_dec_deg": [
+              0.560416666664532,
+              45.08888888891629
+            ],
+            "sky_offset_east_north_arcsec": [
+              -5.425492854479743e-09,
+              9.863470040727407e-08
+            ],
+            "distance_sigma": -0.14780168383145992,
+            "vhel_sigma": -0.4285714287018193
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 0.15423039732677474,
+            "enclosing_barrier_mpc": 1.1936681347122802,
+            "energy_margin_kms2": 1.2304950221172062,
+            "elapsed_gyr": 58.64978229745021
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "retained",
+            "radius_mpc": 0.0950260444250954,
+            "enclosing_barrier_mpc": 1.2064098675648913,
+            "energy_margin_kms2": 3.6642090556172846,
+            "elapsed_gyr": 54.675564255074335
+          },
+          "archive_comparison": {
+            "position_mpc": 7.358300229316631e-13,
+            "velocity_kms": 1.9131448402188098e-10
+          }
+        },
+        "positive": {
+          "delta": 0.003,
+          "observables": {
+            "distance_mpc": 1.1812177478379848,
+            "vhel_kms": -336.0360757333667,
+            "predicted_pmra_pmdec_masyr": [
+              0.02268170309378456,
+              -0.00391565762645534
+            ],
+            "ra_dec_deg": [
+              0.5604166672830642,
+              45.08888888856933
+            ],
+            "sky_offset_east_north_arcsec": [
+              1.5666555857949077e-06,
+              -1.1504141639306908e-06
+            ],
+            "distance_sigma": 0.13581279460069565,
+            "vhel_sigma": 0.831374476166624
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 135.33033395434873,
+            "radial_acceleration_lower_H0sq_mpc": 1.12686325730553,
+            "elapsed_gyr": 144.21421080512286
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "retained",
+            "radius_mpc": 0.6681787470589766,
+            "enclosing_barrier_mpc": 1.2039478066106772,
+            "energy_margin_kms2": 0.5252848536898558,
+            "elapsed_gyr": 68.62760269148951
+          },
+          "archive_comparison": {
+            "position_mpc": 7.785772870903813e-13,
+            "velocity_kms": 1.96650237773957e-10
+          }
+        }
+      },
+      "rolling": {
+        "negative": {
+          "delta": -0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.183571506197204,
+            "vhel_kms": -335.659787168956,
+            "predicted_pmra_pmdec_masyr": [
+              0.022592127727553365,
+              -0.0039495231656878765
+            ],
+            "ra_dec_deg": [
+              0.543024157485216,
+              45.052303879874195
+            ],
+            "sky_offset_east_north_arcsec": [
+              -44.23366510497249,
+              -131.7060324528967
+            ],
+            "distance_sigma": 0.2072037063149586,
+            "vhel_sigma": 1.1001520221742973
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 138.03393691402357,
+            "radial_acceleration_lower_H0sq_mpc": 0.5654513854228753,
+            "elapsed_gyr": 156.1453101964034
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "escape",
+            "radius_mpc": 134.34488240005405,
+            "radial_acceleration_lower_H0sq_mpc": 0.43704611882274946,
+            "elapsed_gyr": 137.95339704444555
+          }
+        },
+        "positive": {
+          "delta": 0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.1849520841278272,
+            "vhel_kms": -335.39923666292395,
+            "predicted_pmra_pmdec_masyr": [
+              0.022557681426289528,
+              -0.003941752033923356
+            ],
+            "ra_dec_deg": [
+              0.5433623097389251,
+              45.05231116454433
+            ],
+            "sky_offset_east_north_arcsec": [
+              -43.37365063110585,
+              -131.6798076404183
+            ],
+            "distance_sigma": 0.24907746823861868,
+            "vhel_sigma": 1.286259526482882
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 138.95682462736886,
+            "radial_acceleration_lower_H0sq_mpc": 1.1950667657203269,
+            "elapsed_gyr": 148.5350742757223
+          },
+          "exploratory_outcome_swapping_only_future": {
+            "fate": "escape",
+            "radius_mpc": 136.7894199281912,
+            "radial_acceleration_lower_H0sq_mpc": 2.148224874911037,
+            "elapsed_gyr": 136.2838467082678
+          }
+        }
+      },
+      "archived_small_amplitude": {
+        "negative": {
+          "delta": -0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.1759285450414874,
+            "vhel_kms": -337.04470240394846,
+            "predicted_pmra_pmdec_masyr": [
+              0.02281698499024559,
+              -0.003946271224366925
+            ],
+            "ra_dec_deg": [
+              0.5601768989483566,
+              45.08894197614532
+            ],
+            "sky_offset_east_north_arcsec": [
+              -0.6094007680782334,
+              0.19111412315737653
+            ],
+            "distance_sigma": -0.025302617976692744,
+            "vhel_sigma": 0.11092685432251821
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 0.5071656072617589,
+            "enclosing_barrier_mpc": 1.1936681347122802,
+            "energy_margin_kms2": 0.7900577815858734,
+            "elapsed_gyr": 66.1627393862799
+          }
+        },
+        "positive": {
+          "delta": 0.0004557530363290545,
+          "observables": {
+            "distance_mpc": 1.1773288458528053,
+            "vhel_kms": -336.7767541729478,
+            "predicted_pmra_pmdec_masyr": [
+              0.022780904764234628,
+              -0.003938066234886292
+            ],
+            "ra_dec_deg": [
+              0.5601782008988053,
+              45.088941669527095
+            ],
+            "sky_offset_east_north_arcsec": [
+              -0.6060916953270221,
+              0.19001029754406318
+            ],
+            "distance_sigma": 0.01786005013058497,
+            "vhel_sigma": 0.30231844789442774
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 0.7241904059040102,
+            "enclosing_barrier_mpc": 1.1936681347122802,
+            "energy_margin_kms2": 0.04773685892076607,
+            "elapsed_gyr": 72.8409359807087
+          }
+        }
+      },
+      "rolling_large_amplitude": {
+        "negative": {
+          "delta": -0.003,
+          "observables": {
+            "distance_mpc": 1.1796986420074074,
+            "vhel_kms": -336.3940631947584,
+            "predicted_pmra_pmdec_masyr": [
+              0.022689717973298985,
+              -0.003971682180045029
+            ],
+            "ra_dec_deg": [
+              0.5423007699278031,
+              45.052234177154844
+            ],
+            "sky_offset_east_north_arcsec": [
+              -46.073483572644975,
+              -131.9569622425604
+            ],
+            "distance_sigma": 0.08973739785888611,
+            "vhel_sigma": 0.5756691466011229
+          },
+          "outcome": {
+            "fate": "retained",
+            "radius_mpc": 0.5608177017425349,
+            "enclosing_barrier_mpc": 1.2039478066106772,
+            "energy_margin_kms2": 0.5675019283250204,
+            "elapsed_gyr": 64.8224901132898
+          }
+        },
+        "positive": {
+          "delta": 0.003,
+          "observables": {
+            "distance_mpc": 1.1887865499691175,
+            "vhel_kms": -334.6788452679834,
+            "predicted_pmra_pmdec_masyr": [
+              0.022462934765687385,
+              -0.003920513218558039
+            ],
+            "ra_dec_deg": [
+              0.5445188960430867,
+              45.05228393522034
+            ],
+            "sky_offset_east_north_arcsec": [
+              -40.43217109041539,
+              -131.77783320678316
+            ],
+            "distance_sigma": 0.36537913160805524,
+            "vhel_sigma": 1.8008248085832943
+          },
+          "outcome": {
+            "fate": "escape",
+            "radius_mpc": 138.3581567390053,
+            "radial_acceleration_lower_H0sq_mpc": 0.786641623335953,
+            "elapsed_gyr": 139.65646570160598
+          }
+        }
+      }
+    }
+  }
+}

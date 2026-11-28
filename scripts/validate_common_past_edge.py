@@ -68,11 +68,15 @@ class PhysicalModel:
         return np.r_[v, alpha*r + growth*(central + tides)]
 
     def certificate(self, state, t):
+        _, a, alpha = cosmology(t, 0.)
+        return self.future_bounds(state, a, alpha, OL, t-NOW)
+
+    def future_bounds(self, state, a, alpha, alpha_limit, elapsed):
+        """Require nondecreasing alpha <= alpha_limit and H/H0 >= sqrt(alpha_limit)."""
         rvec, v = state[:3], state[3:]
         r = np.linalg.norm(rvec)
-        _, a, alpha = cosmology(t, 0.)
         d = a*np.linalg.norm(self.xyz, axis=1)
-        offset = np.exp(-2*(t-NOW))*self.center if self.resolved else np.zeros(3)
+        offset = np.exp(-2*elapsed)*self.center if self.resolved else np.zeros(3)
         cdist = np.linalg.norm(offset)
         host_bound = self.mu/(r-cdist)**2 if r>cdist else np.inf
         inward = host_bound + sum(2*self.ext/(3*np.sqrt(3)*.22**2) + self.ext/d**2)
@@ -80,23 +84,23 @@ class PhysicalModel:
             return dict(fate="escape", radius_mpc=r, radial_acceleration_lower_H0sq_mpc=alpha*r-inward)
         # For r<b the differential neighbor acceleration is <=2*b*sum(mu/(d-b)^3).
         # The time integral I bounds both its work and angular impulse. With
-        # C=mu/core+OL*b^2/2, d sqrt(2(E+C))/ds <= |tidal acceleration|.
-        barrier_radius = (self.mu/OL)**(1/3)
+        # C=mu/core+alpha_limit*b^2/2, d sqrt(2(E+C))/ds <= |tidal acceleration|.
+        barrier_radius = (self.mu/alpha_limit)**(1/3)
         b = np.linspace(.35,1.35,501)*barrier_radius
         b = b[(b>r) & (b<min(d))]
         if not len(b):
             return None
-        impulse = 2*b/(3*np.sqrt(OL)) * np.sum(self.ext/(d[None,:]-b[:,None])**3,axis=1)
+        impulse = 2*b/(3*np.sqrt(alpha_limit)) * np.sum(self.ext/(d[None,:]-b[:,None])**3,axis=1)
         energ = .5*(v@v) - self.mu / np.hypot(r,.12) - .5*alpha*r**2
-        c = self.mu/.12 + .5*OL*b**2
+        c = self.mu/.12 + .5*alpha_limit*b**2
         lim = .5*(np.sqrt(2*(energ+c))+impulse)**2-c
         angular = np.maximum(0.,np.linalg.norm(np.cross(rvec,v))-b*impulse)
-        barrier = -.5*OL*b**2 - self.mu/np.hypot(b,.12) + .5*(angular/b)**2
+        barrier = -.5*alpha_limit*b**2 - self.mu/np.hypot(b,.12) + .5*(angular/b)**2
         if self.resolved:
             radii = np.linalg.norm(np.stack([rvec-offset,rvec+offset]),axis=1)
             energ = .5*(v@v)-.5*self.mu*np.sum(1/np.hypot(radii,.12))-.5*alpha*r*r
             angular = np.maximum(0.,np.linalg.norm(np.cross(rvec,v))-b*(impulse+.5*self.mu*cdist/.12**3))
-            barrier = -.5*OL*b*b-self.mu/np.hypot(np.maximum(b-cdist,0.),.12)+.5*(angular/b)**2
+            barrier = -.5*alpha_limit*b*b-self.mu/np.hypot(np.maximum(b-cdist,0.),.12)+.5*(angular/b)**2
             source_work = 2*self.mu*cdist/(3*np.sqrt(3)*.12**2)
             lim = energ+source_work+impulse*np.sqrt(np.maximum(0.,2*(barrier+c)))
         margin = barrier-lim
