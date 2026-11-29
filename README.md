@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[The minimum tide that can eject a circular orbit](docs/tidal_escape_threshold.md)** gives the exact threshold for a static spherical mass profile. The same pre-specified perturbation ejects a tracer from a point mass and retains it in an extended cluster. Applied to the last 7.95 Gyr of fiducial cosmic expansion, the theorem excludes escape for an initially circular 10-Gyr orbit by a factor of 41 in integrated tidal strength.
 - **[When would a Tucana encounter need extra gravity?](docs/tucana_force_timing.md)** gives time- and mass-dependent necessary bounds with feasible trajectories. The [M33 astrometric test](docs/tucana_m33_proximity.md) and [independent FIRE stellar check](docs/thelma_force_balance.md) compare those conditions against published measurements and simulations.
 - **[Three tests of an ancient Tucana encounter, with a Chinese summary](docs/tucana_followup.md)** reports a full-vector impulse enclosure, a pre-specified proper-motion prediction, an independently selected third-host counterpart and direct particle forces in three simulated Local Groups.
 - **[How much extra gravity would an encounter require?](docs/tucana_forcing.md)** derives a force bound for arbitrary tidal histories, brackets the cost of a Tucana passage, and tests two frozen forecasts on previously unopened FIRE-2 simulations.

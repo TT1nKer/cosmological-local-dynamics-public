@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "096f4a674baa1102832baa092c996dd6a773a6e40a7d800cdfccb1262c7603c1",
-    "bytes": 35852
+    "sha256": "cde05b63c1efcc23c10ac01c27c3de193131a854cf7890d150bdd4e73897153d",
+    "bytes": 36287
   },
   "docs/classical_comparison.md": {
     "sha256": "7a40f4d432f9f050f3388f8b733559188d10cc5fee028a51956de8d5adbe9cf2",
@@ -108,8 +108,8 @@
     "bytes": 19718
   },
   "docs/opportunities.md": {
-    "sha256": "b935a711dfc56d3381c7d00e1ba5ef94829abd8763dcc1a9fa1fffa5887ba989",
-    "bytes": 38869
+    "sha256": "d2d4adc1641dbc3c99d9a5a7f172f88d458f61171c60cb76e83a9c51bd77152a",
+    "bytes": 39427
   },
   "docs/outreach/radvp_impact_inputs.md": {
     "sha256": "06d4a64188e39e45f0f5281e5910a812e0716372698ffbb23742b2eec238f0f7",
@@ -148,8 +148,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "47ced00db97b2e33045031e563b77885f89c484e54e135cb5b180f9ee0d17f3e",
-    "bytes": 129508
+    "sha256": "72bf84045efb4be0d41a03ae6a9ce9ed66fb6eff726ba1f8ad5f220d8e06800f",
+    "bytes": 131109
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -158,6 +158,10 @@
   "docs/thelma_force_balance.md": {
     "sha256": "4c0572e208abca4f96e179748306518a7bad06e0ce78896a415983122dab7c87",
     "bytes": 6854
+  },
+  "docs/tidal_escape_threshold.md": {
+    "sha256": "c1be4f373358a5f914f9843e4813812a32852ae53011b37e9e8d309713382b3d",
+    "bytes": 15591
   },
   "docs/tucana_analogues.md": {
     "sha256": "52f99a07d152885e43ca486fa1f96959e2453b1a823f4223e3290b103f04037d",
@@ -302,6 +306,10 @@
   "figures/finite_profiles.png": {
     "sha256": "a56f5819ffcffdd38d3740c35d32c4b969d1ede31f09adeb003f9d37721f2246",
     "bytes": 277890
+  },
+  "figures/kepler_tidal_escape.png": {
+    "sha256": "849daad0aaf06fef578bafd960b9265935eb789be23598402b2c7ea51dc67549",
+    "bytes": 118805
   },
   "figures/kinetic_confinement_diagnostics.png": {
     "sha256": "155f04192b6e25cf8072bfb14c399017478aaf5f6b757f0d877f5dcf32ec5c6a",
@@ -516,8 +524,8 @@
     "bytes": 17714
   },
   "references/related_work.md": {
-    "sha256": "4938c67b2d64505864620f580c48c93233ce4bde8f5883b3259727bd4cb8adc0",
-    "bytes": 47337
+    "sha256": "cf877fe5a24bf69ce8c1009b87408b30b8584c8dcaae6012e3b20d62a555040c",
+    "bytes": 48494
   },
   "references/source_manifest.json": {
     "sha256": "f462bc408a7094028bbdef0ad1696d4c48a6b5eb6164e3253faa00c943118cd9",
@@ -1446,6 +1454,22 @@
   "results/invariants_and_coordinates.csv": {
     "sha256": "5e748f6131616b0e09c26dcdb9ba5fee25c50ce09ae4bb958c18413e923d96e7",
     "bytes": 205
+  },
+  "results/kepler_tidal_escape/enclosures.json": {
+    "sha256": "5e95462a4451ca228225d80b77dd04ec59096c47e9845197ade7d88eded6f632",
+    "bytes": 369
+  },
+  "results/kepler_tidal_escape/extended_protocol.json": {
+    "sha256": "6ae8ec6c661d818a7b7519ad36617c2ff393245caaaf67cfd7125cc12e7b7690",
+    "bytes": 1657
+  },
+  "results/kepler_tidal_escape/protocol.json": {
+    "sha256": "f452240741e24f99db41e8f258cb47611079b5c3ffd7ee449dc52edfd52236fa",
+    "bytes": 2191
+  },
+  "results/kepler_tidal_escape/verification.json": {
+    "sha256": "513c26efef07adf8d824fee50841cb22bbe4df103ef613bf87a82e4800ac3529",
+    "bytes": 31350
   },
   "results/kinetic_diagnostics/analytic_controls.log": {
     "sha256": "f61c13ba7fd48b5c60966140ee1ee05e2425274e7e6a4a64f84e663bba630033",
@@ -3667,6 +3691,10 @@
     "sha256": "c1417cc8293ebc1fbff5adb2a1b5dcf51632afd88d02ed8f0645b96968f32691",
     "bytes": 26093
   },
+  "scripts/certify_tidal_escape.py": {
+    "sha256": "66a210d6921bbe20a75dd2336b26ad84c198c7058590a06de7905fdbbc2bfcf4",
+    "bytes": 2620
+  },
   "scripts/check_cena_escape_edge.py": {
     "sha256": "f6d5a4866ca27fcaf41f6dd72006755cc9f52bb1dcad225123494e4e8e4c51ec",
     "bytes": 17860
@@ -3798,6 +3826,10 @@
   "scripts/check_thelma_stellar_tracers.py": {
     "sha256": "440a7e4022c12a846e1f3e696d3025672649ecade8c563f1284b72753d257ffb",
     "bytes": 4917
+  },
+  "scripts/check_tidal_escape.py": {
+    "sha256": "e8aa1f7c9154dbeaf82969ad7d1fcad8b239c0a6830389438fa2c175d5b86537",
+    "bytes": 14698
   },
   "scripts/check_tucana_combined_envelope.py": {
     "sha256": "f4efccb2454a99abfb0478200e6f8f9369db8ea93799db59cb170b26b82a36ae",
@@ -4022,6 +4054,10 @@
   "scripts/plot_recession.py": {
     "sha256": "b12b15577d2154352e6a7205eb9aec5dad96fc673c5c81861df8ae539faaafc0",
     "bytes": 1685
+  },
+  "scripts/plot_tidal_escape.py": {
+    "sha256": "9741de9a187af96d8a45be526b14f57dbc3f09fc51a21699c78764035b39d99b",
+    "bytes": 3337
   },
   "scripts/plot_tucana_followup.py": {
     "sha256": "8067d91c095cd1857d0decba003a4074a44890edd0bbf39cd185a5a242a40535",
@@ -4550,6 +4586,10 @@
   "tests/test_static.py": {
     "sha256": "aea144bfcf32147e592af1d459afdcf5ceee2cf4de6cbd781bb73e42b99e45d0",
     "bytes": 1506
+  },
+  "tests/test_tidal_escape.py": {
+    "sha256": "45f6d5aa3071cf3041eb2a5295fdff3e3f1eef08c9cc43129e839d9b0f0fc2cf",
+    "bytes": 3484
   },
   "tests/test_tucana_followup.py": {
     "sha256": "1d92160ab484b88bcbdf213f57158eb8180f158e2161f18c0042a97dfddb6745",

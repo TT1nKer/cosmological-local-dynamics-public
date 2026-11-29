@@ -1,0 +1,20 @@
+{
+  "precision_bits": 144,
+  "monotone_bins": 32768,
+  "isochrone": {
+    "lower": "1.3095",
+    "upper": "1.3100"
+  },
+  "plummer": {
+    "lower": "1.3485",
+    "upper": "1.3490"
+  },
+  "isochrone_closed_form": {
+    "lower": "1.30972887283900",
+    "upper": "1.30972887283903"
+  },
+  "kepler": {
+    "lower": "0.78539816339744",
+    "upper": "0.78539816339746"
+  }
+}
