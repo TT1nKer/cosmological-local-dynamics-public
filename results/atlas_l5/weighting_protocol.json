@@ -1,0 +1,6 @@
+{
+  "status": "Supplement registered after scoring the two actual 2024 MPC circulars and the originally frozen forecast, before computing the alternative-weight or truncated-arc scores.",
+  "known_result": "The September circular and the station-night robust refit use 218 positions from the same 82 days. Own-arc station-night median errors below 0.3 arcsec coexist with 2026 medians of 63.21 and 1.04 arcsec.",
+  "test": "Fit the same gravity model from the published 2024 seed, crossing one weight per exposure versus one per station-night with ordinary least squares versus the registered robust loss. Use all measurements through day 34, 50, 65, and 82 after 2024-06-14, inclusive. Score all solutions on the same 2025 and 2026 nights. For the 82-day robust solution also remove each of the six most represented early stations one at a time, ranking by number of distinct nights, then code.",
+  "interpretation": "Support a repeatable benefit of grouping and robust fitting within this object only if the combined procedure beats ordinary exposure least squares in both years at least three of the four cutoffs. Report the complete grid, including misses. The archive comparison is exact for the printed elements and cannot by itself identify how MPC weighted or rejected observations."
+}
