@@ -1,0 +1,5 @@
+{
+  "timing": "The later MPC positions have already been scored for the radial photocentre model, and the COBS test has been scored. Its 16 nightly outer-tail angles lie closer to negative heliocentric velocity on 11 nights. No negative-velocity photocentre orbit has yet been fitted.",
+  "test": "Fit one nonnegative constant physical displacement along the unit vector opposite the heliocentric comet velocity at light emission. Use the same first 1083 positions, same six-parameter initial orbit, loss, station-night grouping, chronology and 219 later positions as in the anti-solar model. Predict at least 0.05 arcsec smaller 2026 median than 0.45318 arcsec and report the 90th percentile, result with all positions and reconstructed flyby distance. Also fit a nonnegative sum of the two displacement vectors, report both lengths and the same scores. Do not interpret a score on this reused holdout as independently blinded.",
+  "physical_limit": "Outer-tail directions measure large-scale morphology. Centroid model coefficients describe an assumed displacement law. The two measurements sample different parts of the comet."
+}
