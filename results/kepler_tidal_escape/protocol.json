@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "parent": "5ffa0e8",
+  "status": "Analytical predictions recorded before any numerical experiment for this question.",
+  "model": "Fixed Newtonian point mass, a test particle with nonzero angular momentum h, and an imposed central acceleration T(t) times position. The field is switched off before classifying escape. Units are p=h^2/mu and 1/n=h^3/mu^2; both are one in the numerical integrations.",
+  "quantity": "B = integral of |T| dt divided by n. Classify by the sign of final Kepler energy. No bound on the available waiting time.",
+  "threshold_prediction": "The infimum B for escape is pi/4 - (asin(e0)+e0*sqrt(1-e0^2))/2. Below it all histories stay bound, above it suitable finite histories escape. The same infimum holds for purely compressive pulses and for pulses with exactly zero signed gradient integral.",
+  "prospective_cartesian_checks": {
+    "circular": "Start at r=1, vr=0. Follow the prescribed outward field T=1/[2(1+u^2)^3] with t=2(u+u^3/3) until u=2. Apply the remaining budget as a raised-cosine pulse of width 0.02. Predict bound at B=0.78 and positive energy at B=0.80. A single outward pulse of budget 0.80 starting from the same circle stays bound.",
+    "eccentric": "Hold out e0=0.6 at its outward r=a crossing. Follow the same time-translated field from u=0.75 to u=3, then a raised-cosine pulse of width 0.02. Predict bound at B=0.22 and positive energy at B=0.23.",
+    "sign_restrictions": "Beginning with a circle, plan 32 pairs of kicks at r=a with the sign of radial motion matching each kick. Each pair has equal absolute gradient integrals and targets e=j/32 after pair j, except that the final target is 1.001. Predict total budget below 0.80 and escape for both the compressive-only and the alternating-sign sequence. Replay the fixed times as finite raised-cosine pulses, width 0.0001, without adjusting the times to the integrated trajectory.",
+    "falsification": "Wrong energy sign, missed cost ceiling, or loss of escape in the specified finite-width replay counts as a failed prediction for that case. A simulation violating the universal lower bound triggers a recheck of the proof. Preserve failures."
+  }
+}
