@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-29",
+  "parent": "3ab7182",
+  "status": "Extension recorded after the analytic derivation and before the orbit integrations or profile quadratures.",
+  "assumptions": "A stationary smooth spherical Newtonian mass profile with positive enclosed mass at a circular launch, nondecreasing enclosed mass and finite total mass. The time-dependent acceleration is T(t) times position.",
+  "prediction": "At fixed launch radius r0 and circular angular frequency Omega0, the exact infimum of integral |T| dt divided by Omega0 is 2 integral from 1 to infinity of sqrt(x M(r0 x)/M(r0)-1)/x^3 dx. Extended exterior mass strictly raises the threshold. An outward trajectory approaching the bound has T(t) equal to half the squared local epicyclic frequency.",
+  "isochrone": "Hold r0=Omega0=1 and choose b=1/sqrt(3), mu=2 sqrt(3), so b/sqrt(r0^2+b^2)=1/2. The exact threshold is 6 [K(1/4)-E(1/4)] using the elliptic-integral parameter convention. Predict it lies between 1.30 and 1.32. Replay the circular Kepler B=0.80 escape history unchanged in this extended potential: predict retention. Follow the extended profile's optimum to r=9, then spend the remaining budget to B=1.35 in a raised-cosine pulse of width 0.02: predict escape.",
+  "plummer": "For an additional cored profile, r0=Omega0=b=1, mu=2^(3/2). Compare its threshold by independently maximizing radial tidal work as a function of orbital energy and integrating the radial mass formula. Predict agreement within 1e-7 and a threshold above the point-mass value.",
+  "failure_rule": "Preserve every threshold, final energy and numerical disagreement outside the stated predictions."
+}
