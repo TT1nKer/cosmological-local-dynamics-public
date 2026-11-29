@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-29",
+  "stage": "Official Zenodo schema, release size, resolution and box length inspected; no halo rows or counts analyzed.",
+  "catalog": "https://zenodo.org/records/22214967",
+  "pair": "Two AHF main halos, each 5e11 to 3e12 physical Msun, separation 500 to 1100 proper kpc. Role 1 primary = more massive; report both assignments separately. Report all and predeclared isolated subset (no third main halo more massive than the smaller member within 2 Mpc of the midpoint). Report approaching-pair subset separately.",
+  "tracer": "Registered present distances and stellar masses. Use 0.1 Rhalo stellar aperture primarily, with 10 kpc sensitivity. Report >=10 initial baryon particle masses as a resolution sensitivity.",
+  "speed": "Include Hubble flow only once, using delta peculiar velocity plus H0 times the wrapped proper separation. B measured along observer-to-primary direction.",
+  "scope": "FIREbox public catalog has z=0 only. Current positions and velocities cannot establish historical passage. Include zero counts without loosening cuts."
+}
