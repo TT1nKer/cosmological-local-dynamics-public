@@ -1,0 +1,156 @@
+{
+  "status_counts": {
+    "scored": 61,
+    "later_date_or_span_coverage": 3,
+    "fewer_than_five_same_station_substitutions": 24
+  },
+  "all": {
+    "n": 61,
+    "smaller_after": {
+      "count": 57,
+      "denominator": 61,
+      "fraction": 0.9344262295081968,
+      "wilson95": [
+        0.8431719832010458,
+        0.9742062955104329
+      ]
+    },
+    "median_short_displacement": 36.59939811636043,
+    "median_later_coverage_displacement": 6.026882301402276,
+    "median_paired_ratio": 5.686621145670468,
+    "paired_ratio_bootstrap95": [
+      4.084691922494773,
+      8.253459804700109
+    ],
+    "practical_gain": {
+      "original_count": 21,
+      "mean_fraction_per_draw": 0.3135245901639344,
+      "mean_comets_per_draw": 19.125,
+      "per_draw_counts": [
+        19,
+        19,
+        17,
+        21,
+        19,
+        20,
+        20,
+        18
+      ]
+    },
+    "practical_harm": {
+      "original_count": 17,
+      "mean_fraction_per_draw": 0.2028688524590164,
+      "mean_comets_per_draw": 12.375,
+      "per_draw_counts": [
+        11,
+        11,
+        14,
+        12,
+        11,
+        12,
+        14,
+        14
+      ]
+    }
+  },
+  "by_era": {
+    "2018\u20132020": {
+      "n": 33,
+      "smaller_after": {
+        "count": 31,
+        "denominator": 33,
+        "fraction": 0.9393939393939394,
+        "wilson95": [
+          0.803937551913527,
+          0.9832191169128077
+        ]
+      },
+      "median_short_displacement": 34.52973312130199,
+      "median_later_coverage_displacement": 4.354365541048249,
+      "median_paired_ratio": 6.705934988328179,
+      "paired_ratio_bootstrap95": [
+        4.668450138436723,
+        8.78618364772053
+      ],
+      "practical_gain": {
+        "original_count": 10,
+        "mean_fraction_per_draw": 0.3068181818181818,
+        "mean_comets_per_draw": 10.125,
+        "per_draw_counts": [
+          12,
+          9,
+          10,
+          11,
+          9,
+          8,
+          11,
+          11
+        ]
+      },
+      "practical_harm": {
+        "original_count": 7,
+        "mean_fraction_per_draw": 0.17424242424242425,
+        "mean_comets_per_draw": 5.75,
+        "per_draw_counts": [
+          3,
+          7,
+          7,
+          6,
+          5,
+          6,
+          7,
+          5
+        ]
+      }
+    },
+    "2021\u20132023": {
+      "n": 28,
+      "smaller_after": {
+        "count": 26,
+        "denominator": 28,
+        "fraction": 0.9285714285714286,
+        "wilson95": [
+          0.7735463743160151,
+          0.9801879358846937
+        ]
+      },
+      "median_short_displacement": 40.63231946243984,
+      "median_later_coverage_displacement": 7.343426982515181,
+      "median_paired_ratio": 4.360158479718953,
+      "paired_ratio_bootstrap95": [
+        2.834774359798756,
+        8.941820936636876
+      ],
+      "practical_gain": {
+        "original_count": 11,
+        "mean_fraction_per_draw": 0.32142857142857145,
+        "mean_comets_per_draw": 9.0,
+        "per_draw_counts": [
+          7,
+          10,
+          7,
+          10,
+          10,
+          12,
+          9,
+          7
+        ]
+      },
+      "practical_harm": {
+        "original_count": 10,
+        "mean_fraction_per_draw": 0.23660714285714285,
+        "mean_comets_per_draw": 6.625,
+        "per_draw_counts": [
+          8,
+          4,
+          7,
+          6,
+          6,
+          6,
+          7,
+          9
+        ]
+      }
+    }
+  }
+}

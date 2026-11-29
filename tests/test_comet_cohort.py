@@ -92,3 +92,76 @@ def test_two_sided_thresholds_and_interval():
     assert contrast(4.,2.)["practical_gain"]
     assert not contrast(1.24,1.)["practical_gain"]
     assert interval(0,96)[1]<.04
+
+
+def test_counts_use_later_station_nights_and_comets_as_replicates():
+    from comet_cohort_summary import contrast
+    s=load(OUT/"summary.json")
+    assert s["selected"]==s["completed"]==len(s["comets"])
+    count={k:0 for k in ("strong_gain","strong_harm","practical_gain","practical_harm")}
+    exposures=groups=0
+    for row in s["comets"]:
+        name=namefile(row["designation"])+".json.gz"
+        scored=load(OUT/"scores"/name)
+        measurements=scored["primary"]["mean_east_north_arcsec"]
+        e0,ew=[float(np.median(np.linalg.norm(measurements[k],axis=1))) for k in ("ordinary","downweight")]
+        table=scored["primary"]["estimators"]
+        con=contrast(e0,ew,[table["control_"+str(i)]["median"] for i in range(39)])
+        for k in count:
+            assert row[k]==con[k]
+            count[k]+=con[k]
+        exposures+=scored["held_out_exposures"]
+        groups+=len(scored["primary"]["station_nights"])
+    assert count=={"strong_gain":11,"strong_harm":1,"practical_gain":40,"practical_harm":9}
+    assert all(s["all"]["primary"][k]["count"]==v for k,v in count.items())
+    assert (exposures,groups)==(s["test_exposures"],s["test_station_nights"])==(49575,13472)
+
+
+def test_same_measurements_and_matched_observatory_design():
+    from collections import Counter
+    same=load(OUT/"same_rows_scores.json")
+    fixed=load(OUT/"fixed_count_states.json.gz")
+    states=load(OUT/"same_rows_states.json")
+    training=load(OUT/"training.json.gz")
+    candidates=load(OUT/"roster.json")["candidates"]
+    assert set(same["comets"])==set(states)==set(fixed)
+    assert sum(r["displacement34"]>r["displacement82"] for r in same["comets"].values())==87
+    for des,v in fixed.items():
+        p=load(OUT/"fits"/(namefile(des)+".json.gz"))["short"]
+        target={r["mpc_line"] for r in p["ranked"]}
+        assert set(v["mpc_targets"])==set(states[des]["same_mpc_lines"])==target
+        if v["status"]!="eligible":
+            continue
+        anchor=date.fromisoformat(candidates[des]["anchor"])
+        data=dict(training[des])
+        short={i:r for i,r in data.items() if (day(r)-anchor).days<=34}
+        station_counts=Counter(r[77:80] for r in short.values())
+        assert len(v["draws"])==8
+        for draw in v["draws"]:
+            ids=draw["mpc_lines"]
+            assert len(ids)==len(set(ids))==len(short)
+            assert target<=set(ids)
+            assert Counter(data[i][77:80] for i in ids)==station_counts
+            dates=[day(data[i]) for i in ids]
+            assert (max(dates)-min(dates)).days>=50
+
+
+def test_interval_rates_and_independent_numerical_refits():
+    sam=load(OUT/"same_rows_scores.json")["all"]
+    assert sam["practical_harms_short_long"]==[22,12]
+    assert 12.9<sam["median_paired_ratio"]<13
+    independent=load(OUT/"numerical_audit.json")
+    assert len(independent)==4
+    assert max(abs(v["difference_arcsec"]) for c in independent.values()
+               for v in c["estimator_crosscheck"].values())<9e-5
+
+
+def test_fixed_count_conclusion_uses_one_vote_per_comet():
+    s=load(OUT/"fixed_count_scores.json.gz")
+    rows=[v for v in s["comets"].values() if v["status"]=="scored"]
+    assert len(rows)==61 and sum(len(v["draws"]) for v in rows)==488
+    ratios=[v["short_displacement"]/np.median([d["displacement_arcsec"] for d in v["draws"]]) for v in rows]
+    assert sum(r>1 for r in ratios)==57
+    assert np.median(ratios)==pytest.approx(s["all"]["median_paired_ratio"])
+    assert 5.68<np.median(ratios)<5.70
+    assert s["all"]==load(OUT/"fixed_count_summary.json")["all"]

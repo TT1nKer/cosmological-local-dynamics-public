@@ -10,13 +10,6 @@ import math
 from pathlib import Path
 import re
 
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
-
-from prepare_atlas_l5 import MPC, STATIONS
-
-
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results/comet_weighting"
 CACHE = ROOT / "tmp/comet_weighting"
@@ -134,6 +127,9 @@ def classify(des, lines, stations):
 
 
 def session():
+    import requests
+    from requests.adapters import HTTPAdapter
+    from urllib3.util.retry import Retry
     s = requests.Session()
     s.mount("https://", HTTPAdapter(max_retries=Retry(total=4, backoff_factor=1.5,
             status_forcelist=[429,500,502,503,504], allowed_methods=["GET"])))
@@ -141,6 +137,7 @@ def session():
 
 
 def raw(des, s):
+    from prepare_atlas_l5 import MPC
     path = CACHE / (namefile(des)+".obs.gz")
     if not path.exists():
         resp = s.get(MPC, params={"designation": des}, json={"desigs":[des], "output_format":["OBS80"]}, timeout=75)
@@ -159,6 +156,7 @@ def raw(des, s):
 
 
 def main():
+    from prepare_atlas_l5 import STATIONS
     CACHE.mkdir(parents=True, exist_ok=True)
     s = session()
     catpath, sitepath = CACHE/"catalog.json", CACHE/"stations.html"

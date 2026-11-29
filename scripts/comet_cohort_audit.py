@@ -28,7 +28,7 @@ def offsets(planets,obs,epoch,state):
     return np.arctan2(xyz[:,:2],xyz[:,2:])*ARCSEC
 
 
-def run_case(planets, des, early, future, stations, roster):
+def run_case(planets, des, early, future, stations):
     fn=namefile(des)+".json.gz"
     f=load(OUT/"fits"/fn)["primary"]
     sci=load(OUT/"scores"/fn)["primary"]["estimators"]
@@ -71,11 +71,11 @@ def main():
     ordered=sorted(s["comets"],key=lambda r:r["ratio"])
     extremes=[ordered[0]["designation"],ordered[-1]["designation"]]
     names=extremes+[min((r["designation"] for r in ordered if r["era"]==era),key=key) for era in ("2018–2020","2021–2023")]
-    early,future,sites,roster=[load(OUT/name) for name in ("training.json.gz","holdout.json.gz","stations.json","roster.json")]
+    early,future,sites=[load(OUT/name) for name in ("training.json.gz","holdout.json.gz","stations.json")]
     p=Planets(last="2026-12-01",step=.5)
     report={}
     for des in dict.fromkeys(names):
-        report[des]=run_case(p,des,early[des],future[des],sites,roster)
+        report[des]=run_case(p,des,early[des],future[des],sites)
     save(OUT/"numerical_audit.json",report)
 
 

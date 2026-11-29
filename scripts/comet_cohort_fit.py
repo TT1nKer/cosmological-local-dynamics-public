@@ -99,8 +99,9 @@ def arc_fit(planets, obs, ix, lines, des, primary=False):
     return out
 
 
-def init_worker():
-    global PLANETS, EARLY, STATIONS, ROSTER
+def init_worker(refit=False):
+    global PLANETS, EARLY, STATIONS, ROSTER, REFIT
+    REFIT=refit
     PLANETS=Planets(last="2026-12-01")
     EARLY=load(OUT/"training.json.gz")
     STATIONS=load(OUT/"stations.json")
@@ -133,7 +134,7 @@ def forecast_agreement(planets, primary, anchor):
 
 def fit_one(des):
     path=OUT/"fits"/(namefile(des)+".json.gz")
-    if path.exists() and load(path).get("status")=="fit":
+    if not REFIT and path.exists() and load(path).get("status")=="fit":
         return des,"cached"
     rows=EARLY[des]
     obs=Astrometry(PLANETS,[s for _,s in rows],STATIONS)
@@ -176,11 +177,13 @@ def fit_one(des):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers",type=int,default=6)
+    parser.add_argument("--refit",action="store_true",help="Recompute even when a frozen fit is present")
     parser.add_argument("objects",nargs="*")
     args=parser.parse_args()
     (OUT/"fits").mkdir(exist_ok=True)
     names=args.objects or load(OUT/"roster.json")["selected"]
-    with ProcessPoolExecutor(max_workers=args.workers,mp_context=get_context("spawn"),initializer=init_worker) as pool:
+    with ProcessPoolExecutor(max_workers=args.workers,mp_context=get_context("spawn"),initializer=init_worker,
+                             initargs=(args.refit,)) as pool:
         pending=[pool.submit(fit_one,des) for des in names]
         for i,f in enumerate(as_completed(pending),1):
             print(i,len(names),*f.result(),flush=True)

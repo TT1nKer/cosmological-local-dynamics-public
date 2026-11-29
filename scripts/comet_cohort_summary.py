@@ -167,6 +167,20 @@ def main():
                                                       for era in sorted(set(r["era"] for r in rows))},
              "comets":sorted(rows,key=lambda r:r["designation"])}
     save(OUT/"summary.json",summary)
+    lines=["# Later pointing error for each comet", "",
+           "The errors are medians in arcseconds across held-out station-nights on days 180–540. "
+           "A practical change requires a factor of at least 1.25 and a difference of at least 1 arcsec. "
+           "The controls column counts random subsets with greater error than targeted downweighting, out of 39. "
+           "The short pair uses days 0–34 for fitting and the same later nights.", "",
+           "| Comet | Early positions | Targeted | Held station-nights | Equal | Downweighted | Practical result | Controls beaten | Short equal / downweighted |",
+           "|---|---:|---:|---:|---:|---:|---|---:|---:|"]
+    for r in summary["comets"]:
+        s=r.get("short")
+        short=f'{s["ordinary"]:.2f} / {s["downweight"]:.2f}' if s else "—"
+        result="Improved" if r["practical_gain"] else "Worsened" if r["practical_harm"] else "Smaller change"
+        lines.append(f'| {r["designation"]} | {r["n"]} | {r["k"]} | {r["test_groups"]} | '
+                     f'{r["ordinary"]:.2f} | {r["downweight"]:.2f} | {result} | {r["controls_beaten"]} | {short} |')
+    (OUT/"by_comet.md").write_text("\n".join(lines)+"\n")
 
 
 if __name__=="__main__":

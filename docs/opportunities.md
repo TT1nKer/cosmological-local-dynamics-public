@@ -2,7 +2,7 @@
 
 ## Short-arc comet recovery and the measured photocentre
 
-C/2024 L5 now supports an observational case study with a direct later-position test, identification of five high-influence early positions, three projected sunward tail reports and a photographed inner-coma shift. Dust-trail directions and a single constant astrometric offset have different predictive performance on this object. A multi-object comparison with fixed early cutoffs and unopened later positions would test how often the pointing gain generalizes. Independent calibrated images at epochs where the two dust directions strongly diverge could distinguish inner-coma morphology from a population-wide viewing bias. The present individual-object result and its failed predictions can already be reproduced. [Comet data and study](atlas_l5_observed_escape.md)
+C/2024 L5 supports an individual case study of high-influence early positions, projected tail angles and a photographed inner-coma shift. A separate 96-comet experiment measured how often a few records change later pointing, documented failures, and tested the same records on different observing arcs. Its observing schedules, frozen states, negative cases and held-out losses supply the basis for an empirical orbit-determination methods paper. Separating nongravitational acceleration and photocentre offsets calls for independent physical information or contemporary images. Testing an operational weighting policy against present-day observatory weights and on additional discoveries would establish its comparative performance. [96-comet experiment](comet_weighting_cohort.md) · [Original comet study](atlas_l5_observed_escape.md)
 
 ## 2026-11-28 — Testing Tucana's earlier environment
 

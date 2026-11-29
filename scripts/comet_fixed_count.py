@@ -122,7 +122,8 @@ def describe(rows):
             "median_paired_ratio":float(np.median(ratio)),"paired_ratio_bootstrap95":np.quantile(
                 np.median(rng.choice(ratio,size=(10000,len(rows))),axis=1),[.025,.975]).tolist(),
             **{c:{"original_count":sum(r["short_"+c] for r in rows),
-                  "fixed_count_average_per_draw":float(np.mean([sum(d[c] for d in r["draws"]) for r in rows])/8),
+                  "mean_fraction_per_draw":float(np.mean([sum(d[c] for d in r["draws"]) for r in rows])/8),
+                  "mean_comets_per_draw":sum(sum(d[c] for d in r["draws"]) for r in rows)/8,
                   "per_draw_counts":[sum(r["draws"][i][c] for r in rows) for i in range(8)]}
                for c in ("practical_gain","practical_harm")}}
 

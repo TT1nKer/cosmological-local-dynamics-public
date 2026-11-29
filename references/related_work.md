@@ -1,5 +1,11 @@
 # Verified references and related work
 
+## Comet astrometry, weighting and comparisons on later observations
+
+The Minor Planet Center supplies the individual dated optical positions and observatory codes. JPL's small-body query provides names, observation counts and arc lengths for the sampling frame. In this experiment DE440s supplies the positions of the massive bodies for dynamical integration. [MPC observation service](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs/) · [JPL SBDB query](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) · [JPL planetary ephemerides](https://ssd.jpl.nasa.gov/planets/eph_export.html)
+
+Vereš et al. (2017) used asteroid observations to quantify station-dependent errors and to develop astrometric weights. Królikowska and Dybczyński (2020) describe selection and weighting for long-period comet orbits and compare gravitational and nongravitational solutions. The new experiment measures the frequency and sign of a specified change to at most five early records by predicting later measured positions. [Asteroid survey weighting](https://doi.org/10.1016/j.icarus.2017.05.021) · [CODE comet catalogue](https://doi.org/10.1051/0004-6361/202038451)
+
 ## Comet C/2024 L5 and tail-biased astrometry
 
 The 2024 Saturn ejection, the 82-day input arc, the estimated 0.0027 au miss distance and the expected outbound speed of 2.836 km/s are published by de la Fuente Marcos, de la Fuente Marcos and Aarseth. The July and September MPC circulars supply independent contemporaneous orbital elements. [Original paper, §4](https://arxiv.org/html/2410.01975v1#S4) · [July circular](https://minorplanetcenter.net/mpec/K24/K24O15.html) · [September circular](https://minorplanetcenter.net/mpec/K24/K24RQ6.html)
