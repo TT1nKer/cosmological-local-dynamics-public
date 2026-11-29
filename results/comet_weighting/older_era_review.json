@@ -1,0 +1,519 @@
+{
+  "era": "2018-2020",
+  "summary": {
+    "primary": {
+      "n": 48,
+      "median_ratio": 1.1032655198356238,
+      "median_log_ratio": 0.09827433452105976,
+      "practical_gain": {
+        "count": 19,
+        "denominator": 48,
+        "fraction": 0.3958333333333333,
+        "wilson95": [
+          0.2702082786059167,
+          0.5368959150745236
+        ]
+      },
+      "practical_harm": {
+        "count": 4,
+        "denominator": 48,
+        "fraction": 0.08333333333333333,
+        "wilson95": [
+          0.03288375681809258,
+          0.19553301790366884
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 9,
+        "denominator": 48,
+        "fraction": 0.1875,
+        "wilson95": [
+          0.10191390954847819,
+          0.3193986714928429
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 1,
+        "denominator": 48,
+        "fraction": 0.020833333333333332,
+        "wilson95": [
+          0.003687110977510795,
+          0.10899217995251484
+        ]
+      },
+      "strong_gain": {
+        "count": 9,
+        "denominator": 48,
+        "fraction": 0.1875,
+        "wilson95": [
+          0.10191390954847819,
+          0.3193986714928429
+        ]
+      },
+      "strong_harm": {
+        "count": 1,
+        "denominator": 48,
+        "fraction": 0.020833333333333332,
+        "wilson95": [
+          0.003687110977510795,
+          0.10899217995251484
+        ]
+      }
+    },
+    "large_residual_split": {
+      "low": {
+        "n": 21,
+        "median_ratio": 1.0707881326348492,
+        "median_log_ratio": 0.06839494989331647,
+        "practical_gain": {
+          "count": 6,
+          "denominator": 21,
+          "fraction": 0.2857142857142857,
+          "wilson95": [
+            0.1381386295212241,
+            0.49956380716085
+          ]
+        },
+        "practical_harm": {
+          "count": 2,
+          "denominator": 21,
+          "fraction": 0.09523809523809523,
+          "wilson95": [
+            0.026518767438075352,
+            0.2891413907391759
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 3,
+          "denominator": 21,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.04981012499725407,
+            0.3463606028062029
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 21,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.15463901892483975
+          ]
+        },
+        "strong_gain": {
+          "count": 3,
+          "denominator": 21,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.04981012499725407,
+            0.3463606028062029
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 21,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.15463901892483975
+          ]
+        }
+      },
+      "high": {
+        "n": 27,
+        "median_ratio": 1.147357060958515,
+        "median_log_ratio": 0.13746108958012832,
+        "practical_gain": {
+          "count": 13,
+          "denominator": 27,
+          "fraction": 0.48148148148148145,
+          "wilson95": [
+            0.30743226976218885,
+            0.6601438424504728
+          ]
+        },
+        "practical_harm": {
+          "count": 2,
+          "denominator": 27,
+          "fraction": 0.07407407407407407,
+          "wilson95": [
+            0.02055465406098929,
+            0.23369592683022572
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 6,
+          "denominator": 27,
+          "fraction": 0.2222222222222222,
+          "wilson95": [
+            0.10607239452360254,
+            0.40756928866632036
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 27,
+          "fraction": 0.037037037037037035,
+          "wilson95": [
+            0.006568145980785381,
+            0.18283465933575266
+          ]
+        },
+        "strong_gain": {
+          "count": 6,
+          "denominator": 27,
+          "fraction": 0.2222222222222222,
+          "wilson95": [
+            0.10607239452360254,
+            0.40756928866632036
+          ]
+        },
+        "strong_harm": {
+          "count": 1,
+          "denominator": 27,
+          "fraction": 0.037037037037037035,
+          "wilson95": [
+            0.006568145980785381,
+            0.18283465933575266
+          ]
+        }
+      }
+    },
+    "relative_leverage_split": {
+      "low": {
+        "n": 46,
+        "median_ratio": 1.095828220342208,
+        "median_log_ratio": 0.09149039320721791,
+        "practical_gain": {
+          "count": 17,
+          "denominator": 46,
+          "fraction": 0.3695652173913043,
+          "wilson95": [
+            0.24523754590839922,
+            0.5139990357660991
+          ]
+        },
+        "practical_harm": {
+          "count": 4,
+          "denominator": 46,
+          "fraction": 0.08695652173913043,
+          "wilson95": [
+            0.034335867894726715,
+            0.20324664074118431
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 9,
+          "denominator": 46,
+          "fraction": 0.1956521739130435,
+          "wilson95": [
+            0.10650610134398716,
+            0.33171258922984204
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 46,
+          "fraction": 0.021739130434782608,
+          "wilson95": [
+            0.00384785425805044,
+            0.11335294521510965
+          ]
+        },
+        "strong_gain": {
+          "count": 9,
+          "denominator": 46,
+          "fraction": 0.1956521739130435,
+          "wilson95": [
+            0.10650610134398716,
+            0.33171258922984204
+          ]
+        },
+        "strong_harm": {
+          "count": 1,
+          "denominator": 46,
+          "fraction": 0.021739130434782608,
+          "wilson95": [
+            0.00384785425805044,
+            0.11335294521510965
+          ]
+        }
+      },
+      "high": {
+        "n": 2,
+        "median_ratio": 1.5865208588344721,
+        "median_log_ratio": 0.45578548957788817,
+        "practical_gain": {
+          "count": 2,
+          "denominator": 2,
+          "fraction": 1.0,
+          "wilson95": [
+            0.34238022750666547,
+            1.0
+          ]
+        },
+        "practical_harm": {
+          "count": 0,
+          "denominator": 2,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 0,
+          "denominator": 2,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 2,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "strong_gain": {
+          "count": 0,
+          "denominator": 2,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 2,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        }
+      }
+    },
+    "large_residual_median_log_ratio_high_minus_low_bootstrap95": [
+      -0.11522813190865497,
+      0.3795058809377125
+    ],
+    "leverage_harm_fisher_two_sided_p": 1.0,
+    "large_residual_prediction": "observed_in_predicted_direction",
+    "leverage_prediction": "small_group",
+    "matched_34day": {
+      "n": 45,
+      "median_ratio": 1.095950009610114,
+      "median_log_ratio": 0.09162157581597596,
+      "practical_gain": {
+        "count": 13,
+        "denominator": 45,
+        "fraction": 0.28888888888888886,
+        "wilson95": [
+          0.17730082482849507,
+          0.4336854057476116
+        ]
+      },
+      "practical_harm": {
+        "count": 8,
+        "denominator": 45,
+        "fraction": 0.17777777777777778,
+        "wilson95": [
+          0.09294389514104316,
+          0.31329824626459346
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 7,
+        "denominator": 45,
+        "fraction": 0.15555555555555556,
+        "wilson95": [
+          0.07745423484758415,
+          0.28783908872395847
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 1,
+        "denominator": 45,
+        "fraction": 0.022222222222222223,
+        "wilson95": [
+          0.0039335988828335736,
+          0.11566681768414483
+        ]
+      },
+      "strong_gain": {
+        "count": 0,
+        "denominator": 0,
+        "fraction": null,
+        "wilson95": null
+      },
+      "strong_harm": {
+        "count": 0,
+        "denominator": 0,
+        "fraction": null,
+        "wilson95": null
+      }
+    },
+    "matched_82day": {
+      "n": 45,
+      "median_ratio": 1.1098203422888924,
+      "median_log_ratio": 0.10419814843071332,
+      "practical_gain": {
+        "count": 19,
+        "denominator": 45,
+        "fraction": 0.4222222222222222,
+        "wilson95": [
+          0.2896870246727062,
+          0.5669921129079647
+        ]
+      },
+      "practical_harm": {
+        "count": 4,
+        "denominator": 45,
+        "fraction": 0.08888888888888889,
+        "wilson95": [
+          0.03511111672637107,
+          0.20733575334288942
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 9,
+        "denominator": 45,
+        "fraction": 0.2,
+        "wilson95": [
+          0.10896126807831469,
+          0.338229691161416
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 1,
+        "denominator": 45,
+        "fraction": 0.022222222222222223,
+        "wilson95": [
+          0.0039335988828335736,
+          0.11566681768414483
+        ]
+      },
+      "strong_gain": {
+        "count": 9,
+        "denominator": 45,
+        "fraction": 0.2,
+        "wilson95": [
+          0.10896126807831469,
+          0.338229691161416
+        ]
+      },
+      "strong_harm": {
+        "count": 1,
+        "denominator": 45,
+        "fraction": 0.022222222222222223,
+        "wilson95": [
+          0.0039335988828335736,
+          0.11566681768414483
+        ]
+      }
+    },
+    "paired_harm_34_first_82_second": {
+      "first_only": 7,
+      "second_only": 3,
+      "mcnemar_exact_two_sided_p": 0.34375
+    },
+    "early_replay": {
+      "selected": 5,
+      "selected_practical_gains": 5,
+      "selected_practical_harms": 0,
+      "fraction_of_all_gains_retained": {
+        "count": 5,
+        "denominator": 19,
+        "fraction": 0.2631578947368421,
+        "wilson95": [
+          0.11806412346782766,
+          0.48791550897814473
+        ]
+      },
+      "fraction_of_all_harms_avoided": {
+        "count": 4,
+        "denominator": 4,
+        "fraction": 1.0,
+        "wilson95": [
+          0.5101091635454165,
+          1.0
+        ]
+      },
+      "median_error_per_comet": 12.620891774997563
+    },
+    "direction_agreement": {
+      "selected": 26,
+      "selected_practical_gains": 12,
+      "selected_practical_harms": 1,
+      "fraction_of_all_gains_retained": {
+        "count": 12,
+        "denominator": 19,
+        "fraction": 0.631578947368421,
+        "wilson95": [
+          0.4103953316480363,
+          0.8085048725486456
+        ]
+      },
+      "fraction_of_all_harms_avoided": {
+        "count": 3,
+        "denominator": 4,
+        "fraction": 0.75,
+        "wilson95": [
+          0.30064184258241056,
+          0.9544127391902976
+        ]
+      },
+      "median_error_per_comet": 10.814519741661751
+    },
+    "replay_coverage": {
+      "evaluated": 36,
+      "insufficient_internal_coverage": 12
+    },
+    "estimators": {
+      "ordinary": {
+        "median_error_per_comet": 14.178609745275722,
+        "median_paired_ratio": 1.0,
+        "practical_gain": 0,
+        "practical_harm": 0
+      },
+      "downweight": {
+        "median_error_per_comet": 10.543297165145939,
+        "median_paired_ratio": 1.1032655198356238,
+        "practical_gain": 19,
+        "practical_harm": 4
+      },
+      "delete": {
+        "median_error_per_comet": 10.363294416128003,
+        "median_paired_ratio": 1.1148934962214585,
+        "practical_gain": 19,
+        "practical_harm": 4
+      },
+      "soft_exposure": {
+        "median_error_per_comet": 11.289714274006412,
+        "median_paired_ratio": 1.1955350563356089,
+        "practical_gain": 22,
+        "practical_harm": 6
+      },
+      "ordinary_night": {
+        "median_error_per_comet": 15.95345056768976,
+        "median_paired_ratio": 0.9485573493659749,
+        "practical_gain": 8,
+        "practical_harm": 14
+      },
+      "soft_night": {
+        "median_error_per_comet": 12.107289119283369,
+        "median_paired_ratio": 1.0913577831748813,
+        "practical_gain": 14,
+        "practical_harm": 7
+      }
+    }
+  },
+  "scored_before_opening_newer": true
+}

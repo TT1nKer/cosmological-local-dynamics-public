@@ -39,10 +39,12 @@ def contrast(e0, ew, controls=()):
             "controls_beaten":better if len(random) else None,"controls_better_than_target":worse if len(random) else None}
 
 
-def records():
+def records(designations=None):
     records=[]
     roster=load(OUT/"roster.json")
     for des in roster["selected"]:
+        if designations is not None and des not in designations:
+            continue
         fn=namefile(des)+".json.gz"
         f=load(OUT/"fits"/fn)
         if f["status"]!="fit":
