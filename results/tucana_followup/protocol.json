@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "status": "Design recorded before computing the three new analyses. The FIRE paths, scalar lower bound, smooth-pulse upper bound, and broad published ages and six-Gyr orbit results were previously known.",
+  "origin": "docs/opportunities.md",
+  "source_test": {
+    "target": "Separate the signed differential force on the dwarf and primary from different sources at proper separations >=1000 kpc. Positive projects along the fixed observer-to-primary present sightline.",
+    "sample": "For an independent simulated volume, select both present distances within 250 kpc of 855 and 1323 kpc, with 1e5 <= stellar mass/Msun <= 1e7 when available. Report B >= 134.4 km/s and entry within 300 kpc by 11 Gyr separately, including empty cells. Known FIRE volumes can calibrate attribution but cannot constitute new held-out systems.",
+    "controls": "Use the already inspected FIRE RomeoJuliet volume for historical source budgets if possible. Report source definitions, omitted mass, time coverage and sign. Compare direct force to a bookkeeping identity or an independent estimate. A residual of fitted gravity is not a measurement of diffuse matter.",
+    "threshold": "The real Tucana exterior requirement is 92.71 km/s in the nominal reference model. For an analogue use its own geometry and force budget, never transfer this number blindly."
+  },
+  "quenching_test": {
+    "sample": [
+      "Tucana",
+      "Cetus"
+    ],
+    "clock": "Take t90 from published resolved-star histories for each object, propagate the quoted uncertainties or envelopes, and distinguish a 90%-mass clock from final cessation.",
+    "orbits": "Compare entry into 300 kpc of either MW or M31 against the age clock. Use the measured proper motions. Separate the published six-Gyr range from exploratory 11-Gyr extensions. Stress present masses, mass evolution and a second published M31 transverse velocity. Report draws censored inside at the ancient boundary. The relevant time is entry (forward time), not pericentre.",
+    "criterion": "A secure time ordering needs disjoint uncertainty/model ranges. An upper bound on the fraction with an encounter contemporaneous with or preceding t90 should allow encounters during the oldest poorly determined part of the histories. An old t90 alone cannot establish a quenching mechanism."
+  },
+  "control_test": {
+    "geometry": "Nominal HST state, free M31 transverse motion, 300 kpc sphere by 11 Gyr, stationary 3e12 Msun NFW with original scale, flat LCDM H0=67.4 Om=0.315. Minimize the sum of vector velocity increments.",
+    "prediction": "Test whether dividing the force over multiple epochs saves at least 2 km/s relative to an optimized single impulse. Search the present and interior times, variable direction and entry time. Compare with existing 127.60 km/s analytic lower and 157.91 km/s constructive upper.",
+    "checks": "Cross-check best witness with an independent high-accuracy integrator; test sensitivity to allowed impulse times and local perturbations. Keep a numerical optimum distinct from a global proof."
+  }
+}
