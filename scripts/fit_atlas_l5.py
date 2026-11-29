@@ -15,10 +15,13 @@ SCALE = np.array([1., 1., 1., 100., 100., 100.])
 
 
 class Astrometry:
-    def __init__(self, planets):
-        stations = json.loads((DATA / "stations.json").read_text())
+    def __init__(self, planets, rows=None, stations=None):
+        if stations is None:
+            stations = json.loads((DATA / "stations.json").read_text())
+        if rows is None:
+            rows = (DATA / "positions.mpc").read_text().splitlines()
         times, dirs, nights, sites, codes = [], [], [], [], []
-        for row in (DATA / "positions.mpc").read_text().splitlines():
+        for row in rows:
             if len(row) != 80 or row[14] not in ("C", "B"):
                 raise ValueError(f"Unsupported astrometric row {row!r}")
             year, month, day = row[15:19], row[20:22], float(row[23:32])
