@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "parent": "d9131b8",
+  "object": "C/2024 L5 (ATLAS)",
+  "question": "Do the actual later sky positions support the 82-day orbit on which the published Saturn ejection was based, and how much do they change its reconstructed flyby and outbound energy?",
+  "known_before_fitting": "The 2024 paper reports 215 positions in 82 days, a Jan 24 2022 encounter at 0.0027 +/- 0.0003 au and eventual excess speed about 2.84 km/s. Current station counts and date coverage and a published 2026 osculating-element summary are known. No numerical orbit fit, held-out residual, new close-approach reconstruction or new excess-speed calculation has been made in this project. This is a retrospective archival test.",
+  "chronology": "Seed only from the rounded heliocentric 2024 paper elements. Fit June 14 through September 4 2024 inclusive and forecast the 2025 and 2026 positions. Independently fit observations through December 31 2025 and forecast 2026. Fit all dates only after scoring those forecasts. Use ground-based optical positions and score by station and UTC night so a prolific station cannot dominate by exposure count.",
+  "predictions": {
+    "later_sky": "Median angular miss on 2026 station-nights below 3 arcsec for the through-2025 gravity fit and at least a factor of two smaller than for the early gravity fit.",
+    "earlier_encounter": "The full-arc gravitational reconstruction has a Saturn flyby during January 23-25 2022 at 0.0021 to 0.0033 au.",
+    "outbound": "The all-data orbit has a positive barycentric excess speed between 2.75 and 2.92 km/s outside the giant planets.",
+    "attribution": "From one common pre-encounter state, the full-gravity solution attains positive solar-system orbital energy; removing Saturn's force on the comet while retaining the other bodies leaves it at negative energy at the same post-encounter comparison epoch."
+  },
+  "sensitivity": "Report orbit scatter under station/time resampling or station omissions. Compare a gravity-only fit with smooth radial/transverse outgassing and check 2026 out of sample. Check the Saturn-system barycentre approximation near the flyby, numerical step size, distant barycentric energy convergence and the reference JPL solution. Distinguish direct sky measurements after 2024 from the backwards reconstruction of 2022.",
+  "decision_rule": "Report misses at their registered thresholds. The case for a Saturn-induced energy sign change requires agreement of the measurement-supported force models and a bound no-Saturn control. Do not infer that telescopes recorded the 2022 flyby."
+}
