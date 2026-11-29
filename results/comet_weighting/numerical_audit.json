@@ -1,0 +1,191 @@
+{
+  "C/2018 R3": {
+    "estimator_crosscheck": {
+      "ordinary": {
+        "refit_median_arcsec": 22.58108206321314,
+        "primary_median_arcsec": 22.581082433348794,
+        "difference_arcsec": -3.701356519059118e-07
+      },
+      "downweight": {
+        "refit_median_arcsec": 105.99235703466391,
+        "primary_median_arcsec": 105.9923539393282,
+        "difference_arcsec": 3.0953357139651416e-06
+      },
+      "control_0": {
+        "refit_median_arcsec": 18.913938667749292,
+        "primary_median_arcsec": 18.91387983695539,
+        "difference_arcsec": 5.883079390045509e-05
+      }
+    },
+    "nearby_stations_for_selected_rows": [
+      {
+        "mpc_line": 95,
+        "station_night": "2018-10-09/585",
+        "residual_arcsec": 2.8570091443099686,
+        "independent_station_nights_within_3d": 3,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.24452008519932963
+      },
+      {
+        "mpc_line": 63,
+        "station_night": "2018-09-13/K63",
+        "residual_arcsec": 2.23685964749706,
+        "independent_station_nights_within_3d": 15,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.09213327425927764
+      },
+      {
+        "mpc_line": 92,
+        "station_night": "2018-10-09/585",
+        "residual_arcsec": 2.1882677044963588,
+        "independent_station_nights_within_3d": 3,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.19573958429840038
+      },
+      {
+        "mpc_line": 90,
+        "station_night": "2018-10-08/461",
+        "residual_arcsec": 2.186183730309904,
+        "independent_station_nights_within_3d": 3,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.11420753777254666
+      },
+      {
+        "mpc_line": 93,
+        "station_night": "2018-10-09/585",
+        "residual_arcsec": 2.163695153006099,
+        "independent_station_nights_within_3d": 3,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.17065069751688136
+      }
+    ]
+  },
+  "C/2021 S4": {
+    "estimator_crosscheck": {
+      "ordinary": {
+        "refit_median_arcsec": 36.011190430640326,
+        "primary_median_arcsec": 36.01119043071617,
+        "difference_arcsec": -7.58433316150331e-11
+      },
+      "downweight": {
+        "refit_median_arcsec": 1.840122687085735,
+        "primary_median_arcsec": 1.8401225790123503,
+        "difference_arcsec": 1.0807338468588057e-07
+      },
+      "control_0": {
+        "refit_median_arcsec": 43.05581652461921,
+        "primary_median_arcsec": 43.05581724972372,
+        "difference_arcsec": -7.25104506216212e-07
+      }
+    },
+    "nearby_stations_for_selected_rows": [
+      {
+        "mpc_line": 24,
+        "station_night": "2021-10-03/246",
+        "residual_arcsec": 4.531926207082951,
+        "independent_station_nights_within_3d": 7,
+        "median_peer_offset_projected_on_this_residual_arcsec": 0.0341214257763357
+      },
+      {
+        "mpc_line": 33,
+        "station_night": "2021-10-06/B49",
+        "residual_arcsec": 2.170364032557724,
+        "independent_station_nights_within_3d": 7,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.0628106145816474
+      }
+    ]
+  },
+  "C/2020 J1": {
+    "estimator_crosscheck": {
+      "ordinary": {
+        "refit_median_arcsec": 3.8643560743241485,
+        "primary_median_arcsec": 3.8643560763198286,
+        "difference_arcsec": -1.9956800656473206e-09
+      },
+      "downweight": {
+        "refit_median_arcsec": 6.220553577636723,
+        "primary_median_arcsec": 6.220553578158027,
+        "difference_arcsec": -5.213038889451127e-10
+      },
+      "control_0": {
+        "refit_median_arcsec": 4.967286098612622,
+        "primary_median_arcsec": 4.967286057562768,
+        "difference_arcsec": 4.10498532943393e-08
+      }
+    },
+    "nearby_stations_for_selected_rows": [
+      {
+        "mpc_line": 105,
+        "station_night": "2020-07-10/323",
+        "residual_arcsec": 2.430853537892696,
+        "independent_station_nights_within_3d": 0,
+        "median_peer_offset_projected_on_this_residual_arcsec": null
+      },
+      {
+        "mpc_line": 1,
+        "station_night": "2020-05-01/Y00",
+        "residual_arcsec": 1.766048902607933,
+        "independent_station_nights_within_3d": 7,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.11340005930992125
+      },
+      {
+        "mpc_line": 3,
+        "station_night": "2020-05-01/Y00",
+        "residual_arcsec": 1.649077930015919,
+        "independent_station_nights_within_3d": 7,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.10867992985218694
+      },
+      {
+        "mpc_line": 94,
+        "station_night": "2020-06-23/Q68",
+        "residual_arcsec": 1.4768906743881312,
+        "independent_station_nights_within_3d": 0,
+        "median_peer_offset_projected_on_this_residual_arcsec": null
+      },
+      {
+        "mpc_line": 104,
+        "station_night": "2020-07-06/Q68",
+        "residual_arcsec": 1.4639834248566546,
+        "independent_station_nights_within_3d": 1,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.10232082244759158
+      }
+    ]
+  },
+  "C/2021 A6": {
+    "estimator_crosscheck": {
+      "ordinary": {
+        "refit_median_arcsec": 41.223476945274975,
+        "primary_median_arcsec": 41.22347744771554,
+        "difference_arcsec": -5.024405638209828e-07
+      },
+      "downweight": {
+        "refit_median_arcsec": 24.78673520235064,
+        "primary_median_arcsec": 24.78673548685329,
+        "difference_arcsec": -2.8450264721868734e-07
+      },
+      "control_0": {
+        "refit_median_arcsec": 38.070972002180596,
+        "primary_median_arcsec": 38.07105361555692,
+        "difference_arcsec": -8.161337632373034e-05
+      }
+    },
+    "nearby_stations_for_selected_rows": [
+      {
+        "mpc_line": 74,
+        "station_night": "2021-03-15/X03",
+        "residual_arcsec": 3.6746075945610257,
+        "independent_station_nights_within_3d": 2,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.41782609833137907
+      },
+      {
+        "mpc_line": 13,
+        "station_night": "2021-01-09/L01",
+        "residual_arcsec": 1.4053006763886922,
+        "independent_station_nights_within_3d": 9,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.0048977069229267645
+      },
+      {
+        "mpc_line": 43,
+        "station_night": "2021-01-12/F65",
+        "residual_arcsec": 1.3665175442844752,
+        "independent_station_nights_within_3d": 9,
+        "median_peer_offset_projected_on_this_residual_arcsec": -0.058315213634942804
+      }
+    ]
+  }
+}

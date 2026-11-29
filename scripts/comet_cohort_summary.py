@@ -97,6 +97,26 @@ def gate_report(rows,key):
             "median_error_per_comet":float(np.median([r["downweight"] if r[key] else r["ordinary"] for r in rows]))}
 
 
+def three_arcsec(rows):
+    groups={}
+    for label,high in [("higher",True),("lower",False)]:
+        g=[r for r in rows if (r["outlier"]>=3)==high]
+        gain=sum(r["practical_gain"] for r in g)
+        harm=sum(r["practical_harm"] for r in g)
+        groups[label]={"n":len(g),"gains":gain,"harms":harm,"smaller_changes":len(g)-gain-harm,
+                       "harm_among_practical_changes":proportion(harm,gain+harm)}
+    high,low=groups["higher"],groups["lower"]
+    informative=min(v["harm_among_practical_changes"]["denominator"] for v in groups.values())>=5
+    test=(high["gains"]>=max(1,3*high["harms"]) and
+          high["harms"]*(low["harms"]+low["gains"])<low["harms"]*(high["harms"]+high["gains"]))
+    groups.update(informative=informative,registered_directions_met=bool(test),
+                  fisher_two_sided_p=float(fisher_exact([[high["gains"],high["harms"]],
+                                                         [low["gains"],low["harms"]]]).pvalue),
+                  gains_retained=proportion(high["gains"],high["gains"]+low["gains"]),
+                  harms_avoided=proportion(low["harms"],high["harms"]+low["harms"]))
+    return groups
+
+
 def by_group(rows):
     short=[r for r in rows if "short" in r]
     outlier={k:ratios([r for r in rows if (r["outlier"]>=2)==v]) for k,v in [("low",False),("high",True)]}
@@ -132,6 +152,7 @@ def by_group(rows):
             "matched_34day":ratios(short_results),"matched_82day":ratios(short),
             "paired_harm_34_first_82_second":paired_counts([r["practical_harm"] for r in short_results],[r["practical_harm"] for r in short]),
             "early_replay":gate_report(rows,"early_gate"),"direction_agreement":gate_report(rows,"direction_gate"),
+            "three_arcsec":three_arcsec(rows),
             "replay_coverage":dict(Counter(r["early_gate_status"] for r in rows)),"estimators":comp}
 
 
