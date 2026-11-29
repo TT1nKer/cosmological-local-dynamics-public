@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "derivation": "New exploratory 4096-point design 501791, heavy static model. This predicts a pattern in new simulation inputs, conditional on the encounter interpretation, not the actual outcome of future telescope measurements.",
+  "holdout": {
+    "galaxy": "Tucana",
+    "MW_M31_1e12_msun": [
+      2,
+      4
+    ],
+    "ac": 0,
+    "M31_PM": "Santos2023",
+    "astrometry": "HST",
+    "deadline_gyr": 11,
+    "clock_gyr": 7.58577575,
+    "aperture_kpc": 300,
+    "eligibility": "Known or ancient-boundary-censored forward entry at least as old as t90 with either primary within the modeled window.",
+    "sobol_power": 13,
+    "seed": 927401,
+    "forecast": "Of at least 12 eligible draws, at least 80 percent have north proper motion < -0.036 mas/yr.",
+    "secondary": "Repeat for the supergiants2025 M31 proper motion, with no success criterion. A second integration with all below-threshold north motions truncated would change the error model and is not used."
+  }
+}
