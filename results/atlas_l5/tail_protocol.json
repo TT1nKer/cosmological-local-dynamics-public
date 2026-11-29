@@ -1,0 +1,5 @@
+{
+  "timing": "Before requesting or viewing any COBS reports for this comet. The MPC orbit comparison and one LCO aperture measurement (positive 0.63 arcsec) are known. Observers' reported outer tail angles are a separate measurement.",
+  "sample": "All public COBS observations of C/2024 L5 from 2024-07-14 through 2026-04-13 with a finite reported tail position angle in degrees and a positive reported tail length. Average unit vectors within a UTC night. Retain all eligible nights, including multiple nights by the same contributor, and state observer counts and date span.",
+  "prediction": "At least 70 percent of at least eight distinct measured nights have tail directions within 45 degrees of the projected anti-solar direction. Report the median circular error, percentage within 45 degrees, individual rows and the same angle to projected negative heliocentric orbital velocity as a competing dust-trail geometry. No independence-based p value is assigned to repeated measurements by the same observer. The outer-tail test does not identify the nucleus or supply extra nights for the aperture test."
+}
