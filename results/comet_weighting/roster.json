@@ -1,0 +1,5868 @@
+{
+  "catalog_url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api",
+  "catalog_params": {
+    "fields": "pdes,prefix,full_name,data_arc,n_obs_used",
+    "sb-kind": "c",
+    "sb-xfrag": "1"
+  },
+  "catalog_signature": {
+    "version": "1.0",
+    "source": "NASA/JPL SBDB (Small-Body DataBase) Query API"
+  },
+  "catalog_response_sha256": "87c8fb2e1a79791c4bdb3a733e41dafd036fe997b57e90a59a18b396c711061c",
+  "station_table_sha256": "fc7a5c9e7259ef93a5b93eb4c69984980ba775803cfb93e6f8376fee81c0d45f",
+  "all_catalog_comets": 3918,
+  "candidates": {
+    "C/2020 Y3": {
+      "name": "C/2020 Y3 (ATLAS)",
+      "catalog_arc": 220,
+      "catalog_positions": 380,
+      "source_rows": 394,
+      "usable_terrestrial_rows": 382,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 12
+      },
+      "anchor": "2020-12-28",
+      "train": {
+        "n": 266,
+        "dates": 43,
+        "groups": 72,
+        "stations": 33,
+        "span": 82
+      },
+      "test": {
+        "n": 4,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 31
+      },
+      "short": {
+        "n": 131,
+        "dates": 18,
+        "groups": 36,
+        "stations": 25,
+        "span": 26
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "ca5b60d998813315cb65fb420a28c503ce4f2b8092ed3330b27d21add976ee68"
+    },
+    "C/2020 J1": {
+      "name": "C/2020 J1 (SONEAR)",
+      "catalog_arc": 1117,
+      "catalog_positions": 1423,
+      "source_rows": 1624,
+      "usable_terrestrial_rows": 1580,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 44
+      },
+      "anchor": "2020-05-01",
+      "train": {
+        "n": 113,
+        "dates": 23,
+        "groups": 31,
+        "stations": 12,
+        "span": 82
+      },
+      "test": {
+        "n": 484,
+        "dates": 85,
+        "groups": 142,
+        "stations": 39,
+        "span": 300
+      },
+      "short": {
+        "n": 64,
+        "dates": 8,
+        "groups": 14,
+        "stations": 9,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "7345141b63b53672972a1e7178492c1019dc047e35250336d2c692503751ad9e"
+    },
+    "C/2020 T2": {
+      "name": "C/2020 T2 (Palomar)",
+      "catalog_arc": 1015,
+      "catalog_positions": 2755,
+      "source_rows": 2827,
+      "usable_terrestrial_rows": 2745,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 82
+      },
+      "anchor": "2020-10-07",
+      "train": {
+        "n": 217,
+        "dates": 36,
+        "groups": 55,
+        "stations": 25,
+        "span": 81
+      },
+      "test": {
+        "n": 1826,
+        "dates": 148,
+        "groups": 490,
+        "stations": 96,
+        "span": 360
+      },
+      "short": {
+        "n": 71,
+        "dates": 13,
+        "groups": 18,
+        "stations": 12,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c2c482f4591e698406c21c7dbf2593cdd0f01593d99064e931ab1dbb2b54fe99"
+    },
+    "C/2018 S2": {
+      "name": "C/2018 S2 (TESS)",
+      "catalog_arc": 585,
+      "catalog_positions": 803,
+      "source_rows": 1590,
+      "usable_terrestrial_rows": 16,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 1574
+      },
+      "status": "no_anchor",
+      "mpc_raw_sha256": "69c122b12c1f2103142dcec6273079ceeace6fb5785c4102af6922f4977c1e72"
+    },
+    "C/2019 Y1": {
+      "name": "C/2019 Y1 (ATLAS)",
+      "catalog_arc": 208,
+      "catalog_positions": 1010,
+      "source_rows": 1110,
+      "usable_terrestrial_rows": 1110,
+      "filter_counts": {},
+      "anchor": "2019-12-16",
+      "train": {
+        "n": 246,
+        "dates": 43,
+        "groups": 73,
+        "stations": 34,
+        "span": 74
+      },
+      "test": {
+        "n": 26,
+        "dates": 6,
+        "groups": 10,
+        "stations": 8,
+        "span": 24
+      },
+      "short": {
+        "n": 143,
+        "dates": 23,
+        "groups": 43,
+        "stations": 25,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "940671843ff43b1569113d390862d19a561d6ff30c2634b2051179754baea84a"
+    },
+    "C/2019 D1": {
+      "name": "C/2019 D1 (Flewelling)",
+      "catalog_arc": 281,
+      "catalog_positions": 797,
+      "source_rows": 855,
+      "usable_terrestrial_rows": 799,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 56
+      },
+      "anchor": "2019-02-26",
+      "train": {
+        "n": 297,
+        "dates": 49,
+        "groups": 82,
+        "stations": 40,
+        "span": 82
+      },
+      "test": {
+        "n": 141,
+        "dates": 32,
+        "groups": 44,
+        "stations": 16,
+        "span": 100
+      },
+      "short": {
+        "n": 145,
+        "dates": 24,
+        "groups": 40,
+        "stations": 24,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "862a8b9cb2575295f8830971da2ca7b2a42ef26e757ce920507c1fb2b647c621"
+    },
+    "C/2019 F2": {
+      "name": "C/2019 F2 (ATLAS)",
+      "catalog_arc": 510,
+      "catalog_positions": 683,
+      "source_rows": 689,
+      "usable_terrestrial_rows": 689,
+      "filter_counts": {},
+      "anchor": "2019-03-26",
+      "train": {
+        "n": 631,
+        "dates": 42,
+        "groups": 168,
+        "stations": 70,
+        "span": 59
+      },
+      "test": {
+        "n": 52,
+        "dates": 15,
+        "groups": 15,
+        "stations": 11,
+        "span": 205
+      },
+      "short": {
+        "n": 571,
+        "dates": 30,
+        "groups": 151,
+        "stations": 66,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "cbf3c4a3c4bb744789b96784b9184d8d23cbe476a195041f43d7cc9e27322a51"
+    },
+    "C/2019 B3": {
+      "name": "C/2019 B3 (PANSTARRS)",
+      "catalog_arc": 1728,
+      "catalog_positions": 293,
+      "source_rows": 299,
+      "usable_terrestrial_rows": 299,
+      "filter_counts": {},
+      "anchor": "2019-01-24",
+      "train": {
+        "n": 68,
+        "dates": 20,
+        "groups": 21,
+        "stations": 11,
+        "span": 77
+      },
+      "test": {
+        "n": 20,
+        "dates": 5,
+        "groups": 5,
+        "stations": 4,
+        "span": 121
+      },
+      "short": {
+        "n": 47,
+        "dates": 14,
+        "groups": 15,
+        "stations": 8,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "a24740cd4983577e2d83692c5167a043e2ede2e309ec48d04a539d6b34613976"
+    },
+    "C/2020 F2": {
+      "name": "C/2020 F2 (ATLAS)",
+      "catalog_arc": 2461,
+      "catalog_positions": 1649,
+      "source_rows": 2011,
+      "usable_terrestrial_rows": 2011,
+      "filter_counts": {},
+      "anchor": "2020-03-21",
+      "train": {
+        "n": 242,
+        "dates": 41,
+        "groups": 66,
+        "stations": 32,
+        "span": 82
+      },
+      "test": {
+        "n": 374,
+        "dates": 73,
+        "groups": 96,
+        "stations": 20,
+        "span": 204
+      },
+      "short": {
+        "n": 114,
+        "dates": 15,
+        "groups": 30,
+        "stations": 23,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "62c76d2fce96436d7d72ac9896de4f45f1ab10513b83b181afb2bd00f33dfb32"
+    },
+    "C/2018 Y1": {
+      "name": "C/2018 Y1 (Iwamoto)",
+      "catalog_arc": 348,
+      "catalog_positions": 2771,
+      "source_rows": 2846,
+      "usable_terrestrial_rows": 2839,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 7
+      },
+      "anchor": "2018-12-18",
+      "train": {
+        "n": 2375,
+        "dates": 80,
+        "groups": 410,
+        "stations": 102,
+        "span": 82
+      },
+      "test": {
+        "n": 133,
+        "dates": 39,
+        "groups": 45,
+        "stations": 16,
+        "span": 137
+      },
+      "short": {
+        "n": 406,
+        "dates": 34,
+        "groups": 125,
+        "stations": 34,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8d7aa716738e3e98a8a8d9abe1c1190683c7f7964224db0f86719936428b3c8b"
+    },
+    "C/2020 O2": {
+      "name": "C/2020 O2 (Amaral)",
+      "catalog_arc": 1155,
+      "catalog_positions": 1595,
+      "source_rows": 1618,
+      "usable_terrestrial_rows": 1618,
+      "filter_counts": {},
+      "anchor": "2020-07-23",
+      "train": {
+        "n": 83,
+        "dates": 15,
+        "groups": 24,
+        "stations": 10,
+        "span": 53
+      },
+      "test": {
+        "n": 519,
+        "dates": 103,
+        "groups": 145,
+        "stations": 36,
+        "span": 276
+      },
+      "short": {
+        "n": 73,
+        "dates": 12,
+        "groups": 21,
+        "stations": 9,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "2ec3df987e0526bc86bfd17255bac7ed6ee4c043fd686455275bf695b137afd4"
+    },
+    "C/2020 F5": {
+      "name": "C/2020 F5 (MASTER)",
+      "catalog_arc": 1663,
+      "catalog_positions": 1861,
+      "source_rows": 1911,
+      "usable_terrestrial_rows": 1853,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 58
+      },
+      "anchor": "2020-03-16",
+      "train": {
+        "n": 123,
+        "dates": 21,
+        "groups": 35,
+        "stations": 13,
+        "span": 82
+      },
+      "test": {
+        "n": 275,
+        "dates": 62,
+        "groups": 76,
+        "stations": 23,
+        "span": 356
+      },
+      "short": {
+        "n": 93,
+        "dates": 11,
+        "groups": 25,
+        "stations": 11,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "803d2e66e7cc5357fd11c5f73e900a314b2fcc61f563acf4f779a35b5ee583c1"
+    },
+    "C/2019 K8": {
+      "name": "C/2019 K8 (ATLAS)",
+      "catalog_arc": 358,
+      "catalog_positions": 1385,
+      "source_rows": 2242,
+      "usable_terrestrial_rows": 542,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 1700
+      },
+      "anchor": "2019-05-27",
+      "train": {
+        "n": 468,
+        "dates": 45,
+        "groups": 133,
+        "stations": 50,
+        "span": 72
+      },
+      "test": {
+        "n": 42,
+        "dates": 13,
+        "groups": 14,
+        "stations": 8,
+        "span": 167
+      },
+      "short": {
+        "n": 407,
+        "dates": 32,
+        "groups": 116,
+        "stations": 47,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1745a905974689523c820b09515da9fa6c1e7eff0e1e96901c465a31c7f64387"
+    },
+    "C/2019 U5": {
+      "name": "C/2019 U5 (PANSTARRS)",
+      "catalog_arc": 2317,
+      "catalog_positions": 5421,
+      "source_rows": 5518,
+      "usable_terrestrial_rows": 5392,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 126
+      },
+      "anchor": "2019-10-22",
+      "train": {
+        "n": 41,
+        "dates": 8,
+        "groups": 15,
+        "stations": 9,
+        "span": 33
+      },
+      "test": {
+        "n": 427,
+        "dates": 98,
+        "groups": 113,
+        "stations": 29,
+        "span": 358
+      },
+      "short": {
+        "n": 41,
+        "dates": 8,
+        "groups": 15,
+        "stations": 9,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "f9e1e536a2e6be43b66f560257ec0c906372a9b9269d06c306c28408217bd1e8"
+    },
+    "C/2018 E1": {
+      "name": "C/2018 E1 (ATLAS)",
+      "catalog_arc": 1351,
+      "catalog_positions": 227,
+      "source_rows": 227,
+      "usable_terrestrial_rows": 227,
+      "filter_counts": {},
+      "anchor": "2018-03-10",
+      "train": {
+        "n": 138,
+        "dates": 16,
+        "groups": 33,
+        "stations": 14,
+        "span": 68
+      },
+      "test": {
+        "n": 62,
+        "dates": 22,
+        "groups": 22,
+        "stations": 11,
+        "span": 164
+      },
+      "short": {
+        "n": 126,
+        "dates": 10,
+        "groups": 27,
+        "stations": 14,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c99bd8c5e0a59227460c5214c44fd168fdaeea3f0c0f629b3ad731c7e13d206d"
+    },
+    "C/2020 H5": {
+      "name": "C/2020 H5 (Robinson)",
+      "catalog_arc": 3427,
+      "catalog_positions": 292,
+      "source_rows": 293,
+      "usable_terrestrial_rows": 293,
+      "filter_counts": {},
+      "anchor": "2020-04-22",
+      "train": {
+        "n": 62,
+        "dates": 14,
+        "groups": 22,
+        "stations": 9,
+        "span": 50
+      },
+      "test": {
+        "n": 83,
+        "dates": 21,
+        "groups": 22,
+        "stations": 7,
+        "span": 202
+      },
+      "short": {
+        "n": 60,
+        "dates": 13,
+        "groups": 21,
+        "stations": 9,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e04c9f69f5039b82d361a71dfe31401872eb41f3328b699eadd35e827e789398"
+    },
+    "C/2018 F1": {
+      "name": "C/2018 F1 (Grauer)",
+      "catalog_arc": 594,
+      "catalog_positions": 221,
+      "source_rows": 275,
+      "usable_terrestrial_rows": 191,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 84
+      },
+      "anchor": "2018-03-17",
+      "train": {
+        "n": 140,
+        "dates": 23,
+        "groups": 39,
+        "stations": 21,
+        "span": 79
+      },
+      "test": {
+        "n": 21,
+        "dates": 7,
+        "groups": 7,
+        "stations": 6,
+        "span": 73
+      },
+      "short": {
+        "n": 111,
+        "dates": 15,
+        "groups": 31,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "6c81cb7b9769bde031c89ad2d21a3404bcfc1a0b084c5cdf44503b4ca8217abf"
+    },
+    "C/2020 R6": {
+      "name": "C/2020 R6 (Rankin)",
+      "catalog_arc": 526,
+      "catalog_positions": 56,
+      "source_rows": 58,
+      "usable_terrestrial_rows": 58,
+      "filter_counts": {},
+      "anchor": "2020-09-15",
+      "train": {
+        "n": 54,
+        "dates": 10,
+        "groups": 17,
+        "stations": 11,
+        "span": 36
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 44,
+        "dates": 8,
+        "groups": 15,
+        "stations": 10,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "92f9b453608d913fdf15ff2f52c42b3134c8b80aa65a93c35ccbd33cd5c0c537"
+    },
+    "C/2019 K1": {
+      "name": "C/2019 K1 (ATLAS)",
+      "catalog_arc": 468,
+      "catalog_positions": 274,
+      "source_rows": 307,
+      "usable_terrestrial_rows": 307,
+      "filter_counts": {},
+      "anchor": "2019-05-16",
+      "train": {
+        "n": 259,
+        "dates": 38,
+        "groups": 77,
+        "stations": 33,
+        "span": 76
+      },
+      "test": {
+        "n": 36,
+        "dates": 11,
+        "groups": 11,
+        "stations": 8,
+        "span": 242
+      },
+      "short": {
+        "n": 190,
+        "dates": 20,
+        "groups": 58,
+        "stations": 31,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "93c411f65cf7619984c06c2961d77147277fdaeec30f04f469edbcfe81004f52"
+    },
+    "C/2020 U5": {
+      "name": "C/2020 U5 (PANSTARRS)",
+      "catalog_arc": 1292,
+      "catalog_positions": 513,
+      "source_rows": 924,
+      "usable_terrestrial_rows": 924,
+      "filter_counts": {},
+      "anchor": "2020-10-22",
+      "train": {
+        "n": 128,
+        "dates": 28,
+        "groups": 38,
+        "stations": 22,
+        "span": 79
+      },
+      "test": {
+        "n": 352,
+        "dates": 82,
+        "groups": 100,
+        "stations": 25,
+        "span": 326
+      },
+      "short": {
+        "n": 57,
+        "dates": 13,
+        "groups": 19,
+        "stations": 16,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0b4ef51770484c55674c56475b15e399b2665ea246d63010de711396020364e0"
+    },
+    "C/2018 F4": {
+      "name": "C/2018 F4 (PANSTARRS)",
+      "catalog_arc": 1330,
+      "catalog_positions": 530,
+      "source_rows": 639,
+      "usable_terrestrial_rows": 549,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 30,
+        "separate_component_or_designation": 60
+      },
+      "anchor": "2018-03-17",
+      "train": {
+        "n": 175,
+        "dates": 31,
+        "groups": 51,
+        "stations": 26,
+        "span": 80
+      },
+      "test": {
+        "n": 56,
+        "dates": 19,
+        "groups": 19,
+        "stations": 7,
+        "span": 200
+      },
+      "short": {
+        "n": 141,
+        "dates": 22,
+        "groups": 41,
+        "stations": 25,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c886f4a05a4d34ad1ffafa45289c12b23c03452c3180cbb1539e64ef4e61edb1"
+    },
+    "C/2018 A3": {
+      "name": "C/2018 A3 (ATLAS)",
+      "catalog_arc": 1018,
+      "catalog_positions": 1589,
+      "source_rows": 1617,
+      "usable_terrestrial_rows": 1605,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 12
+      },
+      "anchor": "2018-01-10",
+      "train": {
+        "n": 308,
+        "dates": 44,
+        "groups": 89,
+        "stations": 43,
+        "span": 75
+      },
+      "test": {
+        "n": 508,
+        "dates": 93,
+        "groups": 133,
+        "stations": 36,
+        "span": 290
+      },
+      "short": {
+        "n": 140,
+        "dates": 20,
+        "groups": 44,
+        "stations": 29,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "bf01aef95885efafb6dd8adf2225656aa3df337f88e4471099cf22f426959f87"
+    },
+    "C/2018 W2": {
+      "name": "C/2018 W2 (Africano)",
+      "catalog_arc": 566,
+      "catalog_positions": 1995,
+      "source_rows": 2040,
+      "usable_terrestrial_rows": 2040,
+      "filter_counts": {},
+      "anchor": "2018-11-27",
+      "train": {
+        "n": 220,
+        "dates": 42,
+        "groups": 66,
+        "stations": 29,
+        "span": 80
+      },
+      "test": {
+        "n": 1582,
+        "dates": 145,
+        "groups": 392,
+        "stations": 87,
+        "span": 327
+      },
+      "short": {
+        "n": 116,
+        "dates": 19,
+        "groups": 34,
+        "stations": 19,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "672496f1c943b4bc9d5bec9d4533755379ac335836d40219ac41c7492f9830aa"
+    },
+    "C/2020 R4": {
+      "name": "C/2020 R4 (ATLAS)",
+      "catalog_arc": 549,
+      "catalog_positions": 2399,
+      "source_rows": 2562,
+      "usable_terrestrial_rows": 2506,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 56
+      },
+      "anchor": "2020-09-10",
+      "train": {
+        "n": 301,
+        "dates": 48,
+        "groups": 85,
+        "stations": 39,
+        "span": 81
+      },
+      "test": {
+        "n": 2096,
+        "dates": 87,
+        "groups": 326,
+        "stations": 79,
+        "span": 357
+      },
+      "short": {
+        "n": 178,
+        "dates": 22,
+        "groups": 52,
+        "stations": 33,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "33f1653b17c7b2f44f8212aa8c9a8ea836a642f24cbfac678c64ee813b0e020e"
+    },
+    "C/2020 N2": {
+      "name": "C/2020 N2 (ATLAS)",
+      "catalog_arc": 252,
+      "catalog_positions": 88,
+      "source_rows": 88,
+      "usable_terrestrial_rows": 88,
+      "filter_counts": {},
+      "anchor": "2020-07-13",
+      "train": {
+        "n": 86,
+        "dates": 14,
+        "groups": 21,
+        "stations": 12,
+        "span": 64
+      },
+      "test": {
+        "n": 2,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 81,
+        "dates": 12,
+        "groups": 19,
+        "stations": 12,
+        "span": 15
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "22648504f5838f99fd8f50bd164b1f1f71010d74ec25665ba595539525b430f2"
+    },
+    "C/2020 K6": {
+      "name": "C/2020 K6 (Rankin)",
+      "catalog_arc": 1125,
+      "catalog_positions": 180,
+      "source_rows": 191,
+      "usable_terrestrial_rows": 191,
+      "filter_counts": {},
+      "anchor": "2020-05-26",
+      "train": {
+        "n": 42,
+        "dates": 10,
+        "groups": 13,
+        "stations": 8,
+        "span": 79
+      },
+      "test": {
+        "n": 67,
+        "dates": 23,
+        "groups": 25,
+        "stations": 10,
+        "span": 206
+      },
+      "short": {
+        "n": 37,
+        "dates": 8,
+        "groups": 11,
+        "stations": 7,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "abc22d72a04143f1e8199b461e13534fa09a496bcf999724552e532300932b35"
+    },
+    "C/2020 X2": {
+      "name": "C/2020 X2 (ATLAS)",
+      "catalog_arc": 476,
+      "catalog_positions": 253,
+      "source_rows": 245,
+      "usable_terrestrial_rows": 245,
+      "filter_counts": {},
+      "anchor": "2020-12-08",
+      "train": {
+        "n": 209,
+        "dates": 37,
+        "groups": 68,
+        "stations": 35,
+        "span": 75
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 140,
+        "dates": 21,
+        "groups": 45,
+        "stations": 28,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b9fad0d72bdcaaf53eb39b7c4fc280e3902e07dece27c0cba3b552479a9fa6bc"
+    },
+    "C/2018 EN4": {
+      "name": "C/2018 EN4 (NEOWISE)",
+      "catalog_arc": 213,
+      "catalog_positions": 77,
+      "source_rows": 82,
+      "usable_terrestrial_rows": 72,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 10
+      },
+      "anchor": "2018-03-13",
+      "train": {
+        "n": 47,
+        "dates": 12,
+        "groups": 16,
+        "stations": 12,
+        "span": 82
+      },
+      "test": {
+        "n": 2,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 29,
+        "dates": 6,
+        "groups": 9,
+        "stations": 9,
+        "span": 9
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "e9536f98afbb87b22d64df4d46513b92e396805952191aaf12d1a286c000ccbf"
+    },
+    "C/2020 F7": {
+      "name": "C/2020 F7 (Lemmon)",
+      "catalog_arc": 1446,
+      "catalog_positions": 608,
+      "source_rows": 616,
+      "usable_terrestrial_rows": 616,
+      "filter_counts": {},
+      "anchor": "2020-03-22",
+      "train": {
+        "n": 76,
+        "dates": 13,
+        "groups": 22,
+        "stations": 16,
+        "span": 58
+      },
+      "test": {
+        "n": 320,
+        "dates": 69,
+        "groups": 90,
+        "stations": 24,
+        "span": 219
+      },
+      "short": {
+        "n": 70,
+        "dates": 11,
+        "groups": 20,
+        "stations": 15,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "5504693de70a42164775e415416e0153e7b06bf240d40b06b21ee91079bcbe06"
+    },
+    "C/2020 S3": {
+      "name": "C/2020 S3 (Erasmus)",
+      "catalog_arc": 436,
+      "catalog_positions": 861,
+      "source_rows": 957,
+      "usable_terrestrial_rows": 787,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 170
+      },
+      "anchor": "2020-09-17",
+      "train": {
+        "n": 454,
+        "dates": 62,
+        "groups": 119,
+        "stations": 38,
+        "span": 79
+      },
+      "test": {
+        "n": 333,
+        "dates": 75,
+        "groups": 95,
+        "stations": 25,
+        "span": 220
+      },
+      "short": {
+        "n": 207,
+        "dates": 25,
+        "groups": 55,
+        "stations": 31,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "bb7beeb00a2072b3f6597613cd460d83b60a33aeef5ddc2ae97017e65bc4dc56"
+    },
+    "C/2018 DO4": {
+      "name": "C/2018 DO4 (Lemmon)",
+      "catalog_arc": 2269,
+      "catalog_positions": 660,
+      "source_rows": 830,
+      "usable_terrestrial_rows": 790,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 40
+      },
+      "anchor": "2018-02-25",
+      "train": {
+        "n": 44,
+        "dates": 12,
+        "groups": 13,
+        "stations": 6,
+        "span": 57
+      },
+      "test": {
+        "n": 211,
+        "dates": 42,
+        "groups": 56,
+        "stations": 16,
+        "span": 138
+      },
+      "short": {
+        "n": 34,
+        "dates": 9,
+        "groups": 10,
+        "stations": 5,
+        "span": 25
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "d2f3429122c995d1175c380d36b4d3b3214b8d38f74cc53872591ea32203bc98"
+    },
+    "C/2020 A3": {
+      "name": "C/2020 A3 (ATLAS)",
+      "catalog_arc": 1368,
+      "catalog_positions": 94,
+      "source_rows": 94,
+      "usable_terrestrial_rows": 94,
+      "filter_counts": {},
+      "anchor": "2020-01-03",
+      "train": {
+        "n": 59,
+        "dates": 15,
+        "groups": 19,
+        "stations": 12,
+        "span": 78
+      },
+      "test": {
+        "n": 7,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 28
+      },
+      "short": {
+        "n": 38,
+        "dates": 9,
+        "groups": 13,
+        "stations": 9,
+        "span": 26
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b054a5c5ed798b8c98ad41b32489d355a48ec893403655b2f20a97610990dabf"
+    },
+    "C/2020 U3": {
+      "name": "C/2020 U3 (Rankin)",
+      "catalog_arc": 467,
+      "catalog_positions": 178,
+      "source_rows": 182,
+      "usable_terrestrial_rows": 182,
+      "filter_counts": {},
+      "anchor": "2020-10-22",
+      "train": {
+        "n": 78,
+        "dates": 16,
+        "groups": 24,
+        "stations": 12,
+        "span": 82
+      },
+      "test": {
+        "n": 2,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 45,
+        "dates": 7,
+        "groups": 14,
+        "stations": 11,
+        "span": 23
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "94c2e92ee8ea963b40bf9f0ce1bc2cb86e56823d535f66e6efd606329760b171"
+    },
+    "C/2020 P3": {
+      "name": "C/2020 P3 (ATLAS)",
+      "catalog_arc": 1342,
+      "catalog_positions": 698,
+      "source_rows": 699,
+      "usable_terrestrial_rows": 699,
+      "filter_counts": {},
+      "anchor": "2020-08-09",
+      "train": {
+        "n": 205,
+        "dates": 36,
+        "groups": 60,
+        "stations": 28,
+        "span": 78
+      },
+      "test": {
+        "n": 118,
+        "dates": 37,
+        "groups": 37,
+        "stations": 12,
+        "span": 359
+      },
+      "short": {
+        "n": 111,
+        "dates": 15,
+        "groups": 31,
+        "stations": 23,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "ed95683beb917cb5447f726abfc1a98abb9757aa1626274c936b4e74eb501659"
+    },
+    "C/2020 R7": {
+      "name": "C/2020 R7 (ATLAS)",
+      "catalog_arc": 1702,
+      "catalog_positions": 1812,
+      "source_rows": 1866,
+      "usable_terrestrial_rows": 1836,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 30
+      },
+      "anchor": "2020-09-15",
+      "train": {
+        "n": 121,
+        "dates": 25,
+        "groups": 32,
+        "stations": 15,
+        "span": 76
+      },
+      "test": {
+        "n": 57,
+        "dates": 17,
+        "groups": 17,
+        "stations": 5,
+        "span": 239
+      },
+      "short": {
+        "n": 68,
+        "dates": 13,
+        "groups": 19,
+        "stations": 11,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1ff6cdb1f410f52b9fc4b04d927d4957ff0f330a5a522f9f06a81280e1aebbf5"
+    },
+    "C/2018 N1": {
+      "name": "C/2018 N1 (NEOWISE)",
+      "catalog_arc": 295,
+      "catalog_positions": 263,
+      "source_rows": 299,
+      "usable_terrestrial_rows": 289,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 10
+      },
+      "anchor": "2018-07-05",
+      "train": {
+        "n": 278,
+        "dates": 47,
+        "groups": 88,
+        "stations": 24,
+        "span": 73
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 210,
+        "dates": 27,
+        "groups": 64,
+        "stations": 23,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "9a9f9e5e279d409211824bc47048c5d38ed4b30199f465cdc3a8e397204b178d"
+    },
+    "C/2020 F3": {
+      "name": "C/2020 F3 (NEOWISE)",
+      "catalog_arc": 438,
+      "catalog_positions": 1315,
+      "source_rows": 1629,
+      "usable_terrestrial_rows": 1359,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 270
+      },
+      "anchor": "2020-03-31",
+      "train": {
+        "n": 341,
+        "dates": 40,
+        "groups": 81,
+        "stations": 18,
+        "span": 66
+      },
+      "test": {
+        "n": 10,
+        "dates": 3,
+        "groups": 3,
+        "stations": 3,
+        "span": 251
+      },
+      "short": {
+        "n": 294,
+        "dates": 27,
+        "groups": 66,
+        "stations": 17,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "10c183a6fb9da1f8ad55f01e66446067fc967b38b3d4c179382e7b5f12919671"
+    },
+    "C/2020 K1": {
+      "name": "C/2020 K1 (PANSTARRS)",
+      "catalog_arc": 2392,
+      "catalog_positions": 3578,
+      "source_rows": 3732,
+      "usable_terrestrial_rows": 3628,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 104
+      },
+      "anchor": "2020-05-17",
+      "train": {
+        "n": 124,
+        "dates": 22,
+        "groups": 38,
+        "stations": 23,
+        "span": 82
+      },
+      "test": {
+        "n": 898,
+        "dates": 149,
+        "groups": 243,
+        "stations": 47,
+        "span": 280
+      },
+      "short": {
+        "n": 84,
+        "dates": 11,
+        "groups": 27,
+        "stations": 19,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "5cf21e056ff3ee318201392b0aaae7bc37cfa3be246e125b0b28d0b6295ab72f"
+    },
+    "C/2019 F1": {
+      "name": "C/2019 F1 (ATLAS-Africano)",
+      "catalog_arc": 1818,
+      "catalog_positions": 1964,
+      "source_rows": 2003,
+      "usable_terrestrial_rows": 1951,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 52
+      },
+      "anchor": "2019-03-26",
+      "train": {
+        "n": 581,
+        "dates": 54,
+        "groups": 163,
+        "stations": 70,
+        "span": 81
+      },
+      "test": {
+        "n": 657,
+        "dates": 123,
+        "groups": 196,
+        "stations": 44,
+        "span": 264
+      },
+      "short": {
+        "n": 388,
+        "dates": 26,
+        "groups": 111,
+        "stations": 63,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "055daa7f4c51c77d1ae4f58e2a7f6af6af0c3aac517f6272dfe7891bb8fd1817"
+    },
+    "C/2019 K4": {
+      "name": "C/2019 K4 (Ye)",
+      "catalog_arc": 222,
+      "catalog_positions": 609,
+      "source_rows": 612,
+      "usable_terrestrial_rows": 612,
+      "filter_counts": {},
+      "anchor": "2019-05-30",
+      "train": {
+        "n": 205,
+        "dates": 35,
+        "groups": 66,
+        "stations": 36,
+        "span": 80
+      },
+      "test": {
+        "n": 7,
+        "dates": 2,
+        "groups": 2,
+        "stations": 2,
+        "span": 4
+      },
+      "short": {
+        "n": 102,
+        "dates": 17,
+        "groups": 37,
+        "stations": 25,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7baeb07bd71fd3006e0a95a2aa95a0c6a5ead7243873026d64be106d1d339195"
+    },
+    "C/2020 K8": {
+      "name": "C/2020 K8 (Catalina-ATLAS)",
+      "catalog_arc": 316,
+      "catalog_positions": 291,
+      "source_rows": 309,
+      "usable_terrestrial_rows": 283,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 26
+      },
+      "anchor": "2020-05-25",
+      "train": {
+        "n": 246,
+        "dates": 49,
+        "groups": 69,
+        "stations": 30,
+        "span": 82
+      },
+      "test": {
+        "n": 5,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 53
+      },
+      "short": {
+        "n": 113,
+        "dates": 22,
+        "groups": 33,
+        "stations": 21,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "450014012daf218a1466dc212a019fd44eebaac3d53a884357ab89782f83506a"
+    },
+    "C/2019 A5": {
+      "name": "C/2019 A5 (PANSTARRS)",
+      "catalog_arc": 530,
+      "catalog_positions": 70,
+      "source_rows": 70,
+      "usable_terrestrial_rows": 70,
+      "filter_counts": {},
+      "anchor": "2019-01-04",
+      "train": {
+        "n": 36,
+        "dates": 10,
+        "groups": 11,
+        "stations": 7,
+        "span": 64
+      },
+      "test": {
+        "n": 24,
+        "dates": 7,
+        "groups": 7,
+        "stations": 3,
+        "span": 197
+      },
+      "short": {
+        "n": 25,
+        "dates": 7,
+        "groups": 8,
+        "stations": 6,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "25bee72de008a631afa77b486fcfcf164c7f11f2c1a08395ca51b2b573c72bb9"
+    },
+    "C/2020 K3": {
+      "name": "C/2020 K3 (Leonard)",
+      "catalog_arc": 323,
+      "catalog_positions": 212,
+      "source_rows": 242,
+      "usable_terrestrial_rows": 226,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 16
+      },
+      "anchor": "2020-05-22",
+      "train": {
+        "n": 206,
+        "dates": 36,
+        "groups": 64,
+        "stations": 36,
+        "span": 81
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 116,
+        "dates": 16,
+        "groups": 35,
+        "stations": 25,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "dc81010281f03a7ee4f49441bb9b792aa556bd41a66d545ecdd80b95a45b7398"
+    },
+    "C/2018 L2": {
+      "name": "C/2018 L2 (ATLAS)",
+      "catalog_arc": 996,
+      "catalog_positions": 731,
+      "source_rows": 738,
+      "usable_terrestrial_rows": 738,
+      "filter_counts": {},
+      "anchor": "2018-06-04",
+      "train": {
+        "n": 233,
+        "dates": 49,
+        "groups": 71,
+        "stations": 24,
+        "span": 77
+      },
+      "test": {
+        "n": 296,
+        "dates": 81,
+        "groups": 89,
+        "stations": 28,
+        "span": 358
+      },
+      "short": {
+        "n": 106,
+        "dates": 18,
+        "groups": 32,
+        "stations": 16,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "cc13a100bffb179a918ce2343c178840edf5ee7285b6e7a9687ca0e185cbcf39"
+    },
+    "C/2020 Q2": {
+      "name": "C/2020 Q2 (PANSTARRS)",
+      "catalog_arc": 461,
+      "catalog_positions": 49,
+      "source_rows": 50,
+      "usable_terrestrial_rows": 50,
+      "filter_counts": {},
+      "anchor": "2020-08-17",
+      "train": {
+        "n": 24,
+        "dates": 8,
+        "groups": 8,
+        "stations": 5,
+        "span": 27
+      },
+      "test": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 24,
+        "dates": 8,
+        "groups": 8,
+        "stations": 5,
+        "span": 27
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "96dc694b3cd43f68eb1d2f96aedda3edef5fa1c74c61af0a08e5fe680ab91c0c"
+    },
+    "C/2020 H6": {
+      "name": "C/2020 H6 (ATLAS)",
+      "catalog_arc": 1356,
+      "catalog_positions": 2087,
+      "source_rows": 2108,
+      "usable_terrestrial_rows": 2108,
+      "filter_counts": {},
+      "anchor": "2020-04-22",
+      "train": {
+        "n": 103,
+        "dates": 21,
+        "groups": 32,
+        "stations": 12,
+        "span": 66
+      },
+      "test": {
+        "n": 694,
+        "dates": 120,
+        "groups": 200,
+        "stations": 50,
+        "span": 238
+      },
+      "short": {
+        "n": 68,
+        "dates": 13,
+        "groups": 22,
+        "stations": 10,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "893fea79c5c3cebdeafe233ba296d2e0c8c34668693122a245d2dab07938c688"
+    },
+    "C/2018 R3": {
+      "name": "C/2018 R3 (Lemmon)",
+      "catalog_arc": 573,
+      "catalog_positions": 272,
+      "source_rows": 278,
+      "usable_terrestrial_rows": 278,
+      "filter_counts": {},
+      "anchor": "2018-09-07",
+      "train": {
+        "n": 100,
+        "dates": 18,
+        "groups": 32,
+        "stations": 23,
+        "span": 65
+      },
+      "test": {
+        "n": 170,
+        "dates": 41,
+        "groups": 49,
+        "stations": 23,
+        "span": 330
+      },
+      "short": {
+        "n": 94,
+        "dates": 16,
+        "groups": 30,
+        "stations": 22,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6638704aa2ead4da31295abccbf7cd64602ee268485285d27acab6f3bb79fff1"
+    },
+    "C/2019 V1": {
+      "name": "C/2019 V1 (Borisov)",
+      "catalog_arc": 482,
+      "catalog_positions": 111,
+      "source_rows": 114,
+      "usable_terrestrial_rows": 114,
+      "filter_counts": {},
+      "anchor": "2019-11-01",
+      "train": {
+        "n": 104,
+        "dates": 26,
+        "groups": 38,
+        "stations": 22,
+        "span": 80
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 73,
+        "dates": 15,
+        "groups": 26,
+        "stations": 16,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "c6badd64654901abb0fe395c3c87ad1502192165c455b1115ded216bf3e35958"
+    },
+    "C/2019 T3": {
+      "name": "C/2019 T3 (ATLAS)",
+      "catalog_arc": 1684,
+      "catalog_positions": 1831,
+      "source_rows": 1837,
+      "usable_terrestrial_rows": 1837,
+      "filter_counts": {},
+      "anchor": "2019-10-06",
+      "train": {
+        "n": 150,
+        "dates": 24,
+        "groups": 39,
+        "stations": 24,
+        "span": 82
+      },
+      "test": {
+        "n": 494,
+        "dates": 110,
+        "groups": 148,
+        "stations": 29,
+        "span": 294
+      },
+      "short": {
+        "n": 102,
+        "dates": 14,
+        "groups": 28,
+        "stations": 21,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6d7319862d991d21da9236bbc5ce472a9d252f4b66ac69e54360efa5964b59db"
+    },
+    "C/2019 K7": {
+      "name": "C/2019 K7 (Smith)",
+      "catalog_arc": 2370,
+      "catalog_positions": 2719,
+      "source_rows": 2764,
+      "usable_terrestrial_rows": 2758,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 6
+      },
+      "anchor": "2019-05-30",
+      "train": {
+        "n": 222,
+        "dates": 43,
+        "groups": 59,
+        "stations": 22,
+        "span": 82
+      },
+      "test": {
+        "n": 1038,
+        "dates": 169,
+        "groups": 318,
+        "stations": 71,
+        "span": 357
+      },
+      "short": {
+        "n": 149,
+        "dates": 25,
+        "groups": 40,
+        "stations": 19,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e25d34449f60b895c04de7751c6797dd041da54d8a20e50eafc9458e82c33c13"
+    },
+    "C/2020 T4": {
+      "name": "C/2020 T4 (PANSTARRS)",
+      "catalog_arc": 264,
+      "catalog_positions": 171,
+      "source_rows": 174,
+      "usable_terrestrial_rows": 174,
+      "filter_counts": {},
+      "anchor": "2020-10-09",
+      "train": {
+        "n": 145,
+        "dates": 33,
+        "groups": 44,
+        "stations": 19,
+        "span": 82
+      },
+      "test": {
+        "n": 2,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 92,
+        "dates": 19,
+        "groups": 29,
+        "stations": 15,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "d691cf2aeb3c8f1ae68cd03a8d9386ab661b48a43295df8ddeedb360f27d5e83"
+    },
+    "C/2018 M1": {
+      "name": "C/2018 M1 (Catalina)",
+      "catalog_arc": 206,
+      "catalog_positions": 171,
+      "source_rows": 217,
+      "usable_terrestrial_rows": 147,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 70
+      },
+      "anchor": "2018-06-25",
+      "train": {
+        "n": 123,
+        "dates": 30,
+        "groups": 39,
+        "stations": 22,
+        "span": 81
+      },
+      "test": {
+        "n": 6,
+        "dates": 2,
+        "groups": 2,
+        "stations": 2,
+        "span": 16
+      },
+      "short": {
+        "n": 73,
+        "dates": 15,
+        "groups": 22,
+        "stations": 16,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "36ec40f4262fb47558dc5c37b707d74f32b1b3603c8523dfd088e3b5baa62f8b"
+    },
+    "C/2018 C2": {
+      "name": "C/2018 C2 (Lemmon)",
+      "catalog_arc": 272,
+      "catalog_positions": 1672,
+      "source_rows": 1697,
+      "usable_terrestrial_rows": 1613,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 84
+      },
+      "anchor": "2018-02-05",
+      "train": {
+        "n": 509,
+        "dates": 54,
+        "groups": 105,
+        "stations": 50,
+        "span": 82
+      },
+      "test": {
+        "n": 83,
+        "dates": 17,
+        "groups": 23,
+        "stations": 13,
+        "span": 84
+      },
+      "short": {
+        "n": 212,
+        "dates": 26,
+        "groups": 47,
+        "stations": 24,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "2f9a70007cbf4356495f93e18c1da1b662457b7c9a32926b6b885eccd04dae5a"
+    },
+    "C/2018 N2": {
+      "name": "C/2018 N2 (ASASSN)",
+      "catalog_arc": 1421,
+      "catalog_positions": 4653,
+      "source_rows": 4724,
+      "usable_terrestrial_rows": 4658,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 66
+      },
+      "anchor": "2018-07-07",
+      "train": {
+        "n": 100,
+        "dates": 28,
+        "groups": 33,
+        "stations": 12,
+        "span": 77
+      },
+      "test": {
+        "n": 2732,
+        "dates": 191,
+        "groups": 598,
+        "stations": 103,
+        "span": 360
+      },
+      "short": {
+        "n": 44,
+        "dates": 8,
+        "groups": 10,
+        "stations": 6,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d860826476954e39b891975deba82eb46ef64e5cc3b35f4450d3d6ec97eb8d23"
+    },
+    "C/2019 Q1": {
+      "name": "C/2019 Q1 (Lemmon)",
+      "catalog_arc": 937,
+      "catalog_positions": 248,
+      "source_rows": 249,
+      "usable_terrestrial_rows": 249,
+      "filter_counts": {},
+      "anchor": "2019-08-28",
+      "train": {
+        "n": 120,
+        "dates": 24,
+        "groups": 37,
+        "stations": 20,
+        "span": 81
+      },
+      "test": {
+        "n": 88,
+        "dates": 25,
+        "groups": 28,
+        "stations": 13,
+        "span": 216
+      },
+      "short": {
+        "n": 76,
+        "dates": 14,
+        "groups": 24,
+        "stations": 16,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1193fe16566601b9290f592096608f2fec4c79de1bc054116706c2882e528d60"
+    },
+    "C/2020 N1": {
+      "name": "C/2020 N1 (PANSTARRS)",
+      "catalog_arc": 287,
+      "catalog_positions": 856,
+      "source_rows": 937,
+      "usable_terrestrial_rows": 915,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 22
+      },
+      "anchor": "2020-07-01",
+      "train": {
+        "n": 182,
+        "dates": 41,
+        "groups": 60,
+        "stations": 23,
+        "span": 82
+      },
+      "test": {
+        "n": 314,
+        "dates": 65,
+        "groups": 101,
+        "stations": 40,
+        "span": 107
+      },
+      "short": {
+        "n": 70,
+        "dates": 20,
+        "groups": 26,
+        "stations": 12,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d859651519bcfa0aae602bd7f95a15004a6d7463c7938fed1acd254072e6347f"
+    },
+    "C/2019 J1": {
+      "name": "C/2019 J1 (Lemmon)",
+      "catalog_arc": 200,
+      "catalog_positions": 192,
+      "source_rows": 193,
+      "usable_terrestrial_rows": 193,
+      "filter_counts": {},
+      "anchor": "2019-05-04",
+      "train": {
+        "n": 144,
+        "dates": 23,
+        "groups": 39,
+        "stations": 19,
+        "span": 82
+      },
+      "test": {
+        "n": 4,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 99,
+        "dates": 13,
+        "groups": 28,
+        "stations": 16,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7e5feb1df7ac2a73fdd584ed4d00e0f4ed0c562d495c932b2468ed176e5b0ae7"
+    },
+    "C/2019 T2": {
+      "name": "C/2019 T2 (Lemmon)",
+      "catalog_arc": 1388,
+      "catalog_positions": 187,
+      "source_rows": 883,
+      "usable_terrestrial_rows": 849,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 34
+      },
+      "anchor": "2019-10-09",
+      "train": {
+        "n": 54,
+        "dates": 10,
+        "groups": 16,
+        "stations": 11,
+        "span": 81
+      },
+      "test": {
+        "n": 676,
+        "dates": 121,
+        "groups": 202,
+        "stations": 49,
+        "span": 206
+      },
+      "short": {
+        "n": 30,
+        "dates": 4,
+        "groups": 9,
+        "stations": 8,
+        "span": 20
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "22df0e52b4882f964629122e5687926cc64b1d2a1ffcc67925f7c13bba8d4c71"
+    },
+    "C/2019 G2": {
+      "name": "C/2019 G2 (PANSTARRS)",
+      "catalog_arc": 564,
+      "catalog_positions": 120,
+      "source_rows": 123,
+      "usable_terrestrial_rows": 123,
+      "filter_counts": {},
+      "anchor": "2019-04-02",
+      "train": {
+        "n": 52,
+        "dates": 10,
+        "groups": 15,
+        "stations": 11,
+        "span": 34
+      },
+      "test": {
+        "n": 64,
+        "dates": 18,
+        "groups": 21,
+        "stations": 9,
+        "span": 286
+      },
+      "short": {
+        "n": 52,
+        "dates": 10,
+        "groups": 15,
+        "stations": 11,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "63a9df29293673dffd1e4c9f4e61d19ac1190af614b0e29cf019bfafbfe6a96f"
+    },
+    "C/2018 W1": {
+      "name": "C/2018 W1 (Catalina)",
+      "catalog_arc": 552,
+      "catalog_positions": 287,
+      "source_rows": 289,
+      "usable_terrestrial_rows": 285,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 4
+      },
+      "anchor": "2018-11-16",
+      "train": {
+        "n": 230,
+        "dates": 31,
+        "groups": 64,
+        "stations": 38,
+        "span": 81
+      },
+      "test": {
+        "n": 31,
+        "dates": 11,
+        "groups": 12,
+        "stations": 6,
+        "span": 278
+      },
+      "short": {
+        "n": 158,
+        "dates": 17,
+        "groups": 46,
+        "stations": 34,
+        "span": 26
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "5b5e974f2b340866abd8d0952e95b885ac763561390b1e492020d0e72fa4e2f6"
+    },
+    "C/2019 O2": {
+      "name": "C/2019 O2 (PANSTARRS)",
+      "catalog_arc": 5314,
+      "catalog_positions": 588,
+      "source_rows": 590,
+      "usable_terrestrial_rows": 590,
+      "filter_counts": {},
+      "anchor": "2019-07-24",
+      "train": {
+        "n": 55,
+        "dates": 15,
+        "groups": 20,
+        "stations": 14,
+        "span": 76
+      },
+      "test": {
+        "n": 73,
+        "dates": 25,
+        "groups": 26,
+        "stations": 11,
+        "span": 243
+      },
+      "short": {
+        "n": 44,
+        "dates": 11,
+        "groups": 16,
+        "stations": 12,
+        "span": 18
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "6f964e59013e6d41ab26f33061d47a8eca07cc0a2f929f1c0a62034386ef2ad0"
+    },
+    "C/2020 K2": {
+      "name": "C/2020 K2 (PANSTARRS)",
+      "catalog_arc": 403,
+      "catalog_positions": 87,
+      "source_rows": 87,
+      "usable_terrestrial_rows": 87,
+      "filter_counts": {},
+      "anchor": "2020-05-21",
+      "train": {
+        "n": 67,
+        "dates": 13,
+        "groups": 24,
+        "stations": 16,
+        "span": 51
+      },
+      "test": {
+        "n": 9,
+        "dates": 3,
+        "groups": 3,
+        "stations": 1,
+        "span": 2
+      },
+      "short": {
+        "n": 59,
+        "dates": 11,
+        "groups": 21,
+        "stations": 14,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "2361af84f2795a4e0eb19d410787e8ffe9f0543d7d09d0e40431d74ff71991bd"
+    },
+    "C/2020 S8": {
+      "name": "C/2020 S8 (Lemmon)",
+      "catalog_arc": 340,
+      "catalog_positions": 591,
+      "source_rows": 597,
+      "usable_terrestrial_rows": 597,
+      "filter_counts": {},
+      "anchor": "2020-09-18",
+      "train": {
+        "n": 59,
+        "dates": 14,
+        "groups": 16,
+        "stations": 8,
+        "span": 52
+      },
+      "test": {
+        "n": 447,
+        "dates": 63,
+        "groups": 132,
+        "stations": 41,
+        "span": 109
+      },
+      "short": {
+        "n": 56,
+        "dates": 13,
+        "groups": 15,
+        "stations": 7,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "903a6d36ffda890b48a75c079b51c30f60497f8eac9dd394603240c78f6ab162"
+    },
+    "C/2019 L3": {
+      "name": "C/2019 L3 (ATLAS)",
+      "catalog_arc": 2180,
+      "catalog_positions": 6499,
+      "source_rows": 6688,
+      "usable_terrestrial_rows": 6386,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 302
+      },
+      "anchor": "2019-06-10",
+      "train": {
+        "n": 318,
+        "dates": 46,
+        "groups": 103,
+        "stations": 44,
+        "span": 82
+      },
+      "test": {
+        "n": 1049,
+        "dates": 164,
+        "groups": 324,
+        "stations": 67,
+        "span": 360
+      },
+      "short": {
+        "n": 204,
+        "dates": 27,
+        "groups": 70,
+        "stations": 36,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "839928f1d26c15a03c5e30ff72a215c8ac8c0afe9196e1cf68cc0d67fde15ce4"
+    },
+    "C/2018 U1": {
+      "name": "C/2018 U1 (Lemmon)",
+      "catalog_arc": 1686,
+      "catalog_positions": 2459,
+      "source_rows": 2492,
+      "usable_terrestrial_rows": 2492,
+      "filter_counts": {},
+      "anchor": "2018-10-27",
+      "train": {
+        "n": 170,
+        "dates": 24,
+        "groups": 48,
+        "stations": 23,
+        "span": 68
+      },
+      "test": {
+        "n": 444,
+        "dates": 99,
+        "groups": 125,
+        "stations": 29,
+        "span": 355
+      },
+      "short": {
+        "n": 167,
+        "dates": 23,
+        "groups": 47,
+        "stations": 23,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0c49a12b5ca2c0b2fe70e70d183a883a841e42e29b8e773e8f0bb27c203a4179"
+    },
+    "C/2018 A6": {
+      "name": "C/2018 A6 (Gibbs)",
+      "catalog_arc": 2390,
+      "catalog_positions": 915,
+      "source_rows": 934,
+      "usable_terrestrial_rows": 910,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 24
+      },
+      "anchor": "2018-01-15",
+      "train": {
+        "n": 158,
+        "dates": 31,
+        "groups": 49,
+        "stations": 29,
+        "span": 82
+      },
+      "test": {
+        "n": 176,
+        "dates": 53,
+        "groups": 57,
+        "stations": 18,
+        "span": 234
+      },
+      "short": {
+        "n": 85,
+        "dates": 14,
+        "groups": 27,
+        "stations": 21,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c86ee72771928816735a38cf1e46160d6e9ddab32f8ccfee155a244df54d9875"
+    },
+    "C/2019 K5": {
+      "name": "C/2019 K5 (Young)",
+      "catalog_arc": 643,
+      "catalog_positions": 734,
+      "source_rows": 755,
+      "usable_terrestrial_rows": 721,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 34
+      },
+      "anchor": "2019-05-17",
+      "train": {
+        "n": 228,
+        "dates": 40,
+        "groups": 67,
+        "stations": 22,
+        "span": 79
+      },
+      "test": {
+        "n": 145,
+        "dates": 36,
+        "groups": 46,
+        "stations": 17,
+        "span": 127
+      },
+      "short": {
+        "n": 140,
+        "dates": 22,
+        "groups": 43,
+        "stations": 17,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "182518d4dedc281c5162e2cc4c3daad274d3631de1bc1bda0c49a1e6be157c0a"
+    },
+    "C/2019 NJ3": {
+      "name": "C/2019 NJ3 (Lemmon)",
+      "catalog_arc": 624,
+      "catalog_positions": 70,
+      "source_rows": 72,
+      "usable_terrestrial_rows": 72,
+      "filter_counts": {},
+      "anchor": "2019-07-02",
+      "train": {
+        "n": 25,
+        "dates": 5,
+        "groups": 8,
+        "stations": 7,
+        "span": 37
+      },
+      "test": {
+        "n": 35,
+        "dates": 11,
+        "groups": 11,
+        "stations": 8,
+        "span": 109
+      },
+      "short": {
+        "n": 24,
+        "dates": 4,
+        "groups": 7,
+        "stations": 6,
+        "span": 25
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "a1ccd56493cb5963515f25a4bc6aa11be8fec7163306942baf48765aa5fd12bc"
+    },
+    "C/2018 B1": {
+      "name": "C/2018 B1 (Lemmon)",
+      "catalog_arc": 1018,
+      "catalog_positions": 316,
+      "source_rows": 320,
+      "usable_terrestrial_rows": 320,
+      "filter_counts": {},
+      "anchor": "2018-01-25",
+      "train": {
+        "n": 80,
+        "dates": 15,
+        "groups": 27,
+        "stations": 15,
+        "span": 37
+      },
+      "test": {
+        "n": 169,
+        "dates": 39,
+        "groups": 44,
+        "stations": 14,
+        "span": 191
+      },
+      "short": {
+        "n": 78,
+        "dates": 14,
+        "groups": 26,
+        "stations": 14,
+        "span": 19
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "917c07f5872e2def8b8a7274df729c0145d71db85cc1c7ab88aa3a8c3643b065"
+    },
+    "C/2020 K7": {
+      "name": "C/2020 K7 (PANSTARRS)",
+      "catalog_arc": 1212,
+      "catalog_positions": 114,
+      "source_rows": 118,
+      "usable_terrestrial_rows": 118,
+      "filter_counts": {},
+      "anchor": "2020-05-30",
+      "train": {
+        "n": 71,
+        "dates": 16,
+        "groups": 21,
+        "stations": 11,
+        "span": 79
+      },
+      "test": {
+        "n": 21,
+        "dates": 5,
+        "groups": 7,
+        "stations": 5,
+        "span": 40
+      },
+      "short": {
+        "n": 48,
+        "dates": 9,
+        "groups": 14,
+        "stations": 8,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "41d8de94bbb52b81ed3ae95493b699c871a69e2d430693a2ec067fe14edfaf9d"
+    },
+    "C/2020 S4": {
+      "name": "C/2020 S4 (PANSTARRS)",
+      "catalog_arc": 1332,
+      "catalog_positions": 1527,
+      "source_rows": 1926,
+      "usable_terrestrial_rows": 1912,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 14
+      },
+      "anchor": "2020-09-16",
+      "train": {
+        "n": 110,
+        "dates": 21,
+        "groups": 30,
+        "stations": 13,
+        "span": 64
+      },
+      "test": {
+        "n": 418,
+        "dates": 84,
+        "groups": 120,
+        "stations": 38,
+        "span": 215
+      },
+      "short": {
+        "n": 84,
+        "dates": 14,
+        "groups": 22,
+        "stations": 12,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a5931152da2b09f66b834257dc846b4d49086eb93b8f7ff1b92dcda34205cebd"
+    },
+    "C/2019 C1": {
+      "name": "C/2019 C1 (ATLAS)",
+      "catalog_arc": 907,
+      "catalog_positions": 739,
+      "source_rows": 749,
+      "usable_terrestrial_rows": 749,
+      "filter_counts": {},
+      "anchor": "2019-02-05",
+      "train": {
+        "n": 121,
+        "dates": 25,
+        "groups": 40,
+        "stations": 27,
+        "span": 82
+      },
+      "test": {
+        "n": 383,
+        "dates": 98,
+        "groups": 115,
+        "stations": 23,
+        "span": 241
+      },
+      "short": {
+        "n": 106,
+        "dates": 20,
+        "groups": 35,
+        "stations": 25,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c13bcd615d4b851debf2087b700406e960b16da29313c486e1109dce065c156c"
+    },
+    "C/2019 S4": {
+      "name": "C/2019 S4 (Lemmon)",
+      "catalog_arc": 726,
+      "catalog_positions": 267,
+      "source_rows": 272,
+      "usable_terrestrial_rows": 272,
+      "filter_counts": {},
+      "anchor": "2019-09-17",
+      "train": {
+        "n": 54,
+        "dates": 13,
+        "groups": 15,
+        "stations": 10,
+        "span": 68
+      },
+      "test": {
+        "n": 165,
+        "dates": 39,
+        "groups": 43,
+        "stations": 10,
+        "span": 316
+      },
+      "short": {
+        "n": 37,
+        "dates": 8,
+        "groups": 10,
+        "stations": 6,
+        "span": 16
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "4ac459f8000f065336a931394cdebc17dd44096dca34e5a08c7ca184771b7d9a"
+    },
+    "C/2019 O3": {
+      "name": "C/2019 O3 (Palomar)",
+      "catalog_arc": 2087,
+      "catalog_positions": 2138,
+      "source_rows": 2316,
+      "usable_terrestrial_rows": 2310,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 6
+      },
+      "anchor": "2019-07-24",
+      "train": {
+        "n": 82,
+        "dates": 18,
+        "groups": 27,
+        "stations": 20,
+        "span": 72
+      },
+      "test": {
+        "n": 400,
+        "dates": 91,
+        "groups": 111,
+        "stations": 30,
+        "span": 302
+      },
+      "short": {
+        "n": 55,
+        "dates": 11,
+        "groups": 20,
+        "stations": 15,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "16200116b32f0d8beefb683929fe1f87f1439d459b4dba1413853b33c9bcab5d"
+    },
+    "C/2020 H11": {
+      "name": "C/2020 H11 (PANSTARRS-Lemmon)",
+      "catalog_arc": 706,
+      "catalog_positions": 53,
+      "source_rows": 53,
+      "usable_terrestrial_rows": 53,
+      "filter_counts": {},
+      "anchor": "2020-04-19",
+      "train": {
+        "n": 24,
+        "dates": 7,
+        "groups": 7,
+        "stations": 3,
+        "span": 34
+      },
+      "test": {
+        "n": 10,
+        "dates": 5,
+        "groups": 5,
+        "stations": 3,
+        "span": 51
+      },
+      "short": {
+        "n": 24,
+        "dates": 7,
+        "groups": 7,
+        "stations": 3,
+        "span": 34
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "ee2d1adbb708a33622ace8197be87374b51188c877477eb0288e400b05259d04"
+    },
+    "C/2018 K1": {
+      "name": "C/2018 K1 (Weiland)",
+      "catalog_arc": 251,
+      "catalog_positions": 163,
+      "source_rows": 165,
+      "usable_terrestrial_rows": 165,
+      "filter_counts": {},
+      "anchor": "2018-05-24",
+      "train": {
+        "n": 162,
+        "dates": 24,
+        "groups": 42,
+        "stations": 24,
+        "span": 52
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 145,
+        "dates": 19,
+        "groups": 36,
+        "stations": 23,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "2e052208bad64d722624135be88c26d36c06408caa14b97dc77ded020bb670c2"
+    },
+    "C/2018 KJ3": {
+      "name": "C/2018 KJ3 (Lemmon)",
+      "catalog_arc": 614,
+      "catalog_positions": 465,
+      "source_rows": 731,
+      "usable_terrestrial_rows": 213,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 518
+      },
+      "anchor": "2018-05-17",
+      "train": {
+        "n": 143,
+        "dates": 26,
+        "groups": 42,
+        "stations": 24,
+        "span": 82
+      },
+      "test": {
+        "n": 22,
+        "dates": 8,
+        "groups": 8,
+        "stations": 3,
+        "span": 141
+      },
+      "short": {
+        "n": 119,
+        "dates": 19,
+        "groups": 34,
+        "stations": 20,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "66c6b0ce6f5c3b97da290e2321bb27b21c6974cad65f730fca96c6f2a8144bf8"
+    },
+    "C/2020 M5": {
+      "name": "C/2020 M5 (ATLAS)",
+      "catalog_arc": 1297,
+      "catalog_positions": 1605,
+      "source_rows": 1645,
+      "usable_terrestrial_rows": 1627,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 18
+      },
+      "anchor": "2020-06-30",
+      "train": {
+        "n": 275,
+        "dates": 42,
+        "groups": 92,
+        "stations": 50,
+        "span": 81
+      },
+      "test": {
+        "n": 464,
+        "dates": 106,
+        "groups": 143,
+        "stations": 42,
+        "span": 350
+      },
+      "short": {
+        "n": 190,
+        "dates": 21,
+        "groups": 64,
+        "stations": 38,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "53d1fc53b0057fb56dcddf8cb46357e7f37a8716d8db44e1ac463c66facf0d03"
+    },
+    "C/2018 E2": {
+      "name": "C/2018 E2 (Barros)",
+      "catalog_arc": 1686,
+      "catalog_positions": 62,
+      "source_rows": 62,
+      "usable_terrestrial_rows": 62,
+      "filter_counts": {},
+      "anchor": "2018-03-12",
+      "train": {
+        "n": 50,
+        "dates": 9,
+        "groups": 12,
+        "stations": 6,
+        "span": 61
+      },
+      "test": {
+        "n": 7,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 32
+      },
+      "short": {
+        "n": 44,
+        "dates": 7,
+        "groups": 10,
+        "stations": 6,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "2e33d2a9f843f3fd114cc4c3ea2d12e71b4012aecccb55beb348a6d0aa7ba384"
+    },
+    "C/2020 F6": {
+      "name": "C/2020 F6 (PANSTARRS)",
+      "catalog_arc": 297,
+      "catalog_positions": 102,
+      "source_rows": 102,
+      "usable_terrestrial_rows": 102,
+      "filter_counts": {},
+      "anchor": "2020-03-21",
+      "train": {
+        "n": 84,
+        "dates": 21,
+        "groups": 25,
+        "stations": 10,
+        "span": 65
+      },
+      "test": {
+        "n": 11,
+        "dates": 3,
+        "groups": 3,
+        "stations": 1,
+        "span": 26
+      },
+      "short": {
+        "n": 40,
+        "dates": 10,
+        "groups": 12,
+        "stations": 7,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "04761240210915e117d301b75b372838ed800b2bf004678b7f61b6d5b3eb00e8"
+    },
+    "C/2019 U6": {
+      "name": "C/2019 U6 (Lemmon)",
+      "catalog_arc": 753,
+      "catalog_positions": 1144,
+      "source_rows": 1259,
+      "usable_terrestrial_rows": 1145,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 114
+      },
+      "anchor": "2019-10-31",
+      "train": {
+        "n": 119,
+        "dates": 29,
+        "groups": 36,
+        "stations": 17,
+        "span": 81
+      },
+      "test": {
+        "n": 737,
+        "dates": 118,
+        "groups": 221,
+        "stations": 63,
+        "span": 210
+      },
+      "short": {
+        "n": 40,
+        "dates": 10,
+        "groups": 12,
+        "stations": 8,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8aa743481e9e2d6d939ddbf3c6a13b5358a4e47be21e0a820ef7b79455a1c043"
+    },
+    "C/2020 H8": {
+      "name": "C/2020 H8 (PANSTARRS)",
+      "catalog_arc": 407,
+      "catalog_positions": 199,
+      "source_rows": 200,
+      "usable_terrestrial_rows": 200,
+      "filter_counts": {},
+      "anchor": "2020-04-30",
+      "train": {
+        "n": 161,
+        "dates": 31,
+        "groups": 50,
+        "stations": 26,
+        "span": 65
+      },
+      "test": {
+        "n": 11,
+        "dates": 3,
+        "groups": 3,
+        "stations": 1,
+        "span": 9
+      },
+      "short": {
+        "n": 147,
+        "dates": 27,
+        "groups": 46,
+        "stations": 25,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "a375c403704588b0f01e40435d55d79f5f085e2a079ba3fe9933b7ae752bc575"
+    },
+    "C/2018 EF9": {
+      "name": "C/2018 EF9 (Lemmon)",
+      "catalog_arc": 186,
+      "catalog_positions": 191,
+      "source_rows": 203,
+      "usable_terrestrial_rows": 185,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 18
+      },
+      "anchor": "2018-03-09",
+      "train": {
+        "n": 157,
+        "dates": 30,
+        "groups": 47,
+        "stations": 23,
+        "span": 73
+      },
+      "test": {
+        "n": 2,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 93,
+        "dates": 15,
+        "groups": 25,
+        "stations": 12,
+        "span": 19
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "970948f3e750039063ea9d000880f0edc3ff6e2db4a9940b3e20decbf89630db"
+    },
+    "C/2020 T5": {
+      "name": "C/2020 T5 (Lemmon)",
+      "catalog_arc": 209,
+      "catalog_positions": 111,
+      "source_rows": 114,
+      "usable_terrestrial_rows": 114,
+      "filter_counts": {},
+      "anchor": "2020-10-05",
+      "train": {
+        "n": 106,
+        "dates": 20,
+        "groups": 31,
+        "stations": 16,
+        "span": 40
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 104,
+        "dates": 19,
+        "groups": 30,
+        "stations": 15,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "7d9ec69ac54d7a78154471fbe1d57f4cc8ffd2b6c6961592c7d0111f269179f4"
+    },
+    "C/2019 H1": {
+      "name": "C/2019 H1 (NEOWISE)",
+      "catalog_arc": 283,
+      "catalog_positions": 165,
+      "source_rows": 185,
+      "usable_terrestrial_rows": 155,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 30
+      },
+      "anchor": "2019-04-20",
+      "train": {
+        "n": 152,
+        "dates": 29,
+        "groups": 49,
+        "stations": 28,
+        "span": 74
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 83,
+        "dates": 12,
+        "groups": 27,
+        "stations": 17,
+        "span": 17
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b36ae229b7a2fd9cd4caa28465b9cf84dd369f12d99866a23e4a64a285fad6c5"
+    },
+    "C/2020 M3": {
+      "name": "C/2020 M3 (ATLAS)",
+      "catalog_arc": 348,
+      "catalog_positions": 2344,
+      "source_rows": 2449,
+      "usable_terrestrial_rows": 2425,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 24
+      },
+      "anchor": "2020-06-27",
+      "train": {
+        "n": 259,
+        "dates": 44,
+        "groups": 74,
+        "stations": 13,
+        "span": 82
+      },
+      "test": {
+        "n": 552,
+        "dates": 77,
+        "groups": 180,
+        "stations": 55,
+        "span": 168
+      },
+      "short": {
+        "n": 59,
+        "dates": 16,
+        "groups": 19,
+        "stations": 4,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "4c16e8f4a3634c798dd3cd745282a286bed1be4a2b168cdb44e6e609aaccf661"
+    },
+    "C/2020 F8": {
+      "name": "C/2020 F8 (SWAN)",
+      "catalog_arc": 213,
+      "catalog_positions": 376,
+      "source_rows": 414,
+      "usable_terrestrial_rows": 412,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 2
+      },
+      "anchor": "2020-04-09",
+      "train": {
+        "n": 410,
+        "dates": 34,
+        "groups": 71,
+        "stations": 25,
+        "span": 43
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 390,
+        "dates": 29,
+        "groups": 65,
+        "stations": 20,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "57d306365dee3b808440471884bc6356f95bb8070ab7b4db2a1f236f94d35aab"
+    },
+    "C/2020 PV6": {
+      "name": "C/2020 PV6 (PANSTARRS)",
+      "catalog_arc": 671,
+      "catalog_positions": 1749,
+      "source_rows": 1816,
+      "usable_terrestrial_rows": 1754,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 62
+      },
+      "anchor": "2020-08-13",
+      "train": {
+        "n": 24,
+        "dates": 6,
+        "groups": 8,
+        "stations": 4,
+        "span": 63
+      },
+      "test": {
+        "n": 1349,
+        "dates": 162,
+        "groups": 373,
+        "stations": 73,
+        "span": 285
+      },
+      "short": {
+        "n": 21,
+        "dates": 5,
+        "groups": 7,
+        "stations": 4,
+        "span": 6
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "1356cddfa5e2feaadfc63c8c66d5843b09e5d1e69336dedb641c20c4bf33a60e"
+    },
+    "C/2020 U4": {
+      "name": "C/2020 U4 (PANSTARRS)",
+      "catalog_arc": 1768,
+      "catalog_positions": 921,
+      "source_rows": 1060,
+      "usable_terrestrial_rows": 1060,
+      "filter_counts": {},
+      "anchor": "2020-10-17",
+      "train": {
+        "n": 106,
+        "dates": 25,
+        "groups": 31,
+        "stations": 18,
+        "span": 82
+      },
+      "test": {
+        "n": 347,
+        "dates": 75,
+        "groups": 105,
+        "stations": 30,
+        "span": 197
+      },
+      "short": {
+        "n": 47,
+        "dates": 12,
+        "groups": 15,
+        "stations": 12,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "26283f894c69d965eebfebf809ef70c5cb369a1686b467bf7bbe91d7f27c7860"
+    },
+    "C/2019 T4": {
+      "name": "C/2019 T4 (ATLAS)",
+      "catalog_arc": 2390,
+      "catalog_positions": 5476,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 J3": {
+      "name": "C/2019 J3 (ATLAS)",
+      "catalog_arc": 284,
+      "catalog_positions": 270,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 K6": {
+      "name": "C/2019 K6 (PANSTARRS)",
+      "catalog_arc": 676,
+      "catalog_positions": 360,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2018 X2": {
+      "name": "C/2018 X2 (Fitzsimmons)",
+      "catalog_arc": 392,
+      "catalog_positions": 390,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 K5": {
+      "name": "C/2020 K5 (PANSTARRS)",
+      "catalog_arc": 410,
+      "catalog_positions": 95,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 E3": {
+      "name": "C/2019 E3 (ATLAS)",
+      "catalog_arc": 5306,
+      "catalog_positions": 978,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 A9": {
+      "name": "C/2019 A9 (PANSTARRS)",
+      "catalog_arc": 546,
+      "catalog_positions": 199,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 Y5": {
+      "name": "C/2019 Y5 (PANSTARRS)",
+      "catalog_arc": 668,
+      "catalog_positions": 70,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 Y2": {
+      "name": "C/2020 Y2 (ATLAS)",
+      "catalog_arc": 1679,
+      "catalog_positions": 1775,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 B3": {
+      "name": "C/2020 B3 (Rankin)",
+      "catalog_arc": 194,
+      "catalog_positions": 185,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2018 P5": {
+      "name": "C/2018 P5 (PANSTARRS)",
+      "catalog_arc": 597,
+      "catalog_positions": 93,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 X4": {
+      "name": "C/2020 X4 (Leonard)",
+      "catalog_arc": 273,
+      "catalog_positions": 113,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2018 A4": {
+      "name": "C/2018 A4 (PANSTARRS)",
+      "catalog_arc": 182,
+      "catalog_positions": 79,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 N1": {
+      "name": "C/2019 N1 (ATLAS)",
+      "catalog_arc": 1179,
+      "catalog_positions": 1998,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 V2": {
+      "name": "C/2020 V2 (ZTF)",
+      "catalog_arc": 1990,
+      "catalog_positions": 5767,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2019 Q4": {
+      "name": "C/2019 Q4 (Borisov)",
+      "catalog_arc": 584,
+      "catalog_positions": 964,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2020 R2": {
+      "name": "C/2020 R2 (PANSTARRS)",
+      "catalog_arc": 827,
+      "catalog_positions": 386,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2018 V2": {
+      "name": "C/2018 V2 (ATLAS)",
+      "catalog_arc": 297,
+      "catalog_positions": 173,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 A6": {
+      "name": "C/2021 A6 (PANSTARRS)",
+      "catalog_arc": 1340,
+      "catalog_positions": 167,
+      "source_rows": 168,
+      "usable_terrestrial_rows": 168,
+      "filter_counts": {},
+      "anchor": "2021-01-08",
+      "train": {
+        "n": 72,
+        "dates": 14,
+        "groups": 21,
+        "stations": 16,
+        "span": 82
+      },
+      "test": {
+        "n": 48,
+        "dates": 14,
+        "groups": 14,
+        "stations": 6,
+        "span": 176
+      },
+      "short": {
+        "n": 43,
+        "dates": 6,
+        "groups": 12,
+        "stations": 11,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e4bea3122596e390b706c4564795e0d9788cbf3f607aecf38f4470e650b7aeb2"
+    },
+    "C/2022 QE78": {
+      "name": "C/2022 QE78 (ATLAS)",
+      "catalog_arc": 1548,
+      "catalog_positions": 4163,
+      "source_rows": 4285,
+      "usable_terrestrial_rows": 4275,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 10
+      },
+      "anchor": "2022-08-27",
+      "train": {
+        "n": 187,
+        "dates": 40,
+        "groups": 54,
+        "stations": 19,
+        "span": 81
+      },
+      "test": {
+        "n": 676,
+        "dates": 114,
+        "groups": 193,
+        "stations": 44,
+        "span": 357
+      },
+      "short": {
+        "n": 53,
+        "dates": 15,
+        "groups": 18,
+        "stations": 12,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "ffc2dcdd3d7f80fb40d08c62eb4846b1ea119b73fb8ef5e48502890732e27d12"
+    },
+    "C/2021 Q4": {
+      "name": "C/2021 Q4 (Fuls)",
+      "catalog_arc": 1982,
+      "catalog_positions": 558,
+      "source_rows": 566,
+      "usable_terrestrial_rows": 566,
+      "filter_counts": {},
+      "anchor": "2021-08-26",
+      "train": {
+        "n": 89,
+        "dates": 15,
+        "groups": 33,
+        "stations": 21,
+        "span": 60
+      },
+      "test": {
+        "n": 69,
+        "dates": 21,
+        "groups": 25,
+        "stations": 16,
+        "span": 294
+      },
+      "short": {
+        "n": 83,
+        "dates": 13,
+        "groups": 31,
+        "stations": 21,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "b377fbb8cb315eafc201d1157be43196e62731971d4a23840b2be0c014703805"
+    },
+    "C/2021 P4": {
+      "name": "C/2021 P4 (ATLAS)",
+      "catalog_arc": 346,
+      "catalog_positions": 954,
+      "source_rows": 1021,
+      "usable_terrestrial_rows": 917,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 104
+      },
+      "anchor": "2021-08-10",
+      "train": {
+        "n": 318,
+        "dates": 45,
+        "groups": 106,
+        "stations": 50,
+        "span": 82
+      },
+      "test": {
+        "n": 426,
+        "dates": 83,
+        "groups": 123,
+        "stations": 25,
+        "span": 327
+      },
+      "short": {
+        "n": 212,
+        "dates": 22,
+        "groups": 72,
+        "stations": 44,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8f2a4283deb45f6f88b3e5e8b0f398b2013ef4bd0788499ed7da33eb1828020c"
+    },
+    "C/2023 H2": {
+      "name": "C/2023 H2 (Lemmon)",
+      "catalog_arc": 292,
+      "catalog_positions": 724,
+      "source_rows": 780,
+      "usable_terrestrial_rows": 728,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 52
+      },
+      "anchor": "2023-04-18",
+      "train": {
+        "n": 86,
+        "dates": 23,
+        "groups": 28,
+        "stations": 20,
+        "span": 71
+      },
+      "test": {
+        "n": 466,
+        "dates": 44,
+        "groups": 134,
+        "stations": 54,
+        "span": 89
+      },
+      "short": {
+        "n": 68,
+        "dates": 17,
+        "groups": 22,
+        "stations": 17,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "dfb66854b4ba6160d6e8f4ce506888630860170c44ae6cb8bc175eaa806a7529"
+    },
+    "C/2023 H5": {
+      "name": "C/2023 H5 (Lemmon)",
+      "catalog_arc": 1417,
+      "catalog_positions": 2755,
+      "source_rows": 2785,
+      "usable_terrestrial_rows": 2785,
+      "filter_counts": {},
+      "anchor": "2023-04-19",
+      "train": {
+        "n": 47,
+        "dates": 10,
+        "groups": 17,
+        "stations": 13,
+        "span": 57
+      },
+      "test": {
+        "n": 579,
+        "dates": 109,
+        "groups": 172,
+        "stations": 43,
+        "span": 227
+      },
+      "short": {
+        "n": 23,
+        "dates": 4,
+        "groups": 8,
+        "stations": 8,
+        "span": 15
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "d8ffda7ebe0741641f2d56536ca8c75cf97d38b29105f70e81c6cec17c08d177"
+    },
+    "C/2023 R2": {
+      "name": "C/2023 R2 (PANSTARRS)",
+      "catalog_arc": 195,
+      "catalog_positions": 309,
+      "source_rows": 309,
+      "usable_terrestrial_rows": 309,
+      "filter_counts": {},
+      "anchor": "2023-09-10",
+      "train": {
+        "n": 236,
+        "dates": 40,
+        "groups": 77,
+        "stations": 34,
+        "span": 72
+      },
+      "test": {
+        "n": 4,
+        "dates": 2,
+        "groups": 2,
+        "stations": 2,
+        "span": 11
+      },
+      "short": {
+        "n": 140,
+        "dates": 23,
+        "groups": 51,
+        "stations": 28,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "c5afc968ac8a14e3d53cca863f90defdb5598e7246dbf784f85637f51a74990d"
+    },
+    "C/2023 B2": {
+      "name": "C/2023 B2 (ATLAS)",
+      "catalog_arc": 242,
+      "catalog_positions": 1107,
+      "source_rows": 1741,
+      "usable_terrestrial_rows": 479,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 1262
+      },
+      "anchor": "2023-01-21",
+      "train": {
+        "n": 168,
+        "dates": 37,
+        "groups": 54,
+        "stations": 17,
+        "span": 81
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 62,
+        "dates": 14,
+        "groups": 23,
+        "stations": 13,
+        "span": 21
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "265b3aab70209a84ddd3be215dbabb0f216cb5fd23f3dcbc8fb7a867c84b6119"
+    },
+    "C/2021 N3": {
+      "name": "C/2021 N3 (PANSTARRS)",
+      "catalog_arc": 550,
+      "catalog_positions": 77,
+      "source_rows": 80,
+      "usable_terrestrial_rows": 80,
+      "filter_counts": {},
+      "anchor": "2021-07-06",
+      "train": {
+        "n": 54,
+        "dates": 17,
+        "groups": 18,
+        "stations": 8,
+        "span": 67
+      },
+      "test": {
+        "n": 14,
+        "dates": 5,
+        "groups": 5,
+        "stations": 2,
+        "span": 203
+      },
+      "short": {
+        "n": 36,
+        "dates": 11,
+        "groups": 12,
+        "stations": 6,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "ab261adde1d87eb289382622561821a6f32acce4d7fef695796a9caf537cabdf"
+    },
+    "C/2022 W3": {
+      "name": "C/2022 W3 (Leonard)",
+      "catalog_arc": 301,
+      "catalog_positions": 876,
+      "source_rows": 929,
+      "usable_terrestrial_rows": 907,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 22
+      },
+      "anchor": "2022-11-26",
+      "train": {
+        "n": 264,
+        "dates": 50,
+        "groups": 86,
+        "stations": 54,
+        "span": 80
+      },
+      "test": {
+        "n": 600,
+        "dates": 71,
+        "groups": 194,
+        "stations": 63,
+        "span": 107
+      },
+      "short": {
+        "n": 128,
+        "dates": 20,
+        "groups": 38,
+        "stations": 27,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "06d212759fb0e7750b6d92693ad70e295f2dd1af955d351737c42c6833f4ead7"
+    },
+    "C/2021 C5": {
+      "name": "C/2021 C5 (PANSTARRS)",
+      "catalog_arc": 1289,
+      "catalog_positions": 456,
+      "source_rows": 460,
+      "usable_terrestrial_rows": 456,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 4
+      },
+      "anchor": "2021-02-06",
+      "train": {
+        "n": 58,
+        "dates": 13,
+        "groups": 17,
+        "stations": 14,
+        "span": 67
+      },
+      "test": {
+        "n": 332,
+        "dates": 76,
+        "groups": 91,
+        "stations": 23,
+        "span": 250
+      },
+      "short": {
+        "n": 48,
+        "dates": 10,
+        "groups": 14,
+        "stations": 13,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0526fc2634ef7aa8b02aea3b0915050b35b79acd69bac54e14d1ed848c631b8f"
+    },
+    "C/2023 X2": {
+      "name": "C/2023 X2 (Lemmon)",
+      "catalog_arc": 1147,
+      "catalog_positions": 613,
+      "source_rows": 632,
+      "usable_terrestrial_rows": 632,
+      "filter_counts": {},
+      "anchor": "2023-12-04",
+      "train": {
+        "n": 96,
+        "dates": 20,
+        "groups": 30,
+        "stations": 19,
+        "span": 71
+      },
+      "test": {
+        "n": 228,
+        "dates": 50,
+        "groups": 68,
+        "stations": 23,
+        "span": 236
+      },
+      "short": {
+        "n": 81,
+        "dates": 15,
+        "groups": 25,
+        "stations": 18,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1aa4a4d1254c52e8c9b52a121184ccdbab585073a22755ee1726cb5ba2a82027"
+    },
+    "C/2023 A3": {
+      "name": "C/2023 A3 (Tsuchinshan-ATLAS)",
+      "catalog_arc": 1509,
+      "catalog_positions": 7329,
+      "source_rows": 9581,
+      "usable_terrestrial_rows": 9478,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 103
+      },
+      "anchor": "2023-01-09",
+      "train": {
+        "n": 511,
+        "dates": 40,
+        "groups": 155,
+        "stations": 71,
+        "span": 82
+      },
+      "test": {
+        "n": 3371,
+        "dates": 242,
+        "groups": 985,
+        "stations": 145,
+        "span": 360
+      },
+      "short": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "c05063001eadc075d11078adbd1525c2dc48500d411ffd5454b8aa2e98f8925c"
+    },
+    "C/2021 A7": {
+      "name": "C/2021 A7 (NEOWISE)",
+      "catalog_arc": 532,
+      "catalog_positions": 295,
+      "source_rows": 358,
+      "usable_terrestrial_rows": 242,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 116
+      },
+      "anchor": "2021-01-12",
+      "train": {
+        "n": 165,
+        "dates": 26,
+        "groups": 38,
+        "stations": 17,
+        "span": 82
+      },
+      "test": {
+        "n": 28,
+        "dates": 11,
+        "groups": 11,
+        "stations": 6,
+        "span": 227
+      },
+      "short": {
+        "n": 76,
+        "dates": 10,
+        "groups": 17,
+        "stations": 11,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "2aae88b7495cb95f4ed6c63a5abe7531ce21917266eca31cec0565c9981d9413"
+    },
+    "C/2023 S3": {
+      "name": "C/2023 S3 (Lemmon)",
+      "catalog_arc": 251,
+      "catalog_positions": 692,
+      "source_rows": 709,
+      "usable_terrestrial_rows": 709,
+      "filter_counts": {},
+      "anchor": "2023-09-25",
+      "train": {
+        "n": 472,
+        "dates": 51,
+        "groups": 141,
+        "stations": 67,
+        "span": 68
+      },
+      "test": {
+        "n": 177,
+        "dates": 30,
+        "groups": 54,
+        "stations": 26,
+        "span": 67
+      },
+      "short": {
+        "n": 300,
+        "dates": 26,
+        "groups": 91,
+        "stations": 50,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0114d884062ef8a5b718a89eab45ffb4862e0fb83496d9cbc7891fa31a37cc5a"
+    },
+    "C/2021 C6": {
+      "name": "C/2021 C6 (Lemmon)",
+      "catalog_arc": 691,
+      "catalog_positions": 199,
+      "source_rows": 208,
+      "usable_terrestrial_rows": 208,
+      "filter_counts": {},
+      "anchor": "2021-02-07",
+      "train": {
+        "n": 142,
+        "dates": 31,
+        "groups": 45,
+        "stations": 24,
+        "span": 71
+      },
+      "test": {
+        "n": 53,
+        "dates": 15,
+        "groups": 17,
+        "stations": 7,
+        "span": 117
+      },
+      "short": {
+        "n": 96,
+        "dates": 20,
+        "groups": 31,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d091f6048a2567c0d0c52667cbdb0a0a4bce4621b0520abfcd69a0fbc0d3f762"
+    },
+    "C/2023 V4": {
+      "name": "C/2023 V4 (Camarasa-Duszanowicz)",
+      "catalog_arc": 342,
+      "catalog_positions": 1135,
+      "source_rows": 1153,
+      "usable_terrestrial_rows": 1153,
+      "filter_counts": {},
+      "anchor": "2023-11-05",
+      "train": {
+        "n": 320,
+        "dates": 52,
+        "groups": 92,
+        "stations": 28,
+        "span": 80
+      },
+      "test": {
+        "n": 674,
+        "dates": 94,
+        "groups": 206,
+        "stations": 53,
+        "span": 133
+      },
+      "short": {
+        "n": 146,
+        "dates": 18,
+        "groups": 40,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d797c79db60a8c6390355e845ab05d28dceebdb8bf0bf558751316e8e3d18d21"
+    },
+    "C/2021 D2": {
+      "name": "C/2021 D2 (ZTF)",
+      "catalog_arc": 792,
+      "catalog_positions": 654,
+      "source_rows": 671,
+      "usable_terrestrial_rows": 671,
+      "filter_counts": {},
+      "anchor": "2021-02-19",
+      "train": {
+        "n": 78,
+        "dates": 19,
+        "groups": 27,
+        "stations": 20,
+        "span": 82
+      },
+      "test": {
+        "n": 304,
+        "dates": 77,
+        "groups": 101,
+        "stations": 27,
+        "span": 265
+      },
+      "short": {
+        "n": 44,
+        "dates": 10,
+        "groups": 15,
+        "stations": 13,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "fc0a9235ce277c9894d497637550746519465dedc78a0a54fd2c5db14d32f581"
+    },
+    "C/2021 B2": {
+      "name": "C/2021 B2 (PANSTARRS)",
+      "catalog_arc": 517,
+      "catalog_positions": 93,
+      "source_rows": 94,
+      "usable_terrestrial_rows": 94,
+      "filter_counts": {},
+      "anchor": "2021-01-17",
+      "train": {
+        "n": 76,
+        "dates": 16,
+        "groups": 24,
+        "stations": 14,
+        "span": 79
+      },
+      "test": {
+        "n": 13,
+        "dates": 5,
+        "groups": 5,
+        "stations": 2,
+        "span": 140
+      },
+      "short": {
+        "n": 54,
+        "dates": 9,
+        "groups": 17,
+        "stations": 12,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "ffe71606435af91680e0adf4dae65b4844209fee7791a6efb479968b2af0d0ff"
+    },
+    "C/2021 K3": {
+      "name": "C/2021 K3 (Catalina)",
+      "catalog_arc": 369,
+      "catalog_positions": 99,
+      "source_rows": 99,
+      "usable_terrestrial_rows": 99,
+      "filter_counts": {},
+      "anchor": "2021-05-20",
+      "train": {
+        "n": 80,
+        "dates": 24,
+        "groups": 28,
+        "stations": 12,
+        "span": 77
+      },
+      "test": {
+        "n": 7,
+        "dates": 3,
+        "groups": 3,
+        "stations": 2,
+        "span": 14
+      },
+      "short": {
+        "n": 65,
+        "dates": 19,
+        "groups": 23,
+        "stations": 8,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "cab4ad6110ea7556aa8cbb1896f0e6ef88b3ae98c1545654e112890640270336"
+    },
+    "C/2021 E3": {
+      "name": "C/2021 E3 (ZTF)",
+      "catalog_arc": 1040,
+      "catalog_positions": 1491,
+      "source_rows": 1567,
+      "usable_terrestrial_rows": 1453,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 114
+      },
+      "anchor": "2021-03-09",
+      "train": {
+        "n": 100,
+        "dates": 25,
+        "groups": 31,
+        "stations": 25,
+        "span": 81
+      },
+      "test": {
+        "n": 542,
+        "dates": 96,
+        "groups": 158,
+        "stations": 53,
+        "span": 319
+      },
+      "short": {
+        "n": 52,
+        "dates": 13,
+        "groups": 16,
+        "stations": 13,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "3dbe653b7b7c3a9a24b46563ec9197537717671a3ae80697a32fc6e445747cf3"
+    },
+    "C/2021 R2": {
+      "name": "C/2021 R2 (PANSTARRS)",
+      "catalog_arc": 795,
+      "catalog_positions": 126,
+      "source_rows": 127,
+      "usable_terrestrial_rows": 127,
+      "filter_counts": {},
+      "anchor": "2021-09-03",
+      "train": {
+        "n": 88,
+        "dates": 17,
+        "groups": 27,
+        "stations": 18,
+        "span": 66
+      },
+      "test": {
+        "n": 28,
+        "dates": 7,
+        "groups": 8,
+        "stations": 5,
+        "span": 171
+      },
+      "short": {
+        "n": 64,
+        "dates": 11,
+        "groups": 20,
+        "stations": 16,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "cf4ea5bdee04ca46ccd4f627b94107cb6fbf0b35da3102a02adf79f3cccd8685"
+    },
+    "C/2023 T2": {
+      "name": "C/2023 T2 (Borisov)",
+      "catalog_arc": 235,
+      "catalog_positions": 368,
+      "source_rows": 370,
+      "usable_terrestrial_rows": 370,
+      "filter_counts": {},
+      "anchor": "2023-10-07",
+      "train": {
+        "n": 274,
+        "dates": 38,
+        "groups": 86,
+        "stations": 44,
+        "span": 73
+      },
+      "test": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 213,
+        "dates": 23,
+        "groups": 66,
+        "stations": 39,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7847fe1a1050773820e0fe1abbb922871e52a2a29a3e96aa3dd8ebfa88bcdb85"
+    },
+    "C/2023 X4": {
+      "name": "C/2023 X4 (Hogan)",
+      "catalog_arc": 589,
+      "catalog_positions": 105,
+      "source_rows": 107,
+      "usable_terrestrial_rows": 107,
+      "filter_counts": {},
+      "anchor": "2023-12-13",
+      "train": {
+        "n": 49,
+        "dates": 12,
+        "groups": 15,
+        "stations": 12,
+        "span": 64
+      },
+      "test": {
+        "n": 42,
+        "dates": 11,
+        "groups": 11,
+        "stations": 5,
+        "span": 123
+      },
+      "short": {
+        "n": 36,
+        "dates": 8,
+        "groups": 11,
+        "stations": 10,
+        "span": 21
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a0d36d4154b912ecc3dce87b759a4811fab4a3e39f9a567a0b35102305461db5"
+    },
+    "C/2021 A4": {
+      "name": "C/2021 A4 (NEOWISE)",
+      "catalog_arc": 185,
+      "catalog_positions": 683,
+      "source_rows": 735,
+      "usable_terrestrial_rows": 719,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 16
+      },
+      "anchor": "2021-01-03",
+      "train": {
+        "n": 694,
+        "dates": 71,
+        "groups": 207,
+        "stations": 68,
+        "span": 79
+      },
+      "test": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 223,
+        "dates": 29,
+        "groups": 65,
+        "stations": 32,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "3a14e97119566d4b2af518a6c3530c9285c35e98fe383382869e0dd50e716009"
+    },
+    "C/2021 S3": {
+      "name": "C/2021 S3 (PANSTARRS)",
+      "catalog_arc": 1847,
+      "catalog_positions": 4867,
+      "source_rows": 5002,
+      "usable_terrestrial_rows": 4884,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 118
+      },
+      "anchor": "2021-09-24",
+      "train": {
+        "n": 70,
+        "dates": 17,
+        "groups": 21,
+        "stations": 16,
+        "span": 77
+      },
+      "test": {
+        "n": 691,
+        "dates": 133,
+        "groups": 181,
+        "stations": 20,
+        "span": 351
+      },
+      "short": {
+        "n": 49,
+        "dates": 12,
+        "groups": 15,
+        "stations": 12,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "5697a2987b583808dd74f3859701d1098bfc6100f32bef5285b60979327fe417"
+    },
+    "C/2022 JK5": {
+      "name": "C/2022 JK5 (PANSTARRS)",
+      "catalog_arc": 930,
+      "catalog_positions": 892,
+      "source_rows": 916,
+      "usable_terrestrial_rows": 876,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 40
+      },
+      "anchor": "2022-05-09",
+      "train": {
+        "n": 20,
+        "dates": 5,
+        "groups": 5,
+        "stations": 3,
+        "span": 46
+      },
+      "test": {
+        "n": 609,
+        "dates": 113,
+        "groups": 168,
+        "stations": 34,
+        "span": 211
+      },
+      "short": {
+        "n": 18,
+        "dates": 4,
+        "groups": 4,
+        "stations": 2,
+        "span": 23
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "45ea949d7bafe55ec2f42b02b583052f9ad12037c644309914014cacdbca32b8"
+    },
+    "C/2023 V1": {
+      "name": "C/2023 V1 (Lemmon)",
+      "catalog_arc": 1374,
+      "catalog_positions": 468,
+      "source_rows": 472,
+      "usable_terrestrial_rows": 472,
+      "filter_counts": {},
+      "anchor": "2023-11-02",
+      "train": {
+        "n": 38,
+        "dates": 10,
+        "groups": 11,
+        "stations": 8,
+        "span": 59
+      },
+      "test": {
+        "n": 89,
+        "dates": 21,
+        "groups": 22,
+        "stations": 11,
+        "span": 260
+      },
+      "short": {
+        "n": 29,
+        "dates": 7,
+        "groups": 8,
+        "stations": 5,
+        "span": 21
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "75dc7ab5d5f9ecb997cb3a5d39b87987104fc13c7a58408a2921b979e71fdf16"
+    },
+    "C/2021 A1": {
+      "name": "C/2021 A1 (Leonard)",
+      "catalog_arc": 651,
+      "catalog_positions": 2422,
+      "source_rows": 2586,
+      "usable_terrestrial_rows": 2486,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 100
+      },
+      "anchor": "2021-01-02",
+      "train": {
+        "n": 502,
+        "dates": 71,
+        "groups": 165,
+        "stations": 51,
+        "span": 82
+      },
+      "test": {
+        "n": 1365,
+        "dates": 120,
+        "groups": 314,
+        "stations": 66,
+        "span": 205
+      },
+      "short": {
+        "n": 178,
+        "dates": 28,
+        "groups": 56,
+        "stations": 26,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1d59139b41f75595d089507c750cdb9b04caed3504f358de272b7a7ecbf25938"
+    },
+    "C/2022 S4": {
+      "name": "C/2022 S4 (Lemmon)",
+      "catalog_arc": 1012,
+      "catalog_positions": 755,
+      "source_rows": 755,
+      "usable_terrestrial_rows": 755,
+      "filter_counts": {},
+      "anchor": "2022-09-19",
+      "train": {
+        "n": 128,
+        "dates": 28,
+        "groups": 37,
+        "stations": 21,
+        "span": 68
+      },
+      "test": {
+        "n": 558,
+        "dates": 112,
+        "groups": 159,
+        "stations": 33,
+        "span": 227
+      },
+      "short": {
+        "n": 93,
+        "dates": 19,
+        "groups": 28,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "503ac16f29872240511d9e442d30dcb8d3712592d8ba92379d2e79d198cf3b5b"
+    },
+    "C/2023 H1": {
+      "name": "C/2023 H1 (PANSTARRS)",
+      "catalog_arc": 1303,
+      "catalog_positions": 788,
+      "source_rows": 790,
+      "usable_terrestrial_rows": 790,
+      "filter_counts": {},
+      "anchor": "2023-04-17",
+      "train": {
+        "n": 31,
+        "dates": 8,
+        "groups": 10,
+        "stations": 9,
+        "span": 29
+      },
+      "test": {
+        "n": 87,
+        "dates": 19,
+        "groups": 23,
+        "stations": 4,
+        "span": 122
+      },
+      "short": {
+        "n": 31,
+        "dates": 8,
+        "groups": 10,
+        "stations": 9,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "6dbb115d8a100886d26881b74fa3afc3f3588923d4726b3556e9c9c807dcc4ed"
+    },
+    "C/2021 J2": {
+      "name": "C/2021 J2 (PANSTARRS)",
+      "catalog_arc": 786,
+      "catalog_positions": 218,
+      "source_rows": 218,
+      "usable_terrestrial_rows": 218,
+      "filter_counts": {},
+      "anchor": "2021-05-04",
+      "train": {
+        "n": 50,
+        "dates": 10,
+        "groups": 14,
+        "stations": 7,
+        "span": 63
+      },
+      "test": {
+        "n": 148,
+        "dates": 29,
+        "groups": 39,
+        "stations": 10,
+        "span": 158
+      },
+      "short": {
+        "n": 47,
+        "dates": 9,
+        "groups": 13,
+        "stations": 7,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "f323ca2b60bfba1800b9a3a71155e5ad514edb33fc4f1d004edb93b0e05f4e04"
+    },
+    "C/2022 P1": {
+      "name": "C/2022 P1 (NEOWISE)",
+      "catalog_arc": 312,
+      "catalog_positions": 696,
+      "source_rows": 732,
+      "usable_terrestrial_rows": 690,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 42
+      },
+      "anchor": "2022-08-10",
+      "train": {
+        "n": 565,
+        "dates": 64,
+        "groups": 164,
+        "stations": 61,
+        "span": 80
+      },
+      "test": {
+        "n": 94,
+        "dates": 22,
+        "groups": 26,
+        "stations": 10,
+        "span": 106
+      },
+      "short": {
+        "n": 259,
+        "dates": 27,
+        "groups": 77,
+        "stations": 44,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1b23e5a68b73b5bb67f00575b2ae9d065ce1fec794269d54f3638d6b35a7a12e"
+    },
+    "C/2022 R6": {
+      "name": "C/2022 R6 (PANSTARRS)",
+      "catalog_arc": 1522,
+      "catalog_positions": 2496,
+      "source_rows": 2530,
+      "usable_terrestrial_rows": 2530,
+      "filter_counts": {},
+      "anchor": "2022-09-14",
+      "train": {
+        "n": 70,
+        "dates": 18,
+        "groups": 22,
+        "stations": 13,
+        "span": 77
+      },
+      "test": {
+        "n": 354,
+        "dates": 81,
+        "groups": 93,
+        "stations": 9,
+        "span": 346
+      },
+      "short": {
+        "n": 35,
+        "dates": 9,
+        "groups": 11,
+        "stations": 7,
+        "span": 20
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c4568de52b5324ed41d1fe2cdcd0641fb64555b7c8a896c55631b4b22214efe4"
+    },
+    "C/2021 G2": {
+      "name": "C/2021 G2 (ATLAS)",
+      "catalog_arc": 1874,
+      "catalog_positions": 5279,
+      "source_rows": 5448,
+      "usable_terrestrial_rows": 5428,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 18,
+        "duplicate": 2
+      },
+      "anchor": "2021-04-11",
+      "train": {
+        "n": 73,
+        "dates": 22,
+        "groups": 25,
+        "stations": 11,
+        "span": 51
+      },
+      "test": {
+        "n": 170,
+        "dates": 48,
+        "groups": 50,
+        "stations": 12,
+        "span": 353
+      },
+      "short": {
+        "n": 54,
+        "dates": 17,
+        "groups": 19,
+        "stations": 10,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0abe2b79b288e3a77abe63aeb26adf1eac9f47213a6476277c8ede58deae9d53"
+    },
+    "C/2022 F1": {
+      "name": "C/2022 F1 (ATLAS)",
+      "catalog_arc": 857,
+      "catalog_positions": 133,
+      "source_rows": 139,
+      "usable_terrestrial_rows": 139,
+      "filter_counts": {},
+      "anchor": "2022-03-30",
+      "train": {
+        "n": 49,
+        "dates": 12,
+        "groups": 14,
+        "stations": 9,
+        "span": 57
+      },
+      "test": {
+        "n": 24,
+        "dates": 7,
+        "groups": 7,
+        "stations": 4,
+        "span": 320
+      },
+      "short": {
+        "n": 45,
+        "dates": 10,
+        "groups": 12,
+        "stations": 9,
+        "span": 18
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "8b0f40cd13d7a1abd057069956c8b8dd1e4d661104ed94cd69dac177b9c6166f"
+    },
+    "C/2022 O1": {
+      "name": "C/2022 O1 (ATLAS)",
+      "catalog_arc": 507,
+      "catalog_positions": 189,
+      "source_rows": 191,
+      "usable_terrestrial_rows": 191,
+      "filter_counts": {},
+      "anchor": "2022-07-26",
+      "train": {
+        "n": 105,
+        "dates": 24,
+        "groups": 31,
+        "stations": 16,
+        "span": 82
+      },
+      "test": {
+        "n": 5,
+        "dates": 2,
+        "groups": 2,
+        "stations": 2,
+        "span": 292
+      },
+      "short": {
+        "n": 69,
+        "dates": 15,
+        "groups": 21,
+        "stations": 14,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7a5f40f2815c6fc7158520cfeb7f9d9e2e57e2c89e118d594e6112ed0c9228da"
+    },
+    "C/2023 U1": {
+      "name": "C/2023 U1 (Fuls)",
+      "catalog_arc": 1081,
+      "catalog_positions": 641,
+      "source_rows": 643,
+      "usable_terrestrial_rows": 643,
+      "filter_counts": {},
+      "anchor": "2023-10-16",
+      "train": {
+        "n": 48,
+        "dates": 12,
+        "groups": 14,
+        "stations": 11,
+        "span": 65
+      },
+      "test": {
+        "n": 238,
+        "dates": 54,
+        "groups": 56,
+        "stations": 5,
+        "span": 203
+      },
+      "short": {
+        "n": 29,
+        "dates": 6,
+        "groups": 8,
+        "stations": 8,
+        "span": 17
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "d1af0b93428c408c18999510f53eb5832d12d602c4448297dba81ae0f98626c4"
+    },
+    "C/2021 R7": {
+      "name": "C/2021 R7 (PANSTARRS)",
+      "catalog_arc": 473,
+      "catalog_positions": 63,
+      "source_rows": 63,
+      "usable_terrestrial_rows": 63,
+      "filter_counts": {},
+      "anchor": "2021-09-05",
+      "train": {
+        "n": 48,
+        "dates": 14,
+        "groups": 17,
+        "stations": 10,
+        "span": 63
+      },
+      "test": {
+        "n": 8,
+        "dates": 4,
+        "groups": 4,
+        "stations": 2,
+        "span": 180
+      },
+      "short": {
+        "n": 43,
+        "dates": 12,
+        "groups": 15,
+        "stations": 10,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "faed0ef280203a7616d4e4d6ecccdb156e98bb8d8c012d007898fa0986253e83"
+    },
+    "C/2022 Y2": {
+      "name": "C/2022 Y2 (Lemmon)",
+      "catalog_arc": 289,
+      "catalog_positions": 164,
+      "source_rows": 165,
+      "usable_terrestrial_rows": 165,
+      "filter_counts": {},
+      "anchor": "2022-12-24",
+      "train": {
+        "n": 161,
+        "dates": 34,
+        "groups": 52,
+        "stations": 32,
+        "span": 82
+      },
+      "test": {
+        "n": 4,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 87,
+        "dates": 20,
+        "groups": 29,
+        "stations": 22,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7b08e64e02e32ba45ad5197b1fec0a978d338eb4b645f7f53fd38e6cb853156e"
+    },
+    "C/2021 T4": {
+      "name": "C/2021 T4 (Lemmon)",
+      "catalog_arc": 1325,
+      "catalog_positions": 1259,
+      "source_rows": 2221,
+      "usable_terrestrial_rows": 2191,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 30
+      },
+      "anchor": "2021-10-02",
+      "train": {
+        "n": 138,
+        "dates": 29,
+        "groups": 46,
+        "stations": 26,
+        "span": 78
+      },
+      "test": {
+        "n": 1030,
+        "dates": 129,
+        "groups": 291,
+        "stations": 61,
+        "span": 205
+      },
+      "short": {
+        "n": 65,
+        "dates": 15,
+        "groups": 25,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "07942bb44d85479664793bfdecd0685c8632ba6a228b57f738d13d99d52bc27f"
+    },
+    "C/2022 P3": {
+      "name": "C/2022 P3 (ZTF)",
+      "catalog_arc": 261,
+      "catalog_positions": 327,
+      "source_rows": 331,
+      "usable_terrestrial_rows": 331,
+      "filter_counts": {},
+      "anchor": "2022-08-02",
+      "train": {
+        "n": 170,
+        "dates": 40,
+        "groups": 54,
+        "stations": 32,
+        "span": 82
+      },
+      "test": {
+        "n": 13,
+        "dates": 7,
+        "groups": 7,
+        "stations": 4,
+        "span": 80
+      },
+      "short": {
+        "n": 80,
+        "dates": 21,
+        "groups": 28,
+        "stations": 19,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "faf4c434d2aed0f19a80b99d264d6d81203d5960c14c16948da6db6986a08005"
+    },
+    "C/2022 Q2": {
+      "name": "C/2022 Q2 (ATLAS)",
+      "catalog_arc": 323,
+      "catalog_positions": 591,
+      "source_rows": 600,
+      "usable_terrestrial_rows": 600,
+      "filter_counts": {},
+      "anchor": "2022-08-27",
+      "train": {
+        "n": 498,
+        "dates": 59,
+        "groups": 142,
+        "stations": 51,
+        "span": 82
+      },
+      "test": {
+        "n": 58,
+        "dates": 16,
+        "groups": 18,
+        "stations": 11,
+        "span": 104
+      },
+      "short": {
+        "n": 207,
+        "dates": 22,
+        "groups": 58,
+        "stations": 40,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6a82f3a1940a7dde18ba09326276d9d6b92957fc7428151d2b7de0ad65a476bc"
+    },
+    "C/2022 N2": {
+      "name": "C/2022 N2 (PANSTARRS)",
+      "catalog_arc": 1633,
+      "catalog_positions": 4067,
+      "source_rows": 4157,
+      "usable_terrestrial_rows": 4111,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 46
+      },
+      "anchor": "2022-07-04",
+      "train": {
+        "n": 25,
+        "dates": 6,
+        "groups": 7,
+        "stations": 5,
+        "span": 28
+      },
+      "test": {
+        "n": 229,
+        "dates": 53,
+        "groups": 65,
+        "stations": 18,
+        "span": 221
+      },
+      "short": {
+        "n": 25,
+        "dates": 6,
+        "groups": 7,
+        "stations": 5,
+        "span": 28
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "cadc9e563933eea01259f46eaad20745df1d8e6974775ef55cc4e97fee86ab70"
+    },
+    "C/2023 T3": {
+      "name": "C/2023 T3 (Fuls)",
+      "catalog_arc": 1030,
+      "catalog_positions": 1367,
+      "source_rows": 1376,
+      "usable_terrestrial_rows": 1376,
+      "filter_counts": {},
+      "anchor": "2023-10-03",
+      "train": {
+        "n": 136,
+        "dates": 33,
+        "groups": 43,
+        "stations": 28,
+        "span": 80
+      },
+      "test": {
+        "n": 442,
+        "dates": 88,
+        "groups": 117,
+        "stations": 17,
+        "span": 360
+      },
+      "short": {
+        "n": 50,
+        "dates": 14,
+        "groups": 19,
+        "stations": 16,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "b9579da9ef2e691ec907def15fd4662e049e729e926f04f27306cd03f44b99d9"
+    },
+    "C/2021 S4": {
+      "name": "C/2021 S4 (Tsuchinshan)",
+      "catalog_arc": 1657,
+      "catalog_positions": 1163,
+      "source_rows": 1172,
+      "usable_terrestrial_rows": 1172,
+      "filter_counts": {},
+      "anchor": "2021-09-16",
+      "train": {
+        "n": 58,
+        "dates": 17,
+        "groups": 21,
+        "stations": 15,
+        "span": 75
+      },
+      "test": {
+        "n": 329,
+        "dates": 70,
+        "groups": 83,
+        "stations": 21,
+        "span": 195
+      },
+      "short": {
+        "n": 39,
+        "dates": 12,
+        "groups": 15,
+        "stations": 12,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "2f4842a8a973de2118a13581b3970250bda21eb0a2f34ec9b6ee1a3523104f0c"
+    },
+    "C/2021 S1": {
+      "name": "C/2021 S1 (ATLAS)",
+      "catalog_arc": 582,
+      "catalog_positions": 476,
+      "source_rows": 479,
+      "usable_terrestrial_rows": 479,
+      "filter_counts": {},
+      "anchor": "2021-09-27",
+      "train": {
+        "n": 190,
+        "dates": 32,
+        "groups": 63,
+        "stations": 35,
+        "span": 82
+      },
+      "test": {
+        "n": 126,
+        "dates": 34,
+        "groups": 36,
+        "stations": 13,
+        "span": 337
+      },
+      "short": {
+        "n": 140,
+        "dates": 20,
+        "groups": 50,
+        "stations": 33,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "7965c0ae3fb8145d388faf7efd012178b7ffb6663b8e99d4fd853b72ef460bf7"
+    },
+    "C/2022 T1": {
+      "name": "C/2022 T1 (Lemmon)",
+      "catalog_arc": 647,
+      "catalog_positions": 587,
+      "source_rows": 634,
+      "usable_terrestrial_rows": 626,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 8
+      },
+      "anchor": "2022-10-03",
+      "train": {
+        "n": 46,
+        "dates": 14,
+        "groups": 16,
+        "stations": 14,
+        "span": 82
+      },
+      "test": {
+        "n": 255,
+        "dates": 62,
+        "groups": 72,
+        "stations": 16,
+        "span": 351
+      },
+      "short": {
+        "n": 17,
+        "dates": 4,
+        "groups": 5,
+        "stations": 4,
+        "span": 32
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "a9f381a4ca45343949cd30d803d18af2d70e045576794112dd379f631abbeb0c"
+    },
+    "C/2021 X1": {
+      "name": "C/2021 X1 (Maury-Attard)",
+      "catalog_arc": 1033,
+      "catalog_positions": 2855,
+      "source_rows": 3030,
+      "usable_terrestrial_rows": 2966,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 64
+      },
+      "anchor": "2021-12-02",
+      "train": {
+        "n": 158,
+        "dates": 29,
+        "groups": 44,
+        "stations": 24,
+        "span": 78
+      },
+      "test": {
+        "n": 828,
+        "dates": 135,
+        "groups": 234,
+        "stations": 48,
+        "span": 202
+      },
+      "short": {
+        "n": 114,
+        "dates": 17,
+        "groups": 30,
+        "stations": 16,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d2ed0645d3df1c5fc3e7229c6a427c8e13e35d8b3a33dfa95bee6296fd2507d6"
+    },
+    "C/2021 G3": {
+      "name": "C/2021 G3 (PANSTARRS)",
+      "catalog_arc": 653,
+      "catalog_positions": 63,
+      "source_rows": 63,
+      "usable_terrestrial_rows": 63,
+      "filter_counts": {},
+      "anchor": "2021-04-01",
+      "train": {
+        "n": 37,
+        "dates": 10,
+        "groups": 14,
+        "stations": 8,
+        "span": 42
+      },
+      "test": {
+        "n": 18,
+        "dates": 6,
+        "groups": 6,
+        "stations": 4,
+        "span": 148
+      },
+      "short": {
+        "n": 28,
+        "dates": 6,
+        "groups": 10,
+        "stations": 7,
+        "span": 10
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "d81be12cfda48bb090a4daa9a089d5de6c5539137a1cc2115ab9ba9340690bcf"
+    },
+    "C/2023 E1": {
+      "name": "C/2023 E1 (ATLAS)",
+      "catalog_arc": 325,
+      "catalog_positions": 3004,
+      "source_rows": 3108,
+      "usable_terrestrial_rows": 3050,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 58
+      },
+      "anchor": "2023-03-01",
+      "train": {
+        "n": 717,
+        "dates": 72,
+        "groups": 222,
+        "stations": 74,
+        "span": 82
+      },
+      "test": {
+        "n": 522,
+        "dates": 51,
+        "groups": 155,
+        "stations": 59,
+        "span": 79
+      },
+      "short": {
+        "n": 255,
+        "dates": 27,
+        "groups": 80,
+        "stations": 49,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "82345ae8d7fe9da90c373ff7a7b446e8ee4463359d45b380c06c4e30281ec191"
+    },
+    "C/2022 V2": {
+      "name": "C/2022 V2 (Lemmon)",
+      "catalog_arc": 636,
+      "catalog_positions": 717,
+      "source_rows": 726,
+      "usable_terrestrial_rows": 714,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 12
+      },
+      "anchor": "2022-11-02",
+      "train": {
+        "n": 17,
+        "dates": 6,
+        "groups": 7,
+        "stations": 6,
+        "span": 80
+      },
+      "test": {
+        "n": 512,
+        "dates": 107,
+        "groups": 146,
+        "stations": 34,
+        "span": 351
+      },
+      "short": {
+        "n": 16,
+        "dates": 5,
+        "groups": 6,
+        "stations": 5,
+        "span": 24
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "c59489ba64c971a3e8c48d106ee1b0b27832f488b3edda580de18bb6f2341932"
+    },
+    "C/2023 RS61": {
+      "name": "C/2023 RS61 (PANSTARRS)",
+      "catalog_arc": 4021,
+      "catalog_positions": 547,
+      "source_rows": 570,
+      "usable_terrestrial_rows": 570,
+      "filter_counts": {},
+      "anchor": "2023-09-15",
+      "train": {
+        "n": 24,
+        "dates": 7,
+        "groups": 8,
+        "stations": 4,
+        "span": 56
+      },
+      "test": {
+        "n": 41,
+        "dates": 12,
+        "groups": 12,
+        "stations": 7,
+        "span": 166
+      },
+      "short": {
+        "n": 16,
+        "dates": 4,
+        "groups": 5,
+        "stations": 4,
+        "span": 25
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "0de379a799a420ee3be189942ee91ebc69e970f88c36fdc4275fa40bc8cdcf70"
+    },
+    "C/2021 C4": {
+      "name": "C/2021 C4 (ATLAS)",
+      "catalog_arc": 497,
+      "catalog_positions": 234,
+      "source_rows": 236,
+      "usable_terrestrial_rows": 236,
+      "filter_counts": {},
+      "anchor": "2021-02-12",
+      "train": {
+        "n": 125,
+        "dates": 29,
+        "groups": 34,
+        "stations": 16,
+        "span": 80
+      },
+      "test": {
+        "n": 44,
+        "dates": 12,
+        "groups": 13,
+        "stations": 6,
+        "span": 196
+      },
+      "short": {
+        "n": 68,
+        "dates": 16,
+        "groups": 20,
+        "stations": 14,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "690adc01bd52d41d15e80474b7cf1e2dde48ca79e482471acc9f731969c38cba"
+    },
+    "C/2021 F1": {
+      "name": "C/2021 F1 (Lemmon-PANSTARRS)",
+      "catalog_arc": 220,
+      "catalog_positions": 403,
+      "source_rows": 642,
+      "usable_terrestrial_rows": 500,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 142
+      },
+      "anchor": "2021-03-19",
+      "train": {
+        "n": 125,
+        "dates": 28,
+        "groups": 38,
+        "stations": 17,
+        "span": 74
+      },
+      "test": {
+        "n": 369,
+        "dates": 77,
+        "groups": 110,
+        "stations": 38,
+        "span": 251
+      },
+      "short": {
+        "n": 94,
+        "dates": 19,
+        "groups": 28,
+        "stations": 15,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8fb321637be6e6095fd2fe7281e77b2bb67140318a1369b908de8454b712c257"
+    },
+    "C/2022 A2": {
+      "name": "C/2022 A2 (PANSTARRS)",
+      "catalog_arc": 935,
+      "catalog_positions": 2731,
+      "source_rows": 2927,
+      "usable_terrestrial_rows": 2763,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 164
+      },
+      "anchor": "2022-01-09",
+      "train": {
+        "n": 256,
+        "dates": 44,
+        "groups": 68,
+        "stations": 30,
+        "span": 82
+      },
+      "test": {
+        "n": 719,
+        "dates": 136,
+        "groups": 229,
+        "stations": 43,
+        "span": 264
+      },
+      "short": {
+        "n": 109,
+        "dates": 22,
+        "groups": 30,
+        "stations": 22,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0af2d168796498580f063b5c9387fc72de42199a91637939846454ee412542a4"
+    },
+    "C/2022 U4": {
+      "name": "C/2022 U4 (Bok)",
+      "catalog_arc": 625,
+      "catalog_positions": 691,
+      "source_rows": 697,
+      "usable_terrestrial_rows": 697,
+      "filter_counts": {},
+      "anchor": "2022-10-26",
+      "train": {
+        "n": 67,
+        "dates": 18,
+        "groups": 21,
+        "stations": 12,
+        "span": 75
+      },
+      "test": {
+        "n": 370,
+        "dates": 79,
+        "groups": 107,
+        "stations": 30,
+        "span": 153
+      },
+      "short": {
+        "n": 45,
+        "dates": 12,
+        "groups": 15,
+        "stations": 10,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "11a48af64ed44a9a6449840c126441c208dcaa3d9cbcba8d5eb40078316c8aa8"
+    },
+    "C/2022 L2": {
+      "name": "C/2022 L2 (ATLAS)",
+      "catalog_arc": 1335,
+      "catalog_positions": 2512,
+      "source_rows": 3174,
+      "usable_terrestrial_rows": 3136,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 38
+      },
+      "anchor": "2022-06-01",
+      "train": {
+        "n": 514,
+        "dates": 63,
+        "groups": 167,
+        "stations": 66,
+        "span": 82
+      },
+      "test": {
+        "n": 1468,
+        "dates": 175,
+        "groups": 442,
+        "stations": 81,
+        "span": 299
+      },
+      "short": {
+        "n": 308,
+        "dates": 29,
+        "groups": 108,
+        "stations": 55,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e425b7c46f0e83c65a30e8377f37f59efa671ff8a60fe95cc6801d1f119faad8"
+    },
+    "C/2021 K2": {
+      "name": "C/2021 K2 (MASTER)",
+      "catalog_arc": 327,
+      "catalog_positions": 80,
+      "source_rows": 83,
+      "usable_terrestrial_rows": 83,
+      "filter_counts": {},
+      "anchor": "2021-05-18",
+      "train": {
+        "n": 67,
+        "dates": 17,
+        "groups": 22,
+        "stations": 13,
+        "span": 81
+      },
+      "test": {
+        "n": 5,
+        "dates": 2,
+        "groups": 2,
+        "stations": 2,
+        "span": 97
+      },
+      "short": {
+        "n": 50,
+        "dates": 13,
+        "groups": 18,
+        "stations": 11,
+        "span": 22
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "dd704910b5d3f6e02e633e7e81c46074a99555f1da158267077cda40ef02fd5c"
+    },
+    "C/2022 H1": {
+      "name": "C/2022 H1 (PANSTARRS)",
+      "catalog_arc": 1118,
+      "catalog_positions": 74,
+      "source_rows": 74,
+      "usable_terrestrial_rows": 74,
+      "filter_counts": {},
+      "anchor": "2022-04-21",
+      "train": {
+        "n": 57,
+        "dates": 14,
+        "groups": 19,
+        "stations": 8,
+        "span": 18
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 57,
+        "dates": 14,
+        "groups": 19,
+        "stations": 8,
+        "span": 18
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "6b5b098fb9d6d9d6c611540424145b2980a2fb8ad2dcadbc04052fe32bbafdd2"
+    },
+    "C/2021 U5": {
+      "name": "C/2021 U5 (Catalina)",
+      "catalog_arc": 301,
+      "catalog_positions": 463,
+      "source_rows": 466,
+      "usable_terrestrial_rows": 466,
+      "filter_counts": {},
+      "anchor": "2021-10-29",
+      "train": {
+        "n": 127,
+        "dates": 30,
+        "groups": 41,
+        "stations": 22,
+        "span": 81
+      },
+      "test": {
+        "n": 52,
+        "dates": 15,
+        "groups": 17,
+        "stations": 8,
+        "span": 118
+      },
+      "short": {
+        "n": 83,
+        "dates": 17,
+        "groups": 27,
+        "stations": 14,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8dec03b08761b36b641345efef8ca25e037c12cb7fcb5a49af34f84577cabf99"
+    },
+    "C/2021 X2": {
+      "name": "C/2021 X2 (Bok)",
+      "catalog_arc": 389,
+      "catalog_positions": 95,
+      "source_rows": 95,
+      "usable_terrestrial_rows": 95,
+      "filter_counts": {},
+      "anchor": "2021-12-01",
+      "train": {
+        "n": 37,
+        "dates": 11,
+        "groups": 14,
+        "stations": 8,
+        "span": 66
+      },
+      "test": {
+        "n": 52,
+        "dates": 14,
+        "groups": 16,
+        "stations": 9,
+        "span": 121
+      },
+      "short": {
+        "n": 26,
+        "dates": 7,
+        "groups": 10,
+        "stations": 7,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "73ec156af9b8a14d9a49d9a9ddd518b4480947e9835e3a35f0ff37deb65f1ee4"
+    },
+    "C/2022 U3": {
+      "name": "C/2022 U3 (Bok)",
+      "catalog_arc": 1690,
+      "catalog_positions": 803,
+      "source_rows": 818,
+      "usable_terrestrial_rows": 818,
+      "filter_counts": {},
+      "anchor": "2022-10-19",
+      "train": {
+        "n": 114,
+        "dates": 21,
+        "groups": 40,
+        "stations": 29,
+        "span": 69
+      },
+      "test": {
+        "n": 527,
+        "dates": 99,
+        "groups": 156,
+        "stations": 35,
+        "span": 236
+      },
+      "short": {
+        "n": 85,
+        "dates": 11,
+        "groups": 29,
+        "stations": 23,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "762931b45aa0bedce747d32aa8d36614e1a61ec1cfe3ef79c958c5c42083ac9b"
+    },
+    "C/2022 E2": {
+      "name": "C/2022 E2 (ATLAS)",
+      "catalog_arc": 1733,
+      "catalog_positions": 5963,
+      "source_rows": 6099,
+      "usable_terrestrial_rows": 6023,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 76
+      },
+      "anchor": "2022-03-07",
+      "train": {
+        "n": 154,
+        "dates": 30,
+        "groups": 45,
+        "stations": 19,
+        "span": 81
+      },
+      "test": {
+        "n": 845,
+        "dates": 128,
+        "groups": 238,
+        "stations": 48,
+        "span": 219
+      },
+      "short": {
+        "n": 95,
+        "dates": 15,
+        "groups": 28,
+        "stations": 16,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d6ab83d0644944d9f131788f65238237e30ae73de200ecdf4a00b8b3e794ffa9"
+    },
+    "C/2022 E3": {
+      "name": "C/2022 E3 (ZTF)",
+      "catalog_arc": 809,
+      "catalog_positions": 5330,
+      "source_rows": 8351,
+      "usable_terrestrial_rows": 8100,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 251
+      },
+      "anchor": "2022-03-02",
+      "train": {
+        "n": 550,
+        "dates": 62,
+        "groups": 168,
+        "stations": 61,
+        "span": 82
+      },
+      "test": {
+        "n": 4823,
+        "dates": 227,
+        "groups": 1046,
+        "stations": 144,
+        "span": 360
+      },
+      "short": {
+        "n": 175,
+        "dates": 18,
+        "groups": 54,
+        "stations": 35,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "506a82d01d1f552990f621e89380ca5dcab288ee353e15ca1ddf64298a3134f3"
+    },
+    "C/2023 Q1": {
+      "name": "C/2023 Q1 (PANSTARRS)",
+      "catalog_arc": 659,
+      "catalog_positions": 1450,
+      "source_rows": 1487,
+      "usable_terrestrial_rows": 1487,
+      "filter_counts": {},
+      "anchor": "2023-08-20",
+      "train": {
+        "n": 65,
+        "dates": 18,
+        "groups": 21,
+        "stations": 11,
+        "span": 81
+      },
+      "test": {
+        "n": 844,
+        "dates": 143,
+        "groups": 266,
+        "stations": 57,
+        "span": 231
+      },
+      "short": {
+        "n": 24,
+        "dates": 8,
+        "groups": 8,
+        "stations": 4,
+        "span": 34
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "58a702652d5ac4c116354dd60551dbce3dd94d3ddbbf46e0aab8e7a7720123c7"
+    },
+    "C/2022 L1": {
+      "name": "C/2022 L1 (Catalina)",
+      "catalog_arc": 253,
+      "catalog_positions": 415,
+      "source_rows": 430,
+      "usable_terrestrial_rows": 430,
+      "filter_counts": {},
+      "anchor": "2022-06-04",
+      "train": {
+        "n": 315,
+        "dates": 50,
+        "groups": 95,
+        "stations": 44,
+        "span": 82
+      },
+      "test": {
+        "n": 22,
+        "dates": 6,
+        "groups": 6,
+        "stations": 4,
+        "span": 46
+      },
+      "short": {
+        "n": 73,
+        "dates": 17,
+        "groups": 24,
+        "stations": 18,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "35355e8448be4ac2f46c036dc71be997586c154e60649a3a12fecb24fc9d685b"
+    },
+    "C/2022 N1": {
+      "name": "C/2022 N1 (Attard-Maury)",
+      "catalog_arc": 949,
+      "catalog_positions": 222,
+      "source_rows": 228,
+      "usable_terrestrial_rows": 228,
+      "filter_counts": {},
+      "anchor": "2022-07-02",
+      "train": {
+        "n": 222,
+        "dates": 32,
+        "groups": 65,
+        "stations": 43,
+        "span": 79
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 178,
+        "dates": 22,
+        "groups": 54,
+        "stations": 40,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "5598cb975e854dd45070742c437eb9333d3265ca00b5c6e97b6552bd961ad4d5"
+    },
+    "C/2021 C1": {
+      "name": "C/2021 C1 (Rankin)",
+      "catalog_arc": 390,
+      "catalog_positions": 164,
+      "source_rows": 165,
+      "usable_terrestrial_rows": 165,
+      "filter_counts": {},
+      "anchor": "2021-02-05",
+      "train": {
+        "n": 148,
+        "dates": 30,
+        "groups": 48,
+        "stations": 26,
+        "span": 66
+      },
+      "test": {
+        "n": 9,
+        "dates": 3,
+        "groups": 3,
+        "stations": 2,
+        "span": 63
+      },
+      "short": {
+        "n": 97,
+        "dates": 19,
+        "groups": 32,
+        "stations": 19,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "48a72ab846f7faeea919d56d7a05f0d25e00286568fc7227758693f3728cb4dd"
+    },
+    "C/2021 L3": {
+      "name": "C/2021 L3 (Borisov)",
+      "catalog_arc": 1040,
+      "catalog_positions": 215,
+      "source_rows": 218,
+      "usable_terrestrial_rows": 218,
+      "filter_counts": {},
+      "anchor": "2021-06-08",
+      "train": {
+        "n": 123,
+        "dates": 20,
+        "groups": 42,
+        "stations": 22,
+        "span": 80
+      },
+      "test": {
+        "n": 22,
+        "dates": 9,
+        "groups": 9,
+        "stations": 6,
+        "span": 232
+      },
+      "short": {
+        "n": 110,
+        "dates": 16,
+        "groups": 38,
+        "stations": 21,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "7ea11121b8fef794681ff6d9bdbc946cffaa7bd306e874779498414208742956"
+    },
+    "C/2023 K1": {
+      "name": "C/2023 K1 (ATLAS)",
+      "catalog_arc": 297,
+      "catalog_positions": 218,
+      "source_rows": 226,
+      "usable_terrestrial_rows": 226,
+      "filter_counts": {},
+      "anchor": "2023-05-27",
+      "train": {
+        "n": 170,
+        "dates": 31,
+        "groups": 44,
+        "stations": 18,
+        "span": 80
+      },
+      "test": {
+        "n": 29,
+        "dates": 10,
+        "groups": 10,
+        "stations": 6,
+        "span": 98
+      },
+      "short": {
+        "n": 97,
+        "dates": 15,
+        "groups": 24,
+        "stations": 14,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "432811abda5dc3eece2ea8ced6fd341a8702d818412b5e4167cac61eae2836af"
+    },
+    "C/2023 P1": {
+      "name": "C/2023 P1 (Nishimura)",
+      "catalog_arc": 495,
+      "catalog_positions": 638,
+      "source_rows": 853,
+      "usable_terrestrial_rows": 803,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 50
+      },
+      "anchor": "2023-08-13",
+      "train": {
+        "n": 667,
+        "dates": 30,
+        "groups": 182,
+        "stations": 59,
+        "span": 82
+      },
+      "test": {
+        "n": 69,
+        "dates": 19,
+        "groups": 20,
+        "stations": 5,
+        "span": 106
+      },
+      "short": {
+        "n": 660,
+        "dates": 29,
+        "groups": 180,
+        "stations": 58,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "453126881aa36a55e69dc87f3cb4dd4595166e0b9ee72f2d15d64cb26ce51ab3"
+    },
+    "C/2021 Q3": {
+      "name": "C/2021 Q3 (ATLAS)",
+      "catalog_arc": 572,
+      "catalog_positions": 180,
+      "source_rows": 182,
+      "usable_terrestrial_rows": 182,
+      "filter_counts": {},
+      "anchor": "2021-08-19",
+      "train": {
+        "n": 120,
+        "dates": 23,
+        "groups": 44,
+        "stations": 34,
+        "span": 77
+      },
+      "test": {
+        "n": 48,
+        "dates": 13,
+        "groups": 13,
+        "stations": 9,
+        "span": 351
+      },
+      "short": {
+        "n": 100,
+        "dates": 15,
+        "groups": 36,
+        "stations": 33,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a12aa16e7fc285790a212e312907840cddbce0709d7046a76b77dccf49d62935"
+    },
+    "C/2023 RN3": {
+      "name": "C/2023 RN3 (ATLAS)",
+      "catalog_arc": 734,
+      "catalog_positions": 637,
+      "source_rows": 639,
+      "usable_terrestrial_rows": 639,
+      "filter_counts": {},
+      "anchor": "2023-09-04",
+      "train": {
+        "n": 492,
+        "dates": 39,
+        "groups": 139,
+        "stations": 66,
+        "span": 82
+      },
+      "test": {
+        "n": 41,
+        "dates": 14,
+        "groups": 14,
+        "stations": 6,
+        "span": 113
+      },
+      "short": {
+        "n": 407,
+        "dates": 23,
+        "groups": 118,
+        "stations": 66,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "bdc60025d5d6bc21d25c7ff79eff89040e63dc4b551e2d5e467d7eed1bfc2bd4"
+    },
+    "C/2021 A9": {
+      "name": "C/2021 A9 (PANSTARRS)",
+      "catalog_arc": 1864,
+      "catalog_positions": 449,
+      "source_rows": 490,
+      "usable_terrestrial_rows": 490,
+      "filter_counts": {},
+      "anchor": "2021-01-09",
+      "train": {
+        "n": 61,
+        "dates": 15,
+        "groups": 18,
+        "stations": 12,
+        "span": 68
+      },
+      "test": {
+        "n": 84,
+        "dates": 19,
+        "groups": 24,
+        "stations": 10,
+        "span": 85
+      },
+      "short": {
+        "n": 52,
+        "dates": 12,
+        "groups": 15,
+        "stations": 10,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e2c0c53aca3c2b279cae5c23b2ff21156ffbccad09b1fa781cabd5d96e5a9dff"
+    },
+    "C/2021 Q6": {
+      "name": "C/2021 Q6 (PANSTARRS)",
+      "catalog_arc": 1718,
+      "catalog_positions": 388,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2022 A3": {
+      "name": "C/2022 A3 (Lemmon-ATLAS)",
+      "catalog_arc": 1278,
+      "catalog_positions": 1015,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 P2": {
+      "name": "C/2021 P2 (PANSTARRS)",
+      "catalog_arc": 1432,
+      "catalog_positions": 408,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 R1": {
+      "name": "C/2023 R1 (PANSTARRS)",
+      "catalog_arc": 1154,
+      "catalog_positions": 4914,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 C2": {
+      "name": "C/2023 C2 (ATLAS)",
+      "catalog_arc": 1389,
+      "catalog_positions": 2030,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 Y1": {
+      "name": "C/2021 Y1 (ATLAS)",
+      "catalog_arc": 585,
+      "catalog_positions": 1857,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 T1": {
+      "name": "C/2021 T1 (Lemmon)",
+      "catalog_arc": 308,
+      "catalog_positions": 114,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 O3": {
+      "name": "C/2021 O3 (PANSTARRS)",
+      "catalog_arc": 351,
+      "catalog_positions": 760,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2022 J2": {
+      "name": "C/2022 J2 (Bok)",
+      "catalog_arc": 263,
+      "catalog_positions": 135,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 Q2": {
+      "name": "C/2023 Q2 (PANSTARRS)",
+      "catalog_arc": 361,
+      "catalog_positions": 136,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 P1": {
+      "name": "C/2021 P1 (PANSTARRS)",
+      "catalog_arc": 204,
+      "catalog_positions": 104,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 K1": {
+      "name": "C/2021 K1 (ATLAS)",
+      "catalog_arc": 651,
+      "catalog_positions": 676,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 F3": {
+      "name": "C/2023 F3 (ATLAS)",
+      "catalog_arc": 1165,
+      "catalog_positions": 1332,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2021 QM45": {
+      "name": "C/2021 QM45 (PANSTARRS)",
+      "catalog_arc": 591,
+      "catalog_positions": 382,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2022 W2": {
+      "name": "C/2022 W2 (ATLAS)",
+      "catalog_arc": 483,
+      "catalog_positions": 250,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2022 U1": {
+      "name": "C/2022 U1 (Leonard)",
+      "catalog_arc": 1060,
+      "catalog_positions": 1325,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2022 R3": {
+      "name": "C/2022 R3 (Leonard)",
+      "catalog_arc": 917,
+      "catalog_positions": 355,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 TD22": {
+      "name": "C/2023 TD22 (Lemmon)",
+      "catalog_arc": 658,
+      "catalog_positions": 638,
+      "status": "unprocessed_after_cap"
+    },
+    "C/2023 H3": {
+      "name": "C/2023 H3 (PANSTARRS)",
+      "catalog_arc": 859,
+      "catalog_positions": 82,
+      "status": "unprocessed_after_cap"
+    }
+  },
+  "selected": [
+    "C/2020 J1",
+    "C/2020 T2",
+    "C/2019 D1",
+    "C/2019 F2",
+    "C/2020 F2",
+    "C/2018 Y1",
+    "C/2020 O2",
+    "C/2020 F5",
+    "C/2019 K8",
+    "C/2018 E1",
+    "C/2020 H5",
+    "C/2019 K1",
+    "C/2020 U5",
+    "C/2018 F4",
+    "C/2018 A3",
+    "C/2018 W2",
+    "C/2020 R4",
+    "C/2020 F7",
+    "C/2020 S3",
+    "C/2020 P3",
+    "C/2020 R7",
+    "C/2020 K1",
+    "C/2019 F1",
+    "C/2018 L2",
+    "C/2020 H6",
+    "C/2018 R3",
+    "C/2019 T3",
+    "C/2019 K7",
+    "C/2018 C2",
+    "C/2018 N2",
+    "C/2019 Q1",
+    "C/2020 N1",
+    "C/2019 T2",
+    "C/2018 W1",
+    "C/2019 O2",
+    "C/2020 S8",
+    "C/2019 L3",
+    "C/2018 U1",
+    "C/2018 A6",
+    "C/2019 K5",
+    "C/2020 S4",
+    "C/2019 C1",
+    "C/2019 S4",
+    "C/2019 O3",
+    "C/2020 M5",
+    "C/2019 U6",
+    "C/2020 M3",
+    "C/2020 U4",
+    "C/2021 A6",
+    "C/2022 QE78",
+    "C/2021 Q4",
+    "C/2021 P4",
+    "C/2023 H2",
+    "C/2023 H5",
+    "C/2022 W3",
+    "C/2021 C5",
+    "C/2023 X2",
+    "C/2023 A3",
+    "C/2021 A7",
+    "C/2023 S3",
+    "C/2021 C6",
+    "C/2023 V4",
+    "C/2021 D2",
+    "C/2021 E3",
+    "C/2023 X4",
+    "C/2021 S3",
+    "C/2021 A1",
+    "C/2022 S4",
+    "C/2021 J2",
+    "C/2022 P1",
+    "C/2022 R6",
+    "C/2021 G2",
+    "C/2023 U1",
+    "C/2021 T4",
+    "C/2022 Q2",
+    "C/2023 T3",
+    "C/2021 S4",
+    "C/2021 S1",
+    "C/2022 T1",
+    "C/2021 X1",
+    "C/2023 E1",
+    "C/2021 C4",
+    "C/2021 F1",
+    "C/2022 A2",
+    "C/2022 U4",
+    "C/2022 L2",
+    "C/2021 U5",
+    "C/2022 U3",
+    "C/2022 E2",
+    "C/2022 E3",
+    "C/2023 Q1",
+    "C/2023 K1",
+    "C/2023 P1",
+    "C/2021 Q3",
+    "C/2023 RN3",
+    "C/2021 A9"
+  ]
+}
