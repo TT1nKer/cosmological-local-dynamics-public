@@ -1,0 +1,183 @@
+{
+  "seed": 501791,
+  "n": 4096,
+  "models": [
+    {
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "astrometry": "HST",
+      "ac": 0.0,
+      "t90_eligible_count": [
+        0,
+        0
+      ],
+      "n_censored_either_host": [
+        0,
+        0
+      ],
+      "apertures": [
+        "fixed300",
+        "R200c"
+      ]
+    },
+    {
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "astrometry": "HST",
+      "ac": 0.0,
+      "t90_eligible_count": [
+        25,
+        9
+      ],
+      "n_censored_either_host": [
+        18,
+        0
+      ],
+      "apertures": [
+        "fixed300",
+        "R200c"
+      ],
+      "eligible_pm_sigma_p10_p50_p90": [
+        [
+          -1.1864799088504243,
+          -2.9998463531884996
+        ],
+        [
+          -0.09363049078093612,
+          -2.512059926411707
+        ],
+        [
+          0.781743734759201,
+          -2.128510079728843
+        ]
+      ]
+    },
+    {
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "astrometry": "HST",
+      "ac": 0.35,
+      "t90_eligible_count": [
+        2,
+        0
+      ],
+      "n_censored_either_host": [
+        1,
+        0
+      ],
+      "apertures": [
+        "fixed300",
+        "R200c"
+      ]
+    },
+    {
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "astrometry": "both_updates",
+      "ac": 0.0,
+      "t90_eligible_count": [
+        14,
+        4
+      ],
+      "n_censored_either_host": [
+        11,
+        0
+      ],
+      "apertures": [
+        "fixed300",
+        "R200c"
+      ]
+    },
+    {
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "astrometry": "both_updates",
+      "ac": 0.35,
+      "t90_eligible_count": [
+        1,
+        0
+      ],
+      "n_censored_either_host": [
+        1,
+        0
+      ],
+      "apertures": [
+        "fixed300",
+        "R200c"
+      ]
+    }
+  ],
+  "adaptive": [
+    {
+      "galaxy": "Tucana",
+      "index": 0,
+      "max_difference_gyr": 0.0
+    },
+    {
+      "galaxy": "Tucana",
+      "index": 1,
+      "max_difference_gyr": 9.006909477982106e-05
+    },
+    {
+      "galaxy": "Tucana",
+      "index": 480,
+      "max_difference_gyr": 0.0002622663275229087
+    },
+    {
+      "galaxy": "Tucana",
+      "index": 1394,
+      "max_difference_gyr": 0.00016988466367973132
+    },
+    {
+      "galaxy": "Tucana",
+      "index": 1713,
+      "max_difference_gyr": 3.4498570204988255e-06
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.0,
+      "index": 20,
+      "max_difference_gyr": 1.4928693060412002e-05
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.0,
+      "index": 22,
+      "max_difference_gyr": 4.088557089332312e-06
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.0,
+      "index": 27,
+      "max_difference_gyr": 0.0002754427781823665
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.35,
+      "index": 36,
+      "max_difference_gyr": 1.8662727748974817e-05
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.35,
+      "index": 20,
+      "max_difference_gyr": 2.2868252157692837e-05
+    },
+    {
+      "galaxy": "Cetus",
+      "ac": 0.35,
+      "index": 28,
+      "max_difference_gyr": 0.0001638134383501466
+    }
+  ]
+}

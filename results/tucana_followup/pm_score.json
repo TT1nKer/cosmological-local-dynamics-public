@@ -1,0 +1,20 @@
+[
+  {
+    "pm": "Santos2023",
+    "n": 8192,
+    "crossings_old_enough": 49,
+    "below_pm_threshold": 49,
+    "all_draws_below": 271,
+    "fraction": 1.0,
+    "prediction_pass": true
+  },
+  {
+    "pm": "supergiants2025",
+    "n": 8192,
+    "crossings_old_enough": 8,
+    "below_pm_threshold": 8,
+    "all_draws_below": 271,
+    "fraction": 1.0,
+    "prediction_pass": null
+  }
+]

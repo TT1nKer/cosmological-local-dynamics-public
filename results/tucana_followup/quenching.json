@@ -1,0 +1,1758 @@
+{
+  "clocks_source": "https://doi.org/10.1093/mnras/stz2903",
+  "orbit_source": "https://arxiv.org/html/2509.11299v2",
+  "growth_law": "M(a)/M0 = exp[-2 ac (1/a - 1)]",
+  "sobol_draws": 1024,
+  "seed": 74239,
+  "clock_order": [
+    "lower_total",
+    "central",
+    "upper_total"
+  ],
+  "runs": [
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 53,
+        "max_entry_change_gyr": 0.00024040745937981,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 1,
+        "any_in_11": 5,
+        "inside_at_11": 3,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          9.451661467248059,
+          9.854252515400088,
+          10.256843563552117
+        ],
+        "oldest_entry_at_least_clock": [
+          5,
+          5,
+          5
+        ],
+        "by_host_at_least_central_clock": [
+          3,
+          3
+        ],
+        "by_host_inside_at_11": [
+          2,
+          2
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 3,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          9.314671532626189,
+          10.409712873777282,
+          10.654218168481304
+        ],
+        "oldest_entry_at_least_clock": [
+          3,
+          3,
+          3
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          2
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 50,
+        "max_entry_change_gyr": 7.714515502676988e-05,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 1,
+        "any_in_11": 1,
+        "inside_at_11": 1,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          1,
+          1,
+          1
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          1
+        ],
+        "by_host_inside_at_11": [
+          0,
+          1
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 33,
+        "max_entry_change_gyr": 0.0,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 51,
+        "max_entry_change_gyr": 7.928232125564705e-05,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 1,
+        "any_in_11": 2,
+        "inside_at_11": 1,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          9.809377026031003,
+          9.809377026031003,
+          9.809377026031003
+        ],
+        "oldest_entry_at_least_clock": [
+          2,
+          2,
+          2
+        ],
+        "by_host_at_least_central_clock": [
+          2,
+          1
+        ],
+        "by_host_inside_at_11": [
+          1,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Tucana",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        5.623413251903491,
+        7.585775750291852,
+        8.317637711026709
+      ],
+      "refinement": {
+        "n": 50,
+        "max_entry_change_gyr": 0.00012143094897076878,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 1,
+        "any_in_11": 1,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.288288776906016,
+          5.288288776906016,
+          5.288288776906016
+        ],
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 0,
+        "any_in_11": 0,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": null,
+        "oldest_entry_at_least_clock": [
+          0,
+          0,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.01381040561214597,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 33,
+        "any_in_11": 237,
+        "inside_at_11": 127,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          8.3716871741155,
+          9.803756983849397,
+          10.675303620833976
+        ],
+        "oldest_entry_at_least_clock": [
+          229,
+          215,
+          184
+        ],
+        "by_host_at_least_central_clock": [
+          167,
+          48
+        ],
+        "by_host_inside_at_11": [
+          93,
+          34
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 5,
+        "any_in_11": 65,
+        "inside_at_11": 1,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          7.6058131840957595,
+          8.32417842873899,
+          9.037932861542712
+        ],
+        "oldest_entry_at_least_clock": [
+          47,
+          9,
+          5
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          8
+        ],
+        "by_host_inside_at_11": [
+          1,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 53,
+        "max_entry_change_gyr": 0.002806367521310804,
+        "clock_classifications_changed": 1,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 15,
+        "any_in_11": 112,
+        "inside_at_11": 30,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          8.350150703408389,
+          10.101762614433355,
+          10.814429841059388
+        ],
+        "oldest_entry_at_least_clock": [
+          104,
+          97,
+          82
+        ],
+        "by_host_at_least_central_clock": [
+          70,
+          27
+        ],
+        "by_host_inside_at_11": [
+          12,
+          18
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 4,
+        "any_in_11": 27,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.610611415016914,
+          8.449119981522509,
+          9.143911863494052
+        ],
+        "oldest_entry_at_least_clock": [
+          20,
+          7,
+          1
+        ],
+        "by_host_at_least_central_clock": [
+          5,
+          2
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 53,
+        "max_entry_change_gyr": 0.007659280742334573,
+        "clock_classifications_changed": 1,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 141,
+        "any_in_11": 479,
+        "inside_at_11": 138,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          7.333359151077888,
+          9.077481428978107,
+          10.490454669896325
+        ],
+        "oldest_entry_at_least_clock": [
+          410,
+          326,
+          234
+        ],
+        "by_host_at_least_central_clock": [
+          141,
+          187
+        ],
+        "by_host_inside_at_11": [
+          37,
+          102
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 59,
+        "any_in_11": 232,
+        "inside_at_11": 7,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.451818505132786,
+          7.77177043231528,
+          10.082828142518181
+        ],
+        "oldest_entry_at_least_clock": [
+          105,
+          64,
+          36
+        ],
+        "by_host_at_least_central_clock": [
+          9,
+          55
+        ],
+        "by_host_inside_at_11": [
+          2,
+          5
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 51,
+        "max_entry_change_gyr": 0.0008055240937601127,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 86,
+        "any_in_11": 271,
+        "inside_at_11": 40,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          7.310820294279956,
+          9.243094526603667,
+          10.52539747032866
+        ],
+        "oldest_entry_at_least_clock": [
+          230,
+          176,
+          118
+        ],
+        "by_host_at_least_central_clock": [
+          94,
+          82
+        ],
+        "by_host_inside_at_11": [
+          2,
+          38
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 28,
+        "any_in_11": 98,
+        "inside_at_11": 1,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.95209691364674,
+          7.692150111318797,
+          8.661302331340382
+        ],
+        "oldest_entry_at_least_clock": [
+          38,
+          8,
+          2
+        ],
+        "by_host_at_least_central_clock": [
+          0,
+          8
+        ],
+        "by_host_inside_at_11": [
+          0,
+          1
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.0024270536103081497,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 585,
+        "any_in_11": 935,
+        "inside_at_11": 311,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.369664718120125,
+          7.1524295040036465,
+          10.247577264711452
+        ],
+        "oldest_entry_at_least_clock": [
+          503,
+          437,
+          393
+        ],
+        "by_host_at_least_central_clock": [
+          213,
+          389
+        ],
+        "by_host_inside_at_11": [
+          56,
+          278
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          11.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 505,
+        "any_in_11": 783,
+        "inside_at_11": 40,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.327496664293589,
+          6.819075202665741,
+          10.195246854669607
+        ],
+        "oldest_entry_at_least_clock": [
+          255,
+          187,
+          140
+        ],
+        "by_host_at_least_central_clock": [
+          64,
+          153
+        ],
+        "by_host_inside_at_11": [
+          6,
+          34
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          6.976768416144302
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "Santos2023",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 51,
+        "max_entry_change_gyr": 0.0007818092061366855,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 467,
+        "any_in_11": 654,
+        "inside_at_11": 22,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.561628771938361,
+          7.272729102292491,
+          9.303671961299633
+        ],
+        "oldest_entry_at_least_clock": [
+          200,
+          116,
+          64
+        ],
+        "by_host_at_least_central_clock": [
+          7,
+          110
+        ],
+        "by_host_inside_at_11": [
+          3,
+          19
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          8.041657198087583
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 346,
+        "any_in_11": 449,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.12501790089045,
+          6.40997022822098,
+          7.83588653443609
+        ],
+        "oldest_entry_at_least_clock": [
+          39,
+          13,
+          1
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          12
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          7.501797683700196
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.021038414914585246,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 53,
+        "any_in_11": 224,
+        "inside_at_11": 97,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.589415998427259,
+          9.666586055242492,
+          10.715754090987305
+        ],
+        "oldest_entry_at_least_clock": [
+          199,
+          179,
+          155
+        ],
+        "by_host_at_least_central_clock": [
+          157,
+          22
+        ],
+        "by_host_inside_at_11": [
+          86,
+          11
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 10,
+        "any_in_11": 53,
+        "inside_at_11": 3,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.198977340851567,
+          8.039524641568953,
+          8.615253976278554
+        ],
+        "oldest_entry_at_least_clock": [
+          31,
+          6,
+          5
+        ],
+        "by_host_at_least_central_clock": [
+          5,
+          1
+        ],
+        "by_host_inside_at_11": [
+          3,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        0.8,
+        1.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.005215146796521353,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 33,
+        "any_in_11": 102,
+        "inside_at_11": 12,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.359394103094668,
+          9.496605563423012,
+          10.550482280051344
+        ],
+        "oldest_entry_at_least_clock": [
+          79,
+          68,
+          55
+        ],
+        "by_host_at_least_central_clock": [
+          56,
+          12
+        ],
+        "by_host_inside_at_11": [
+          9,
+          3
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 5,
+        "any_in_11": 18,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.12038836847275,
+          8.143734721771366,
+          8.901241275525521
+        ],
+        "oldest_entry_at_least_clock": [
+          11,
+          2,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          2,
+          0
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 53,
+        "max_entry_change_gyr": 0.003453860713651835,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 237,
+        "any_in_11": 462,
+        "inside_at_11": 85,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          6.134485586708524,
+          8.250824855100179,
+          9.989667298156892
+        ],
+        "oldest_entry_at_least_clock": [
+          301,
+          232,
+          139
+        ],
+        "by_host_at_least_central_clock": [
+          113,
+          133
+        ],
+        "by_host_inside_at_11": [
+          33,
+          64
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          9.948266894028725
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 132,
+        "any_in_11": 205,
+        "inside_at_11": 5,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.2175905537425535,
+          6.654483865647624,
+          8.291291862607576
+        ],
+        "oldest_entry_at_least_clock": [
+          34,
+          14,
+          10
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          13
+        ],
+        "by_host_inside_at_11": [
+          0,
+          5
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        1.0,
+        2.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.0007845077061920946,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 168,
+        "any_in_11": 282,
+        "inside_at_11": 4,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          5.97081082277348,
+          8.043558966126628,
+          10.01788258627142
+        ],
+        "oldest_entry_at_least_clock": [
+          147,
+          108,
+          50
+        ],
+        "by_host_at_least_central_clock": [
+          75,
+          33
+        ],
+        "by_host_inside_at_11": [
+          0,
+          4
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 63,
+        "any_in_11": 98,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          4.989648976506513,
+          6.220814617079704,
+          8.165771425614997
+        ],
+        "oldest_entry_at_least_clock": [
+          16,
+          2,
+          0
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          1
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.0,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 52,
+        "max_entry_change_gyr": 0.0004785518551813084,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 707,
+        "any_in_11": 931,
+        "inside_at_11": 165,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          4.718443881874212,
+          6.267110614062001,
+          10.086853348243201
+        ],
+        "oldest_entry_at_least_clock": [
+          366,
+          340,
+          274
+        ],
+        "by_host_at_least_central_clock": [
+          217,
+          226
+        ],
+        "by_host_inside_at_11": [
+          40,
+          127
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          6.421551080132541
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 627,
+        "any_in_11": 757,
+        "inside_at_11": 9,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          4.637631420622066,
+          5.927019611705224,
+          9.453450337162757
+        ],
+        "oldest_entry_at_least_clock": [
+          128,
+          111,
+          62
+        ],
+        "by_host_at_least_central_clock": [
+          49,
+          72
+        ],
+        "by_host_inside_at_11": [
+          1,
+          8
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          6.18501296691053
+        ]
+      }
+    },
+    {
+      "galaxy": "Cetus",
+      "pm": "supergiants2025",
+      "mass_1e12": [
+        2.0,
+        4.0
+      ],
+      "ac": 0.35,
+      "t90_gyr": [
+        7.943282347242789,
+        8.91250938133744,
+        9.772372209558071
+      ],
+      "refinement": {
+        "n": 53,
+        "max_entry_change_gyr": 0.00022155748847119128,
+        "clock_classifications_changed": 0,
+        "censor_changes": 0
+      },
+      "fixed300": {
+        "n": 1024,
+        "any_in_6": 586,
+        "any_in_11": 639,
+        "inside_at_11": 16,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          4.763947783545161,
+          6.126395672805622,
+          7.614447503213574
+        ],
+        "oldest_entry_at_least_clock": [
+          48,
+          23,
+          19
+        ],
+        "by_host_at_least_central_clock": [
+          19,
+          7
+        ],
+        "by_host_inside_at_11": [
+          15,
+          1
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          6.776602683466615
+        ]
+      },
+      "R200c": {
+        "n": 1024,
+        "any_in_6": 460,
+        "any_in_11": 478,
+        "inside_at_11": 0,
+        "earliest_entry_observed_p10_p50_p90_gyr": [
+          4.476530179313039,
+          5.460012950256504,
+          6.4881745190282
+        ],
+        "oldest_entry_at_least_clock": [
+          4,
+          2,
+          2
+        ],
+        "by_host_at_least_central_clock": [
+          1,
+          1
+        ],
+        "by_host_inside_at_11": [
+          0,
+          0
+        ],
+        "nominal_oldest_entry_by_host_gyr": [
+          0.0,
+          6.144646750611766
+        ]
+      }
+    }
+  ]
+}

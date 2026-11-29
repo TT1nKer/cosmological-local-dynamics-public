@@ -22,10 +22,10 @@ def sky_phase(center,d,u,me,mn):
     return SUN_X+d[:,None]*axes[0],SUN_V+np.stack([u,K*d*me,K*d*mn],axis=1)@axes
 
 
-def phases(data,z,scenario,pm_name,satellites):
+def phases(data,z,scenario,pm_name,satellites,galaxy='Tucana'):
     # Row zero is the central orbit and the remaining rows have common draws
     # across all masses, host descriptions and expansion histories.
-    tuc=data['galaxies']['Tucana']
+    tuc=data['galaxies'][galaxy]
     if scenario=='both_updates':
         tuc={**tuc,**data['alternative_tucana']}
     d,me,mn,u=(tuc[k][0]+tuc[k][1]*z[:,i] for i,k in enumerate(('D_kpc','pm_east_masyr','pm_north_masyr','vlos_kms')))
