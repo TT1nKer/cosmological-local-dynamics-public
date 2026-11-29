@@ -1,0 +1,86 @@
+{
+  "arithmetic": "128-bit Arb constants; outward nextafter for binary64 arithmetic; monotone 0.25-kpc force table",
+  "nominal_X_Y_B": [
+    [
+      1045.1246302885913,
+      1045.1246302885918
+    ],
+    [
+      811.6061503119257,
+      811.606150311926
+    ],
+    [
+      181.64665260870288,
+      181.64665260870294
+    ]
+  ],
+  "premise": {
+    "extended_horizon_gyr_lower": 11.005450067099686,
+    "early_x_kpc_lower": 868.2090135345233,
+    "recentered_abs_transverse_limit_kms": 3504.0801585798827,
+    "scalar_floor_for_helpful_kms": 127.0,
+    "scalar_tube_lower_kpc": 309.8096250015365
+  },
+  "reports": [
+    {
+      "budget_kms": 143.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 2400,
+          "unresolved": 7,
+          "least_excluding_radius_lower_kpc": 314.1118388302682
+        },
+        {
+          "steps": 1152,
+          "input_cells": 420,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 320.3815516539616
+        }
+      ]
+    },
+    {
+      "budget_kms": 144.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 2400,
+          "unresolved": 8,
+          "least_excluding_radius_lower_kpc": 301.72757442888854
+        },
+        {
+          "steps": 1152,
+          "input_cells": 480,
+          "unresolved": 20,
+          "least_excluding_radius_lower_kpc": 300.8508181210522
+        },
+        {
+          "steps": 3072,
+          "input_cells": 320,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 313.312147316988
+        }
+      ]
+    },
+    {
+      "budget_kms": 158.0,
+      "excluded": false,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 2400,
+          "unresolved": 39,
+          "least_excluding_radius_lower_kpc": 309.6545215538798
+        },
+        {
+          "steps": 1152,
+          "input_cells": 2340,
+          "unresolved": 1392,
+          "least_excluding_radius_lower_kpc": 300.44124347709396
+        }
+      ]
+    }
+  ]
+}
