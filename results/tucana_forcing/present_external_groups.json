@@ -1,0 +1,72 @@
+{
+  "epoch": "Present day",
+  "sign": "Positive accelerates Tucana relative to M31 along the current observer-to-M31 direction.",
+  "inputs": [
+    "results/group_flow/neighbors.json",
+    "results/tucana_passage/measurements.json"
+  ],
+  "assumptions": "Nominal group orbital masses treated as point sources. The group catalog and heliocentric dwarf coordinates share an observer origin, neglecting the Sun's offset from the Galactic centre. The two catalogs are alternative assignments of the same external systems.",
+  "scope": "Discrete groups external to the Local Group. Diffuse mass, Local Group members, mass errors and historical evolution would be needed for a full forcing budget.",
+  "cases": {
+    "literature": {
+      "group_count": 14,
+      "projected_acceleration_kms_per_gyr": -1.3859554483216854,
+      "potential_derivative_check_kms_per_gyr": -1.385955449884193,
+      "per_group_kms_per_gyr": {
+        "M 81": 0.013307529141579304,
+        "NGC 5128": -1.0930209020666923,
+        "Maffei 2": -0.8194843141267405,
+        "NGC 253": 0.26209925541846707,
+        "NGC 4826": 0.002978719494878551,
+        "NGC 4736": 0.14082187630342205,
+        "M 101": 0.014243674759769811,
+        "NGC 4258": 0.030915708723643347,
+        "NGC 5055": 0.02081568907320034,
+        "NGC 4594": -0.026854342789030303,
+        "NGC 6744": -0.0032406764197329577,
+        "NGC 3115": 0.008408142220589986,
+        "NGC 2683": 0.005914281825954201,
+        "NGC 3379": 0.05713991011900594
+      },
+      "omit_one_min": {
+        "group": "NGC 253",
+        "net_kms_per_gyr": -1.6480547037401525
+      },
+      "omit_one_max": {
+        "group": "NGC 5128",
+        "net_kms_per_gyr": -0.29293454625499304
+      }
+    },
+    "updated": {
+      "group_count": 16,
+      "projected_acceleration_kms_per_gyr": -0.9398117216182615,
+      "potential_derivative_check_kms_per_gyr": -0.9398117224498544,
+      "per_group_kms_per_gyr": {
+        "M 81": 0.013307529141579304,
+        "NGC 5128": -0.9448241540297582,
+        "NGC 5236": -0.04308913260054969,
+        "Maffei 2": -0.08007335067107471,
+        "IC 342": -0.39837485218862645,
+        "NGC 253": 0.26209925541846707,
+        "NGC 4826": 0.002978719494878551,
+        "NGC 4736": 0.14082187630342205,
+        "M 101": 0.014243674759769811,
+        "NGC 4258": 0.030915708723643347,
+        "NGC 5055": 0.02081568907320034,
+        "NGC 4594": -0.026854342789030303,
+        "NGC 6744": -0.0032406764197329577,
+        "NGC 3115": 0.008408142220589986,
+        "NGC 2683": 0.005914281825954201,
+        "NGC 3379": 0.05713991011900594
+      },
+      "omit_one_min": {
+        "group": "NGC 253",
+        "net_kms_per_gyr": -1.2019109770367287
+      },
+      "omit_one_max": {
+        "group": "NGC 5128",
+        "net_kms_per_gyr": 0.005012432411496626
+      }
+    }
+  }
+}

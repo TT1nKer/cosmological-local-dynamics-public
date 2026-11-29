@@ -108,8 +108,8 @@
     "bytes": 19718
   },
   "docs/opportunities.md": {
-    "sha256": "63e830a2dcf2315d9b732e6f419e64d766caa83dba6c82e136a97b4195f0b580",
-    "bytes": 32261
+    "sha256": "19a699d9556ca6a4551d2114323f165ca43996acd217120332027ed87f6f2c73",
+    "bytes": 36467
   },
   "docs/outreach/radvp_impact_inputs.md": {
     "sha256": "06d4a64188e39e45f0f5281e5910a812e0716372698ffbb23742b2eec238f0f7",
@@ -148,8 +148,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "3a6a2c16670ffb48940528ef1d786641d2d7b1b24fc1a3fe24ea4da5b7fbc2be",
-    "bytes": 121460
+    "sha256": "828f4571d4398b256ae33a11c7489baa0956b6bac69ff4cdebd64104ce09cc9b",
+    "bytes": 122220
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -2863,6 +2863,10 @@
     "sha256": "aaa8eb45136bde75deae0b823a7c48ea0934fd6f1e8745fc85fca0dbabfd6822",
     "bytes": 8673
   },
+  "results/tucana_forcing/present_external_groups.json": {
+    "sha256": "6681241978a51c29b7de0177bd7fdd7cae4acd0c2a516d4b17d9367500fef287",
+    "bytes": 2833
+  },
   "results/tucana_forcing/protocol.json": {
     "sha256": "5fa71b31fc18c4c123f54f2cb122a9c08e39d7da784a6e84117ee50203bd979b",
     "bytes": 3228
@@ -3526,6 +3530,10 @@
   "scripts/check_symbolic.py": {
     "sha256": "514ee569804e29cc3ca3fc67af101136918a6e3f7c74c53c0e0b0dbfe5e8e763",
     "bytes": 1254
+  },
+  "scripts/check_tucana_external_groups.py": {
+    "sha256": "8a651d8a121389d660eca94c275401ce9d7bf0ab8e6224d768e2d73d68fc15e0",
+    "bytes": 3448
   },
   "scripts/check_warm_escape_windows.py": {
     "sha256": "de9ba5c130f092f91eda2d8a559d325e4412c8821ae6fa084d8040142ff70a19",
