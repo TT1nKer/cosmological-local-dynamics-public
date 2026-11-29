@@ -1,0 +1,705 @@
+{
+  "registered_commit": "f7ef824",
+  "heldout_eligible": 4,
+  "heldout_passing": 2,
+  "condition_met": false,
+  "pairs": [
+    {
+      "pair": "RomeoJuliet",
+      "eligible": 5,
+      "point_pass": 5,
+      "one_sampling_se_pass": 5,
+      "half_cadence_pass": 4
+    },
+    {
+      "pair": "RomulusRemus",
+      "eligible": 3,
+      "point_pass": 2,
+      "one_sampling_se_pass": 0,
+      "half_cadence_pass": 3
+    },
+    {
+      "pair": "ThelmaLouise",
+      "eligible": 1,
+      "point_pass": 0,
+      "one_sampling_se_pass": 0,
+      "half_cadence_pass": 0
+    }
+  ],
+  "mass_checks": [
+    {
+      "pair": "RomeoJuliet",
+      "rows": 1877253,
+      "full_box_mass_ratio_range": [
+        0.8863990247096862,
+        1.0848082252145914
+      ],
+      "max_fd_error": 1.4071813936311628e-07
+    },
+    {
+      "pair": "RomulusRemus",
+      "rows": 1572864,
+      "full_box_mass_ratio_range": [
+        0.6830103604007868,
+        1.473852805679492
+      ],
+      "max_fd_error": 2.87666473752779e-07
+    },
+    {
+      "pair": "ThelmaLouise",
+      "rows": 1951176,
+      "full_box_mass_ratio_range": [
+        0.798678627291907,
+        1.1027783598308287
+      ],
+      "max_fd_error": 4.872634271180232e-06
+    }
+  ],
+  "tracks": [
+    {
+      "pair": "RomeoJuliet",
+      "i": 8,
+      "root": 22381216,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 5.127941979684927,
+      "exterior_gyr": 7.904571221097839,
+      "signed_source_kms": [
+        123.47502426553741,
+        -20.647458019575446,
+        11.322837960481252
+      ],
+      "source_se_kms": [
+        10.116191063979786,
+        4.509929972769008,
+        20.694459236452243
+      ],
+      "monopole_companion_kms": 106.41580583046057,
+      "catalog_half_gyr_impulse_kms": 155.50147973265152,
+      "particle_physical_kms": 103.1882604463051,
+      "particle_physical_se_kms": 22.94458016426354,
+      "position_based_impulse_kms": [
+        152.59508080426787,
+        155.204715254757
+      ],
+      "present_position_derivative_B_kms": [
+        5.661037729126868,
+        5.7405920427255674
+      ],
+      "physical_with_self_shell_kms": [
+        241.44996026738661,
+        54.55262950091008
+      ],
+      "physical_with_self_shell_se_kms": [
+        115.0265123734131,
+        61.4719123337014
+      ],
+      "closure_error_kms": -52.313219286346424
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 21,
+      "root": 33416480,
+      "eligible": false,
+      "point_pass": false,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": false,
+      "all_aperture_softening_pass": false,
+      "B_kms": 256.28517912316545,
+      "exterior_gyr": 0.0,
+      "signed_source_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_se_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monopole_companion_kms": 0.0,
+      "catalog_half_gyr_impulse_kms": 0.0,
+      "particle_physical_kms": 0.0,
+      "particle_physical_se_kms": 0.0,
+      "position_based_impulse_kms": [
+        0.0,
+        0.0
+      ],
+      "present_position_derivative_B_kms": [
+        329.04346376893307,
+        316.7543239888277
+      ],
+      "physical_with_self_shell_kms": [
+        0.0,
+        0.0
+      ],
+      "physical_with_self_shell_se_kms": [
+        0.0,
+        0.0
+      ],
+      "closure_error_kms": 0.0
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 44,
+      "root": 23606709,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": -74.361070231486,
+      "exterior_gyr": 7.992242967934449,
+      "signed_source_kms": [
+        50.70387810633873,
+        -24.974264707522686,
+        -31.07748467650663
+      ],
+      "source_se_kms": [
+        3.946868658627579,
+        4.159237208617042,
+        18.59630259143688
+      ],
+      "monopole_companion_kms": 42.98099844503874,
+      "catalog_half_gyr_impulse_kms": 23.160208213874792,
+      "particle_physical_kms": -13.360553796707782,
+      "particle_physical_se_kms": 19.114559750467702,
+      "position_based_impulse_kms": [
+        22.910256778953922,
+        21.590532523064326
+      ],
+      "present_position_derivative_B_kms": [
+        -73.3011287098304,
+        -73.97799139362992
+      ],
+      "physical_with_self_shell_kms": [
+        129.3940027721513,
+        -61.94141395395843
+      ],
+      "physical_with_self_shell_se_kms": [
+        114.83828568959012,
+        60.15452513960004
+      ],
+      "closure_error_kms": -36.52076201058257
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 63,
+      "root": 26993735,
+      "eligible": false,
+      "point_pass": false,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": false,
+      "all_aperture_softening_pass": false,
+      "B_kms": 94.53751659832525,
+      "exterior_gyr": 0.0,
+      "signed_source_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_se_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monopole_companion_kms": 0.0,
+      "catalog_half_gyr_impulse_kms": 0.0,
+      "particle_physical_kms": 0.0,
+      "particle_physical_se_kms": 0.0,
+      "position_based_impulse_kms": [
+        0.0,
+        0.0
+      ],
+      "present_position_derivative_B_kms": [
+        102.20080120055685,
+        98.09163487029589
+      ],
+      "physical_with_self_shell_kms": [
+        0.0,
+        0.0
+      ],
+      "physical_with_self_shell_se_kms": [
+        0.0,
+        0.0
+      ],
+      "closure_error_kms": 0.0
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 69,
+      "root": 59878698,
+      "eligible": false,
+      "point_pass": false,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": false,
+      "all_aperture_softening_pass": false,
+      "B_kms": 178.79154360300686,
+      "exterior_gyr": 0.0,
+      "signed_source_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_se_kms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monopole_companion_kms": 0.0,
+      "catalog_half_gyr_impulse_kms": 0.0,
+      "particle_physical_kms": 0.0,
+      "particle_physical_se_kms": 0.0,
+      "position_based_impulse_kms": [
+        0.0,
+        0.0
+      ],
+      "present_position_derivative_B_kms": [
+        194.61429542561248,
+        177.47325538316582
+      ],
+      "physical_with_self_shell_kms": [
+        0.0,
+        0.0
+      ],
+      "physical_with_self_shell_se_kms": [
+        0.0,
+        0.0
+      ],
+      "closure_error_kms": 0.0
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 72,
+      "root": 20927635,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": false,
+      "all_aperture_softening_pass": true,
+      "B_kms": -16.442081912532448,
+      "exterior_gyr": 8.206799692374865,
+      "signed_source_kms": [
+        63.095563826996475,
+        -19.375632866071648,
+        -28.9551499206401
+      ],
+      "source_se_kms": [
+        4.929057981039493,
+        6.219158088245159,
+        19.66703619427895
+      ],
+      "monopole_companion_kms": 60.09266804458152,
+      "catalog_half_gyr_impulse_kms": 71.14475168116881,
+      "particle_physical_kms": 7.5980090283459,
+      "particle_physical_se_kms": 21.89383098119388,
+      "position_based_impulse_kms": [
+        77.89424438913876,
+        71.90378589950308
+      ],
+      "present_position_derivative_B_kms": [
+        -8.920689356922537,
+        -13.786569982496475
+      ],
+      "physical_with_self_shell_kms": [
+        65.35547492534114,
+        98.1883303717092
+      ],
+      "physical_with_self_shell_se_kms": [
+        140.1806005186482,
+        46.25829812709243
+      ],
+      "closure_error_kms": -63.546742652822914
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 75,
+      "root": 21826843,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 43.18662081314873,
+      "exterior_gyr": 10.450809163513377,
+      "signed_source_kms": [
+        138.68661543733992,
+        83.29118901591195,
+        -24.322343277152278
+      ],
+      "source_se_kms": [
+        9.782655084368777,
+        39.57535612679113,
+        60.16786491326144
+      ],
+      "monopole_companion_kms": 129.1026768267588,
+      "catalog_half_gyr_impulse_kms": 221.5401325363623,
+      "particle_physical_kms": 162.114351793793,
+      "particle_physical_se_kms": 72.27553861662605,
+      "position_based_impulse_kms": [
+        228.68229203916798,
+        214.20276336449493
+      ],
+      "present_position_derivative_B_kms": [
+        51.11284153009608,
+        45.955325616931056
+      ],
+      "physical_with_self_shell_kms": [
+        228.47983447139757,
+        252.39881730171936
+      ],
+      "physical_with_self_shell_se_kms": [
+        169.27571082080345,
+        83.10944058336851
+      ],
+      "closure_error_kms": -59.425780742569316
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 76,
+      "root": 23631419,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 54.91061611077187,
+      "exterior_gyr": 8.537457026800134,
+      "signed_source_kms": [
+        164.8464804306086,
+        -42.288427969084324,
+        16.74777077109872
+      ],
+      "source_se_kms": [
+        12.719434189806504,
+        11.739587969472916,
+        24.73223476873571
+      ],
+      "monopole_companion_kms": 156.9942668343862,
+      "catalog_half_gyr_impulse_kms": 181.51371498390853,
+      "particle_physical_kms": 123.56544680696376,
+      "particle_physical_se_kms": 32.08937866967331,
+      "position_based_impulse_kms": [
+        188.60653912787197,
+        184.6128626529133
+      ],
+      "present_position_derivative_B_kms": [
+        62.439200184723774,
+        57.401548369168225
+      ],
+      "physical_with_self_shell_kms": [
+        165.30222095554814,
+        213.9561146241217
+      ],
+      "physical_with_self_shell_se_kms": [
+        144.63936919962515,
+        51.72243339252536
+      ],
+      "closure_error_kms": -57.948268176944765
+    },
+    {
+      "pair": "RomeoJuliet",
+      "i": 99,
+      "root": 25961733,
+      "eligible": false,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 76.17455825709844,
+      "exterior_gyr": 2.3459176110905604,
+      "signed_source_kms": [
+        152.01488072511748,
+        -4.663361645620791,
+        1.2308133217181279
+      ],
+      "source_se_kms": [
+        28.75375971712444,
+        0.8007502468457379,
+        5.318330803288533
+      ],
+      "monopole_companion_kms": 98.12387885522396,
+      "catalog_half_gyr_impulse_kms": 248.5160547768285,
+      "particle_physical_kms": 150.6596681739248,
+      "particle_physical_se_kms": 29.695733905889888,
+      "position_based_impulse_kms": [
+        261.73449477309845,
+        255.19196959030668
+      ],
+      "present_position_derivative_B_kms": [
+        83.20975351692194,
+        79.15108463370015
+      ],
+      "physical_with_self_shell_kms": [
+        268.8086232193831,
+        192.8382690071789
+      ],
+      "physical_with_self_shell_se_kms": [
+        91.63349802540321,
+        38.176951162400925
+      ],
+      "closure_error_kms": -97.85638660290368
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 7,
+      "root": 22508383,
+      "eligible": true,
+      "point_pass": false,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": false,
+      "B_kms": 19.059925086256598,
+      "exterior_gyr": 9.05365080195087,
+      "signed_source_kms": [
+        42.582952408266706,
+        27.835756657705634,
+        63.35784788643621
+      ],
+      "source_se_kms": [
+        3.8615195651751444,
+        12.554259694580788,
+        42.73955509225432
+      ],
+      "monopole_companion_kms": 36.551344115251936,
+      "catalog_half_gyr_impulse_kms": 189.47923505225867,
+      "particle_physical_kms": 134.4670189447514,
+      "particle_physical_se_kms": 44.91883326109418,
+      "position_based_impulse_kms": [
+        196.19867720311336,
+        197.8901965024881
+      ],
+      "present_position_derivative_B_kms": [
+        23.11457192896711,
+        25.992283020544964
+      ],
+      "physical_with_self_shell_kms": [
+        -210.5075419819061,
+        228.46512702762786
+      ],
+      "physical_with_self_shell_se_kms": [
+        214.4039970644999,
+        95.62249563868123
+      ],
+      "closure_error_kms": -55.01221610750727
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 21,
+      "root": 23726832,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": -61.071993541922225,
+      "exterior_gyr": 7.761026265330026,
+      "signed_source_kms": [
+        36.6977632149314,
+        -16.54343366127835,
+        -21.22796494384789
+      ],
+      "source_se_kms": [
+        3.4675127709933267,
+        16.65798716448072,
+        32.78858670752262
+      ],
+      "monopole_companion_kms": 32.781523928335595,
+      "catalog_half_gyr_impulse_kms": 0.019406849318126973,
+      "particle_physical_kms": -4.1147289553604285,
+      "particle_physical_se_kms": 37.50124015438511,
+      "position_based_impulse_kms": [
+        36.43947163862394,
+        34.42073425261536
+      ],
+      "present_position_derivative_B_kms": [
+        -55.62473633124738,
+        -54.24358608423092
+      ],
+      "physical_with_self_shell_kms": [
+        -316.6514563413061,
+        122.12237372062262
+      ],
+      "physical_with_self_shell_se_kms": [
+        193.6082173719549,
+        87.95827266178122
+      ],
+      "closure_error_kms": -4.1341358046785555
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 22,
+      "root": 23468242,
+      "eligible": true,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": -66.524744620663,
+      "exterior_gyr": 8.149215270184701,
+      "signed_source_kms": [
+        33.64324201423787,
+        -8.908515241683187,
+        -20.373363797603755
+      ],
+      "source_se_kms": [
+        3.1207469943500636,
+        9.343072019703225,
+        20.493839793237033
+      ],
+      "monopole_companion_kms": 30.043766207851576,
+      "catalog_half_gyr_impulse_kms": -9.52872916682783,
+      "particle_physical_kms": 3.0467666838750254,
+      "particle_physical_se_kms": 23.767203927139523,
+      "position_based_impulse_kms": [
+        18.606010382436303,
+        10.048993638692762
+      ],
+      "present_position_derivative_B_kms": [
+        -62.819401317042896,
+        -59.10866421716089
+      ],
+      "physical_with_self_shell_kms": [
+        -300.20085885553425,
+        118.29442522411343
+      ],
+      "physical_with_self_shell_se_kms": [
+        195.704942933817,
+        83.49055273075989
+      ],
+      "closure_error_kms": 12.575495850702856
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 86,
+      "root": 26915020,
+      "eligible": false,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 80.67378174602462,
+      "exterior_gyr": 5.549946987012328,
+      "signed_source_kms": [
+        398.51513362297936,
+        -2.748005673451533,
+        13.106097592952931
+      ],
+      "source_se_kms": [
+        94.46581653345447,
+        1.8779266756722965,
+        17.041779409384695
+      ],
+      "monopole_companion_kms": 219.4077155309258,
+      "catalog_half_gyr_impulse_kms": 390.9483157343516,
+      "particle_physical_kms": 408.01729816457475,
+      "particle_physical_se_kms": 96.64397792280077,
+      "position_based_impulse_kms": [
+        410.10433777050366,
+        398.18328668044796
+      ],
+      "present_position_derivative_B_kms": [
+        79.93992866282632,
+        73.47741163346032
+      ],
+      "physical_with_self_shell_kms": [
+        401.51243053522006,
+        423.4916008731859
+      ],
+      "physical_with_self_shell_se_kms": [
+        146.2509615290753,
+        107.80878042891058
+      ],
+      "closure_error_kms": 17.068982430223173
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 93,
+      "root": 46649484,
+      "eligible": false,
+      "point_pass": true,
+      "all_margins_above_one_sampling_se": true,
+      "half_cadence_pass": true,
+      "all_aperture_softening_pass": true,
+      "B_kms": 71.81548957595018,
+      "exterior_gyr": 2.8275323590234804,
+      "signed_source_kms": [
+        205.01834127148865,
+        -1.077915625826694,
+        6.151230248131948
+      ],
+      "source_se_kms": [
+        76.61774354736656,
+        1.4419111204749753,
+        8.658874139606459
+      ],
+      "monopole_companion_kms": 40.51245379207431,
+      "catalog_half_gyr_impulse_kms": 346.00700058378965,
+      "particle_physical_kms": 211.08278676295964,
+      "particle_physical_se_kms": 77.16037654018362,
+      "position_based_impulse_kms": [
+        387.3681924257712,
+        366.6638289071962
+      ],
+      "present_position_derivative_B_kms": [
+        72.71460522750075,
+        68.73969638173384
+      ],
+      "physical_with_self_shell_kms": [
+        142.50507251800232,
+        214.0963684905152
+      ],
+      "physical_with_self_shell_se_kms": [
+        118.9109572179324,
+        81.76241588422155
+      ],
+      "closure_error_kms": -134.92421382083
+    },
+    {
+      "pair": "ThelmaLouise",
+      "i": 84,
+      "root": 30002082,
+      "eligible": true,
+      "point_pass": false,
+      "all_margins_above_one_sampling_se": false,
+      "half_cadence_pass": false,
+      "all_aperture_softening_pass": false,
+      "B_kms": 80.27505648031178,
+      "exterior_gyr": 10.998792337000001,
+      "signed_source_kms": [
+        92.80404433246517,
+        54.34772967213544,
+        184.70164013157884
+      ],
+      "source_se_kms": [
+        6.623773955609511,
+        8.307079290094535,
+        56.492001287876825
+      ],
+      "monopole_companion_kms": 65.69025970564405,
+      "catalog_half_gyr_impulse_kms": 265.49846779043344,
+      "particle_physical_kms": 293.73327108991975,
+      "particle_physical_se_kms": 56.49003448427713,
+      "position_based_impulse_kms": [
+        270.2256836908678,
+        271.60611339217235
+      ],
+      "present_position_derivative_B_kms": [
+        80.94666051297084,
+        84.0308016240006
+      ],
+      "physical_with_self_shell_kms": [
+        488.54204796637225,
+        403.4342258783165
+      ],
+      "physical_with_self_shell_se_kms": [
+        177.7129151844564,
+        82.59283776065531
+      ],
+      "closure_error_kms": 28.234803299486316
+    }
+  ]
+}
