@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[When would a Tucana encounter need extra gravity?](docs/tucana_force_timing.md)** gives time- and mass-dependent necessary bounds with feasible trajectories. The [M33 astrometric test](docs/tucana_m33_proximity.md) and [independent FIRE stellar check](docs/thelma_force_balance.md) compare those conditions against published measurements and simulations.
 - **[Three tests of an ancient Tucana encounter, with a Chinese summary](docs/tucana_followup.md)** reports a full-vector impulse enclosure, a pre-specified proper-motion prediction, an independently selected third-host counterpart and direct particle forces in three simulated Local Groups.
 - **[How much extra gravity would an encounter require?](docs/tucana_forcing.md)** derives a force bound for arbitrary tidal histories, brackets the cost of a Tucana passage, and tests two frozen forecasts on previously unopened FIRE-2 simulations.
 - **[Could Tucana have passed close to Andromeda?](docs/tucana_passage.md)** uses Hubble measurements to test the published near-rest forecast, derive a lower bound on the relative speed and constrain a past passage in spherical and moving-host models.

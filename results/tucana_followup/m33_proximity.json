@@ -1,0 +1,816 @@
+{
+  "protocol": "80ba74f",
+  "draws_per_scenario": 1024,
+  "seed": 193003,
+  "lookback_gyr": [
+    8.0,
+    11.0
+  ],
+  "m33_today_msun": 300000000000.0,
+  "m33_distance_kpc": [
+    840,
+    11
+  ],
+  "distance_source": "https://arxiv.org/abs/2304.00037",
+  "new_pm_source": "https://doi.org/10.1051/0004-6361/202555477",
+  "legacy_source": "https://arxiv.org/html/2207.02229",
+  "distance_order": [
+    "Tucana-M31",
+    "M33-M31",
+    "M33-Tucana"
+  ],
+  "models": [
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        0.8,
+        1.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        2333.5434056751856,
+        1499.8997947696928,
+        1688.6654664072753
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 9,
+          "m33_to_tucana": 0,
+          "either": 9
+        }
+      },
+      "closest_kpc": [
+        1426.569177285211,
+        77.73543490426722,
+        702.4351144348387
+      ],
+      "median_kpc": [
+        2384.1185096910585,
+        1555.7094626881262,
+        1765.7622495619748
+      ],
+      "refined_draws": 39,
+      "max_refined_distance_change_kpc": 0.0450591888683789,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0010164583472942468,
+          "joint_agrees": true
+        },
+        {
+          "index": 94,
+          "max_distance_error_kpc": 0.00133930419178796,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        0.8,
+        1.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        2393.4448355631475,
+        1567.9048515136801,
+        1737.5724059205677
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 2,
+          "m33_to_tucana": 0,
+          "either": 2
+        }
+      },
+      "closest_kpc": [
+        1532.4078827646135,
+        155.72936579027666,
+        752.1554725238876
+      ],
+      "median_kpc": [
+        2443.770477263698,
+        1619.776362277728,
+        1811.0700717103791
+      ],
+      "refined_draws": 39,
+      "max_refined_distance_change_kpc": 0.012671204594710161,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0011154250969411805,
+          "joint_agrees": true
+        },
+        {
+          "index": 707,
+          "max_distance_error_kpc": 0.0027780075615737587,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        1.0,
+        2.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        2190.27617863348,
+        849.5187127480401,
+        1548.858728127776
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 7,
+          "m33_to_tucana": 0,
+          "either": 7
+        },
+        "63": {
+          "m33_to_m31": 22,
+          "m33_to_tucana": 0,
+          "either": 22
+        },
+        "74": {
+          "m33_to_m31": 49,
+          "m33_to_tucana": 0,
+          "either": 49
+        },
+        "166": {
+          "m33_to_m31": 199,
+          "m33_to_tucana": 0,
+          "either": 199
+        }
+      },
+      "closest_kpc": [
+        1135.5800235605664,
+        43.17297143211587,
+        785.1561776717643
+      ],
+      "median_kpc": [
+        2232.9325621835314,
+        849.0653353979861,
+        1711.5512173684401
+      ],
+      "refined_draws": 39,
+      "max_refined_distance_change_kpc": 0.11902043310999488,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0028818390873084354,
+          "joint_agrees": true
+        },
+        {
+          "index": 855,
+          "max_distance_error_kpc": 0.0010321212603230379,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        1.0,
+        2.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        2274.5059382794657,
+        948.6614539502056,
+        1606.6448631174626
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 22,
+          "m33_to_tucana": 0,
+          "either": 22
+        }
+      },
+      "closest_kpc": [
+        1371.0525537199114,
+        78.96422936415618,
+        843.1070458305794
+      ],
+      "median_kpc": [
+        2314.517273842547,
+        1017.6970853129756,
+        1741.683158622689
+      ],
+      "refined_draws": 39,
+      "max_refined_distance_change_kpc": 0.030868940953581614,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.002407838701401488,
+          "joint_agrees": true
+        },
+        {
+          "index": 527,
+          "max_distance_error_kpc": 0.003640345423718827,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        2.0,
+        4.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        1644.1397784064293,
+        179.80289380615667,
+        1678.3131564433545
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 2,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 146,
+          "m33_to_tucana": 0,
+          "either": 146
+        },
+        "63": {
+          "m33_to_m31": 229,
+          "m33_to_tucana": 0,
+          "either": 229
+        },
+        "74": {
+          "m33_to_m31": 324,
+          "m33_to_tucana": 0,
+          "either": 324
+        },
+        "166": {
+          "m33_to_m31": 786,
+          "m33_to_tucana": 1,
+          "either": 787
+        }
+      },
+      "closest_kpc": [
+        183.17775869943577,
+        6.515971121153554,
+        97.54266091570884
+      ],
+      "median_kpc": [
+        1698.2488771344458,
+        97.37837159934108,
+        1629.870408713867
+      ],
+      "refined_draws": 111,
+      "max_refined_distance_change_kpc": 0.19555268964336392,
+      "refined_distance_classifications_changed": 1,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.004763378249265315,
+          "joint_agrees": true
+        },
+        {
+          "index": 226,
+          "max_distance_error_kpc": 0.0652012822700101,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "Santos2023",
+      "mw_m31_trillion": [
+        2.0,
+        4.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        1843.6055633572778,
+        162.63913815888,
+        1900.17128579638
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 24,
+          "m33_to_tucana": 0,
+          "either": 24
+        },
+        "63": {
+          "m33_to_m31": 65,
+          "m33_to_tucana": 0,
+          "either": 65
+        },
+        "74": {
+          "m33_to_m31": 95,
+          "m33_to_tucana": 0,
+          "either": 95
+        },
+        "166": {
+          "m33_to_m31": 303,
+          "m33_to_tucana": 0,
+          "either": 303
+        }
+      },
+      "closest_kpc": [
+        606.7818479545778,
+        11.394350602647297,
+        599.5291152203592
+      ],
+      "median_kpc": [
+        1906.0766659434669,
+        289.7775211936021,
+        1893.0570212736584
+      ],
+      "refined_draws": 63,
+      "max_refined_distance_change_kpc": 0.40072381753384434,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.007912188683121713,
+          "joint_agrees": true
+        },
+        {
+          "index": 275,
+          "max_distance_error_kpc": 0.004511131722210848,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        0.8,
+        1.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        2314.102189956533,
+        1548.4596529156115,
+        2280.160886423091
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        }
+      },
+      "closest_kpc": [
+        1444.0623459226103,
+        169.37945921077184,
+        1271.3026621336417
+      ],
+      "median_kpc": [
+        2345.5801996187283,
+        1591.0918502119207,
+        2325.544861644285
+      ],
+      "refined_draws": 38,
+      "max_refined_distance_change_kpc": 0.032746835337547964,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0005408834613263025,
+          "joint_agrees": true
+        },
+        {
+          "index": 263,
+          "max_distance_error_kpc": 0.00024650924024172127,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        0.8,
+        1.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        2370.6261510713543,
+        1615.0399860759321,
+        2328.3117843964733
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 1,
+          "m33_to_tucana": 0,
+          "either": 1
+        }
+      },
+      "closest_kpc": [
+        1525.6981986539422,
+        165.63584361434621,
+        1314.7647839051417
+      ],
+      "median_kpc": [
+        2402.206096482423,
+        1656.6471201596942,
+        2368.831074907939
+      ],
+      "refined_draws": 38,
+      "max_refined_distance_change_kpc": 0.007138469535220793,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.00044050748169865983,
+          "joint_agrees": true
+        },
+        {
+          "index": 158,
+          "max_distance_error_kpc": 0.002379192300395516,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        1.0,
+        2.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        2186.3602890167417,
+        675.4632481478219,
+        1971.3787635708932
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 1,
+          "m33_to_tucana": 0,
+          "either": 1
+        },
+        "63": {
+          "m33_to_m31": 2,
+          "m33_to_tucana": 0,
+          "either": 2
+        },
+        "74": {
+          "m33_to_m31": 6,
+          "m33_to_tucana": 0,
+          "either": 6
+        },
+        "166": {
+          "m33_to_m31": 113,
+          "m33_to_tucana": 0,
+          "either": 113
+        }
+      },
+      "closest_kpc": [
+        1178.4202994140617,
+        33.79761600595496,
+        937.8290597284958
+      ],
+      "median_kpc": [
+        2216.261036304144,
+        814.5667439791864,
+        2089.79641277133
+      ],
+      "refined_draws": 38,
+      "max_refined_distance_change_kpc": 0.027655507737563312,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.001866902874439802,
+          "joint_agrees": true
+        },
+        {
+          "index": 408,
+          "max_distance_error_kpc": 0.0005317364762902344,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        1.0,
+        2.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        2264.451652960892,
+        984.1617199646273,
+        2052.3843834824906
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "63": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "74": {
+          "m33_to_m31": 0,
+          "m33_to_tucana": 0,
+          "either": 0
+        },
+        "166": {
+          "m33_to_m31": 5,
+          "m33_to_tucana": 0,
+          "either": 5
+        }
+      },
+      "closest_kpc": [
+        1385.0566149931615,
+        74.96920458684582,
+        1068.9246090226134
+      ],
+      "median_kpc": [
+        2293.8353192246627,
+        1056.6739373809687,
+        2142.8782218536016
+      ],
+      "refined_draws": 39,
+      "max_refined_distance_change_kpc": 0.026988014412836492,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0010446460164530436,
+          "joint_agrees": true
+        },
+        {
+          "index": 944,
+          "max_distance_error_kpc": 0.008996927901080198,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        2.0,
+        4.0
+      ],
+      "growth_ac": 0.0,
+      "nominal_minimum_kpc": [
+        1628.5797718336728,
+        98.15387305147384,
+        1607.2906366167006
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 114,
+          "m33_to_tucana": 0,
+          "either": 114
+        },
+        "63": {
+          "m33_to_m31": 193,
+          "m33_to_tucana": 0,
+          "either": 193
+        },
+        "74": {
+          "m33_to_m31": 309,
+          "m33_to_tucana": 0,
+          "either": 309
+        },
+        "166": {
+          "m33_to_m31": 879,
+          "m33_to_tucana": 0,
+          "either": 879
+        }
+      },
+      "closest_kpc": [
+        607.2441128520383,
+        6.867913055566491,
+        405.32445128354317
+      ],
+      "median_kpc": [
+        1695.2102173047924,
+        95.57334972943404,
+        1678.0938069893261
+      ],
+      "refined_draws": 129,
+      "max_refined_distance_change_kpc": 0.09081391752579293,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.0012951207895639527,
+          "joint_agrees": true
+        },
+        {
+          "index": 624,
+          "max_distance_error_kpc": 0.00693991363391433,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "mw_m31_trillion": [
+        2.0,
+        4.0
+      ],
+      "growth_ac": 0.35,
+      "nominal_minimum_kpc": [
+        1862.0196909604354,
+        316.03189528656407,
+        1981.6531586883311
+      ],
+      "nominal_joint": false,
+      "tucana_m31_under300": 0,
+      "simultaneous_triple63": 0,
+      "at_separate_or_same_epochs": 0,
+      "proximity": {
+        "53": {
+          "m33_to_m31": 7,
+          "m33_to_tucana": 0,
+          "either": 7
+        },
+        "63": {
+          "m33_to_m31": 11,
+          "m33_to_tucana": 0,
+          "either": 11
+        },
+        "74": {
+          "m33_to_m31": 24,
+          "m33_to_tucana": 0,
+          "either": 24
+        },
+        "166": {
+          "m33_to_m31": 231,
+          "m33_to_tucana": 0,
+          "either": 231
+        }
+      },
+      "closest_kpc": [
+        818.9881591463604,
+        37.79204830004421,
+        636.2653312959902
+      ],
+      "median_kpc": [
+        1901.5329459717077,
+        306.54076239036283,
+        1964.7677464933427
+      ],
+      "refined_draws": 38,
+      "max_refined_distance_change_kpc": 0.22349205641852166,
+      "refined_distance_classifications_changed": 0,
+      "refined_joint_changes": 0,
+      "adaptive_checks": [
+        {
+          "index": 0,
+          "max_distance_error_kpc": 0.031196488932721422,
+          "joint_agrees": true
+        },
+        {
+          "index": 916,
+          "max_distance_error_kpc": 0.0013084268535976662,
+          "joint_agrees": true
+        }
+      ],
+      "joint_draws": []
+    }
+  ]
+}

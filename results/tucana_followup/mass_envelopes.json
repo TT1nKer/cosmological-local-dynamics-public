@@ -1,0 +1,1094 @@
+{
+  "protocol_commit": "9881e32",
+  "aperture_kpc": 300.0,
+  "horizon_gyr": 11.0,
+  "mass_cases": [
+    {
+      "ceiling_trillion_msun": 2,
+      "scalar": {
+        "excluded_kms": 192,
+        "lower_plane_kpc": 307.13823255350894,
+        "cutoff_scale": [
+          0.9999999999999999,
+          1.0000000000000002
+        ]
+      },
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 903.1453633533068,
+        "recentered_abs_transverse_limit_kms": 2981.9847762355616,
+        "scalar_floor_for_helpful_kms": 192.0,
+        "scalar_tube_lower_kpc": 307.13823255351116
+      },
+      "grid": [
+        {
+          "budget_kms": 150,
+          "excluded": true,
+          "method": "scalar premise"
+        },
+        {
+          "budget_kms": 196.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 375.68227042821826
+            }
+          ]
+        },
+        {
+          "budget_kms": 200.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 1,
+              "least_excluding_radius_lower_kpc": 304.20249116125154
+            },
+            {
+              "steps": 1152,
+              "input_cells": 60,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 347.91454746243807
+            }
+          ]
+        },
+        {
+          "budget_kms": 204.0,
+          "excluded": false,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 12,
+              "least_excluding_radius_lower_kpc": 308.5166286196786
+            },
+            {
+              "steps": 1152,
+              "input_cells": 720,
+              "unresolved": 173,
+              "least_excluding_radius_lower_kpc": 300.1040084211667
+            },
+            {
+              "steps": 3072,
+              "input_cells": 2768,
+              "unresolved": 1959,
+              "least_excluding_radius_lower_kpc": 300.0016011903391
+            }
+          ]
+        }
+      ],
+      "excluded_kms": 200.0,
+      "witness": {
+        "epoch_gyr": 0.0,
+        "age_gyr": 11.0,
+        "free_transverse_kms": -67.40882467729699,
+        "kick_xy_kms": [
+          -208.9787443853284,
+          0.0
+        ],
+        "total_kms": 208.9787443853284,
+        "proper_endpoint_kpc": [
+          275.3639354028275,
+          -118.4262030998499
+        ],
+        "comoving_replay_proper_endpoint_kpc": [
+          275.36393529855405,
+          -118.42620308658172
+        ],
+        "replay_radius_kpc": 299.74999990093505
+      },
+      "delayed": [
+        {
+          "delay_gyr": 5.0,
+          "scalar": {
+            "excluded_kms": 417,
+            "lower_plane_kpc": 302.70102167326337,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "weighted_floor_kms": 294.362071548331,
+          "witness": {
+            "epoch_gyr": 5.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -76.81254719919856,
+            "kick_xy_kms": [
+              -428.9792898726306,
+              11.077211760903152
+            ],
+            "total_kms": 429.122285322054,
+            "proper_endpoint_kpc": [
+              299.25488036452305,
+              -17.221471426108963
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              299.2548803118174,
+              -17.221471422523877
+            ],
+            "replay_radius_kpc": 299.7499999472843
+          }
+        },
+        {
+          "delay_gyr": 8.0,
+          "scalar": {
+            "excluded_kms": 845,
+            "lower_plane_kpc": 301.1195816850411,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          },
+          "weighted_floor_kms": 402.4541385682102,
+          "witness": {
+            "epoch_gyr": 8.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -75.70751116146606,
+            "kick_xy_kms": [
+              -868.3713306312327,
+              17.720576445526802
+            ],
+            "total_kms": 868.5521208838417,
+            "proper_endpoint_kpc": [
+              299.6721766628887,
+              -6.830009943092228
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              299.67217653115426,
+              -6.830009956147005
+            ],
+            "replay_radius_kpc": 299.7499998714268
+          }
+        }
+      ],
+      "registered_threshold_kms": 150,
+      "threshold_excluded": true
+    },
+    {
+      "ceiling_trillion_msun": 4,
+      "scalar": {
+        "excluded_kms": 152,
+        "lower_plane_kpc": 311.08666828605755,
+        "cutoff_scale": [
+          0.9999999999999999,
+          1.0000000000000002
+        ]
+      },
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 834.3248205382235,
+        "recentered_abs_transverse_limit_kms": 4041.729118065464,
+        "scalar_floor_for_helpful_kms": 152.0,
+        "scalar_tube_lower_kpc": 311.08666828605925
+      },
+      "grid": [
+        {
+          "budget_kms": 130,
+          "excluded": true,
+          "method": "scalar premise"
+        },
+        {
+          "budget_kms": 156.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 502.4302791362499
+            }
+          ]
+        },
+        {
+          "budget_kms": 160.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 401.0098705466817
+            }
+          ]
+        },
+        {
+          "budget_kms": 164.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 2,
+              "least_excluding_radius_lower_kpc": 311.85362734395005
+            },
+            {
+              "steps": 1152,
+              "input_cells": 120,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 386.9244669833104
+            }
+          ]
+        },
+        {
+          "budget_kms": 168.0,
+          "excluded": false,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 8,
+              "least_excluding_radius_lower_kpc": 303.5232559967706
+            },
+            {
+              "steps": 1152,
+              "input_cells": 480,
+              "unresolved": 64,
+              "least_excluding_radius_lower_kpc": 300.4590080728065
+            },
+            {
+              "steps": 3072,
+              "input_cells": 1024,
+              "unresolved": 301,
+              "least_excluding_radius_lower_kpc": 300.01322869439133
+            }
+          ]
+        }
+      ],
+      "excluded_kms": 164.0,
+      "witness": {
+        "epoch_gyr": 0.0,
+        "age_gyr": 11.0,
+        "free_transverse_kms": -61.9237273734967,
+        "kick_xy_kms": [
+          -177.7393307712291,
+          0.0
+        ],
+        "total_kms": 177.7393307712291,
+        "proper_endpoint_kpc": [
+          243.25243579548703,
+          -175.15226227361202
+        ],
+        "comoving_replay_proper_endpoint_kpc": [
+          243.2524356555559,
+          -175.15226228388823
+        ],
+        "replay_radius_kpc": 299.74999989245094
+      },
+      "delayed": [
+        {
+          "delay_gyr": 5.0,
+          "scalar": {
+            "excluded_kms": 365,
+            "lower_plane_kpc": 304.1593635283214,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "weighted_floor_kms": 241.37689866963143,
+          "witness": {
+            "epoch_gyr": 5.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -76.47381601218466,
+            "kick_xy_kms": [
+              -389.2224697740087,
+              20.501368847886088
+            ],
+            "total_kms": 389.7620262437275,
+            "proper_endpoint_kpc": [
+              297.67339032577746,
+              -35.222367819186104
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              297.67339022423465,
+              -35.22236784445844
+            ],
+            "replay_radius_kpc": 299.7499999068554
+          }
+        },
+        {
+          "delay_gyr": 8.0,
+          "scalar": {
+            "excluded_kms": 760,
+            "lower_plane_kpc": 301.8309150941226,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          },
+          "weighted_floor_kms": 330.01239362593236,
+          "witness": {
+            "epoch_gyr": 8.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -74.69679783714656,
+            "kick_xy_kms": [
+              -806.4934820247341,
+              35.005504923830514
+            ],
+            "total_kms": 807.2528240417325,
+            "proper_endpoint_kpc": [
+              299.39143114381505,
+              -14.657198167954206
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              299.3914309722936,
+              -14.6571982225669
+            ],
+            "replay_radius_kpc": 299.7499998321489
+          }
+        }
+      ],
+      "registered_threshold_kms": 130,
+      "threshold_excluded": true
+    },
+    {
+      "ceiling_trillion_msun": 6,
+      "scalar": {
+        "excluded_kms": 119,
+        "lower_plane_kpc": 331.7795693451692,
+        "cutoff_scale": [
+          0.9999999999999999,
+          1.0000000000000002
+        ]
+      },
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 765.5042777231403,
+        "recentered_abs_transverse_limit_kms": 5104.973459895366,
+        "scalar_floor_for_helpful_kms": 119.0,
+        "scalar_tube_lower_kpc": 331.77956934517044
+      },
+      "grid": [
+        {
+          "budget_kms": 100,
+          "excluded": true,
+          "method": "scalar premise"
+        },
+        {
+          "budget_kms": 123.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 634.6165526972233
+            }
+          ]
+        },
+        {
+          "budget_kms": 127.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 532.8956985116314
+            }
+          ]
+        },
+        {
+          "budget_kms": 131.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 405.0249200173984
+            }
+          ]
+        },
+        {
+          "budget_kms": 135.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 2,
+              "least_excluding_radius_lower_kpc": 322.0114953608429
+            },
+            {
+              "steps": 1152,
+              "input_cells": 120,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 415.31164852663983
+            }
+          ]
+        },
+        {
+          "budget_kms": 139.0,
+          "excluded": true,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 7,
+              "least_excluding_radius_lower_kpc": 300.9361552221669
+            },
+            {
+              "steps": 1152,
+              "input_cells": 420,
+              "unresolved": 33,
+              "least_excluding_radius_lower_kpc": 300.500468505625
+            },
+            {
+              "steps": 3072,
+              "input_cells": 528,
+              "unresolved": 0,
+              "least_excluding_radius_lower_kpc": 309.9626414357589
+            }
+          ]
+        },
+        {
+          "budget_kms": 143.0,
+          "excluded": false,
+          "levels": [
+            {
+              "steps": 256,
+              "input_cells": 3840,
+              "unresolved": 14,
+              "least_excluding_radius_lower_kpc": 307.49695347614085
+            },
+            {
+              "steps": 1152,
+              "input_cells": 840,
+              "unresolved": 294,
+              "least_excluding_radius_lower_kpc": 300.535457684327
+            },
+            {
+              "steps": 3072,
+              "input_cells": 4704,
+              "unresolved": 3603,
+              "least_excluding_radius_lower_kpc": 300.00938361858397
+            }
+          ]
+        }
+      ],
+      "excluded_kms": 139.0,
+      "witness": {
+        "epoch_gyr": 0.0,
+        "age_gyr": 11.0,
+        "free_transverse_kms": -57.83148474688584,
+        "kick_xy_kms": [
+          -151.80224834975945,
+          0.0
+        ],
+        "total_kms": 151.80224834975945,
+        "proper_endpoint_kpc": [
+          213.29412104439905,
+          -210.60788310960484
+        ],
+        "comoving_replay_proper_endpoint_kpc": [
+          213.294120917463,
+          -210.6078831263042
+        ],
+        "replay_radius_kpc": 299.7499999214284
+      },
+      "delayed": [
+        {
+          "delay_gyr": 5.0,
+          "scalar": {
+            "excluded_kms": 312,
+            "lower_plane_kpc": 302.1762262436235,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "weighted_floor_kms": 204.58163972609006,
+          "witness": {
+            "epoch_gyr": 5.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -75.71917346604327,
+            "kick_xy_kms": [
+              -349.3146585091361,
+              28.44734809053885
+            ],
+            "total_kms": 350.4710862007573,
+            "proper_endpoint_kpc": [
+              294.74560754712803,
+              -54.54437948074721
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              294.74560737505294,
+              -54.544379534259846
+            ],
+            "replay_radius_kpc": 299.74999984264593
+          }
+        },
+        {
+          "delay_gyr": 8.0,
+          "scalar": {
+            "excluded_kms": 669,
+            "lower_plane_kpc": 301.1166379903185,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          },
+          "weighted_floor_kms": 279.7056263049061,
+          "witness": {
+            "epoch_gyr": 8.0,
+            "age_gyr": 11.0,
+            "free_transverse_kms": -73.58492839105635,
+            "kick_xy_kms": [
+              -741.3057080694899,
+              51.63654364515455
+            ],
+            "total_kms": 743.1019347680544,
+            "proper_endpoint_kpc": [
+              298.80756235374406,
+              -23.750856417598442
+            ],
+            "comoving_replay_proper_endpoint_kpc": [
+              298.80756213000484,
+              -23.750856511893225
+            ],
+            "replay_radius_kpc": 299.7499997850296
+          }
+        }
+      ],
+      "registered_threshold_kms": 100,
+      "threshold_excluded": true
+    }
+  ],
+  "simultaneous_errors": {
+    "coverage_lower": 0.9509824754169388,
+    "mass_ceiling_trillion_msun": 4,
+    "cells": [
+      {
+        "distance_kpc": [
+          762.1199999999999,
+          785.3400000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 754.3692721885906,
+          "recentered_abs_transverse_limit_kms": 3915.603843525763,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 836.7132665669113
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 83,
+            "lower_plane_kpc": 317.7734842325766,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 217,
+            "lower_plane_kpc": 305.9417663953435,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 472,
+            "lower_plane_kpc": 301.54085868406224,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          785.3399999999999,
+          808.5600000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 761.1614591140059,
+          "recentered_abs_transverse_limit_kms": 3938.3122733073574,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 800.6673530853859
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 81,
+            "lower_plane_kpc": 322.9742396846359,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 212,
+            "lower_plane_kpc": 307.32009218718497,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 462,
+            "lower_plane_kpc": 302.3515456490611,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          808.5599999999998,
+          831.7800000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 767.9536460394211,
+          "recentered_abs_transverse_limit_kms": 3961.020699289156,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 763.9605780277033
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 79,
+            "lower_plane_kpc": 327.8158082760303,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 207,
+            "lower_plane_kpc": 308.5728693753097,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 452,
+            "lower_plane_kpc": 303.01250854670064,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          831.7799999999999,
+          855.0000000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 774.7458329648363,
+          "recentered_abs_transverse_limit_kms": 3983.729127193204,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 726.5112727796917
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 78,
+            "lower_plane_kpc": 302.28389807243406,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 203,
+            "lower_plane_kpc": 300.92095895579826,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 443,
+            "lower_plane_kpc": 300.1272652177119,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          854.9999999999999,
+          878.2200000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 781.5380199498562,
+          "recentered_abs_transverse_limit_kms": 4006.43755506745,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 688.2598617403797
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 76,
+            "lower_plane_kpc": 306.80900163643594,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 198,
+            "lower_plane_kpc": 301.91977743012455,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 433,
+            "lower_plane_kpc": 300.4805284941942,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          878.2199999999999,
+          901.4400000000002
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 788.3302068156668,
+          "recentered_abs_transverse_limit_kms": 4029.145982971498,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 649.0398980284896
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 74,
+            "lower_plane_kpc": 310.988762494457,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 193,
+            "lower_plane_kpc": 302.7952320641753,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 423,
+            "lower_plane_kpc": 300.6719613402671,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          901.4399999999999,
+          924.6600000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 795.122393741082,
+          "recentered_abs_transverse_limit_kms": 4051.854410860645,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 608.7517419578998
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 72,
+            "lower_plane_kpc": 314.85580954350706,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 188,
+            "lower_plane_kpc": 303.55709411338023,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 413,
+            "lower_plane_kpc": 300.71284077086625,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      },
+      {
+        "distance_kpc": [
+          924.6599999999999,
+          947.8800000000001
+        ],
+        "scalar_floor_kms": 60,
+        "grid": [
+          {
+            "budget_kms": 40,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 50,
+            "excluded": true,
+            "method": "scalar premise"
+          },
+          {
+            "budget_kms": 60,
+            "excluded": true,
+            "method": "scalar premise"
+          }
+        ],
+        "premise": {
+          "extended_horizon_gyr_lower": 11.005450067099686,
+          "early_x_kpc_lower": 801.9145806664973,
+          "recentered_abs_transverse_limit_kms": 4074.562838734891,
+          "scalar_floor_for_helpful_kms": 60.0,
+          "scalar_tube_lower_kpc": 567.2757918278081
+        },
+        "scalar_by_delay": {
+          "0.0": {
+            "excluded_kms": 70,
+            "lower_plane_kpc": 318.4122905139103,
+            "cutoff_scale": [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          },
+          "5.0": {
+            "excluded_kms": 183,
+            "lower_plane_kpc": 304.1815255248383,
+            "cutoff_scale": [
+              0.6794353598206763,
+              0.6794353598206765
+            ]
+          },
+          "8.0": {
+            "excluded_kms": 403,
+            "lower_plane_kpc": 300.5762529286796,
+            "cutoff_scale": [
+              0.49695103325693046,
+              0.4969510332569306
+            ]
+          }
+        }
+      }
+    ],
+    "excluded_kms": 60
+  },
+  "error_propagated_scalar_floors_kms": {
+    "0.0": 70,
+    "5.0": 183,
+    "8.0": 403
+  },
+  "nominal_recent_share": [
+    {
+      "delay_gyr": 5.0,
+      "total_budget_kms": 200,
+      "recent_budget_excluded_kms": 124,
+      "lower_plane_kpc": 308.38590826605
+    },
+    {
+      "delay_gyr": 5.0,
+      "total_budget_kms": 250,
+      "recent_budget_excluded_kms": 91,
+      "lower_plane_kpc": 303.0190068881385
+    },
+    {
+      "delay_gyr": 5.0,
+      "total_budget_kms": 300,
+      "recent_budget_excluded_kms": 54,
+      "lower_plane_kpc": 300.09429077550476
+    },
+    {
+      "delay_gyr": 8.0,
+      "total_budget_kms": 200,
+      "recent_budget_excluded_kms": 144,
+      "lower_plane_kpc": 309.0892345894082
+    },
+    {
+      "delay_gyr": 8.0,
+      "total_budget_kms": 250,
+      "recent_budget_excluded_kms": 135,
+      "lower_plane_kpc": 302.76100401535757
+    },
+    {
+      "delay_gyr": 8.0,
+      "total_budget_kms": 300,
+      "recent_budget_excluded_kms": 124,
+      "lower_plane_kpc": 316.73457039499226
+    }
+  ],
+  "extended_nfw_delayed": [
+    {
+      "delay_gyr": 5.0,
+      "scalar": {
+        "excluded_kms": 314,
+        "lower_plane_kpc": 300.6332256939423,
+        "cutoff_scale": [
+          0.6794353598206763,
+          0.6794353598206765
+        ]
+      },
+      "weighted_floor_kms": 211.94069151479835
+    },
+    {
+      "delay_gyr": 8.0,
+      "scalar": {
+        "excluded_kms": 664,
+        "lower_plane_kpc": 300.05294556833417,
+        "cutoff_scale": [
+          0.49695103325693046,
+          0.4969510332569306
+        ]
+      },
+      "weighted_floor_kms": 289.76697976911134
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "ceiling_trillion": 4,
+  "aperture_kpc": 300,
+  "horizon_gyr": 11,
+  "static_scalar": {
+    "0.0": {
+      "excluded_kms": 146,
+      "lower_plane_kpc": 323.0316881688389,
+      "cutoff_scale": [
+        1.0,
+        1.0
+      ]
+    },
+    "5.0": {
+      "excluded_kms": 349,
+      "lower_plane_kpc": 307.92791687045843,
+      "cutoff_scale": [
+        1.0,
+        1.0
+      ]
+    },
+    "8.0": {
+      "excluded_kms": 739,
+      "lower_plane_kpc": 301.9213215403908,
+      "cutoff_scale": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "static_nominal_vector_floor_kms": 162.0,
+  "static_grid": [
+    {
+      "budget_kms": 150.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 541.0941730514115
+        }
+      ]
+    },
+    {
+      "budget_kms": 154.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 434.18239443218357
+        }
+      ]
+    },
+    {
+      "budget_kms": 158.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 322.8300119513333
+        }
+      ]
+    },
+    {
+      "budget_kms": 162.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 5,
+          "least_excluding_radius_lower_kpc": 309.55343900050633
+        },
+        {
+          "steps": 1152,
+          "input_cells": 300,
+          "unresolved": 24,
+          "least_excluding_radius_lower_kpc": 300.4497979362492
+        },
+        {
+          "steps": 3072,
+          "input_cells": 384,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 305.8357417201009
+        }
+      ]
+    },
+    {
+      "budget_kms": 166.0,
+      "excluded": false,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 15,
+          "least_excluding_radius_lower_kpc": 318.6725204657828
+        },
+        {
+          "steps": 1152,
+          "input_cells": 900,
+          "unresolved": 322,
+          "least_excluding_radius_lower_kpc": 300.01382413353343
+        },
+        {
+          "steps": 3072,
+          "input_cells": 5152,
+          "unresolved": 4256,
+          "least_excluding_radius_lower_kpc": 300.00393934901984
+        }
+      ]
+    }
+  ],
+  "static_examples": {
+    "0.0": {
+      "epoch_gyr": 0.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -57.20436743858852,
+      "kick_xy_kms": [
+        -172.12397058632018,
+        0.0
+      ],
+      "total_kms": 172.12397058632018,
+      "proper_endpoint_kpc": [
+        241.89964484637633,
+        -177.01588720759923
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        241.89964474367912,
+        -177.01588721932515
+      ],
+      "replay_radius_kpc": 299.74999992520935
+    },
+    "5.0": {
+      "epoch_gyr": 5.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -71.94850174664073,
+      "kick_xy_kms": [
+        -373.6255968250014,
+        20.61572756371963
+      ],
+      "total_kms": 374.1939267623407,
+      "proper_endpoint_kpc": [
+        297.3733613920203,
+        -37.67156014928031
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        297.3733612780159,
+        -37.67156018500156
+      ],
+      "replay_radius_kpc": 299.7499999075189
+    },
+    "8.0": {
+      "epoch_gyr": 8.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -70.14401519381914,
+      "kick_xy_kms": [
+        -785.1617097129415,
+        35.70685023617018
+      ],
+      "total_kms": 785.9732117274339,
+      "proper_endpoint_kpc": [
+        299.3507893341322,
+        -15.46503877906137
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        299.35078909430314,
+        -15.465038931098082
+      ],
+      "replay_radius_kpc": 299.74999976734335
+    }
+  },
+  "static_early_x_lower_kpc": 949.5488525108137,
+  "static_transverse_tail_limit_kms": 2273.317767100205,
+  "zero_host_exact_minimum_kms": {
+    "0.0": {
+      "static": 247.8809314885548,
+      "lcdm": 253.25306236583071
+    },
+    "5.0": {
+      "static": 454.4483743956838,
+      "lcdm": 468.86734594083345
+    },
+    "8.0": {
+      "static": 908.8967487913673,
+      "lcdm": 927.2360073790944
+    }
+  }
+}

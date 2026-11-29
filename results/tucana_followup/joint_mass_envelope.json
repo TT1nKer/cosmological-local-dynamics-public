@@ -1,0 +1,430 @@
+{
+  "envelope": "pointwise max(G*4e12/r^2, original extended 3e12-M200 NFW g(r))",
+  "transition_radius_kpc": 500.0934935246942,
+  "scalar": {
+    "0.0": {
+      "excluded_kms": 127,
+      "lower_plane_kpc": 307.8426317412246,
+      "cutoff_scale": [
+        0.9999999999999999,
+        1.0000000000000002
+      ]
+    },
+    "5.0": {
+      "excluded_kms": 313,
+      "lower_plane_kpc": 307.31274670225326,
+      "cutoff_scale": [
+        0.6794353598206763,
+        0.6794353598206765
+      ]
+    },
+    "8.0": {
+      "excluded_kms": 663,
+      "lower_plane_kpc": 302.9274400049182,
+      "cutoff_scale": [
+        0.49695103325693046,
+        0.4969510332569306
+      ]
+    }
+  },
+  "premise": {
+    "extended_horizon_gyr_lower": 11.005450067099686,
+    "early_x_kpc_lower": 834.3248205382235,
+    "recentered_abs_transverse_limit_kms": 4032.729118065464,
+    "scalar_floor_for_helpful_kms": 127.0,
+    "scalar_tube_lower_kpc": 307.84263174122566
+  },
+  "nominal_cases": [
+    {
+      "budget_kms": 130.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 545.2101048227364
+        }
+      ]
+    },
+    {
+      "budget_kms": 136.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 405.51599014256425
+        }
+      ]
+    },
+    {
+      "budget_kms": 140.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 1,
+          "least_excluding_radius_lower_kpc": 302.98585929908387
+        },
+        {
+          "steps": 1152,
+          "input_cells": 60,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 437.03226489621915
+        }
+      ]
+    },
+    {
+      "budget_kms": 142.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 4,
+          "least_excluding_radius_lower_kpc": 305.6661841334957
+        },
+        {
+          "steps": 1152,
+          "input_cells": 240,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 344.7451389044016
+        }
+      ]
+    },
+    {
+      "budget_kms": 144.0,
+      "excluded": true,
+      "levels": [
+        {
+          "steps": 256,
+          "input_cells": 3840,
+          "unresolved": 8,
+          "least_excluding_radius_lower_kpc": 302.5522952027231
+        },
+        {
+          "steps": 1152,
+          "input_cells": 480,
+          "unresolved": 22,
+          "least_excluding_radius_lower_kpc": 300.6456729577821
+        },
+        {
+          "steps": 3072,
+          "input_cells": 352,
+          "unresolved": 0,
+          "least_excluding_radius_lower_kpc": 310.8447822174406
+        }
+      ]
+    }
+  ],
+  "nominal_excluded_kms": 144.0,
+  "feasible_member": "original NFW",
+  "feasible": {
+    "width_gyr": 0.0001,
+    "total_kms": 157.30714176985433,
+    "radius_kpc": 299.9651184069051
+  },
+  "measurement_coverage_lower": 0.9509824754169389,
+  "error_cells": {
+    "0.0": [
+      58,
+      56,
+      54,
+      52,
+      51,
+      49,
+      47,
+      45
+    ],
+    "5.0": [
+      156,
+      151,
+      146,
+      141,
+      136,
+      131,
+      126,
+      121
+    ],
+    "8.0": [
+      348,
+      338,
+      327,
+      317,
+      306,
+      296,
+      285,
+      275
+    ]
+  },
+  "threshold_60_all_errors_excluded": true,
+  "vector_error_cells": [
+    {
+      "distance_kpc": [
+        762.1199999999999,
+        785.3400000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 754.3692721885906,
+        "recentered_abs_transverse_limit_kms": 3915.603843525763,
+        "scalar_floor_for_helpful_kms": 58.0,
+        "scalar_tube_lower_kpc": 310.6597439930869
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 555.4390309693866
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        785.3399999999999,
+        808.5600000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 761.1614591140059,
+        "recentered_abs_transverse_limit_kms": 3938.3122733073574,
+        "scalar_floor_for_helpful_kms": 56.0,
+        "scalar_tube_lower_kpc": 315.5365526909206
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 519.6018246145005
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        808.5599999999998,
+        831.7800000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 767.9536460394211,
+        "recentered_abs_transverse_limit_kms": 3961.020699289156,
+        "scalar_floor_for_helpful_kms": 54.0,
+        "scalar_tube_lower_kpc": 320.141521359708
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 486.6799772382529
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        831.7799999999999,
+        855.0000000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 774.7458329648363,
+        "recentered_abs_transverse_limit_kms": 3983.729127193204,
+        "scalar_floor_for_helpful_kms": 52.0,
+        "scalar_tube_lower_kpc": 324.47426244021375
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 456.12383678689616
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        854.9999999999999,
+        878.2200000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 781.5380199498562,
+        "recentered_abs_transverse_limit_kms": 4006.43755506745,
+        "scalar_floor_for_helpful_kms": 51.0,
+        "scalar_tube_lower_kpc": 301.2815282007959
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 427.2422991243542
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        878.2199999999999,
+        901.4400000000002
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 788.3302068156668,
+        "recentered_abs_transverse_limit_kms": 4029.145982971498,
+        "scalar_floor_for_helpful_kms": 49.0,
+        "scalar_tube_lower_kpc": 305.3595136705243
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 395.3212995496082
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        901.4399999999999,
+        924.6600000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 795.122393741082,
+        "recentered_abs_transverse_limit_kms": 4051.854410860645,
+        "scalar_floor_for_helpful_kms": 47.0,
+        "scalar_tube_lower_kpc": 309.17808936882824
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 348.73615687370204
+          }
+        ]
+      }
+    },
+    {
+      "distance_kpc": [
+        924.6599999999999,
+        947.8800000000001
+      ],
+      "premise": {
+        "extended_horizon_gyr_lower": 11.005450067099686,
+        "early_x_kpc_lower": 801.9145806664973,
+        "recentered_abs_transverse_limit_kms": 4074.562838734891,
+        "scalar_floor_for_helpful_kms": 45.0,
+        "scalar_tube_lower_kpc": 312.75194759860125
+      },
+      "report": {
+        "budget_kms": 60.0,
+        "excluded": true,
+        "levels": [
+          {
+            "steps": 256,
+            "input_cells": 3840,
+            "unresolved": 0,
+            "least_excluding_radius_lower_kpc": 302.0306986087449
+          }
+        ]
+      }
+    }
+  ],
+  "envelope_witnesses": {
+    "0.0": {
+      "epoch_gyr": 0.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -51.07057817371311,
+      "kick_xy_kms": [
+        -157.11169954901837,
+        0.0
+      ],
+      "total_kms": 157.11169954901837,
+      "proper_endpoint_kpc": [
+        238.98185398146944,
+        -180.9357225308097
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        238.98184614546972,
+        -180.93572096391
+      ],
+      "replay_radius_kpc": 299.74999233999466
+    },
+    "5.0": {
+      "epoch_gyr": 5.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -73.02481873380236,
+      "kick_xy_kms": [
+        -346.760073573644,
+        27.380784537486285
+      ],
+      "total_kms": 347.83941120391637,
+      "proper_endpoint_kpc": [
+        295.92317277327743,
+        -47.7445072493652
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        295.9231739858291,
+        -47.744507323867765
+      ],
+      "replay_radius_kpc": 299.7500006362738
+    },
+    "8.0": {
+      "epoch_gyr": 8.0,
+      "age_gyr": 11.0,
+      "free_transverse_kms": -71.73789383019596,
+      "kick_xy_kms": [
+        -727.8508257430125,
+        50.0048677983982
+      ],
+      "total_kms": 729.5665229013186,
+      "proper_endpoint_kpc": [
+        298.8790148862006,
+        -22.834117410428174
+      ],
+      "comoving_replay_proper_endpoint_kpc": [
+        298.8790160798907,
+        -22.83411752506582
+      ],
+      "replay_radius_kpc": 299.7500011276598
+    }
+  },
+  "error_propagated_scalar_floors_kms": {
+    "0.0": 45,
+    "5.0": 121,
+    "8.0": 275
+  }
+}

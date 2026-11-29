@@ -1,0 +1,127 @@
+{
+  "host_ceiling_msun": 4000000000000.0,
+  "deadline_gyr": 11,
+  "aperture_kpc": 300,
+  "models": [
+    {
+      "perturber_ceiling_msun": 100000000000.0,
+      "old_force_starts_gyr": 0.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 160,
+        "plane_radius_lower_kpc": 316.33149843089393
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 100000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 30,
+        "plane_radius_lower_kpc": 353.82533306696035
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 100000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 25.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 32,
+        "plane_radius_lower_kpc": 304.8147857787949
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 100000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 50.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 36,
+        "plane_radius_lower_kpc": 390.8459311463926
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 300000000000.0,
+      "old_force_starts_gyr": 0.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 277,
+        "plane_radius_lower_kpc": 313.63065483628355
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 300000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 53,
+        "plane_radius_lower_kpc": 369.5636905451828
+      },
+      "simultaneous_max_distance_kpc": 74
+    },
+    {
+      "perturber_ceiling_msun": 300000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 25.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 57,
+        "plane_radius_lower_kpc": 338.5616473899458
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 300000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 50.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 63,
+        "plane_radius_lower_kpc": 342.50969596955343
+      },
+      "simultaneous_max_distance_kpc": 166
+    },
+    {
+      "perturber_ceiling_msun": 500000000000.0,
+      "old_force_starts_gyr": 0.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 357,
+        "plane_radius_lower_kpc": 303.6647421685354
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 500000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 0.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 69,
+        "plane_radius_lower_kpc": 314.5820946958313
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 500000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 25.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 75,
+        "plane_radius_lower_kpc": 310.675511114596
+      },
+      "simultaneous_max_distance_kpc": null
+    },
+    {
+      "perturber_ceiling_msun": 500000000000.0,
+      "old_force_starts_gyr": 8.0,
+      "recent_budget_kms": 50.0,
+      "nominal": {
+        "approach_strictly_within_kpc": 84,
+        "plane_radius_lower_kpc": 328.96828207445634
+      },
+      "simultaneous_max_distance_kpc": null
+    }
+  ]
+}

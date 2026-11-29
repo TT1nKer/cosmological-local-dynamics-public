@@ -1,0 +1,572 @@
+{
+  "protocol": "9881e32",
+  "track": 84,
+  "epochs": [
+    {
+      "snap": 600,
+      "t": 0.0,
+      "radius_kpc": 1380.0723660388792,
+      "scale_factor": 1.0,
+      "host_peculiar_kms": 92.85086769601625,
+      "dwarf_peculiar_kms": 254.81455827185417,
+      "catalogue_speed": 80.27505648031178,
+      "stellar_reference_speed": 80.09106723094443,
+      "kinetic_reference_difference_kms": -0.1839892493673465,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.04756170180424188,
+      "host_radius_kpc": 310.4380187988281,
+      "host_mass_msun": 939464785920.0,
+      "assignment_costs_kpc": [
+        0.1806611161589358,
+        1839.2092471242652
+      ],
+      "force": 21.343483570900965,
+      "variance": 22.265100735251405
+    },
+    {
+      "snap": 568,
+      "t": 0.50993539,
+      "radius_kpc": 1408.854966488401,
+      "scale_factor": 0.963375807,
+      "host_peculiar_kms": 101.57340886790377,
+      "dwarf_peculiar_kms": 252.1609982185608,
+      "catalogue_speed": 64.79639787893004,
+      "stellar_reference_speed": 64.60036128976353,
+      "kinetic_reference_difference_kms": -0.196036589166507,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.016403350731137,
+      "host_radius_kpc": 297.3276672363281,
+      "host_mass_msun": 924070445056.0,
+      "assignment_costs_kpc": [
+        0.12310811110947968,
+        1879.4464799866776
+      ],
+      "force": 17.48528049894055,
+      "variance": 15.877492778580313
+    },
+    {
+      "snap": 546,
+      "t": 1.008098666,
+      "radius_kpc": 1431.2566470675852,
+      "scale_factor": 0.928343892,
+      "host_peculiar_kms": 106.01632573333977,
+      "dwarf_peculiar_kms": 248.33922441834923,
+      "catalogue_speed": 52.87237224764101,
+      "stellar_reference_speed": 54.55233450251776,
+      "kinetic_reference_difference_kms": 1.6799622548767479,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.09031342353154168,
+      "host_radius_kpc": 284.3046875,
+      "host_mass_msun": 902816923648.0,
+      "assignment_costs_kpc": [
+        0.266069531755433,
+        1903.065200886868
+      ],
+      "force": 22.447895793923344,
+      "variance": 17.353298875827175
+    },
+    {
+      "snap": 525,
+      "t": 1.493041353,
+      "radius_kpc": 1447.9437325778742,
+      "scale_factor": 0.894904494,
+      "host_peculiar_kms": 112.92270227760734,
+      "dwarf_peculiar_kms": 244.20996294419905,
+      "catalogue_speed": 38.572120273777124,
+      "stellar_reference_speed": 38.88061677450268,
+      "kinetic_reference_difference_kms": 0.30849650072555135,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.08384265788118057,
+      "host_radius_kpc": 272.02056884765625,
+      "host_mass_msun": 885168996352.0,
+      "assignment_costs_kpc": [
+        0.2545254934570045,
+        1912.0431468079257
+      ],
+      "force": 45.117124482773704,
+      "variance": 693.9966100764024
+    },
+    {
+      "snap": 503,
+      "t": 2.010802698,
+      "radius_kpc": 1460.2987249320356,
+      "scale_factor": 0.85987258,
+      "host_peculiar_kms": 110.80110673431491,
+      "dwarf_peculiar_kms": 239.88828496818854,
+      "catalogue_speed": 33.02677030262193,
+      "stellar_reference_speed": 31.24869586395624,
+      "kinetic_reference_difference_kms": -1.778074438665686,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.028152521520891892,
+      "host_radius_kpc": 258.5904541015625,
+      "host_mass_msun": 863014027264.0,
+      "assignment_costs_kpc": [
+        0.13008766768297375,
+        1910.96785242756
+      ],
+      "force": 22.46119941343393,
+      "variance": 14.624743308124941
+    },
+    {
+      "snap": 483,
+      "t": 2.489907568,
+      "radius_kpc": 1471.4540679965467,
+      "scale_factor": 0.82802552,
+      "host_peculiar_kms": 100.12552019144509,
+      "dwarf_peculiar_kms": 235.37758607072877,
+      "catalogue_speed": 35.81911274488356,
+      "stellar_reference_speed": 37.60150522168987,
+      "kinetic_reference_difference_kms": 1.7823924768063062,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.04116814173208845,
+      "host_radius_kpc": 245.2823028564453,
+      "host_mass_msun": 826422525952.0,
+      "assignment_costs_kpc": [
+        0.06724531034233092,
+        1918.2678050073127
+      ],
+      "force": 11.608618070988769,
+      "variance": 26.659970783427955
+    },
+    {
+      "snap": 462,
+      "t": 3.001261872,
+      "radius_kpc": 1488.2437486792826,
+      "scale_factor": 0.794586003,
+      "host_peculiar_kms": 99.24684236895314,
+      "dwarf_peculiar_kms": 230.33446342277628,
+      "catalogue_speed": 27.58307826128694,
+      "stellar_reference_speed": 29.20604307289456,
+      "kinetic_reference_difference_kms": 1.6229648116076212,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.02172696102206828,
+      "host_radius_kpc": 230.93580627441406,
+      "host_mass_msun": 776830976000.0,
+      "assignment_costs_kpc": [
+        0.21528887896915672,
+        1936.520016822295
+      ],
+      "force": 13.091709421215054,
+      "variance": 18.68906524177038
+    },
+    {
+      "snap": 442,
+      "t": 3.495742466,
+      "radius_kpc": 1499.5475024872285,
+      "scale_factor": 0.762738883,
+      "host_peculiar_kms": 98.30247371545744,
+      "dwarf_peculiar_kms": 225.4930919422242,
+      "catalogue_speed": 19.90550970032507,
+      "stellar_reference_speed": 19.29577043084628,
+      "kinetic_reference_difference_kms": -0.6097392694787914,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.028886827497149218,
+      "host_radius_kpc": 217.75125122070312,
+      "host_mass_msun": 735070453760.0,
+      "assignment_costs_kpc": [
+        0.12052606973565176,
+        1945.1221907455893
+      ],
+      "force": 21.349624315616882,
+      "variance": 67.9719022157413
+    },
+    {
+      "snap": 422,
+      "t": 3.996983992,
+      "radius_kpc": 1506.7813757496012,
+      "scale_factor": 0.730891705,
+      "host_peculiar_kms": 97.12854073947136,
+      "dwarf_peculiar_kms": 220.55177249761806,
+      "catalogue_speed": 12.254140548550005,
+      "stellar_reference_speed": 9.99947497293563,
+      "kinetic_reference_difference_kms": -2.254665575614376,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.02980755244198164,
+      "host_radius_kpc": 203.21475219726562,
+      "host_mass_msun": 678788792320.0,
+      "assignment_costs_kpc": [
+        0.22047673167669482,
+        1955.163161355964
+      ],
+      "force": 20.375683508120865,
+      "variance": 64.3840374630016
+    },
+    {
+      "snap": 402,
+      "t": 4.504320762,
+      "radius_kpc": 1512.416221540547,
+      "scale_factor": 0.699044585,
+      "host_peculiar_kms": 90.04295116871542,
+      "dwarf_peculiar_kms": 214.68593152747638,
+      "catalogue_speed": 9.33117406536708,
+      "stellar_reference_speed": 6.951673501153488,
+      "kinetic_reference_difference_kms": -2.3795005642135916,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.03842355162241264,
+      "host_radius_kpc": 192.1320343017578,
+      "host_mass_msun": 653971816448.0,
+      "assignment_costs_kpc": [
+        0.2959884677568961,
+        1962.1307636594786
+      ],
+      "force": 23.91357002770333,
+      "variance": 172.0344446743528
+    },
+    {
+      "snap": 383,
+      "t": 4.991197269,
+      "radius_kpc": 1517.6768462167965,
+      "scale_factor": 0.668789804,
+      "host_peculiar_kms": 88.56219508680043,
+      "dwarf_peculiar_kms": 209.83978876254687,
+      "catalogue_speed": 1.5613124442751598,
+      "stellar_reference_speed": 1.0223323177195054,
+      "kinetic_reference_difference_kms": -0.5389801265556545,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.07652323511586812,
+      "host_radius_kpc": 181.2628173828125,
+      "host_mass_msun": 626098569216.0,
+      "assignment_costs_kpc": [
+        0.19618417785757694,
+        1966.272832085841
+      ],
+      "force": 22.471875953175417,
+      "variance": 52.27764116850074
+    },
+    {
+      "snap": 363,
+      "t": 5.507928307,
+      "radius_kpc": 1518.8701041042652,
+      "scale_factor": 0.636942685,
+      "host_peculiar_kms": 90.21331506002306,
+      "dwarf_peculiar_kms": 204.1863040296051,
+      "catalogue_speed": -10.456293265999435,
+      "stellar_reference_speed": -11.552161109003825,
+      "kinetic_reference_difference_kms": -1.0958678430043902,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.06416101292449253,
+      "host_radius_kpc": 170.49081420898438,
+      "host_mass_msun": 603507064832.0,
+      "assignment_costs_kpc": [
+        0.5576062087474402,
+        1966.2602467416318
+      ],
+      "force": 54.581583431714776,
+      "variance": 260.1789500417835
+    },
+    {
+      "snap": 344,
+      "t": 6.001815268,
+      "radius_kpc": 1514.001846544165,
+      "scale_factor": 0.606687903,
+      "host_peculiar_kms": 97.81286858516323,
+      "dwarf_peculiar_kms": 199.3090240368985,
+      "catalogue_speed": -27.610842135509845,
+      "stellar_reference_speed": -31.915587571943668,
+      "kinetic_reference_difference_kms": -4.304745436433821,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.05267309584064382,
+      "host_radius_kpc": 159.58116149902344,
+      "host_mass_msun": 571647852544.0,
+      "assignment_costs_kpc": [
+        2.185535239333924,
+        1964.6488702994798
+      ],
+      "force": 24.25150703318377,
+      "variance": 115.34940502123762
+    },
+    {
+      "snap": 325,
+      "t": 6.497463909,
+      "radius_kpc": 1502.7890882296354,
+      "scale_factor": 0.576433122,
+      "host_peculiar_kms": 96.56510434735175,
+      "dwarf_peculiar_kms": 193.9608210079381,
+      "catalogue_speed": -36.587452508836606,
+      "stellar_reference_speed": -39.753474353273994,
+      "kinetic_reference_difference_kms": -3.166021844437388,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.05188672059464954,
+      "host_radius_kpc": 150.19003295898438,
+      "host_mass_msun": 557957775360.0,
+      "assignment_costs_kpc": [
+        1.0172613752181603,
+        1953.0851569263232
+      ],
+      "force": 24.56549366753716,
+      "variance": 117.66862638323637
+    },
+    {
+      "snap": 306,
+      "t": 6.993586651,
+      "radius_kpc": 1489.8808003059496,
+      "scale_factor": 0.546178281,
+      "host_peculiar_kms": 81.23829599359858,
+      "dwarf_peculiar_kms": 188.22551102401422,
+      "catalogue_speed": -32.671521605046166,
+      "stellar_reference_speed": -26.756962111221466,
+      "kinetic_reference_difference_kms": 5.914559493824702,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.0574860901052476,
+      "host_radius_kpc": 139.28001403808594,
+      "host_mass_msun": 523197186048.0,
+      "assignment_costs_kpc": [
+        1.3141807929535563,
+        1930.901971721786
+      ],
+      "force": 48.770243513666756,
+      "variance": 249.77669343725185
+    },
+    {
+      "snap": 287,
+      "t": 7.48873891,
+      "radius_kpc": 1473.6725119633318,
+      "scale_factor": 0.515923619,
+      "host_peculiar_kms": 81.51049292070763,
+      "dwarf_peculiar_kms": 182.47601436769685,
+      "catalogue_speed": -45.19406308917918,
+      "stellar_reference_speed": -42.13932865059775,
+      "kinetic_reference_difference_kms": 3.0547344385814323,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.059545996406339265,
+      "host_radius_kpc": 129.2266082763672,
+      "host_mass_msun": 492126765056.0,
+      "assignment_costs_kpc": [
+        1.1463023595598691,
+        1907.8280297807328
+      ],
+      "force": 42.667316094493884,
+      "variance": 117.04959722331547
+    },
+    {
+      "snap": 267,
+      "t": 8.006341492,
+      "radius_kpc": 1448.8553623518694,
+      "scale_factor": 0.484127015,
+      "host_peculiar_kms": 94.84053618296079,
+      "dwarf_peculiar_kms": 177.36894227427976,
+      "catalogue_speed": -70.89806623064743,
+      "stellar_reference_speed": -70.30012086269616,
+      "kinetic_reference_difference_kms": 0.5979453679512696,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.3204711112944396,
+      "host_radius_kpc": 118.21154022216797,
+      "host_mass_msun": 454788743168.0,
+      "assignment_costs_kpc": [
+        1.7636691634803106,
+        1865.1357828535286
+      ],
+      "force": 47.902537755570066,
+      "variance": 325.06382393740785
+    },
+    {
+      "snap": 248,
+      "t": 8.492850539,
+      "radius_kpc": 1409.501776067023,
+      "scale_factor": 0.453968287,
+      "host_peculiar_kms": 92.90894415654714,
+      "dwarf_peculiar_kms": 171.7719348518555,
+      "catalogue_speed": -80.43408851389094,
+      "stellar_reference_speed": -90.38056373585329,
+      "kinetic_reference_difference_kms": -9.946475221962345,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.23666263835066695,
+      "host_radius_kpc": 110.10769653320312,
+      "host_mass_msun": 446000005120.0,
+      "assignment_costs_kpc": [
+        6.5672410106289165,
+        1812.8184726397883
+      ],
+      "force": 68.33410532376138,
+      "variance": 968.6531093960476
+    },
+    {
+      "snap": 228,
+      "t": 8.998246786,
+      "radius_kpc": 1372.7778940052106,
+      "scale_factor": 0.422222197,
+      "host_peculiar_kms": 101.2638308063444,
+      "dwarf_peculiar_kms": 166.3543480969593,
+      "catalogue_speed": -102.92612345389624,
+      "stellar_reference_speed": -95.05975032536739,
+      "kinetic_reference_difference_kms": 7.866373128528848,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.3760922773660056,
+      "host_radius_kpc": 102.09922790527344,
+      "host_mass_msun": 441774669824.0,
+      "assignment_costs_kpc": [
+        18.25196406502835,
+        1738.6106621062154
+      ],
+      "force": 2.297184865861814,
+      "variance": 219.7551787761047
+    },
+    {
+      "snap": 208,
+      "t": 9.494511357,
+      "radius_kpc": 1321.456985239003,
+      "scale_factor": 0.390476197,
+      "host_peculiar_kms": 77.16840509401013,
+      "dwarf_peculiar_kms": 160.36775904567725,
+      "catalogue_speed": -93.52654920558815,
+      "stellar_reference_speed": -91.6836184603443,
+      "kinetic_reference_difference_kms": 1.8429307452438544,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.48088742719339594,
+      "host_radius_kpc": 93.05648040771484,
+      "host_mass_msun": 422521110528.0,
+      "assignment_costs_kpc": [
+        1.4772022278781014,
+        1599.336764408758
+      ],
+      "force": 79.22498387336557,
+      "variance": 690.3376624635724
+    },
+    {
+      "snap": 187,
+      "t": 10.003151241,
+      "radius_kpc": 1275.2270666894258,
+      "scale_factor": 0.357142895,
+      "host_peculiar_kms": 51.70909506043273,
+      "dwarf_peculiar_kms": 151.8201447985811,
+      "catalogue_speed": -90.3491849334086,
+      "stellar_reference_speed": -87.37649013822134,
+      "kinetic_reference_difference_kms": 2.9726947951872464,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.4184338137791267,
+      "host_radius_kpc": 79.72488403320312,
+      "host_mass_msun": 347774648320.0,
+      "assignment_costs_kpc": [
+        197.05854335437505,
+        1633.5931332203234
+      ],
+      "force": 2.8118423702481157,
+      "variance": 1290.8630179740885
+    },
+    {
+      "snap": 166,
+      "t": 10.497557323,
+      "radius_kpc": 1212.1727989718795,
+      "scale_factor": 0.323717892,
+      "host_peculiar_kms": 97.35801142607227,
+      "dwarf_peculiar_kms": 150.13195998888787,
+      "catalogue_speed": -151.20862436874296,
+      "stellar_reference_speed": -152.26985947111956,
+      "kinetic_reference_difference_kms": -1.0612351023766076,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.23932914605163655,
+      "host_radius_kpc": 63.628822326660156,
+      "host_mass_msun": 237042253824.0,
+      "assignment_costs_kpc": [
+        238.4624099266677,
+        1539.8305830946845
+      ],
+      "force": 146.34846802893608,
+      "variance": 2198.9022729217763
+    },
+    {
+      "snap": 144,
+      "t": 10.998792337,
+      "radius_kpc": 1123.310328565907,
+      "scale_factor": 0.288461506,
+      "host_peculiar_kms": 96.28066423254485,
+      "dwarf_peculiar_kms": 128.72813519692994,
+      "catalogue_speed": -185.22341131012166,
+      "stellar_reference_speed": -182.6496537184912,
+      "kinetic_reference_difference_kms": 2.573757591630461,
+      "stellar_at_present_index": 1,
+      "stellar_nearest_index": 1,
+      "stellar_offset_kpc": 0.3127948439766778,
+      "host_radius_kpc": 52.88280487060547,
+      "host_mass_msun": 192140853248.0,
+      "assignment_costs_kpc": [
+        257.56516932704903,
+        1387.210630623836
+      ],
+      "force": 112.36900301149552,
+      "variance": 3288.4656503322876
+    }
+  ],
+  "bands": [
+    {
+      "interval_gyr": [
+        0.0,
+        4.0
+      ],
+      "particle_kms": 87.23482074413037,
+      "catalogue_kms": 68.03829233894986,
+      "excess_kms": 19.196528405180516,
+      "sampling_se_kms": 14.832439257540925,
+      "stellar_reference_kms": 70.10971078235961
+    },
+    {
+      "interval_gyr": [
+        4.0,
+        8.0
+      ],
+      "particle_kms": 137.9041507456039,
+      "catalogue_kms": 82.8199136077618,
+      "excess_kms": 55.08423713784211,
+      "sampling_se_kms": 17.187735570986238,
+      "stellar_reference_kms": 79.93646079718889
+    },
+    {
+      "interval_gyr": [
+        8.0,
+        10.998792337
+      ],
+      "particle_kms": 189.23094678158236,
+      "catalogue_kms": 114.64026184372177,
+      "excess_kms": 74.59068493786059,
+      "sampling_se_kms": 39.5484527112382,
+      "stellar_reference_kms": 112.69454936988714
+    }
+  ],
+  "band_sampling_covariance": [
+    [
+      220.00125432864115,
+      4.093961626877579,
+      0.0
+    ],
+    [
+      4.09396162687758,
+      295.41825405814564,
+      20.485499379613007
+    ],
+    [
+      0.0,
+      20.485499379613003,
+      1564.0801118530437
+    ]
+  ],
+  "signed_excess_kms": 148.87145048088325,
+  "early_fraction_of_signed_excess": 0.5010408960006664,
+  "early_at_least_half": true,
+  "early_minus_half_excess_kms": 0.15495969741895976,
+  "early_minus_half_sampling_se_kms": 22.620325731155816,
+  "stellar_kinematic_excess_kms": 151.62919732188107,
+  "stellar_removes_half": false,
+  "largest_stellar_offset_over_host_radius": 0.005914868637206923
+}

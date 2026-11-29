@@ -1,0 +1,1848 @@
+{
+  "protocol": "a056a4e",
+  "seed": 760315,
+  "draws_per_pm": 8192,
+  "models": [
+    {
+      "pm_pair": "Santos2023",
+      "adaptive_checked": 19,
+      "max_checked_distance_difference_kpc": 0.0058305019739464115,
+      "checked": [
+        {
+          "index_zero_based": 142,
+          "screen_kpc": 190.2719397688818,
+          "baseline": {
+            "minimum_kpc": 190.27021962543466,
+            "lookback_gyr": 10.622237752831301
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1872.5202673790325,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 568.8806119794402,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1940.0091318658533,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 190.2702196255523,
+              "lookback_gyr": 10.622237752833783
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1888.4735076245192,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 205.7181294302457,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            2.5614602262109605,
+            0.6773732163814661,
+            -2.424986243082979,
+            -0.26038222555590157,
+            0.975534044450112,
+            0.5095876454850011,
+            -0.8658046919669133,
+            -0.7936368656559937,
+            1.1134618611577185,
+            -0.9170161013879711,
+            -0.013106747785289006,
+            -0.5533491759646147
+          ],
+          "tucana_north_pm_masyr": -0.040344898198814046,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.107058098800334,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              190.27022107117008,
+              60.138807748767555,
+              292.02280812348096
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  266.77659928800875,
+                  134.39067077919748,
+                  25.141365901490694,
+                  326.74711760863386
+                ],
+                "quadrature_max_change_kms": 5.262623355406504e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.107058098800334
+                ],
+                "total_by_source_kms": [
+                  67.75850298665489,
+                  73.45920433583142,
+                  5.6259263180206265,
+                  114.56102458970312
+                ],
+                "quadrature_max_change_kms": 3.5073492057335898e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 441,
+          "screen_kpc": 286.6871160903832,
+          "baseline": {
+            "minimum_kpc": 286.692747958792,
+            "lookback_gyr": 7.999999999999999
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1332.1845572756367,
+              "lookback_gyr": 11.0
+            },
+            "without_M33": {
+              "minimum_kpc": 534.0726802821638,
+              "lookback_gyr": 8.630399783330793
+            },
+            "M33_only": {
+              "minimum_kpc": 1459.47982386481,
+              "lookback_gyr": 11.0
+            },
+            "all": {
+              "minimum_kpc": 286.69274795883365,
+              "lookback_gyr": 7.999999999999999
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1432.7484703135979,
+              "lookback_gyr": 11.0
+            },
+            "without_M33": {
+              "minimum_kpc": 99.63612109153479,
+              "lookback_gyr": 8.615985944021991
+            }
+          },
+          "gaussian_input": [
+            1.1378722854819991,
+            -0.23441293235882946,
+            -3.4950167449063705,
+            -1.5046000682563911,
+            -1.6887349515641796,
+            0.7051470843266565,
+            0.0708942188349706,
+            0.11931280093659329,
+            0.5059171507028866,
+            0.4442885113944067,
+            1.7888341156089915,
+            -0.7372160130340462
+          ],
+          "tucana_north_pm_masyr": -0.04826312391230714,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 7.760898140387702,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              286.692747958792,
+              78.58064865003251,
+              455.3053019254364
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  7.760898140387702
+                ],
+                "total_by_source_kms": [
+                  498.46566705742066,
+                  120.76381889299968,
+                  57.63831781680574,
+                  589.841293521377
+                ],
+                "quadrature_max_change_kms": 9.865147740129032e-05
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 737,
+          "screen_kpc": 156.13932479567316,
+          "baseline": {
+            "minimum_kpc": 156.1367518653332,
+            "lookback_gyr": 11.0
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1955.8581997549365,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 769.9187142741328,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 2023.9859092431097,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 156.13675186423217,
+              "lookback_gyr": 11.0
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1973.7879177147104,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 591.9612035151813,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            1.424503548457999,
+            -1.1840105761952506,
+            -2.273105945465158,
+            0.4674413406612431,
+            0.2975906305620498,
+            0.17137666160558138,
+            -1.1550046918806292,
+            -1.6210094448097536,
+            0.3385061368690635,
+            -0.6093065383536166,
+            -0.8755697899886443,
+            -0.1880250625050254
+          ],
+          "tucana_north_pm_masyr": -0.039220983996442166,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.647755302950562,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              156.1367518653332,
+              80.43480043654837,
+              484.31010032903123
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  238.95795295173954,
+                  147.40049572030722,
+                  22.45731949305995,
+                  317.3685800734229
+                ],
+                "quadrature_max_change_kms": 9.64377009609052e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.647755302950562
+                ],
+                "total_by_source_kms": [
+                  46.73878739885024,
+                  72.74080250091089,
+                  3.917287837257814,
+                  92.63312015463512
+                ],
+                "quadrature_max_change_kms": 7.065063257982729e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 923,
+          "screen_kpc": 157.70361344794213,
+          "baseline": {
+            "minimum_kpc": 157.70240144355483,
+            "lookback_gyr": 10.218247565732593
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1844.953903250282,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 551.9506273933885,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1916.8406091176016,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 157.70240144364027,
+              "lookback_gyr": 10.218247565737002
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1866.5718607292938,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 131.1628056632892,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            -0.03484763139175924,
+            -0.7563708685982558,
+            -3.0038252498437252,
+            -0.6845579281226918,
+            0.8218335119577164,
+            -0.15866238366539567,
+            0.274979409863718,
+            -0.770442906996807,
+            1.9121620792771608,
+            0.0862402666681507,
+            0.26688359154172353,
+            1.5637200047361217
+          ],
+          "tucana_north_pm_masyr": -0.04462830684884357,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.570555721401549,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              157.70240990195646,
+              280.4934811296569,
+              320.62052092832135
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  329.9388852882034,
+                  121.12254089408368,
+                  31.55730438342607,
+                  414.4177908867313
+                ],
+                "quadrature_max_change_kms": 3.661953572020593e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.570555721401549
+                ],
+                "total_by_source_kms": [
+                  43.32978469240389,
+                  9.763940138150605,
+                  3.6008998969291115,
+                  50.97649485475511
+                ],
+                "quadrature_max_change_kms": 2.0585372695336446e-07
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 1052,
+          "screen_kpc": 308.9065073217928,
+          "baseline": {
+            "minimum_kpc": 308.9047946748746,
+            "lookback_gyr": 8.340998922476123
+          },
+          "passes": false
+        },
+        {
+          "index_zero_based": 1105,
+          "screen_kpc": 274.0016992836984,
+          "baseline": {
+            "minimum_kpc": 274.0010146024641,
+            "lookback_gyr": 11.0
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1965.7772091665547,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 808.3897750570316,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 2031.3656636413882,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 274.00101460236095,
+              "lookback_gyr": 11.0
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1988.412651567002,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 595.4505490812359,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            1.5818889915152576,
+            -0.6041177925475788,
+            -2.2140894176947885,
+            -0.9534665680444739,
+            1.5868428574042892,
+            -0.005516795230960594,
+            -0.8924826977208975,
+            -1.045403819205813,
+            1.6044514035099624,
+            0.9596925285753077,
+            0.7849410439821372,
+            -0.1430153203455012
+          ],
+          "tucana_north_pm_masyr": -0.038784261690941436,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.922753034171434,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              274.0010146024641,
+              174.19016744556174,
+              306.37010344691635
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  244.165675521857,
+                  123.22522783594499,
+                  22.954511308380983,
+                  326.23404183242025
+                ],
+                "quadrature_max_change_kms": 4.0121493242395445e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.922753034171434
+                ],
+                "total_by_source_kms": [
+                  63.314397408454504,
+                  28.65267900962083,
+                  5.331158790311992,
+                  87.66745070408757
+                ],
+                "quadrature_max_change_kms": 5.795610192649292e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 1323,
+          "screen_kpc": 290.8169995614665,
+          "baseline": {
+            "minimum_kpc": 290.81116905949256,
+            "lookback_gyr": 11.0
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 2055.948438187927,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 809.8784102256315,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 2127.585459848729,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 290.81116905949654,
+              "lookback_gyr": 11.0
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 2080.8804772109934,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 649.4922965047343,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            -0.3058759783755061,
+            -0.2968293753456289,
+            -2.4563843806050865,
+            0.6106233931999415,
+            0.393868464923263,
+            0.01805579176541671,
+            0.4434295599863667,
+            -1.5069935598000048,
+            0.4362161358001865,
+            -1.2845265861117197,
+            -0.29271742371131787,
+            1.4573908778516618
+          ],
+          "tucana_north_pm_masyr": -0.04057724441647764,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.955482925074314,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              290.81116905949256,
+              312.40793858199527,
+              518.1835105464978
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  279.6872149656606,
+                  47.82453788992702,
+                  26.2318559217025,
+                  344.61775514360085
+                ],
+                "quadrature_max_change_kms": 4.2639638721198025e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.955482925074314
+                ],
+                "total_by_source_kms": [
+                  55.41169211587542,
+                  14.567342780967635,
+                  4.63123009519536,
+                  70.68401588389418
+                ],
+                "quadrature_max_change_kms": 1.5476758257193524e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 2596,
+          "screen_kpc": 77.22363890684292,
+          "baseline": {
+            "minimum_kpc": 77.2248520412577,
+            "lookback_gyr": 10.397124162604095
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1945.6020072137972,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 331.57622498348326,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 2021.5789090691924,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 77.22485204114818,
+              "lookback_gyr": 10.397124162611748
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1973.0559484753799,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 248.40419732463778,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            -0.06922576645604407,
+            1.089250827899086,
+            -2.5775210610689365,
+            0.09998401631644599,
+            -1.1147307033165679,
+            -0.4674608861973025,
+            -0.35802049105371114,
+            -1.7561248091062704,
+            0.4973508418236165,
+            0.8818620532901315,
+            1.194554969457366,
+            0.23235968872323096
+          ],
+          "tucana_north_pm_masyr": -0.04147365585191013,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.781941733416724,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              77.22486020911572,
+              901.5319208290198,
+              449.3745716246736
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  276.7854693867147,
+                  53.96319619172907,
+                  25.826259225695033,
+                  346.90023443838186
+                ],
+                "quadrature_max_change_kms": 2.8839163583427307e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.781941733416724
+                ],
+                "total_by_source_kms": [
+                  45.22490145435757,
+                  4.610927432568062,
+                  3.9361826322343556,
+                  50.1233027718898
+                ],
+                "quadrature_max_change_kms": 2.274008004121697e-07
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 3220,
+          "screen_kpc": 188.6796218102921,
+          "baseline": {
+            "minimum_kpc": 188.67871548482137,
+            "lookback_gyr": 10.053805753266804
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1863.3263245021587,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 550.0490220350238,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1939.505320939176,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 188.67871548431526,
+              "lookback_gyr": 10.05380575327276
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1885.2573912373584,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 95.39797966880904,
+              "lookback_gyr": 10.909406415514463
+            }
+          },
+          "gaussian_input": [
+            -0.2610599656705652,
+            0.07057296919593689,
+            -2.712743658996506,
+            -1.5441888086578213,
+            -0.5164946697664603,
+            0.6739156929090483,
+            -0.19394359699521757,
+            -1.100627151251975,
+            1.2132793701802091,
+            -0.33809301018136584,
+            -1.2689041867062678,
+            0.09921446916710053
+          ],
+          "tucana_north_pm_masyr": -0.04247430307657414,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.494384912123678,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              188.6787480366109,
+              211.8027089950346,
+              142.36071740130674
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  300.90665015310594,
+                  200.10473295405467,
+                  28.419430724223403,
+                  397.19241873348733
+                ],
+                "quadrature_max_change_kms": 3.0056747732487565e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.494384912123678
+                ],
+                "total_by_source_kms": [
+                  47.6591041663066,
+                  17.541661794593377,
+                  4.191857278713297,
+                  49.66501264836491
+                ],
+                "quadrature_max_change_kms": 2.139565054903869e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 3445,
+          "screen_kpc": 93.97468453581943,
+          "baseline": {
+            "minimum_kpc": 93.97253383131739,
+            "lookback_gyr": 8.876280419805697
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1600.4111262386311,
+              "lookback_gyr": 11.0
+            },
+            "without_M33": {
+              "minimum_kpc": 418.4217938707987,
+              "lookback_gyr": 9.715657931043062
+            },
+            "M33_only": {
+              "minimum_kpc": 1692.8582813868522,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 93.97253383020913,
+              "lookback_gyr": 8.876280419814796
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1639.6644001863315,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 38.50401920299955,
+              "lookback_gyr": 9.500190886761164
+            }
+          },
+          "gaussian_input": [
+            0.22165494062367608,
+            -0.5437139796358692,
+            -3.058649821360087,
+            0.3505266608741503,
+            -0.007602837991671421,
+            -1.7043198393575003,
+            -0.766267531092028,
+            -0.37886424152463033,
+            -0.5975560636957169,
+            -0.13181399750196285,
+            0.9644187366019978,
+            0.061267031198043324
+          ],
+          "tucana_north_pm_masyr": -0.045034008678064646,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 8.27145890187316,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              93.9726583484565,
+              85.5793984502537,
+              283.94547565851855
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  366.9308271405797,
+                  129.44291973037448,
+                  35.52780224157699,
+                  440.6804496872612
+                ],
+                "quadrature_max_change_kms": 3.608089136264425e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  8.27145890187316
+                ],
+                "total_by_source_kms": [
+                  9.41034852158159,
+                  1.8564966670942975,
+                  0.6369695671423357,
+                  10.09868742728633
+                ],
+                "quadrature_max_change_kms": 8.261292094857708e-09
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 4223,
+          "screen_kpc": 83.58404416815084,
+          "baseline": {
+            "minimum_kpc": 83.5847570604698,
+            "lookback_gyr": 10.182859997692402
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1915.7849806105457,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 238.75539780367978,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1997.28977014732,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 83.58475706001383,
+              "lookback_gyr": 10.182859997794198
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1948.123115869297,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 300.8453759183905,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            -1.2006317358309553,
+            -0.1360483663043457,
+            -2.6380438483761703,
+            0.17323130090068445,
+            -2.5041895569120585,
+            -0.12958790482493765,
+            -0.7947295874705619,
+            -2.561913878638273,
+            0.8943733916310809,
+            0.2463796912292248,
+            -1.0393106247577841,
+            1.0391045619026706
+          ],
+          "tucana_north_pm_masyr": -0.04192152447798366,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.51303902725781,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              83.5849557461078,
+              306.67300689322434,
+              163.52765378171372
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  290.70006788201687,
+                  117.82458401978454,
+                  27.423706706667794,
+                  366.8959923747958
+                ],
+                "quadrature_max_change_kms": 1.7333843715050534e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.51303902725781
+                ],
+                "total_by_source_kms": [
+                  28.426451898898545,
+                  18.660686265316798,
+                  2.22553269884193,
+                  37.81792001799101
+                ],
+                "quadrature_max_change_kms": 2.8214559151251706e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 4970,
+          "screen_kpc": 111.61008593810386,
+          "baseline": {
+            "minimum_kpc": 111.60859709187002,
+            "lookback_gyr": 9.829906960369124
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1855.024851524598,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 368.36302502925986,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1931.5142394107363,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 111.60859709139457,
+              "lookback_gyr": 9.829906960320125
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1881.931885322195,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 202.40799372186095,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            0.31567536639563837,
+            0.11379874921467485,
+            -2.7770092135550226,
+            0.8168718342232891,
+            -1.1679308861789042,
+            0.4552596118402921,
+            0.2818143088042206,
+            -1.547696008353668,
+            1.792348603614576,
+            -0.7010972306010342,
+            0.7053728844229795,
+            -0.28703153763532413
+          ],
+          "tucana_north_pm_masyr": -0.04294986818030717,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.208566784754149,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              111.60860677945874,
+              855.859190107726,
+              594.207464569741
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  319.9946395729072,
+                  53.22490219660169,
+                  30.417272806037285,
+                  394.10407574583235
+                ],
+                "quadrature_max_change_kms": 3.752166582415839e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.208566784754149
+                ],
+                "total_by_source_kms": [
+                  43.97066411469246,
+                  1.8568571269465748,
+                  3.3060081275848674,
+                  48.071212480361446
+                ],
+                "quadrature_max_change_kms": 3.588419090760908e-07
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 5839,
+          "screen_kpc": 101.56320299582961,
+          "baseline": {
+            "minimum_kpc": 101.56340766516969,
+            "lookback_gyr": 9.504853330769405
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1712.2496668782856,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 148.74627422903734,
+              "lookback_gyr": 10.762230691797269
+            },
+            "M33_only": {
+              "minimum_kpc": 1796.760912512579,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 101.56340766440734,
+              "lookback_gyr": 9.504853330590652
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1750.9001011803875,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 149.63063296853963,
+              "lookback_gyr": 10.654381052893925
+            }
+          },
+          "gaussian_input": [
+            -3.2807283470294295,
+            -0.982042436902947,
+            -2.853913472192153,
+            -1.4173415666765374,
+            -0.1774374690978904,
+            0.2856616341266949,
+            -1.9363019082941269,
+            -0.9782806803948041,
+            0.03473250925619618,
+            -1.7933109998401426,
+            1.1191830124583215,
+            0.7290568777905427
+          ],
+          "tucana_north_pm_masyr": -0.04351895969422193,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 8.801632555966066,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              101.56343692482731,
+              241.99285161191943,
+              403.61026839775184
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  304.00163705306034,
+                  105.81217869104144,
+                  28.698229603743382,
+                  395.8724118199505
+                ],
+                "quadrature_max_change_kms": 1.7005760582833318e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  8.801632555966066
+                ],
+                "total_by_source_kms": [
+                  13.729268576228595,
+                  9.377984146326304,
+                  0.9437050986928919,
+                  12.739423058763357
+                ],
+                "quadrature_max_change_kms": 1.0029636676733844e-07
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 5934,
+          "screen_kpc": 104.14643909836398,
+          "baseline": {
+            "minimum_kpc": 104.14328651758035,
+            "lookback_gyr": 8.968930536149974
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1644.0969267788435,
+              "lookback_gyr": 11.0
+            },
+            "without_M33": {
+              "minimum_kpc": 306.7125797617563,
+              "lookback_gyr": 9.71132192484799
+            },
+            "M33_only": {
+              "minimum_kpc": 1727.6218511298857,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 104.14328651807466,
+              "lookback_gyr": 8.968930536168891
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1669.9923273959412,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 106.67185947572388,
+              "lookback_gyr": 9.492648938150761
+            }
+          },
+          "gaussian_input": [
+            1.6744954621952735,
+            1.2639443998632767,
+            -3.2976227266006504,
+            0.5878125200016497,
+            -0.3263163399964937,
+            -1.002732742016948,
+            -0.46311975081924006,
+            -0.47240805643849765,
+            -1.0293339097980863,
+            -1.045784815517399,
+            -1.4923224521699674,
+            0.7767510985719723
+          ],
+          "tucana_north_pm_masyr": -0.04680240817684481,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 8.402755157860351,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              104.14357940687225,
+              68.2875301314548,
+              184.9158969630412
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  368.2325420253933,
+                  211.53378462535403,
+                  35.73913719821191,
+                  462.335674531865
+                ],
+                "quadrature_max_change_kms": 2.1889267088681663e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  8.402755157860351
+                ],
+                "total_by_source_kms": [
+                  17.086849347426636,
+                  4.078228343005973,
+                  1.1117026549541973,
+                  20.24089442585009
+                ],
+                "quadrature_max_change_kms": 2.8405189311797585e-08
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 6177,
+          "screen_kpc": 241.52604505262394,
+          "baseline": {
+            "minimum_kpc": 241.5241441155823,
+            "lookback_gyr": 10.153320776116859
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1824.1377716212016,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 587.1495321564405,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1893.1188541052518,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 241.52414411503472,
+              "lookback_gyr": 10.15332077611337
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1842.348116761102,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 145.7083250723576,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            1.3698043308663415,
+            -0.3687615361237069,
+            -2.8439001266381356,
+            0.08083418428212565,
+            1.0367620567555977,
+            1.8828981359921537,
+            0.37838291017611025,
+            -0.5363827868101056,
+            -0.7090606299909519,
+            1.6393478753055986,
+            0.17314272900419195,
+            0.5215775897556526
+          ],
+          "tucana_north_pm_masyr": -0.0434448609371222,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.707707933687608,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              241.5241488616299,
+              66.99100575398118,
+              335.0698394295504
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  331.8014480927989,
+                  140.0273648306699,
+                  32.025565322505855,
+                  407.10626099377134
+                ],
+                "quadrature_max_change_kms": 7.059829655986505e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.707707933687608
+                ],
+                "total_by_source_kms": [
+                  57.35768502316124,
+                  66.26369246099382,
+                  4.90064175404796,
+                  93.01909476908139
+                ],
+                "quadrature_max_change_kms": 2.114428980348748e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 6567,
+          "screen_kpc": 159.77113121601184,
+          "baseline": {
+            "minimum_kpc": 159.76986348082008,
+            "lookback_gyr": 10.93887359205836
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1881.3845473276915,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 487.81562605896676,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1957.7305837701756,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 159.7698634807694,
+              "lookback_gyr": 10.938873592056016
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1906.977574620282,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 372.13444697353816,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            -0.9439723926203839,
+            -0.43572365303595745,
+            -1.996072236593766,
+            -0.06717157368648748,
+            -1.8020960352314916,
+            0.46990405160985166,
+            -2.5568297415283663,
+            -1.4431060628344374,
+            -0.6418334467241935,
+            -0.9766271043863234,
+            -0.22336978104979596,
+            -0.12549438979729996
+          ],
+          "tucana_north_pm_masyr": -0.03717093455079387,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.247973738853064,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              159.76988057367362,
+              130.57431339799675,
+              292.85789583610546
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  239.42285800781784,
+                  155.21234462587532,
+                  22.362450101304365,
+                  314.0186562342705
+                ],
+                "quadrature_max_change_kms": 6.687211137546001e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.247973738853064
+                ],
+                "total_by_source_kms": [
+                  31.689472444793857,
+                  61.36085762000168,
+                  2.67325172964485,
+                  73.91457704879923
+                ],
+                "quadrature_max_change_kms": 4.2265811543984455e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 6869,
+          "screen_kpc": 179.3165965063562,
+          "baseline": {
+            "minimum_kpc": 179.31918266984493,
+            "lookback_gyr": 10.678050334684144
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1887.5772301111954,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 621.1910564079149,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1958.069118577368,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 179.31918267092877,
+              "lookback_gyr": 10.67805033469767
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1911.4374394755614,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 265.7325933504954,
+              "lookback_gyr": 11.0
+            }
+          },
+          "gaussian_input": [
+            0.26914669981872635,
+            -0.17015831209474805,
+            -2.4900307431181705,
+            -0.018387209805018914,
+            1.744933151348508,
+            0.18572807458702556,
+            -0.36078850607864016,
+            -0.6993563199764352,
+            0.6589337461584349,
+            -0.051906019735844744,
+            0.6123186469697737,
+            -2.109123803261936
+          ],
+          "tucana_north_pm_masyr": -0.04082622749907446,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 10.06752646606765,
+            "joint_first_last_sample_gyr": [
+              10.59125,
+              10.7646875
+            ],
+            "old_minimum_kpc": [
+              179.31926185380183,
+              40.14455337289025,
+              199.9124050045569
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  292.44155782706633,
+                  123.95952166593361,
+                  27.56695281439744,
+                  377.2403107682586
+                ],
+                "quadrature_max_change_kms": 4.990594123910341e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  10.06752646606765
+                ],
+                "total_by_source_kms": [
+                  49.84158880346034,
+                  15.301803871742807,
+                  4.1290486007980585,
+                  60.13143512772727
+                ],
+                "quadrature_max_change_kms": 2.7154622728176037e-06
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 6964,
+          "screen_kpc": 123.24444350677936,
+          "baseline": {
+            "minimum_kpc": 123.24387767980241,
+            "lookback_gyr": 9.76248678668324
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1791.0297086886826,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 311.15409045846144,
+              "lookback_gyr": 10.89845938782224
+            },
+            "M33_only": {
+              "minimum_kpc": 1867.510310621976,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 123.2438776807706,
+              "lookback_gyr": 9.762486786687333
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1814.6507623899784,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 78.94425625352207,
+              "lookback_gyr": 10.427691540612424
+            }
+          },
+          "gaussian_input": [
+            -0.22716085380973097,
+            0.3452325858649334,
+            -2.6005367297862914,
+            0.9261743720228993,
+            0.7645589896709262,
+            -1.0364560202656943,
+            -1.5509595247548167,
+            -0.6086034808505822,
+            -1.2322271521193504,
+            -0.42097396983856,
+            -0.09935107753101624,
+            -1.854587484966249
+          ],
+          "tucana_north_pm_masyr": -0.04164397180041855,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 9.128040236323443,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              123.24387784458261,
+              89.33690323499908,
+              139.3188544220233
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  317.3906084748045,
+                  206.7512929893382,
+                  29.90678969803668,
+                  421.52487368280583
+                ],
+                "quadrature_max_change_kms": 2.4435812349565822e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  9.128040236323443
+                ],
+                "total_by_source_kms": [
+                  25.62817498567569,
+                  12.327650609099809,
+                  1.8897946762946634,
+                  36.489273443835245
+                ],
+                "quadrature_max_change_kms": 2.5052068330921884e-07
+              }
+            ]
+          }
+        },
+        {
+          "index_zero_based": 7269,
+          "screen_kpc": 40.829844542405475,
+          "baseline": {
+            "minimum_kpc": 40.8310163752586,
+            "lookback_gyr": 9.37321402647798
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1789.8403176671768,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 138.1505740107779,
+              "lookback_gyr": 11.0
+            },
+            "M33_only": {
+              "minimum_kpc": 1867.6216471080493,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 40.83101637488257,
+              "lookback_gyr": 9.37321402648203
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1816.3557970075694,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 205.6114782177768,
+              "lookback_gyr": 10.81873350410653
+            }
+          },
+          "gaussian_input": [
+            0.062618303659057,
+            -0.8143342309419735,
+            -3.1057399742045244,
+            2.1071024241839647,
+            0.25529369580033584,
+            -0.030869889066283802,
+            -0.2016016928140792,
+            -1.3832945528895397,
+            1.4536693236719684,
+            1.3930500069585783,
+            -0.641062690011981,
+            -1.2752953028243401
+          ],
+          "tucana_north_pm_masyr": -0.04538247580911348,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 8.758639093111775,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              40.83126491947878,
+              82.31174762130792,
+              148.76665276342032
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  8.0
+                ],
+                "total_by_source_kms": [
+                  368.94416734619585,
+                  179.16704900599868,
+                  35.37349481138773,
+                  460.2779667880226
+                ],
+                "quadrature_max_change_kms": 7.252522948419937e-05
+              },
+              {
+                "interval_gyr": [
+                  8.0,
+                  8.758639093111775
+                ],
+                "total_by_source_kms": [
+                  19.690167475782438,
+                  26.318565436225988,
+                  1.384091891519576,
+                  37.39149901747955
+                ],
+                "quadrature_max_change_kms": 7.815991409643175e-07
+              }
+            ]
+          }
+        }
+      ],
+      "smallest_screened_kpc": 40.829844542405475,
+      "score": {
+        "candidates": 18,
+        "mw_removal_loses_both": 18,
+        "m33_matrix_fixed_live_retained": [
+          [
+            4,
+            11
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "m33_only_passes": 0,
+        "mw_forecast": true,
+        "m33_reversal_forecast": true
+      }
+    },
+    {
+      "pm_pair": "supergiants2025",
+      "adaptive_checked": 1,
+      "max_checked_distance_difference_kpc": 0.0058570477109043395,
+      "checked": [
+        {
+          "index_zero_based": 6592,
+          "screen_kpc": 100.534368472012,
+          "baseline": {
+            "minimum_kpc": 100.54022551972291,
+            "lookback_gyr": 7.999999999999999
+          },
+          "passes": true,
+          "fixed": {
+            "without_MW": {
+              "minimum_kpc": 1550.2109753088987,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 244.95506626221328,
+              "lookback_gyr": 9.028361845645815
+            },
+            "M33_only": {
+              "minimum_kpc": 1623.2953952590512,
+              "lookback_gyr": 7.999999999999999
+            },
+            "all": {
+              "minimum_kpc": 100.54022552005874,
+              "lookback_gyr": 7.999999999999999
+            }
+          },
+          "live": {
+            "without_MW": {
+              "minimum_kpc": 1579.064157046638,
+              "lookback_gyr": 7.999999999999999
+            },
+            "without_M33": {
+              "minimum_kpc": 80.60383259956761,
+              "lookback_gyr": 8.375965170935874
+            }
+          },
+          "gaussian_input": [
+            -1.2737564015848748,
+            0.22752554953357762,
+            -4.344276164028866,
+            -1.0685252856132506,
+            1.3954729377895732,
+            -0.5234979648346365,
+            1.5719455737615375,
+            -0.8413499260617135,
+            0.24098749755196608,
+            1.140944258081273,
+            -0.33346412314917984,
+            0.6584291909876488
+          ],
+          "tucana_north_pm_masyr": -0.054547643613813604,
+          "original_orbit_forces": {
+            "first_m31_300_lookback_gyr": 7.196198761141601,
+            "joint_first_last_sample_gyr": null,
+            "old_minimum_kpc": [
+              100.54022551972291,
+              89.08025135034553,
+              303.1540440341343
+            ],
+            "source_order": [
+              "MW",
+              "M33",
+              "LMC",
+              "vector_sum"
+            ],
+            "budgets_before_first_hit": [
+              {
+                "interval_gyr": [
+                  0.0,
+                  7.196198761141601
+                ],
+                "total_by_source_kms": [
+                  674.6459007717868,
+                  126.13718613840715,
+                  57.95927183967042,
+                  776.4325423292188
+                ],
+                "quadrature_max_change_kms": 2.945356129657739e-05
+              }
+            ]
+          }
+        }
+      ],
+      "smallest_screened_kpc": 100.534368472012,
+      "score": {
+        "candidates": 1,
+        "mw_removal_loses_both": 1,
+        "m33_matrix_fixed_live_retained": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "m33_only_passes": 0,
+        "mw_forecast": null,
+        "m33_reversal_forecast": null
+      }
+    }
+  ]
+}

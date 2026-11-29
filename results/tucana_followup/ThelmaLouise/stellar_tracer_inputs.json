@@ -1,0 +1,28 @@
+{
+  "source": "https://users.flatironinstitute.org/~mgrudic/fire2_public_release/core/m12_elvis_ThelmaLouise_res4000",
+  "sha256": {
+    "cohort_600.npz": "2be239afe65c7c96cab6072d24af71ec053d32a8dafaa250a954fc63335dfdc2",
+    "cohort_568.npz": "17c47340704842adfc295d7464fbf166bcff88e45fc46732070980d122d869fe",
+    "cohort_546.npz": "283c3e0d9b5e92e36926b6bf5b01a3312087696b0c9c2549f322809831a3e74d",
+    "cohort_525.npz": "6ba2d75e51d692c4871b443a9c2a8601bfd7b60c9f28048373f4a7b7c85924f0",
+    "cohort_503.npz": "1c1e8e0b9a5d099772803260ab46bc8c35cf050ca0a33d7e9a340ed19caa0d83",
+    "cohort_483.npz": "db31aa033e53e313371df7460d8a148f6397f4a66f336cb70802eb0ef96bc28a",
+    "cohort_462.npz": "83f93c481f3ec78077e1311b761d5f23a42d867386d0b7f4f64f36c724fce6c4",
+    "cohort_442.npz": "a0a5c1dba33927e58c1dbc3b596ecf11fe3824f8ad6dc8f62b170b6561c78bc9",
+    "cohort_422.npz": "ad6c00aceeb14e9ee579604b7f67a22ed22ebc3d2ee745a032892d8c44c88839",
+    "cohort_402.npz": "a5ab4e952b0220a322a84e22e44a4d2c93f03f621ae9eac8f01fca3b7df0e01b",
+    "cohort_383.npz": "2aa777383c7ac95c01987849d6dcfef3dfea560cbcd0357cebb2f4c01830bc5c",
+    "cohort_363.npz": "0c1eb17f1b9d0d6b821d3d358164329446da6a42f6e35f50cbff094c08c94c5b",
+    "cohort_344.npz": "df5429d5db11d58b5c49057ffa0cce96d66da4d14d8571f47e5506bbe92b37b8",
+    "cohort_325.npz": "51457a20fba58dcd63bd852a5a86ce63be756183bda34b8181251c818c5a7edf",
+    "cohort_306.npz": "8ba5db6fc2332cbb0f44fe23b05f5c79fb152b2659f572a0d569cd93d10a2c8a",
+    "cohort_287.npz": "c08173bebd6afc77bb9f376909c17066237a4bdb787c2507c8c5dce9fd223d57",
+    "cohort_267.npz": "1b5ac2385795cbd0e763e5d0505762f80f75f8c10711630c88201b6be215dd06",
+    "cohort_248.npz": "3fdf5dc2f050fb7bd5b96157476b8660659f068f7bf057de48ce15d04b47de61",
+    "cohort_228.npz": "82e3c336c2bbaa4c6e3d5496420e1e16ab3375c1e4316c5969ec6a84be036d09",
+    "cohort_208.npz": "611201fcf8d1c9dc015bb1f39912980693b4a5f0e9f9876214b88c70f43332dc",
+    "cohort_187.npz": "274e25cb48e3efa6377b779443765ac6d866c170ec1b02696e6c0701178e1eba",
+    "cohort_166.npz": "a83b585518c5f46718ccae1a115e87e3d0a6c6848dcbff5b2ee1c7a95da8ceb2",
+    "cohort_144.npz": "45fbe7daebc0712104dfad5e5a957dea3355d90de300b310b614f41872926839"
+  }
+}

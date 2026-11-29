@@ -53,8 +53,8 @@ def inverse_a_rate(a):
     return 1/(H*(OM*a**3+(1-OM)*a**6).sqrt())
 
 
-def times(steps):
-    da=(1-END)/steps
+def times(steps, end=END):
+    da=(1-end)/steps
     for i in range(steps):
         a=1-i*da;l=a-da
         # Monotone integrand in the exact relation dLambda/(-da).
@@ -83,9 +83,9 @@ def lower_norm(x,y):
     return np.maximum(0,down(np.sqrt(np.maximum(0,down(down(x*x)+down(y*y))))))
 
 
-def gupper(radius):
+def gupper(radius, table=GUP):
     index=np.floor(np.minimum(5000,np.maximum(300,radius))*SPACING).astype(int)-300*SPACING
-    return GUP[index]
+    return table[index]
 
 
 def force(z,other,rmin,g):
@@ -96,12 +96,13 @@ def force(z,other,rmin,g):
     return (-up(g*ratio(z[1])),up(g*ratio(-z[0])))
 
 
-def preliminary(floor=127.,geometry_bounds=None,budget_ceiling=160):
+def preliminary(floor=127.,geometry_bounds=None,budget_ceiling=160,*,table=GUP,transverse_limit=4000.):
     x0,y0,b0=(X,Y,B) if geometry_bounds is None else geometry_bounds
     # There can be no entry at a>=.93 with J<=160. Until first sphere
     # contact g<=g(300), and the helpful impulse can be shifted to today.
     lmax=A(".07")*inverse_a_rate(A(".93"))
-    early=A(".93")*(x0-gravity(A(300))*lmax**2/2)
+    acceleration_cap=A(float(table[0]))
+    early=A(".93")*(x0-acceleration_cap*lmax**2/2)
     assert b0+H*x0>budget_ceiling and early>300
     # If there is a hit at a<=.93 then Lambda >= .07/H. The recentered
     # transverse momentum cannot put the finite initial displacement on target
@@ -109,40 +110,40 @@ def preliminary(floor=127.,geometry_bounds=None,budget_ceiling=160):
     lower_lambda=A(".07")/H
     lookback=lambda a:2/(3*H*(1-OM).sqrt())*(((1-OM)/OM).sqrt().asinh()-(((1-OM)/OM).sqrt()*a**(A(3)/2)).asinh())
     duration=lookback(END)
-    tail=(y0+300/END)/lower_lambda+H*y0+budget_ceiling/2+duration*gravity(A(300))
-    assert tail<4000 and duration*A(".97779222168")>11
+    tail=(y0+300/END)/lower_lambda+H*y0+budget_ceiling/2+duration*acceleration_cap
+    assert tail<transverse_limit and duration*A(".97779222168")>11
     # Independently enclose the old scalar premise on the same force table.
     # A path with <=127 helpful projected impulse stays outside the x-plane.
     x=lo(x0);p=lo(b0+H*x0-floor);xmin=math.inf
     for al,au,a3,dl,du,dl2,du2 in times(3000):
-        tube=coarse_tube((x,x),(p,p),up(GUP[0]*a3),du,al,au)
+        tube=coarse_tube((x,x),(p,p),up(table[0]*a3),du,al,au)
         rx=float(tube[0]);xmin=min(xmin,rx)
         if rx<=300:raise ArithmeticError("Scalar premise unresolved")
-        f=-up(gupper(rx)*a3)
+        f=-up(gupper(rx,table)*a3)
         x=advance(advance((x,x),(p,p),dl,du),(f,f),dl2,du2)[0]
         p=advance((p,p),(f,f),dl,du)[0]
     return dict(extended_horizon_gyr_lower=float(lo(duration*A(".97779222168"))),early_x_kpc_lower=float(lo(early)),
                 recentered_abs_transverse_limit_kms=float(hi(tail)),scalar_floor_for_helpful_kms=floor,scalar_tube_lower_kpc=xmin)
 
 
-def classify(cells,J,steps,floor=127.,geometry_bounds=None):
+def classify(cells,J,steps,floor=127.,geometry_bounds=None,*,table=GUP,time_cells=times,initial_hubble=H):
     x0,y0,b0=(X,Y,B) if geometry_bounds is None else geometry_bounds
     jlo,jhi,wlo,whi=cells.T
     jy=up(np.sqrt(np.maximum(0,up(up(J*J)-down(jlo*jlo)))))
     x=(np.full(len(cells),lo(x0)),np.full(len(cells),hi(x0)))
     y=(np.full(len(cells),lo(y0)),np.full(len(cells),hi(y0)))
-    px=(down(lo(b0+H*x0)-jhi),up(hi(b0+H*x0)+up(jhi-floor)))
-    py=(down(down(wlo+lo(H*y0))-up(.5*jy)),up(up(whi+hi(H*y0))+up(.5*jy)))
+    px=(down(lo(b0+initial_hubble*x0)-jhi),up(hi(b0+initial_hubble*x0)+up(jhi-floor)))
+    py=(down(down(wlo+lo(initial_hubble*y0))-up(.5*jy)),up(up(whi+hi(initial_hubble*y0))+up(.5*jy)))
     nearest=np.full(len(cells),np.inf)
-    for al,au,a3,dl,du,dl2,du2 in times(steps):
-        c=up(GUP[0]*a3)
+    for al,au,a3,dl,du,dl2,du2 in time_cells(steps):
+        c=up(table[0]*a3)
         tx=coarse_tube(x,px,c,du,al,au);ty=coarse_tube(y,py,c,du,al,au)
         xm,ym=minabs(tx),minabs(ty)
         r=lower_norm(xm,ym)
         nearest=np.minimum(nearest,r)
         # Once a cell touches the aperture it stays unresolved at this level.
         # The force cap remains conditional on no previous encounter.
-        rmin=np.maximum(300,r);g=up(gupper(rmin)*a3)
+        rmin=np.maximum(300,r);g=up(gupper(rmin,table)*a3)
         fx=force(tx,ym,rmin,g);fy=force(ty,xm,rmin,g)
         x=advance(advance(x,px,dl,du),fx,dl2,du2);px=advance(px,fx,dl,du)
         y=advance(advance(y,py,dl,du),fy,dl2,du2);py=advance(py,fy,dl,du)
@@ -159,12 +160,12 @@ def divide(cells,nj,nw):
     return np.array(parts)
 
 
-def run(J,levels,floor=127.,geometry_bounds=None):
-    cells=np.array([[floor,float(J),-4000.,4000.]])
+def run(J,levels,floor=127.,geometry_bounds=None,*,table=GUP,transverse_limit=4000.,time_cells=times,initial_hubble=H):
+    cells=np.array([[floor,float(J),-transverse_limit,transverse_limit]])
     result=[]
     for n,j,w in levels:
         cells=divide(cells,j,w)
-        cells,row=classify(cells,float(J),n,floor,geometry_bounds)
+        cells,row=classify(cells,float(J),n,floor,geometry_bounds,table=table,time_cells=time_cells,initial_hubble=initial_hubble)
         result.append(row)
         print(J,row,flush=True)
         if not len(cells):break

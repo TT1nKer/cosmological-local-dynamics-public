@@ -1,0 +1,508 @@
+{
+  "protocol": "cb7f0f6",
+  "epochs": 23,
+  "intervals": [
+    {
+      "snapshots": [
+        600,
+        568
+      ],
+      "interval_gyr": [
+        0.0,
+        0.50993539
+      ],
+      "members": [
+        482,
+        482
+      ],
+      "shared": 460,
+      "eligible": true,
+      "star_physical_kms": 15.237643487245563,
+      "halo_physical_kms": 15.478658601381738,
+      "star_canonical_kms": 16.65918266024594,
+      "halo_canonical_kms": 16.89125016096409,
+      "particle_estimate_kms": 9.900080474586309,
+      "same_star_difference_kms": -0.24101511413617516
+    },
+    {
+      "snapshots": [
+        568,
+        546
+      ],
+      "interval_gyr": [
+        0.50993539,
+        1.008098666
+      ],
+      "members": [
+        482,
+        493
+      ],
+      "shared": 469,
+      "eligible": true,
+      "star_physical_kms": 11.360212968244547,
+      "halo_physical_kms": 11.924025631289027,
+      "star_canonical_kms": 12.423482052348023,
+      "halo_canonical_kms": 12.947846728910434,
+      "particle_estimate_kms": 9.946620961569305,
+      "same_star_difference_kms": -0.5638126630444802
+    },
+    {
+      "snapshots": [
+        546,
+        525
+      ],
+      "interval_gyr": [
+        1.008098666,
+        1.493041353
+      ],
+      "members": [
+        493,
+        481
+      ],
+      "shared": 467,
+      "eligible": true,
+      "star_physical_kms": 13.247303043255346,
+      "halo_physical_kms": 14.300251973863887,
+      "star_canonical_kms": 13.702185794092065,
+      "halo_canonical_kms": 14.635034110481044,
+      "particle_estimate_kms": 16.382581240095476,
+      "same_star_difference_kms": -1.0529489306085402
+    },
+    {
+      "snapshots": [
+        525,
+        503
+      ],
+      "interval_gyr": [
+        1.493041353,
+        2.010802698
+      ],
+      "members": [
+        481,
+        491
+      ],
+      "shared": 463,
+      "eligible": true,
+      "star_physical_kms": 7.040424979123601,
+      "halo_physical_kms": 5.545349971155197,
+      "star_canonical_kms": 7.822701288798556,
+      "halo_canonical_kms": 6.491034582601586,
+      "particle_estimate_kms": 17.494721936673056,
+      "same_star_difference_kms": 1.4950750079684036
+    },
+    {
+      "snapshots": [
+        503,
+        483
+      ],
+      "interval_gyr": [
+        2.010802698,
+        2.489907568
+      ],
+      "members": [
+        491,
+        494
+      ],
+      "shared": 475,
+      "eligible": true,
+      "star_physical_kms": -2.7730596504280096,
+      "halo_physical_kms": -2.792342442261635,
+      "star_canonical_kms": -0.9845388383574644,
+      "halo_canonical_kms": -0.9936371878873729,
+      "particle_estimate_kms": 8.161507738399033,
+      "same_star_difference_kms": 0.019282791833625357
+    },
+    {
+      "snapshots": [
+        483,
+        462
+      ],
+      "interval_gyr": [
+        2.489907568,
+        3.001261872
+      ],
+      "members": [
+        494,
+        484
+      ],
+      "shared": 470,
+      "eligible": true,
+      "star_physical_kms": 7.535580202244442,
+      "halo_physical_kms": 8.236034483596622,
+      "star_canonical_kms": 7.272896646017137,
+      "halo_canonical_kms": 7.831773324832156,
+      "particle_estimate_kms": 6.315309386673977,
+      "same_star_difference_kms": -0.7004542813521804
+    },
+    {
+      "snapshots": [
+        462,
+        442
+      ],
+      "interval_gyr": [
+        3.001261872,
+        3.495742466
+      ],
+      "members": [
+        484,
+        471
+      ],
+      "shared": 455,
+      "eligible": true,
+      "star_physical_kms": 8.141298018437624,
+      "halo_physical_kms": 7.67756856096187,
+      "star_canonical_kms": 7.523755638722426,
+      "halo_canonical_kms": 7.1471587815724575,
+      "particle_estimate_kms": 8.515285582170442,
+      "same_star_difference_kms": 0.463729457475754
+    },
+    {
+      "snapshots": [
+        442,
+        422
+      ],
+      "interval_gyr": [
+        3.495742466,
+        3.996983992
+      ],
+      "members": [
+        471,
+        474
+      ],
+      "shared": 448,
+      "eligible": true,
+      "star_physical_kms": 7.883946133061412,
+      "halo_physical_kms": 7.651369151775064,
+      "star_canonical_kms": 6.972798456691125,
+      "halo_canonical_kms": 6.804213778041529,
+      "particle_estimate_kms": 10.45722848319503,
+      "same_star_difference_kms": 0.23257698128634718
+    },
+    {
+      "snapshots": [
+        422,
+        402
+      ],
+      "interval_gyr": [
+        3.996983992,
+        4.504320762
+      ],
+      "members": [
+        474,
+        481
+      ],
+      "shared": 459,
+      "eligible": true,
+      "star_physical_kms": 1.827205183020846,
+      "halo_physical_kms": 2.9229664831829254,
+      "star_canonical_kms": 2.3076426130861125,
+      "halo_canonical_kms": 3.0780158182687813,
+      "particle_estimate_kms": 11.234783417288059,
+      "same_star_difference_kms": -1.0957613001620794
+    },
+    {
+      "snapshots": [
+        402,
+        383
+      ],
+      "interval_gyr": [
+        4.504320762,
+        4.991197269
+      ],
+      "members": [
+        481,
+        455
+      ],
+      "shared": 443,
+      "eligible": true,
+      "star_physical_kms": 8.420194021082088,
+      "halo_physical_kms": 7.76986162109192,
+      "star_canonical_kms": 6.481076638818583,
+      "halo_canonical_kms": 6.0217823740591,
+      "particle_estimate_kms": 11.291991957403711,
+      "same_star_difference_kms": 0.6503323999901678
+    },
+    {
+      "snapshots": [
+        383,
+        363
+      ],
+      "interval_gyr": [
+        4.991197269,
+        5.507928307
+      ],
+      "members": [
+        455,
+        458
+      ],
+      "shared": 438,
+      "eligible": true,
+      "star_physical_kms": 11.328149807801177,
+      "halo_physical_kms": 12.017605710274594,
+      "star_canonical_kms": 8.075727084685315,
+      "halo_canonical_kms": 8.51495649223314,
+      "particle_estimate_kms": 19.907957024722595,
+      "same_star_difference_kms": -0.6894559024734175
+    },
+    {
+      "snapshots": [
+        363,
+        344
+      ],
+      "interval_gyr": [
+        5.507928307,
+        6.001815268
+      ],
+      "members": [
+        458,
+        467
+      ],
+      "shared": 433,
+      "eligible": true,
+      "star_physical_kms": 17.373165382902567,
+      "halo_physical_kms": 17.15454886951041,
+      "star_canonical_kms": 11.179943461328905,
+      "halo_canonical_kms": 11.017771898185678,
+      "particle_estimate_kms": 19.467317737973385,
+      "same_star_difference_kms": 0.21861651339215626
+    },
+    {
+      "snapshots": [
+        344,
+        325
+      ],
+      "interval_gyr": [
+        6.001815268,
+        6.497463909
+      ],
+      "members": [
+        467,
+        475
+      ],
+      "shared": 449,
+      "eligible": true,
+      "star_physical_kms": 9.833165318665943,
+      "halo_physical_kms": 8.97661037332676,
+      "star_canonical_kms": 5.949440414858729,
+      "halo_canonical_kms": 5.434372689486089,
+      "particle_estimate_kms": 12.098040027504206,
+      "same_star_difference_kms": 0.8565549453391821
+    },
+    {
+      "snapshots": [
+        325,
+        306
+      ],
+      "interval_gyr": [
+        6.497463909,
+        6.993586651
+      ],
+      "members": [
+        475,
+        463
+      ],
+      "shared": 452,
+      "eligible": true,
+      "star_physical_kms": -4.229915647147569,
+      "halo_physical_kms": -3.9159309037904393,
+      "star_canonical_kms": -2.473814786169177,
+      "halo_canonical_kms": -2.29197617020057,
+      "particle_estimate_kms": 18.19176350846511,
+      "same_star_difference_kms": -0.3139847433571301
+    },
+    {
+      "snapshots": [
+        306,
+        287
+      ],
+      "interval_gyr": [
+        6.993586651,
+        7.48873891
+      ],
+      "members": [
+        463,
+        444
+      ],
+      "shared": 431,
+      "eligible": true,
+      "star_physical_kms": 13.5509542174486,
+      "halo_physical_kms": 12.522541484133015,
+      "star_canonical_kms": 6.866218326500553,
+      "halo_canonical_kms": 6.343595975136978,
+      "particle_estimate_kms": 22.637757098713955,
+      "same_star_difference_kms": 1.0284127333155855
+    },
+    {
+      "snapshots": [
+        287,
+        267
+      ],
+      "interval_gyr": [
+        7.48873891,
+        8.006341492
+      ],
+      "members": [
+        444,
+        419
+      ],
+      "shared": 400,
+      "eligible": true,
+      "star_physical_kms": 24.152723192821664,
+      "halo_physical_kms": 25.70400314146825,
+      "star_canonical_kms": 11.35539368087899,
+      "halo_canonical_kms": 12.136266325454727,
+      "particle_estimate_kms": 23.439595102077885,
+      "same_star_difference_kms": -1.5512799486465845
+    },
+    {
+      "snapshots": [
+        267,
+        248
+      ],
+      "interval_gyr": [
+        8.006341492,
+        8.492850539
+      ],
+      "members": [
+        419,
+        401
+      ],
+      "shared": 384,
+      "eligible": true,
+      "star_physical_kms": 9.937097283491028,
+      "halo_physical_kms": 9.536022283243511,
+      "star_canonical_kms": 4.361367782599454,
+      "halo_canonical_kms": 4.1529341000519935,
+      "particle_estimate_kms": 28.275089225502356,
+      "same_star_difference_kms": 0.4010750002475163
+    },
+    {
+      "snapshots": [
+        248,
+        228
+      ],
+      "interval_gyr": [
+        8.492850539,
+        8.998246786
+      ],
+      "members": [
+        401,
+        375
+      ],
+      "shared": 356,
+      "eligible": true,
+      "star_physical_kms": 22.57738714382241,
+      "halo_physical_kms": 22.492034940005297,
+      "star_canonical_kms": 8.367364935152644,
+      "halo_canonical_kms": 8.318635579336156,
+      "particle_estimate_kms": 17.848394491301683,
+      "same_star_difference_kms": 0.08535220381711284
+    },
+    {
+      "snapshots": [
+        228,
+        208
+      ],
+      "interval_gyr": [
+        8.998246786,
+        9.494511357
+      ],
+      "members": [
+        375,
+        388
+      ],
+      "shared": 355,
+      "eligible": true,
+      "star_physical_kms": -9.852426968594553,
+      "halo_physical_kms": -9.399574248308085,
+      "star_canonical_kms": -5.158002324002158,
+      "halo_canonical_kms": -5.004706109593986,
+      "particle_estimate_kms": 20.22828204818119,
+      "same_star_difference_kms": -0.4528527202864687
+    },
+    {
+      "snapshots": [
+        208,
+        187
+      ],
+      "interval_gyr": [
+        9.494511357,
+        10.003151241
+      ],
+      "members": [
+        388,
+        319
+      ],
+      "shared": 315,
+      "eligible": true,
+      "star_physical_kms": -3.5876334211872227,
+      "halo_physical_kms": -3.1773642721795596,
+      "star_canonical_kms": -3.400768343049377,
+      "halo_canonical_kms": -3.2665828010674005,
+      "particle_estimate_kms": 20.86360089213987,
+      "same_star_difference_kms": -0.4102691490076631
+    },
+    {
+      "snapshots": [
+        187,
+        166
+      ],
+      "interval_gyr": [
+        10.003151241,
+        10.497557323
+      ],
+      "members": [
+        319,
+        316
+      ],
+      "shared": 224,
+      "eligible": true,
+      "star_physical_kms": 64.64524704508928,
+      "halo_physical_kms": 60.859439435334366,
+      "star_canonical_kms": 19.95496938755094,
+      "halo_canonical_kms": 18.670078743700206,
+      "particle_estimate_kms": 36.87288232718234,
+      "same_star_difference_kms": 3.7858076097549116
+    },
+    {
+      "snapshots": [
+        166,
+        144
+      ],
+      "interval_gyr": [
+        10.497557323,
+        10.998792337
+      ],
+      "members": [
+        316,
+        155
+      ],
+      "shared": 153,
+      "eligible": true,
+      "star_physical_kms": 41.97655891299337,
+      "halo_physical_kms": 34.0147869413787,
+      "star_canonical_kms": 10.011665467825601,
+      "halo_canonical_kms": 7.724025040993304,
+      "particle_estimate_kms": 64.83912760949752,
+      "same_star_difference_kms": 7.961771971614667
+    }
+  ],
+  "unique_tracked_stars": 542,
+  "eligible_intervals": 22,
+  "duration_gyr": 10.998792337,
+  "full_coverage": true,
+  "star_physical_change_kms": 275.62522065339414,
+  "halo_physical_change_kms": 265.49846779043344,
+  "star_canonical_change_kms": 155.27068803862292,
+  "halo_canonical_change_kms": 152.6038442355601,
+  "particle_sum_on_same_intervals_kms": 414.36991827131646,
+  "matched_minus_halo_kms": 10.1267528629607,
+  "bootstrap_multiplier_draws": 4000,
+  "finite_star_central_95_kms": [
+    7.557882790872299,
+    12.797914114153764
+  ],
+  "matched_minus_halo_canonical_kms": 2.666843803062818,
+  "forecast_18_of_22": true,
+  "forecast_difference_below_40": true
+}
