@@ -1,0 +1,266 @@
+{
+  "outward_radial_constraint": {
+    "full_params": [
+      -0.9518734237723885,
+      -3.2392106567813723,
+      -2.331818858907082,
+      -0.009524205343029342,
+      0.006961316405547056,
+      0.002880541743158081,
+      3.4895388878392833e-15,
+      -0.08540420443522684
+    ],
+    "through_2025_params": [
+      -0.9518600319576702,
+      -3.2391867655359357,
+      -2.3318013645435873,
+      -0.009524219609525337,
+      0.006961160113363317,
+      0.0028804375814948592,
+      1.7542713764934034e-15,
+      0.8734282583165781
+    ],
+    "held_2026": {
+      "observations": 219,
+      "station_nights": 70,
+      "stations": 22,
+      "median_arcsec": 0.8811110586337876,
+      "p90_arcsec": 2.3357257273086587,
+      "rms_arcsec": 1.4697237569822674,
+      "median_east_north_arcsec": [
+        0.735964537115531,
+        -0.3796373667865989
+      ]
+    },
+    "all_data_score": {
+      "observations": 1302,
+      "station_nights": 386,
+      "stations": 76,
+      "median_arcsec": 0.38936048320667405,
+      "p90_arcsec": 1.2082003558119365,
+      "rms_arcsec": 0.800290341210895,
+      "median_east_north_arcsec": [
+        -0.0023287686483306454,
+        0.059101778320649466
+      ]
+    },
+    "flyby": {
+      "utc": "2022-01-24T03:31:16",
+      "t_tdb_days": -900.8524786800523,
+      "planet_distance_au": 0.0027873413860089813,
+      "planet_distance_km": 416980.33626093034,
+      "saturn_relative_speed_km_s": 24.28989002305933,
+      "pre_2020_state": [
+        11.006898054744065,
+        -5.209963455323851,
+        -0.3112033792206971,
+        -0.004521406311201291,
+        -0.0019252789042289468,
+        -0.0035575474160909567
+      ],
+      "pre_2020_heliocentric": {
+        "eccentricity": 0.6807077403839666,
+        "inclination_deg": 155.16172819593143,
+        "q_au": 7.9808081438975345
+      },
+      "pre_2020_barycentric_energy_km2_s2": -17.75163222452667
+    },
+    "outbound": [
+      {
+        "r_au": 50,
+        "energy_km2_s2": 4.042118954190556,
+        "v_excess_km_s": 2.843279428473591
+      },
+      {
+        "r_au": 80,
+        "energy_km2_s2": 4.041684371280103,
+        "v_excess_km_s": 2.8431265787087647
+      },
+      {
+        "r_au": 100,
+        "energy_km2_s2": 4.0416959403410475,
+        "v_excess_km_s": 2.84313064783912
+      },
+      {
+        "r_au": 120,
+        "energy_km2_s2": 4.041689725358727,
+        "v_excess_km_s": 2.843128461873901
+      }
+    ],
+    "counterfactual": {
+      "at": "2035-01-01 TDB",
+      "full_barycentric_energy_km2_s2": 4.041639642254403,
+      "roundtrip_2024_position_km": 0.0020897845926946498,
+      "no_saturn_barycentric_energy_km2_s2": -17.72762115557357,
+      "no_saturn_energy_removing_its_monopole_too": -17.712786478402492,
+      "no_saturn_r_au": 17.096236198471466
+    }
+  },
+  "antisolar_photocentre": {
+    "full_params": [
+      -0.9518579574125653,
+      -3.2391746960601977,
+      -2.3317915882573157,
+      -0.00952421598665174,
+      0.006961164332352501,
+      0.002880435677713725,
+      4.011601495332543
+    ],
+    "through_2025_params": [
+      -0.9518576437622643,
+      -3.239173299712266,
+      -2.331791820489006,
+      -0.009524213458659616,
+      0.006961158568415451,
+      0.0028804378486995013,
+      4.177131903012235
+    ],
+    "held_2026": {
+      "observations": 219,
+      "station_nights": 70,
+      "stations": 22,
+      "median_arcsec": 0.453178283767121,
+      "p90_arcsec": 1.2762754594133061,
+      "rms_arcsec": 0.8318377216535872,
+      "median_east_north_arcsec": [
+        0.14728170911755678,
+        0.2044095174788318
+      ]
+    },
+    "all_data_score": {
+      "observations": 1302,
+      "station_nights": 386,
+      "stations": 76,
+      "median_arcsec": 0.36605531180993367,
+      "p90_arcsec": 1.1374573910474863,
+      "rms_arcsec": 0.77415085819685,
+      "median_east_north_arcsec": [
+        -0.02062358351531845,
+        0.05256343428018657
+      ]
+    },
+    "flyby": {
+      "utc": "2022-01-24T03:43:18",
+      "t_tdb_days": -900.8441240570039,
+      "planet_distance_au": 0.002484729985616789,
+      "planet_distance_km": 371710.3151127132,
+      "saturn_relative_speed_km_s": 24.741563494947428,
+      "pre_2020_state": [
+        10.817830006997786,
+        -5.103419449353874,
+        -0.05452237356462947,
+        -0.004250024556110375,
+        -0.0020776945426665655,
+        -0.0038876600050629295
+      ],
+      "pre_2020_heliocentric": {
+        "eccentricity": 0.6574939918228782,
+        "inclination_deg": 153.1549963611272,
+        "q_au": 8.41661886954656
+      },
+      "pre_2020_barycentric_energy_km2_s2": -18.064300815119392
+    },
+    "outbound": [
+      {
+        "r_au": 50,
+        "energy_km2_s2": 4.037495012410677,
+        "v_excess_km_s": 2.841652692505077
+      },
+      {
+        "r_au": 80,
+        "energy_km2_s2": 4.0370646055326596,
+        "v_excess_km_s": 2.8415012248924545
+      },
+      {
+        "r_au": 100,
+        "energy_km2_s2": 4.037077276584683,
+        "v_excess_km_s": 2.8415056841698147
+      },
+      {
+        "r_au": 120,
+        "energy_km2_s2": 4.037071680726414,
+        "v_excess_km_s": 2.841503714840582
+      }
+    ],
+    "counterfactual": {
+      "at": "2035-01-01 TDB",
+      "full_barycentric_energy_km2_s2": 4.036996864675653,
+      "roundtrip_2024_position_km": 0.07133283189205541,
+      "no_saturn_barycentric_energy_km2_s2": -18.038038866058848,
+      "no_saturn_energy_removing_its_monopole_too": -18.02327011919929,
+      "no_saturn_r_au": 17.172556836174557
+    }
+  },
+  "gravity_omissions": {
+    "omit_station_W68": {
+      "positions_kept": 997,
+      "station_nights_kept": 306,
+      "distance_km": 409340.154038446,
+      "utc": "2022-01-24T03:32:12",
+      "incoming_e": 0.6767366181804624
+    },
+    "omit_station_M22": {
+      "positions_kept": 1085,
+      "station_nights_kept": 329,
+      "distance_km": 411390.90100554226,
+      "utc": "2022-01-24T03:31:14",
+      "incoming_e": 0.6779118586590873
+    },
+    "omit_station_323": {
+      "positions_kept": 1255,
+      "station_nights_kept": 370,
+      "distance_km": 410779.3754439459,
+      "utc": "2022-01-24T03:31:05",
+      "incoming_e": 0.6775993022110859
+    },
+    "omit_station_703": {
+      "positions_kept": 1242,
+      "station_nights_kept": 371,
+      "distance_km": 410949.56035662844,
+      "utc": "2022-01-24T03:31:37",
+      "incoming_e": 0.6776047510983486
+    },
+    "omit_station_O18": {
+      "positions_kept": 1273,
+      "station_nights_kept": 374,
+      "distance_km": 412098.1436551593,
+      "utc": "2022-01-24T03:31:11",
+      "incoming_e": 0.6783616207416028
+    },
+    "omit_station_M09": {
+      "positions_kept": 1269,
+      "station_nights_kept": 375,
+      "distance_km": 412648.6273666622,
+      "utc": "2022-01-24T03:30:57",
+      "incoming_e": 0.6786005247630096
+    },
+    "omit_2024-06_to_2024-10": {
+      "positions_kept": 1052,
+      "station_nights_kept": 311,
+      "distance_km": 409613.11430339125,
+      "utc": "2022-01-24T03:24:49",
+      "incoming_e": 0.6765642570334461
+    },
+    "omit_2025-01_to_2025-05": {
+      "positions_kept": 774,
+      "station_nights_kept": 237,
+      "distance_km": 400189.99540155666,
+      "utc": "2022-01-24T03:33:42",
+      "incoming_e": 0.6719500082721879
+    },
+    "omit_2025-05_to_2025-09": {
+      "positions_kept": 1060,
+      "station_nights_kept": 316,
+      "distance_km": 403770.1918546173,
+      "utc": "2022-01-24T03:34:20",
+      "incoming_e": 0.6737237314047166
+    },
+    "omit_2026-01_to_2026-05": {
+      "positions_kept": 1083,
+      "station_nights_kept": 316,
+      "distance_km": 417208.68967134756,
+      "utc": "2022-01-24T03:32:02",
+      "incoming_e": 0.6812386620795876
+    }
+  }
+}

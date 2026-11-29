@@ -1,0 +1,61 @@
+{
+  "images": [
+    {
+      "id": 82982403,
+      "status": "accepted",
+      "snr": 33.482770237493625,
+      "n_control": 3,
+      "source_pixel_xy_zero_based": [
+        129.19937888225593,
+        127.76865366471165
+      ],
+      "small_minus_ephemeris_east_north": [
+        -0.2716726776426706,
+        -0.5545777358789449
+      ],
+      "raw_east_north": [
+        0.5904367719763598,
+        -0.1116195603124371
+      ],
+      "star_control_east_north": [
+        0.04556285696049745,
+        0.23279042449569645
+      ],
+      "control_along_arcsec": -0.034147539933236645,
+      "control_star_arcsec": [
+        [
+          0.04556285696049745,
+          0.2539491412163547
+        ],
+        [
+          0.303331427049648,
+          0.23279042449569645
+        ],
+        [
+          -0.21571943181651398,
+          0.17547628087843092
+        ]
+      ],
+      "along_arcsec": 0.628213927341133,
+      "perpendicular_arcsec": 0.1444059638480406
+    }
+  ],
+  "nightly": {
+    "2025-05-26": [
+      0.628213927341133,
+      0.1444059638480406
+    ]
+  },
+  "all": {
+    "n_nights": 1,
+    "positive_nights": 1,
+    "median_along_arcsec": 0.628213927341133,
+    "median_perpendicular_arcsec": 0.1444059638480406,
+    "one_sided_sign_p": 0.5,
+    "night_bootstrap_median_95pct_arcsec": [
+      0.628213927341133,
+      0.628213927341133
+    ],
+    "passes": false
+  }
+}

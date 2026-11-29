@@ -1,0 +1,5 @@
+{
+  "timing": "The BAA collection index lists three images from 2025-03-15 through 2025-04-12. No corresponding image page or pixels have been opened. The existing COBS angle on 2025-04-08 is 99 degrees, 93 degrees from the anti-solar direction.",
+  "selection": "Inspect every BAA image in this time window, March 23 (Carson), March 27 (Olason) and April 8 (Carson). Use explicit on-frame celestial orientation or verified astrometry for its position angle. Treat processed display images as morphology alone. Do not reuse their brightness values as calibrated aperture photometry.",
+  "prediction": "On the independent April 8 Peter Carson image, the extended tail lies within 20 degrees of the 99-degree COBS report. If orientation and signal allow, record the same measurement on both March images. Assess direction in several concentric regions, note stellar contamination and processing, retain rejections. If an observer explicitly annotates a measured tail direction, distinguish it from our own measurement."
+}

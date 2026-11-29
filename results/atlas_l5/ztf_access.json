@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-11-29",
+  "selection_completed": false,
+  "pixels_scored": 0,
+  "image_test_outcome": "Unscored. Zero denotes pixels retrieved, not an absence of exposures or detections.",
+  "checks": [
+    {"endpoint": "https://irsa.ipac.caltech.edu/TAP/sync", "result": "TAP_SCHEMA returned the science metadata schema. Repeated queries against ztf.ztf_current_meta_sci returned VOTable QUERY_STATUS ERROR with a PostgreSQL connection-slots failure, including a single-row date-restricted retry."},
+    {"endpoint": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci", "result": "Search could not retrieve science rows."},
+    {"endpoint": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0411/467847/ztf_20180411467847_000535_zr_c11_o_q3_sciimg.fits", "result": "The public, documented control file independently returned HTTP 500 with the same connection-slots message. A directory listing returned 503."},
+    {"endpoint": "https://irsa.ipac.caltech.edu/data/ZTF/ztfpointhist/query_for_ptghist.out.gz", "result": "Static pointing history was readable. The compressed file was 4107834816 bytes. Streaming it through a time and sky filter received 1167818505 bytes before timeout. The incomplete stream yielded no science pixels and cannot establish coverage."},
+    {"endpoint": "https://api.ztf.fink-portal.org/api/v1/sso", "query_designation": "C/2024 L5", "result": "The known-object alert query returned an empty array. Alerts constitute a separate sample."}
+  ],
+  "release": "DR24 covers public-program exposures through 2025-10-22. Its date boundary excludes the 2026 season at this release. https://www.ztf.caltech.edu/ztf-public-releases.html",
+  "alternative": "Separate LCO aperture measurements, COBS outer-tail reports and BAA images are tracked under their own sample definitions."
+}

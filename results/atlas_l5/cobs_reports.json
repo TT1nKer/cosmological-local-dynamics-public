@@ -1,0 +1,632 @@
+{
+  "provider": {
+    "source": "COBS Query API",
+    "version": "1.5",
+    "date": "2025 Jul"
+  },
+  "query": {
+    "format": "json",
+    "des": "C/2024 L5",
+    "from_date": "2024-07-14 00:00",
+    "to_date": "2026-04-13 23:59",
+    "page": 1
+  },
+  "reports": [
+    {
+      "date_utc": "2026-04-07 20:38:24",
+      "observer": "KOU",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2026-03-12 23:31:12",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2026-03-10 00:00:00",
+      "observer": "KOU",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2026-02-19 23:02:24",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2026-02-07 23:16:47",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2026-01-25 00:28:47",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-12-30 02:09:35",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-12-05 06:14:23",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-11-22 04:44:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-11-17 12:56:00",
+      "observer": "OLA",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-07-24 10:33:36",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-07-19 10:33:36",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-07-14 10:33:35",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-06-18 22:04:48",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-26 22:38:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-26 22:33:36",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-25 19:26:23",
+      "observer": "PEA",
+      "length": "3.40",
+      "length_unit": "m",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-05-24 21:07:11",
+      "observer": "KOU",
+      "length": "1.90",
+      "length_unit": "m",
+      "pa_deg": 121
+    },
+    {
+      "date_utc": "2025-05-24 20:52:48",
+      "observer": "KOU",
+      "length": "2.10",
+      "length_unit": "m",
+      "pa_deg": 119
+    },
+    {
+      "date_utc": "2025-05-22 21:50:24",
+      "observer": "FRI02",
+      "length": "0.06",
+      "length_unit": "d",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-05-20 20:38:23",
+      "observer": "KOU",
+      "length": "0.90",
+      "length_unit": "m",
+      "pa_deg": 109
+    },
+    {
+      "date_utc": "2025-05-20 20:38:23",
+      "observer": "KOU",
+      "length": "0.80",
+      "length_unit": "m",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-05-15 23:16:48",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-12 20:52:47",
+      "observer": "KOU",
+      "length": "0.40",
+      "length_unit": "m",
+      "pa_deg": 106
+    },
+    {
+      "date_utc": "2025-05-12 20:38:23",
+      "observer": "KOU",
+      "length": "0.30",
+      "length_unit": "m",
+      "pa_deg": 104
+    },
+    {
+      "date_utc": "2025-05-12 20:38:23",
+      "observer": "KOU",
+      "length": "0.50",
+      "length_unit": "m",
+      "pa_deg": 106
+    },
+    {
+      "date_utc": "2025-05-11 23:18:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-08 20:38:23",
+      "observer": "KOU",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-03 21:35:00",
+      "observer": "SHU",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-02 23:00:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-05-02 20:24:00",
+      "observer": "KOU",
+      "length": "2.80",
+      "length_unit": "m",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-05-01 23:00:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-30 21:50:24",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-30 21:35:59",
+      "observer": "KOU",
+      "length": "3.20",
+      "length_unit": "m",
+      "pa_deg": 113
+    },
+    {
+      "date_utc": "2025-04-30 13:26:23",
+      "observer": "PEA",
+      "length": "2.50",
+      "length_unit": "m",
+      "pa_deg": 114
+    },
+    {
+      "date_utc": "2025-04-29 23:45:35",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-29 21:50:24",
+      "observer": "FRI02",
+      "length": "0.05",
+      "length_unit": "d",
+      "pa_deg": 117
+    },
+    {
+      "date_utc": "2025-04-29 21:21:36",
+      "observer": "KOU",
+      "length": "3.70",
+      "length_unit": "m",
+      "pa_deg": 118
+    },
+    {
+      "date_utc": "2025-04-28 22:33:36",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-28 20:24:00",
+      "observer": "KOU",
+      "length": "2.70",
+      "length_unit": "m",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-04-27 22:19:11",
+      "observer": "SHU",
+      "length": "0.50",
+      "length_unit": "m",
+      "pa_deg": 104
+    },
+    {
+      "date_utc": "2025-04-26 23:36:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-26 22:33:36",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-25 23:30:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-25 16:33:36",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-25 12:57:35",
+      "observer": "YOS02",
+      "length": "1.00",
+      "length_unit": "m",
+      "pa_deg": 115
+    },
+    {
+      "date_utc": "2025-04-25 01:26:23",
+      "observer": "MAS01",
+      "length": "0.60",
+      "length_unit": "m",
+      "pa_deg": 118
+    },
+    {
+      "date_utc": "2025-04-24 23:25:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-24 14:38:23",
+      "observer": "PEA",
+      "length": "1.40",
+      "length_unit": "m",
+      "pa_deg": 116
+    },
+    {
+      "date_utc": "2025-04-23 23:38:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-22 23:16:00",
+      "observer": "HAR11",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-20 13:55:11",
+      "observer": "PEA",
+      "length": "2.40",
+      "length_unit": "m",
+      "pa_deg": 113
+    },
+    {
+      "date_utc": "2025-04-19 01:40:00",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-18 23:45:35",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-18 21:18:00",
+      "observer": "BUI01",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-18 14:38:23",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-17 18:10:00",
+      "observer": "XIO",
+      "length": "2.00",
+      "length_unit": "s",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-17 13:40:48",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-11 00:43:11",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-08 01:33:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-08 00:00:00",
+      "observer": "DEK01",
+      "length": "1.10",
+      "length_unit": "m",
+      "pa_deg": 99
+    },
+    {
+      "date_utc": "2025-04-06 23:31:12",
+      "observer": "DEK01",
+      "length": "1.10",
+      "length_unit": "m",
+      "pa_deg": 102
+    },
+    {
+      "date_utc": "2025-04-06 00:14:23",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-05 02:52:48",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-05 00:14:23",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-03 00:43:11",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-02 15:21:36",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-01 13:55:12",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-04-01 00:43:12",
+      "observer": "DEK01",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-31 14:09:35",
+      "observer": "PEA",
+      "length": "0.60",
+      "length_unit": "m",
+      "pa_deg": 98
+    },
+    {
+      "date_utc": "2025-03-30 15:35:59",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-29 03:07:11",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-27 11:46:00",
+      "observer": "OLA",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-26 14:38:23",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-25 16:04:48",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-24 15:50:24",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-23 23:48:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-23 16:04:48",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-23 00:14:24",
+      "observer": "SHU",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-22 14:52:48",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-22 01:26:23",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-20 16:47:59",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-19 16:19:11",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-11 15:50:24",
+      "observer": "PEA",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-03-05 05:16:47",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-02-25 04:04:48",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-02-06 05:48:00",
+      "observer": "CAR06",
+      "length": null,
+      "length_unit": null,
+      "pa_deg": null
+    },
+    {
+      "date_utc": "2025-01-29 06:00:00",
+      "observer": "HIL04",
+      "length": null,
+      "length_unit": "d",
+      "pa_deg": null
+    }
+  ]
+}

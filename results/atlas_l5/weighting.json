@@ -1,0 +1,797 @@
+{
+  "cutoff_grid": {
+    "2024-07-18": {
+      "exposure_ordinary": {
+        "train": {
+          "observations": 151,
+          "station_nights": 47,
+          "stations": 27,
+          "median_arcsec": 0.3087609818242125,
+          "p90_arcsec": 0.944904315460396,
+          "rms_arcsec": 0.7482642535593069,
+          "median_east_north_arcsec": [
+            0.015296755928739483,
+            0.05551443945034166
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 32.04440000364518,
+          "p90_arcsec": 53.88777911989861,
+          "rms_arcsec": 38.41344913120012,
+          "median_east_north_arcsec": [
+            -1.5919226415347263,
+            24.491937125254044
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 113.88273916423424,
+          "p90_arcsec": 156.44978913369715,
+          "rms_arcsec": 115.20865628382404,
+          "median_east_north_arcsec": [
+            102.05020915573382,
+            -50.93236409008065
+          ]
+        }
+      },
+      "exposure_robust": {
+        "train": {
+          "observations": 151,
+          "station_nights": 47,
+          "stations": 27,
+          "median_arcsec": 0.2853465034666876,
+          "p90_arcsec": 0.9018003518795905,
+          "rms_arcsec": 0.7626703840752567,
+          "median_east_north_arcsec": [
+            -0.01031717853408811,
+            0.0445333574830056
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 37.91848664891883,
+          "p90_arcsec": 64.38534559754,
+          "rms_arcsec": 47.56678336189074,
+          "median_east_north_arcsec": [
+            31.733474460655163,
+            6.301002901459506
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 179.11953043818815,
+          "p90_arcsec": 217.00829363392936,
+          "rms_arcsec": 176.54336696902422,
+          "median_east_north_arcsec": [
+            155.3189930874326,
+            -89.55014442767344
+          ]
+        }
+      },
+      "night_ordinary": {
+        "train": {
+          "observations": 151,
+          "station_nights": 47,
+          "stations": 27,
+          "median_arcsec": 0.31934356800756364,
+          "p90_arcsec": 0.9403461273174911,
+          "rms_arcsec": 0.7472583563338008,
+          "median_east_north_arcsec": [
+            0.05657539986988158,
+            0.05615462829556798
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 38.22986693910968,
+          "p90_arcsec": 61.75128443641686,
+          "rms_arcsec": 43.098223602120335,
+          "median_east_north_arcsec": [
+            -13.152322600958103,
+            30.58717134009109
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 94.49333649764225,
+          "p90_arcsec": 139.19754453427794,
+          "rms_arcsec": 97.56393300053955,
+          "median_east_north_arcsec": [
+            86.21663969849016,
+            -39.09846881128483
+          ]
+        }
+      },
+      "night_robust": {
+        "train": {
+          "observations": 151,
+          "station_nights": 47,
+          "stations": 27,
+          "median_arcsec": 0.2788652254026738,
+          "p90_arcsec": 0.8990621119974532,
+          "rms_arcsec": 0.7625582273145904,
+          "median_east_north_arcsec": [
+            -0.009622213559402036,
+            0.043358654921124534
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 41.90759665422974,
+          "p90_arcsec": 69.48972180594852,
+          "rms_arcsec": 51.48662680145658,
+          "median_east_north_arcsec": [
+            33.63076376517885,
+            7.448113951035567
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 194.504078604587,
+          "p90_arcsec": 236.2790377599046,
+          "rms_arcsec": 191.824254637452,
+          "median_east_north_arcsec": [
+            168.63617029278993,
+            -97.25272414613451
+          ]
+        }
+      }
+    },
+    "2024-08-03": {
+      "exposure_ordinary": {
+        "train": {
+          "observations": 180,
+          "station_nights": 55,
+          "stations": 28,
+          "median_arcsec": 0.2534330564653551,
+          "p90_arcsec": 0.906968128556194,
+          "rms_arcsec": 0.7076780707243304,
+          "median_east_north_arcsec": [
+            0.022019623469094224,
+            0.052332037666674026
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 66.42529145715162,
+          "p90_arcsec": 96.24421612078106,
+          "rms_arcsec": 70.57344672611741,
+          "median_east_north_arcsec": [
+            -62.959689783558915,
+            21.17666224912129
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 216.54773496161792,
+          "p90_arcsec": 240.8521444958344,
+          "rms_arcsec": 210.49842170237983,
+          "median_east_north_arcsec": [
+            -182.69169724753584,
+            114.72913135672381
+          ]
+        }
+      },
+      "exposure_robust": {
+        "train": {
+          "observations": 180,
+          "station_nights": 55,
+          "stations": 28,
+          "median_arcsec": 0.2550823442044495,
+          "p90_arcsec": 0.750145529412451,
+          "rms_arcsec": 0.719023465220632,
+          "median_east_north_arcsec": [
+            -0.012294963865574566,
+            0.034681871506968574
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 21.692989238353718,
+          "p90_arcsec": 33.88548256021038,
+          "rms_arcsec": 24.243570331592533,
+          "median_east_north_arcsec": [
+            -20.740110246801585,
+            6.388501532568676
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 78.31140013757957,
+          "p90_arcsec": 87.79941051147351,
+          "rms_arcsec": 75.99262370831931,
+          "median_east_north_arcsec": [
+            -65.84825676637331,
+            41.62135313956202
+          ]
+        }
+      },
+      "night_ordinary": {
+        "train": {
+          "observations": 180,
+          "station_nights": 55,
+          "stations": 28,
+          "median_arcsec": 0.28291311189053886,
+          "p90_arcsec": 0.8924999849465646,
+          "rms_arcsec": 0.7071921767766881,
+          "median_east_north_arcsec": [
+            0.047231265057506466,
+            0.050211593075721456
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 80.73762808188886,
+          "p90_arcsec": 117.20195474611351,
+          "rms_arcsec": 85.9502091731444,
+          "median_east_north_arcsec": [
+            -76.6511186588998,
+            25.360808280271172
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 264.5242589150228,
+          "p90_arcsec": 294.8310324453884,
+          "rms_arcsec": 257.2478978815627,
+          "median_east_north_arcsec": [
+            -223.35124620738046,
+            140.1085496669429
+          ]
+        }
+      },
+      "night_robust": {
+        "train": {
+          "observations": 180,
+          "station_nights": 55,
+          "stations": 28,
+          "median_arcsec": 0.2541647675232018,
+          "p90_arcsec": 0.739980566331184,
+          "rms_arcsec": 0.718837526902592,
+          "median_east_north_arcsec": [
+            -0.0027118347724113005,
+            0.03229366157099056
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 36.61050944326405,
+          "p90_arcsec": 58.08874987710834,
+          "rms_arcsec": 41.71219623393921,
+          "median_east_north_arcsec": [
+            -35.46025955489623,
+            9.170443689916924
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 137.42975259738864,
+          "p90_arcsec": 156.2306865468553,
+          "rms_arcsec": 133.87091525798408,
+          "median_east_north_arcsec": [
+            -116.31902217323872,
+            72.5880131724185
+          ]
+        }
+      }
+    },
+    "2024-08-18": {
+      "exposure_ordinary": {
+        "train": {
+          "observations": 203,
+          "station_nights": 60,
+          "stations": 28,
+          "median_arcsec": 0.2782906215430227,
+          "p90_arcsec": 0.7993097767919002,
+          "rms_arcsec": 0.6858119455185394,
+          "median_east_north_arcsec": [
+            0.0036871510061016782,
+            0.04535612290696358
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 23.337155000417813,
+          "p90_arcsec": 31.017276443772964,
+          "rms_arcsec": 23.291800092684795,
+          "median_east_north_arcsec": [
+            -21.345873727107026,
+            9.709919568360878
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 63.37420478187475,
+          "p90_arcsec": 67.20594080898208,
+          "rms_arcsec": 60.82742784007811,
+          "median_east_north_arcsec": [
+            -52.784032616538894,
+            33.271178505774074
+          ]
+        }
+      },
+      "exposure_robust": {
+        "train": {
+          "observations": 203,
+          "station_nights": 60,
+          "stations": 28,
+          "median_arcsec": 0.2513674211848291,
+          "p90_arcsec": 0.7270867603156461,
+          "rms_arcsec": 0.6954889240825514,
+          "median_east_north_arcsec": [
+            -0.003303318100583906,
+            0.03095087533987774
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 0.9177788446166997,
+          "p90_arcsec": 1.4937818162448926,
+          "rms_arcsec": 1.062052204349174,
+          "median_east_north_arcsec": [
+            -0.1090892440160813,
+            0.7787457987677721
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 1.1336990111103287,
+          "p90_arcsec": 1.727836437356711,
+          "rms_arcsec": 1.2704461167490768,
+          "median_east_north_arcsec": [
+            0.7465054614247211,
+            0.7198548496963235
+          ]
+        }
+      },
+      "night_ordinary": {
+        "train": {
+          "observations": 203,
+          "station_nights": 60,
+          "stations": 28,
+          "median_arcsec": 0.25505704759614056,
+          "p90_arcsec": 0.7885489159657642,
+          "rms_arcsec": 0.6851922223945888,
+          "median_east_north_arcsec": [
+            0.029081838815104406,
+            0.05159669118321507
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 34.81723994526849,
+          "p90_arcsec": 47.2517467875758,
+          "rms_arcsec": 35.30846235559765,
+          "median_east_north_arcsec": [
+            -32.31466835830382,
+            13.12796324322423
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 100.83053644333091,
+          "p90_arcsec": 109.08763709952649,
+          "rms_arcsec": 97.52780868349365,
+          "median_east_north_arcsec": [
+            -84.49646474618251,
+            53.12492190695559
+          ]
+        }
+      },
+      "night_robust": {
+        "train": {
+          "observations": 203,
+          "station_nights": 60,
+          "stations": 28,
+          "median_arcsec": 0.24908471565186982,
+          "p90_arcsec": 0.705574059773312,
+          "rms_arcsec": 0.6952175861115777,
+          "median_east_north_arcsec": [
+            0.004992324580059984,
+            0.028931803286870353
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 1.8754026872479523,
+          "p90_arcsec": 2.689567190754667,
+          "rms_arcsec": 1.8703369081819103,
+          "median_east_north_arcsec": [
+            -1.0027236831509916,
+            1.4108095836575094
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 3.3943012768621394,
+          "p90_arcsec": 4.517925666838741,
+          "rms_arcsec": 3.63036321831956,
+          "median_east_north_arcsec": [
+            -1.987500081505746,
+            2.7175520305422474
+          ]
+        }
+      }
+    },
+    "2024-09-04": {
+      "exposure_ordinary": {
+        "train": {
+          "observations": 218,
+          "station_nights": 65,
+          "stations": 29,
+          "median_arcsec": 0.26208015413760194,
+          "p90_arcsec": 0.7437141733009711,
+          "rms_arcsec": 0.6619264907657112,
+          "median_east_north_arcsec": [
+            -0.004672111847026969,
+            0.051936373541492775
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 22.03601540477723,
+          "p90_arcsec": 30.206894051354734,
+          "rms_arcsec": 22.420490690878854,
+          "median_east_north_arcsec": [
+            -20.541381646029542,
+            8.272146604501211
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 63.257070685236656,
+          "p90_arcsec": 67.6541850789977,
+          "rms_arcsec": 60.763267601952215,
+          "median_east_north_arcsec": [
+            -53.04204545030406,
+            32.97498970052724
+          ]
+        }
+      },
+      "exposure_robust": {
+        "train": {
+          "observations": 218,
+          "station_nights": 65,
+          "stations": 29,
+          "median_arcsec": 0.23246941370363072,
+          "p90_arcsec": 0.6979959235806003,
+          "rms_arcsec": 0.6703102111575421,
+          "median_east_north_arcsec": [
+            -0.006471907681424545,
+            0.03273015695332948
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 1.199675115182018,
+          "p90_arcsec": 2.2878565459005986,
+          "rms_arcsec": 1.462089896022885,
+          "median_east_north_arcsec": [
+            -0.7368928454477044,
+            0.637345817096033
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 3.1119968672469485,
+          "p90_arcsec": 4.340168645749466,
+          "rms_arcsec": 3.406207699436075,
+          "median_east_north_arcsec": [
+            -2.1050834684853355,
+            2.1910459389209453
+          ]
+        }
+      },
+      "night_ordinary": {
+        "train": {
+          "observations": 218,
+          "station_nights": 65,
+          "stations": 29,
+          "median_arcsec": 0.2597597730539596,
+          "p90_arcsec": 0.7327707014163336,
+          "rms_arcsec": 0.6616167792967443,
+          "median_east_north_arcsec": [
+            0.014879503634925163,
+            0.05300017023861116
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 23.508596177931224,
+          "p90_arcsec": 32.10206740973087,
+          "rms_arcsec": 23.866034708876402,
+          "median_east_north_arcsec": [
+            -21.836366022537277,
+            8.781305551859662
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 67.64109995145208,
+          "p90_arcsec": 72.51883332258886,
+          "rms_arcsec": 65.05806940797679,
+          "median_east_north_arcsec": [
+            -56.70171522469196,
+            35.35536516621491
+          ]
+        }
+      },
+      "night_robust": {
+        "train": {
+          "observations": 218,
+          "station_nights": 65,
+          "stations": 29,
+          "median_arcsec": 0.23077235129010717,
+          "p90_arcsec": 0.6873753559014083,
+          "rms_arcsec": 0.6705509386370776,
+          "median_east_north_arcsec": [
+            0.002157363412457397,
+            0.029557563916766977
+          ]
+        },
+        "2025": {
+          "observations": 833,
+          "station_nights": 241,
+          "stations": 49,
+          "median_arcsec": 0.6324981315011428,
+          "p90_arcsec": 1.3271470371828318,
+          "rms_arcsec": 1.0240915341348154,
+          "median_east_north_arcsec": [
+            0.41457146770296716,
+            0.36599350656489416
+          ]
+        },
+        "2026": {
+          "observations": 219,
+          "station_nights": 70,
+          "stations": 22,
+          "median_arcsec": 1.037198135638626,
+          "p90_arcsec": 1.544166170508536,
+          "rms_arcsec": 1.1787422286657845,
+          "median_east_north_arcsec": [
+            0.79351355906194,
+            0.5924934340759771
+          ]
+        }
+      }
+    }
+  },
+  "omissions_82_days": {
+    "W68": {
+      "removed_nights": 12,
+      "removed_positions": 46,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 4.59133729245074,
+        "p90_arcsec": 6.352686303108721,
+        "rms_arcsec": 4.671967298520282,
+        "median_east_north_arcsec": [
+          4.4976813500669035,
+          -0.8448801048369251
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 11.938106770072253,
+        "p90_arcsec": 13.883204774950762,
+        "rms_arcsec": 12.080507888583117,
+        "median_east_north_arcsec": [
+          10.735878859800373,
+          -5.207028423150996
+        ]
+      }
+    },
+    "M22": {
+      "removed_nights": 10,
+      "removed_positions": 40,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 2.2094947712191826,
+        "p90_arcsec": 3.417294644930322,
+        "rms_arcsec": 2.2977176646034594,
+        "median_east_north_arcsec": [
+          -1.6454577081013995,
+          1.426272454698061
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 4.956418051949251,
+        "p90_arcsec": 6.189030058584253,
+        "rms_arcsec": 5.190429065348648,
+        "median_east_north_arcsec": [
+          -3.5235694003654725,
+          3.427344750882861
+        ]
+      }
+    },
+    "W88": {
+      "removed_nights": 5,
+      "removed_positions": 19,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 3.286071062894033,
+        "p90_arcsec": 5.017183907774447,
+        "rms_arcsec": 3.4723433689459675,
+        "median_east_north_arcsec": [
+          3.1815117496372873,
+          -0.5916397659847759
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 9.129288959538153,
+        "p90_arcsec": 10.935352400998584,
+        "rms_arcsec": 9.368227669220639,
+        "median_east_north_arcsec": [
+          8.204119368525875,
+          -4.043432956169562
+        ]
+      }
+    },
+    "Q62": {
+      "removed_nights": 4,
+      "removed_positions": 11,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 7.6087908933207675,
+        "p90_arcsec": 11.142129366556697,
+        "rms_arcsec": 7.919617116090875,
+        "median_east_north_arcsec": [
+          -7.09728690357332,
+          2.9107325743880357
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 22.357676750305117,
+        "p90_arcsec": 24.59994304476558,
+        "rms_arcsec": 21.80223753491438,
+        "median_east_north_arcsec": [
+          -18.73715302133795,
+          12.012536690733931
+        ]
+      }
+    },
+    "E23": {
+      "removed_nights": 3,
+      "removed_positions": 9,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 1.4937113828882962,
+        "p90_arcsec": 2.8650906963669,
+        "rms_arcsec": 1.78162486317837,
+        "median_east_north_arcsec": [
+          1.4503075681078097,
+          0.07899419149768196
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 3.8402099208482348,
+        "p90_arcsec": 4.885247414050327,
+        "rms_arcsec": 3.9184782868374897,
+        "median_east_north_arcsec": [
+          3.6398462701316525,
+          -1.0108686739699904
+        ]
+      }
+    },
+    "M21": {
+      "removed_nights": 3,
+      "removed_positions": 8,
+      "2025": {
+        "observations": 833,
+        "station_nights": 241,
+        "stations": 49,
+        "median_arcsec": 4.4827796346960564,
+        "p90_arcsec": 6.933427349575931,
+        "rms_arcsec": 4.792399592818504,
+        "median_east_north_arcsec": [
+          -4.073773498865064,
+          1.8880191036365161
+        ]
+      },
+      "2026": {
+        "observations": 219,
+        "station_nights": 70,
+        "stations": 22,
+        "median_arcsec": 13.508018400142934,
+        "p90_arcsec": 15.041906858728685,
+        "rms_arcsec": 13.263276092886414,
+        "median_east_north_arcsec": [
+          -11.083231794516061,
+          7.51826715000377
+        ]
+      }
+    }
+  },
+  "both_years_improve_by_cutoff": [
+    false,
+    true,
+    true,
+    true
+  ],
+  "three_of_four": true
+}

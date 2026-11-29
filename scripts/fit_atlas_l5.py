@@ -47,7 +47,7 @@ class Astrometry:
         self.north = np.cross(self.observed, self.east)
         self.groups = np.array([a + "/" + b for a, b in zip(nights, codes)])
 
-    def residuals(self, planets, state, mask, ng=()):
+    def residuals(self, planets, state, mask, ng=(), tail_km=0.0, trail_km=0.0):
         times = self.t[mask]
         observer = self.observers[mask]
         before = propagate(planets, state, 0, min(-0.2, times.min() - 0.2), ng=ng, dense=True).sol
@@ -62,6 +62,18 @@ class Astrometry:
                 pos[~earlier] = after(emit[~earlier])[:3].T
             relative = pos - observer
             emit = times - np.linalg.norm(relative, axis=1) / C
+        if tail_km:
+            from_sun = pos - planets.direct(10, EPOCH + emit)[0].T
+            relative += tail_km / AU * from_sun / np.linalg.norm(from_sun, axis=1)[:, None]
+        if trail_km:
+            earlier = emit < 0
+            velocity = np.empty_like(observer)
+            if np.any(earlier):
+                velocity[earlier] = before(emit[earlier])[3:].T
+            if np.any(~earlier):
+                velocity[~earlier] = after(emit[~earlier])[3:].T
+            opposite = planets.direct(10, EPOCH + emit)[1].T - velocity
+            relative += trail_km / AU * opposite / np.linalg.norm(opposite, axis=1)[:, None]
         depth = np.einsum("ij,ij->i", relative, self.observed[mask])
         east = np.einsum("ij,ij->i", relative, self.east[mask])
         north = np.einsum("ij,ij->i", relative, self.north[mask])
@@ -74,26 +86,44 @@ def group_means(groups, residuals):
     return labels, means
 
 
-def fit(planets, obs, mask, start, ng=False):
-    params = np.r_[np.asarray(start[:6]) * SCALE, start[6:] if ng and len(start) > 6 else ([0., 0.] if ng else [])]
+def fit(planets, obs, mask, start, ng=False, outward=False, photocentre=False,
+        station_nights=True, robust=True, trail=False):
+    if (photocentre or trail) and ng:
+        raise ValueError("Fit the two alternative physical mechanisms separately")
+    extra = np.zeros(2 if ng else int(photocentre) + int(trail))
+    if len(extra) and len(start) == 6 + len(extra):
+        extra[:] = start[6:]
+    params = np.r_[np.asarray(start[:6]) * SCALE, extra]
+    lower = np.full(len(params), -np.inf)
+    if outward or photocentre:
+        lower[6] = 0
+        params[6] = max(1e-5, params[6])
+    if trail:
+        lower[-1] = 0
+        params[-1] = max(1e-5, params[-1])
+    bounds = (lower, np.full(len(params), np.inf))
     groups = obs.groups[mask]
 
     def objective(x):
-        diffs = obs.residuals(planets, x[:6] / SCALE, mask, x[6:])
-        return group_means(groups, diffs)[1].ravel()
+        diffs = obs.residuals(planets, x[:6] / SCALE, mask, x[6:] if ng else (),
+                              1000 * x[6] if photocentre else 0.0,
+                              1000 * x[-1] if trail else 0.0)
+        return (group_means(groups, diffs)[1] if station_nights else diffs).ravel()
 
     # With printed elements, an ordinary first correction establishes the basin.
     if np.median(np.abs(objective(params))) > 4:
-        params = least_squares(objective, params, jac="2-point", x_scale="jac", max_nfev=14).x
-    opt = least_squares(objective, params, jac="3-point", x_scale="jac", loss="soft_l1",
-                        f_scale=0.65, ftol=2e-10, xtol=5e-11, max_nfev=50)
+        params = least_squares(objective, params, jac="2-point", x_scale="jac", bounds=bounds, max_nfev=14).x
+    opt = least_squares(objective, params, jac="3-point", x_scale="jac", loss="soft_l1" if robust else "linear",
+                        f_scale=0.65, ftol=2e-10, xtol=5e-11, max_nfev=50, bounds=bounds)
     if not opt.success:
         raise RuntimeError(opt.message)
     return np.r_[opt.x[:6] / SCALE, opt.x[6:]]
 
 
-def score(planets, obs, mask, params):
-    residuals = obs.residuals(planets, params[:6], mask, params[6:])
+def score(planets, obs, mask, params, photocentre=False, trail=False):
+    residuals = obs.residuals(planets, params[:6], mask, () if photocentre or trail else params[6:],
+                              1000 * params[6] if photocentre else 0.0,
+                              1000 * params[-1] if trail else 0.0)
     labels, nightly = group_means(obs.groups[mask], residuals)
     errors = np.linalg.norm(nightly, axis=1)
     return {"observations": int(sum(mask)), "station_nights": len(labels),

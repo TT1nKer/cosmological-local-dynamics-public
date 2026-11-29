@@ -1,7 +1,6 @@
 """ICRS barycentric dynamics for C/2024 L5. Distances are au, clocks TDB days."""
 
 from datetime import date, datetime, timedelta
-import json
 from pathlib import Path
 
 import numpy as np
@@ -30,7 +29,7 @@ SAT = IDS.index(6)
 MOONS = [699, 601, 602, 603, 604, 605, 606, 607, 608]
 # SAT441 moon GMs. Put the small unresolved mass at the planet so the
 # resolved and unresolved system have exactly the same monopole.
-MOON_GMS = np.array([2.50352, 7.21037, 41.21353, 73.11607, 153.94175,
+MOON_GMS = np.array([2.50349, 7.21037, 41.21353, 73.11607, 153.94175,
                      8978.1371, 0.37049, 120.51511]) * GM_FACTOR
 SAT_GMS = np.r_[GM[SAT] - MOON_GMS.sum(), MOON_GMS]
 POLE_RA, POLE_DEC = np.deg2rad([40.589 - 0.036 * 0.22, 83.537 - 0.004 * 0.22])
@@ -70,17 +69,21 @@ class Planets:
         return state / AU
 
 
-def paper_seed(planets):
-    # Heliocentric Table 1, de la Fuente Marcos et al. 2024, rounded as printed.
-    peri, ecc, mean = 3.4320, 1.0375, np.deg2rad(-0.270)
+def hyperbolic_state(planets, epoch, peri, ecc, inc, node, arg, mean):
     scale = peri / (ecc - 1)
-    anomaly = brentq(lambda u: ecc * np.sinh(u) - u - mean, -1, 0)
+    anomaly = brentq(lambda u: ecc * np.sinh(u) - u - mean, -3, 3)
     fac = np.sqrt(ecc * ecc - 1)
     r = scale * np.array([ecc - np.cosh(anomaly), fac * np.sinh(anomaly), 0])
     v = (np.sqrt(GM[0] / scale) / (ecc * np.cosh(anomaly) - 1)
          * np.array([-np.sinh(anomaly), fac * np.cosh(anomaly), 0]))
-    frame = ECLIPTIC * Rotation.from_euler("ZXZ", [139.166, 166.5729, 290.52], degrees=True)
-    return np.r_[frame.apply(r), frame.apply(v)] + planets.direct(10, EPOCH).ravel()
+    frame = ECLIPTIC * Rotation.from_euler("ZXZ", [node, inc, arg], degrees=True)
+    return np.r_[frame.apply(r), frame.apply(v)] + planets.direct(10, epoch).ravel()
+
+
+def paper_seed(planets):
+    # Heliocentric Table 1, de la Fuente Marcos et al. 2024, rounded as printed.
+    return hyperbolic_state(planets, EPOCH, 3.4320, 1.0375, 166.5729, 139.166, 290.52,
+                            np.deg2rad(-0.270))
 
 
 def rhs(t, y, planets, ng=(), saturn=True, resolved=False):
@@ -137,7 +140,7 @@ def heliocentric_elements(planets, t, state):
             "q_au": float(h @ h / (GM[0] * (1 + ecc)))}
 
 
-def encounter(planets, state, ng=(), resolved=True, step=0.24):
+def encounter(planets, state, ng=(), resolved=True, step=0.24, moon_distances=False):
     first, last = planets.sat_dates[[0, -1]]
     late = propagate(planets, state, 0, last, ng=ng).y[:, -1]
     passage = propagate(planets, late, last, first, ng=ng, resolved=resolved, max_step=step, dense=True)
@@ -150,12 +153,27 @@ def encounter(planets, state, ng=(), resolved=True, step=0.24):
     center = clock("2022-01-24")
     closest = minimize_scalar(lambda t: distances(t)[0], bounds=(center - 2, center + 2),
                               method="bounded", options={"xatol": 1e-10})
+    planet_v = planets.spline(closest.x, 1)[SAT] + planets.satellites(closest.x, 1)[0]
+    relative_speed = np.linalg.norm(passage.sol(closest.x)[3:] - planet_v) * AU / DAY
     pre_date = clock("2020-01-01")
     pre = propagate(planets, passage.y[:, -1], first, pre_date, ng=ng).y[:, -1]
-    return {"utc": utc_stamp(closest.x), "t_tdb_days": float(closest.x),
-            "planet_distance_au": float(closest.fun), "planet_distance_km": float(closest.fun * AU),
-            "pre_2020_state": pre.tolist(), "pre_2020_heliocentric": heliocentric_elements(planets, pre_date, pre),
-            "pre_2020_barycentric_energy_km2_s2": float(far_energy(pre))}
+    row = {"utc": utc_stamp(closest.x), "t_tdb_days": float(closest.x),
+           "planet_distance_au": float(closest.fun), "planet_distance_km": float(closest.fun * AU),
+           "saturn_relative_speed_km_s": float(relative_speed),
+           "pre_2020_state": pre.tolist(), "pre_2020_heliocentric": heliocentric_elements(planets, pre_date, pre),
+           "pre_2020_barycentric_energy_km2_s2": float(far_energy(pre))}
+    if moon_distances:
+        grid = np.linspace(first, last, 1457)
+        system = planets.satellites(grid) + planets.spline(grid)[:, SAT, None, :]
+        grid_distances = np.linalg.norm(system - passage.sol(grid)[:3].T[:, None, :], axis=2)
+        row["closest_moon_distances_km"] = {}
+        for j, code in enumerate(MOONS[1:], 1):
+            k = int(np.argmin(grid_distances[:, j]))
+            if not 0 < k < len(grid) - 1:
+                raise RuntimeError("Moon minimum on search boundary")
+            best = minimize_scalar(lambda t: distances(t)[j], bounds=(grid[k - 1], grid[k + 1]), method="bounded")
+            row["closest_moon_distances_km"][str(code)] = float(best.fun * AU)
+    return row
 
 
 def outbound(planets, state, ng=()):
@@ -171,8 +189,17 @@ def outbound(planets, state, ng=()):
 
 def remove_saturn(planets, fit, flyby, ng=()):
     start, end = clock("2020-01-01"), clock("2035-01-01")
-    without = propagate(planets, np.array(flyby["pre_2020_state"]), start, end, ng=ng, saturn=False)
-    with_saturn = propagate(planets, fit, 0, end, ng=ng)
+    initial = np.array(flyby["pre_2020_state"])
+    without = propagate(planets, initial, start, end, ng=ng, saturn=False)
+    first, last = planets.sat_dates[[0, -1]]
+    before = propagate(planets, initial, start, first, ng=ng)
+    passage = propagate(planets, before.y[:, -1], first, last, ng=ng, resolved=True, max_step=0.24)
+    roundtrip = propagate(planets, passage.y[:, -1], last, 0, ng=ng).y[:, -1]
+    with_saturn = propagate(planets, roundtrip, 0, end, ng=ng)
+    r_no = np.linalg.norm(without.y[:3, -1])
+    e_no = far_energy(without.y[:, -1])
     return {"at": "2035-01-01 TDB", "full_barycentric_energy_km2_s2": float(far_energy(with_saturn.y[:, -1])),
-            "no_saturn_barycentric_energy_km2_s2": float(far_energy(without.y[:, -1])),
-            "no_saturn_r_au": float(np.linalg.norm(without.y[:3, -1]))}
+            "roundtrip_2024_position_km": float(AU * np.linalg.norm(roundtrip[:3] - fit[:3])),
+            "no_saturn_barycentric_energy_km2_s2": float(e_no),
+            "no_saturn_energy_removing_its_monopole_too": float(e_no + GM[SAT] / r_no * (AU / DAY) ** 2),
+            "no_saturn_r_au": float(r_no)}

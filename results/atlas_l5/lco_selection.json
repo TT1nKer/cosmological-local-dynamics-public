@@ -1,0 +1,48 @@
+{
+  "seasons": [
+    {
+      "begin": "2025-04-01",
+      "end_exclusive": "2025-07-01",
+      "public_targeted_frames": 5,
+      "filters": [
+        "B",
+        "H-Alpha",
+        "OIII",
+        "V",
+        "rp"
+      ],
+      "gr_nights": [
+        "2025-05-26"
+      ]
+    },
+    {
+      "begin": "2026-01-01",
+      "end_exclusive": "2026-04-01",
+      "public_targeted_frames": 0,
+      "filters": [],
+      "gr_nights": []
+    }
+  ],
+  "selected": [
+    {
+      "id": 82982403,
+      "night": "2025-05-26",
+      "file": "lco_82982403_cutout.fits",
+      "parent": "cpt0m439-sq39-20250526-0153-e91.fits.fz",
+      "parent_md5": "f47f8390c812a6bff4e15f99932306d6",
+      "source": "https://archive-api.lco.global/frames/82982403/",
+      "project": "LCOEPO2024-010",
+      "site": "cpt",
+      "filter": "rp",
+      "jd_utc_mid": 2460822.2845373033,
+      "ra": 170.47139462987522,
+      "dec": -9.262718032205184,
+      "antisolar_pa_deg": 109.35106469801444,
+      "distance_au": 3.0449232261046446,
+      "seeing_arcsec": 3.402319954502713,
+      "pixel_arcsec": 0.74,
+      "catalog_sources_for_depth": 676,
+      "empirical_limiting_mag": 19.260037634621373
+    }
+  ]
+}

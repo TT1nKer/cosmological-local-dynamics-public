@@ -1,0 +1,159 @@
+{
+  "all_reports": 88,
+  "eligible_reports": 23,
+  "eligible_nights": 16,
+  "observers": [
+    "DEK01",
+    "FRI02",
+    "KOU",
+    "MAS01",
+    "PEA",
+    "SHU",
+    "YOS02"
+  ],
+  "night_angles": {
+    "2025-03-31": {
+      "reports": 1,
+      "observed_deg": 98.0,
+      "antisolar_deg": 334.9048558844539,
+      "trailing_deg": 117.45764567165146,
+      "antisolar_error_deg": 123.09514411554608,
+      "trailing_error_deg": 19.45764567165145
+    },
+    "2025-04-06": {
+      "reports": 1,
+      "observed_deg": 102.0,
+      "antisolar_deg": 0.767259689496326,
+      "trailing_deg": 119.3402833976197,
+      "antisolar_error_deg": 101.23274031050369,
+      "trailing_error_deg": 17.340283397619714
+    },
+    "2025-04-08": {
+      "reports": 1,
+      "observed_deg": 99.0,
+      "antisolar_deg": 6.226055257669936,
+      "trailing_deg": 119.62906516392462,
+      "antisolar_error_deg": 92.77394474233006,
+      "trailing_error_deg": 20.629065163924622
+    },
+    "2025-04-20": {
+      "reports": 1,
+      "observed_deg": 113.0,
+      "antisolar_deg": 70.59997183139036,
+      "trailing_deg": 122.76107679188372,
+      "antisolar_error_deg": 42.40002816860965,
+      "trailing_error_deg": 9.761076791883738
+    },
+    "2025-04-24": {
+      "reports": 1,
+      "observed_deg": 116.00000000000001,
+      "antisolar_deg": 81.53879914143218,
+      "trailing_deg": 123.55966167615586,
+      "antisolar_error_deg": 34.46120085856785,
+      "trailing_error_deg": 7.559661676155827
+    },
+    "2025-04-25": {
+      "reports": 2,
+      "observed_deg": 116.5,
+      "antisolar_deg": 83.02935513910273,
+      "trailing_deg": 123.6852710302732,
+      "antisolar_error_deg": 33.470644860897266,
+      "trailing_error_deg": 7.1852710302732135
+    },
+    "2025-04-27": {
+      "reports": 1,
+      "observed_deg": 104.0,
+      "antisolar_deg": 87.9734678174711,
+      "trailing_deg": 124.13551766492154,
+      "antisolar_error_deg": 16.02653218252891,
+      "trailing_error_deg": 20.135517664921537
+    },
+    "2025-04-28": {
+      "reports": 1,
+      "observed_deg": 116.00000000000001,
+      "antisolar_deg": 89.45790057000883,
+      "trailing_deg": 124.28197265044793,
+      "antisolar_error_deg": 26.542099429991197,
+      "trailing_error_deg": 8.281972650447926
+    },
+    "2025-04-29": {
+      "reports": 2,
+      "observed_deg": 117.5,
+      "antisolar_deg": 91.0226841973562,
+      "trailing_deg": 124.44222555621738,
+      "antisolar_error_deg": 26.4773158026438,
+      "trailing_error_deg": 6.94222555621738
+    },
+    "2025-04-30": {
+      "reports": 2,
+      "observed_deg": 113.5,
+      "antisolar_deg": 92.17001045785223,
+      "trailing_deg": 124.56364664894926,
+      "antisolar_error_deg": 21.329989542147757,
+      "trailing_error_deg": 11.063646648949259
+    },
+    "2025-05-02": {
+      "reports": 1,
+      "observed_deg": 116.00000000000001,
+      "antisolar_deg": 94.79910479776005,
+      "trailing_deg": 124.85375023084302,
+      "antisolar_error_deg": 21.200895202239963,
+      "trailing_error_deg": 8.85375023084299
+    },
+    "2025-05-12": {
+      "reports": 3,
+      "observed_deg": 105.33336342205958,
+      "antisolar_deg": 103.20243456631135,
+      "trailing_deg": 125.8556481476058,
+      "antisolar_error_deg": 2.130928855748209,
+      "trailing_error_deg": 20.52228472554623
+    },
+    "2025-05-20": {
+      "reports": 2,
+      "observed_deg": 112.5,
+      "antisolar_deg": 107.20982012740009,
+      "trailing_deg": 126.28458887955601,
+      "antisolar_error_deg": 5.290179872599907,
+      "trailing_error_deg": 13.784588879555997
+    },
+    "2025-05-22": {
+      "reports": 1,
+      "observed_deg": 116.00000000000001,
+      "antisolar_deg": 108.0128732957886,
+      "trailing_deg": 126.35151333142255,
+      "antisolar_error_deg": 7.98712670421142,
+      "trailing_error_deg": 10.351513331422552
+    },
+    "2025-05-24": {
+      "reports": 2,
+      "observed_deg": 120.00000000000001,
+      "antisolar_deg": 108.7180885223891,
+      "trailing_deg": 126.40145326250509,
+      "antisolar_error_deg": 11.281911477610919,
+      "trailing_error_deg": 6.401453262505072
+    },
+    "2025-05-25": {
+      "reports": 1,
+      "observed_deg": 116.00000000000001,
+      "antisolar_deg": 109.03375431090588,
+      "trailing_deg": 126.42064379265676,
+      "antisolar_error_deg": 6.966245689094137,
+      "trailing_error_deg": 10.420643792656733
+    }
+  },
+  "antisolar_within_45": 13,
+  "trailing_within_45": 16,
+  "median_antisolar_error_deg": 23.90365267239578,
+  "median_trailing_error_deg": 10.386078562039643,
+  "antisolar_closer_nights": 5,
+  "sunward_projected_half_plane": [
+    "2025-03-31",
+    "2025-04-06",
+    "2025-04-08"
+  ],
+  "registered_pass": true,
+  "jpl_crosscheck_max_deg": {
+    "antisolar": 0.0004870247332746658,
+    "trailing": 0.00048666857745160996
+  }
+}

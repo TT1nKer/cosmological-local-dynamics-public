@@ -1,0 +1,8 @@
+{
+  "time_scale": "TT, difference from TDB below 2 ms here",
+  "angles": "degrees, heliocentric osculating J2000 ecliptic",
+  "orbits": [
+    {"id": "MPEC 2024-O15", "issued_utc": "2024-07-20T03:29", "source": "https://minorplanetcenter.net/mpec/K24/K24O15.html", "first": "2024-06-14", "last": "2024-07-18", "count": 148, "epoch": 2460400.5, "tp": 2460744.79035, "q": 3.4327520, "e": 1.0387952, "inc": 166.57322, "node": 139.17231, "arg": 290.49870},
+    {"id": "MPEC 2024-R266", "issued_utc": "2024-09-11T20:19", "source": "https://minorplanetcenter.net/mpec/K24/K24RQ6.html", "first": "2024-06-14", "last": "2024-09-04", "count": 218, "epoch": 2460600.5, "tp": 2460744.96977, "q": 3.4319279, "e": 1.0373778, "inc": 166.57316, "node": 139.16897, "arg": 290.52603}
+  ]
+}

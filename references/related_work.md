@@ -1,5 +1,11 @@
 # Verified references and related work
 
+## Comet C/2024 L5 and tail-biased astrometry
+
+The 2024 Saturn ejection, the 82-day input arc, the estimated 0.0027 au miss distance and the expected outbound speed of 2.836 km/s are published by de la Fuente Marcos, de la Fuente Marcos and Aarseth. The July and September MPC circulars supply independent contemporaneous orbital elements. [Original paper, §4](https://arxiv.org/html/2410.01975v1#S4) · [July circular](https://minorplanetcenter.net/mpec/K24/K24O15.html) · [September circular](https://minorplanetcenter.net/mpec/K24/K24RQ6.html)
+
+Tailward astrometric bias was measured for C/2017 K2, and aperture dependence has been investigated against spacecraft ephemerides for 67P. JPL defines both the projected antisolar and negative-velocity position angles. COBS publishes the actual observer estimates of tail position angle and length. Our application combines these established methods with independently dated measurements of this object. [K2 study](https://doi.org/10.3847/PSJ/ac6d58) · [67P study](https://www.sciencedirect.com/science/article/pii/S0019103520305960) · [JPL observer-table quantities](https://ssd.jpl.nasa.gov/horizons/manual.html) · [COBS observation API](https://cobs.si/help/cobs_api/observation_list_api/)
+
 ## 2026-11-28 — Tucana's motion and the M31 passage prediction
 
 - Watkins, Evans and van de Ven (§6) already minimized a Kepler timing mass over unobserved velocities of And XII and And XIV. McConnachie et al. scanned transverse velocities for past host encounters of isolated Local Group dwarfs. The mathematical and orbital precedents matter for any originality claim. The specific question here uses a measured M31-sightline velocity of Tucana, a finite aperture crossing and a comparison for bounded spherical force profiles. [Minimum-mass timing argument](https://arxiv.org/abs/1211.2638) · [Isolated-dwarf orbital scan](https://arxiv.org/abs/2012.01586)
