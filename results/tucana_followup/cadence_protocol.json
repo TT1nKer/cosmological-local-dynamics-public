@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "trigger": "The registered independent forecast scored 2 of 4. In RomulusRemus one ranking changed when alternate epochs were removed. ThelmaLouise had the largest estimated outside-halo term with substantial sampling noise.",
+  "targets": [
+    "RomulusRemus",
+    "ThelmaLouise"
+  ],
+  "new_data": "Sample all eleven intermediate half-Gyr catalog epochs between zero and eleven in both previously scored volumes, using the same per-file and species block design. The odd-epoch particle fields have not been read for these runs.",
+  "analysis": "Publish the original score unaltered. Recompute the four eligible tracks on the full 23-epoch grid; compare ranks, net impulses, independent block-level uncertainty and closure. Report the outside-versus-companion contrast for ThelmaLouise across aperture (3,5,8 Mpc), softening (30/60 kpc) and time spacing. Primary new check: does outside exceed companion by two propagated sampling standard errors at every spatial setting on the denser grid? This is a post-primary measurement check.",
+  "endpoint": "Finish once both intermediate histories and the specified contrast have been measured. Persistent model or volume uncertainty is reported with the data."
+}
