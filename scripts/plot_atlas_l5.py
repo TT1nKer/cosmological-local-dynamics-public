@@ -40,5 +40,5 @@ with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 10, "axes.spines
     right.set(xlabel="2026 median pointing error after the refit (arcsec)", ylabel="Number of random trials",
               title="Which five early measurements mattered?")
     right.set_xlim(left=0)
-    right.legend(loc="upper left", frameon=False, fontsize=9)
+    right.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="none", framealpha=0.95, fontsize=9)
     fig.savefig(ROOT / "figures/atlas_l5_pointing.png", dpi=180)

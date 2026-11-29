@@ -4,8 +4,12 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "cde05b63c1efcc23c10ac01c27c3de193131a854cf7890d150bdd4e73897153d",
-    "bytes": 36287
+    "sha256": "00bf46e6abfa2bf7346ec8be7312a2cb9ff8a419e4f319a27ae1f28bff51dd62",
+    "bytes": 36725
+  },
+  "docs/atlas_l5_observed_escape.md": {
+    "sha256": "dfc8829daf286e50061c6f607cdb9b0c2cc011d45022cc8b2f931fd85bc156eb",
+    "bytes": 14787
   },
   "docs/classical_comparison.md": {
     "sha256": "7a40f4d432f9f050f3388f8b733559188d10cc5fee028a51956de8d5adbe9cf2",
@@ -108,8 +112,8 @@
     "bytes": 19718
   },
   "docs/opportunities.md": {
-    "sha256": "d2d4adc1641dbc3c99d9a5a7f172f88d458f61171c60cb76e83a9c51bd77152a",
-    "bytes": 39427
+    "sha256": "e50c2e7b511598bd012737662c22e909869bc15cb2263a7be440f4858239f117",
+    "bytes": 40257
   },
   "docs/outreach/radvp_impact_inputs.md": {
     "sha256": "06d4a64188e39e45f0f5281e5910a812e0716372698ffbb23742b2eec238f0f7",
@@ -148,8 +152,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "72bf84045efb4be0d41a03ae6a9ce9ed66fb6eff726ba1f8ad5f220d8e06800f",
-    "bytes": 131109
+    "sha256": "dcc21d68adb0b560e98cf486e4fb2502496f57017ac7f2b8455cda40f67078b2",
+    "bytes": 134423
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -226,6 +230,14 @@
   "figures/andromeda_xviii_orbits.png": {
     "sha256": "48d7c96bd093cd7241c4ac60aac3087819e9e3d2d14da113837f956ede1656d2",
     "bytes": 149838
+  },
+  "figures/atlas_l5_morphology.png": {
+    "sha256": "e95ee34e09716ceeee7b3d6a94f3e87ddab805aac21e6093061e45c300686d32",
+    "bytes": 182685
+  },
+  "figures/atlas_l5_pointing.png": {
+    "sha256": "c352279046a52fb3d0aaa94dcf62c8aedefd088c901a4e01b41a213eeac0fbcd",
+    "bytes": 133772
   },
   "figures/classical_comparison.png": {
     "sha256": "2f27e183429d2c576b29b12e9c1eee5040af4b6ec2fc3f626e4ae21000455651",
@@ -516,16 +528,16 @@
     "bytes": 691479
   },
   "pyproject.toml": {
-    "sha256": "e9367df8e798083f1b7821e0e3bcf7df58e9a3075d6ab577c85e6f29d30f130c",
-    "bytes": 557
+    "sha256": "df4901ea13e49ff442f93278f82a12270e1f2ae5486415be64bff32520628435",
+    "bytes": 632
   },
   "references/references.bib": {
     "sha256": "e4557f2cea715321e972a5cbe558b1acc04755f17dbf8e55012f96c2a1ebacb8",
     "bytes": 17714
   },
   "references/related_work.md": {
-    "sha256": "cf877fe5a24bf69ce8c1009b87408b30b8584c8dcaae6012e3b20d62a555040c",
-    "bytes": 48494
+    "sha256": "f2158c1598aea571719551521a803c66f25d66f22c4d8ffe42cb1b5b76474c17",
+    "bytes": 49742
   },
   "references/source_manifest.json": {
     "sha256": "f462bc408a7094028bbdef0ad1696d4c48a6b5eb6164e3253faa00c943118cd9",
@@ -534,6 +546,130 @@
   "requirements-lock.txt": {
     "sha256": "ba180f1c77cd446701ba78fe1b71dd94618515a2b2057bd93b101fb90bea68b7",
     "bytes": 296
+  },
+  "results/atlas_l5/2024l5_20250323_2348_pcarson_gaia.csv": {
+    "sha256": "04bad774a7a3cf96aa4a1839dd87fbed39790e9dd6d71700982eefbbf1e3d0ef",
+    "bytes": 13137
+  },
+  "results/atlas_l5/2024l5_20250408_0133_pcarson_gaia.csv": {
+    "sha256": "6a051e42763db79de542161f37b124437e7fd7d04fcb1a28cd3d7f3c91c9e892",
+    "bytes": 9052
+  },
+  "results/atlas_l5/baa_protocol.json": {
+    "sha256": "080146540352f6550447cb4a535ec3f7272235dfd736719d9d0331efeac8d98a",
+    "bytes": 1020
+  },
+  "results/atlas_l5/baa_tail_test.json": {
+    "sha256": "ac8d30126f4a484ccb741f447337ca78aa554899047805c6332f51b959928c2e",
+    "bytes": 17050
+  },
+  "results/atlas_l5/cobs_reports.json": {
+    "sha256": "593ba9589f9e4ff37bcb4a2a7163ff487aeec08417253bb852381370ad76c412",
+    "bytes": 13425
+  },
+  "results/atlas_l5/cobs_tail_test.json": {
+    "sha256": "5c79c1f5a6b542b2eee3ff4f8ce261579749addc7a16e0ebe8fdadd99012b52f",
+    "bytes": 4793
+  },
+  "results/atlas_l5/dynamics.json": {
+    "sha256": "20372895dbc600e9123a6e4f65b428d55186c5116b381fa05ec943a5c56247d8",
+    "bytes": 11685
+  },
+  "results/atlas_l5/forecasts.json": {
+    "sha256": "57b0dcda4eb7ca612907953a240be48ba4387a93722805377979375fa3455d6e",
+    "bytes": 117858
+  },
+  "results/atlas_l5/full_fit.json": {
+    "sha256": "9104951384df28658c6129ffb5a76b22e5c348e26f3452584f6806839cb71faa",
+    "bytes": 78499
+  },
+  "results/atlas_l5/geometry.json": {
+    "sha256": "41266ca858d8e3039c5df4e5954e8d673e854a6c995dec0fa9a8f43bc2875372",
+    "bytes": 5514
+  },
+  "results/atlas_l5/geometry_protocol.json": {
+    "sha256": "5ac1daa1f3b231b297d085708d3cab7e5a2415c09d34aa22e9b4620a69d6a7f6",
+    "bytes": 1133
+  },
+  "results/atlas_l5/image_protocol.json": {
+    "sha256": "60aad9ad1c5e02f99de63baa89e8207e509847ed77d068c9c7d96621e650bc6f",
+    "bytes": 1717
+  },
+  "results/atlas_l5/influence.json": {
+    "sha256": "50d0e7e3c7b124a6d3d9a4d576840148d55b999a428fb294699841be4e776bb9",
+    "bytes": 21904
+  },
+  "results/atlas_l5/influence_protocol.json": {
+    "sha256": "8487189795e4a5bb70ee945f44e65aeb1a8a336148f5ed9421fa16b8eeedec5e",
+    "bytes": 1703
+  },
+  "results/atlas_l5/jpl_close_approach.json": {
+    "sha256": "7ccfc789f6c50aee4a613e19762832d73248f6c9710c465a63efbeba133e52a8",
+    "bytes": 371
+  },
+  "results/atlas_l5/jpl_orbit_43.json": {
+    "sha256": "47d77d9741ce6d49a2c77befb10e505a3e892763d5692f67fff5b316348f22ef",
+    "bytes": 3035
+  },
+  "results/atlas_l5/jpl_tail_reference.json": {
+    "sha256": "7df72463cb4f024fed80d75b40923ef771ede045c8139d4fb78f78bf895c8244",
+    "bytes": 10382
+  },
+  "results/atlas_l5/lco_82982403_cutout.fits": {
+    "sha256": "13d9b37044b03104a29f157e2c3abbe48798325e8cfa5b36c4aedcc15b738351",
+    "bytes": 276480
+  },
+  "results/atlas_l5/lco_measurements.json": {
+    "sha256": "d677f4ce6ac96381caad3bb26f4f7ab6da86db049ddbb7604ea4e690063d6df9",
+    "bytes": 1377
+  },
+  "results/atlas_l5/lco_selection.json": {
+    "sha256": "584adb454dc3dd7b19f6b8c3635381be5d50f350b087109d1a96c8a635eb4988",
+    "bytes": 1184
+  },
+  "results/atlas_l5/pointing.json": {
+    "sha256": "63a6bfd0258afbcb7a62dfaf786b9f3b906a8cc244daba3f62b6df2838e07a8d",
+    "bytes": 46710
+  },
+  "results/atlas_l5/positions.mpc": {
+    "sha256": "d5eb70f2d153a8e62ab4dd1cbe508e964daa30f9f0af40f0005e79f7960a9303",
+    "bytes": 105462
+  },
+  "results/atlas_l5/protocol.json": {
+    "sha256": "58d41fa9655f1ad485e1eb7923a2e5ee9c5f3b5ea138a32d59024582628cb690",
+    "bytes": 2601
+  },
+  "results/atlas_l5/published_orbits.json": {
+    "sha256": "dd797a167324202c3d2d9ac90d37f73a329599089a8f03d23b684038b09b3e7a",
+    "bytes": 772
+  },
+  "results/atlas_l5/saturn_system.npz": {
+    "sha256": "277edb54064f0acd9307655be61dbedc50e3bcf48d6abb9c5ac5e5dd242809b8",
+    "bytes": 141897
+  },
+  "results/atlas_l5/sensitivity.json": {
+    "sha256": "09f49db44192611589807870e909401aa6f2d20051479b83900ca58b7f013b2b",
+    "bytes": 7682
+  },
+  "results/atlas_l5/stations.json": {
+    "sha256": "d1caa80e846837bd05bbfb0c81fc7dab85a79d59d775082792b90fa8310cdbcb",
+    "bytes": 4337
+  },
+  "results/atlas_l5/tail_protocol.json": {
+    "sha256": "1f149fadfd42fb2fd398a5a7337c36f84f8e5d04e48054d84e10baab1a84414d",
+    "bytes": 1114
+  },
+  "results/atlas_l5/weighting.json": {
+    "sha256": "2daa6dad46e8c764e94c349e73cdd41eeaffd87fd69667b2b87a4994a6621cbc",
+    "bytes": 23075
+  },
+  "results/atlas_l5/weighting_protocol.json": {
+    "sha256": "5ae5373ee27b0fbf8eec859a67db8e7930a5904c12f9a32bf2777910af2fbf51",
+    "bytes": 1294
+  },
+  "results/atlas_l5/ztf_access.json": {
+    "sha256": "85b2ddc82e3c349330d9a75e917921f8aa59b23b92bfc89ca989ad3ef9cfc9fd",
+    "bytes": 1832
   },
   "results/audit.json": {
     "sha256": "dbbbaeda1fac9d0b2a916944f540ec15e24e0e6c0961d6fe5bd4e0fbc99b9770",
@@ -3607,6 +3743,30 @@
     "sha256": "6299ff42ccc3ceabad12e1f1fbf8d8c3412e50fe847e0c1feee1aad32c35c8d8",
     "bytes": 1663
   },
+  "scripts/atlas_l5_baa.py": {
+    "sha256": "1d8382af5b3268162cfe23c3c99bfd33e3f6c1eec9492ad8acdfecc33d385f43",
+    "bytes": 12510
+  },
+  "scripts/atlas_l5_images.py": {
+    "sha256": "bae9ab3b8e047bc31189955d3abb445b22cb121191a51906358d9f419adedcec",
+    "bytes": 8021
+  },
+  "scripts/atlas_l5_lco.py": {
+    "sha256": "5b0b4c67963ee771aec48c69ff43fb3731c25e233f3a1086ce202c4bccc970b7",
+    "bytes": 6623
+  },
+  "scripts/atlas_l5_orbit.py": {
+    "sha256": "55ae95ff28e8d5aab2cf42be96b05f833b78ebd29b4ad5cca732e82bfaf02e99",
+    "bytes": 9681
+  },
+  "scripts/atlas_l5_pointing.py": {
+    "sha256": "ff5df73f1397279d7f2077609307bf95204e4a8fcd921ec2f095a85744cf4048",
+    "bytes": 4199
+  },
+  "scripts/atlas_l5_tails.py": {
+    "sha256": "6a41cf662103416447b2cbb2afa572d9cc88089d4547e367f2af42829e33f153",
+    "bytes": 5329
+  },
   "scripts/audit_classical_comparison.py": {
     "sha256": "054e51bf0d7d3843fd36f20bb055b1a3c671abeb659fdf8c1180960868b22aba",
     "bytes": 9334
@@ -3694,6 +3854,10 @@
   "scripts/certify_tidal_escape.py": {
     "sha256": "66a210d6921bbe20a75dd2336b26ad84c198c7058590a06de7905fdbbc2bfcf4",
     "bytes": 2620
+  },
+  "scripts/check_atlas_l5.py": {
+    "sha256": "1fa640c23795ecc60ca986eefabab0302f648605e50c9bb64b284303507c0458",
+    "bytes": 11710
   },
   "scripts/check_cena_escape_edge.py": {
     "sha256": "f6d5a4866ca27fcaf41f6dd72006755cc9f52bb1dcad225123494e4e8e4c51ec",
@@ -3955,6 +4119,10 @@
     "sha256": "3b76f0c92f7e82cd55d439b6d9a26ea29b1a2097b86ed250061ac2d21c01251d",
     "bytes": 3220
   },
+  "scripts/fit_atlas_l5.py": {
+    "sha256": "1d327fceb5cef37a367d47802f69f3f110bc5e7abedd3ccdfa658839dfe7512a",
+    "bytes": 8808
+  },
   "scripts/fit_expansion_geometry.py": {
     "sha256": "56c17d065e4bad46a8d81f208b9192f05bb881839ab5cac2d11261ac712517d9",
     "bytes": 7508
@@ -3987,6 +4155,10 @@
     "sha256": "39b632f5f1fc1e98558d55efa65d0a8d1140fed07fa2503c663d77f42cb559cb",
     "bytes": 4398
   },
+  "scripts/measure_atlas_l5_images.py": {
+    "sha256": "eea70c2ce07acfa593880d6f32850c650be526d7a1dc76a9e6259e59db040aa3",
+    "bytes": 7646
+  },
   "scripts/measure_external_forces.py": {
     "sha256": "ad1f5c15cddfdd5e5d0944c54a152831813f3d3469f6620b04f0a79a3e3bdca5",
     "bytes": 6097
@@ -4006,6 +4178,14 @@
   "scripts/passage_forcing.py": {
     "sha256": "a1f192b78dced72915f35556f6175ac7007b8f1e2d219865a1f5f2619389cd1e",
     "bytes": 8843
+  },
+  "scripts/plot_atlas_l5.py": {
+    "sha256": "02706880bce61ba4b996dc1ddb3276395a2cc746d028817e96d30ec51202792e",
+    "bytes": 2731
+  },
+  "scripts/plot_atlas_l5_morphology.py": {
+    "sha256": "2a5fd800ab7d7bffe354877c85ecdb3c3a8e989e5272bcb47d2f21e134d271dd",
+    "bytes": 3343
   },
   "scripts/plot_cosmological_history_pair.py": {
     "sha256": "f780309371b7fc48868f7892ac32b65ebd695557f90c58e5362edd3d998b5849",
@@ -4078,6 +4258,10 @@
   "scripts/predict_escape_response.py": {
     "sha256": "6c702852057786ef5b2ef1d572c6794f0b93f165c577f72c47d38bb4c970d21d",
     "bytes": 4682
+  },
+  "scripts/prepare_atlas_l5.py": {
+    "sha256": "aa30277c4acc4625ae6aac503dc9b3fc0015c0a4bd8f45ed6f4b4e49b33c7204",
+    "bytes": 4797
   },
   "scripts/prepare_radvp.py": {
     "sha256": "969ae2967b0568668bf95677087f0ca36e49776d3caedec0706fba0b77ee3157",
@@ -4478,6 +4662,10 @@
   "tests/test_affine_source.py": {
     "sha256": "da4bc5e027703b85f30a0344b51b9dd5d49cd2770ca8df439a308623c07ee7b9",
     "bytes": 5656
+  },
+  "tests/test_atlas_l5.py": {
+    "sha256": "dcb914eef4f06be6900d14be24937692de00f01db8c75942d87129de93044972",
+    "bytes": 5437
   },
   "tests/test_classical_comparison.py": {
     "sha256": "35960347b6d026516f39061cb04ab9f7c11b1030651e0389bfce2f773d36d0a3",

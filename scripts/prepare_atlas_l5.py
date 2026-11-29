@@ -73,9 +73,26 @@ def archive_saturn():
     np.savez_compressed(OUT / "saturn_system.npz", **arrays)
 
 
+def archive_jpl_reference():
+    orbit = requests.get("https://ssd-api.jpl.nasa.gov/sbdb.api", params={
+        "sstr": "C/2024 L5", "cov": "mat", "full-prec": "true"}, timeout=60)
+    orbit.raise_for_status()
+    if str(orbit.json()["orbit"]["orbit_id"]) != "43":
+        raise ValueError("The live JPL solution has changed. Use the archived orbit 43 for the historical comparison.")
+    cad = requests.get("https://ssd-api.jpl.nasa.gov/cad.api", params={
+        "spk": "1004014", "body": "Satrn", "date-min": "2022-01-01",
+        "date-max": "2022-02-10", "dist-max": "0.05"}, timeout=60)
+    cad.raise_for_status()
+    table = cad.json()
+    if str(table["data"][0][table["fields"].index("orbit_id")]) != "43":
+        raise ValueError("The live CAD result has a different orbit ID.")
+    (OUT / "jpl_orbit_43.json").write_bytes(orbit.content)
+    (OUT / "jpl_close_approach.json").write_bytes(cad.content)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("inputs", nargs="+", choices=["kernel", "observations", "saturn"])
+    parser.add_argument("inputs", nargs="+", choices=["kernel", "observations", "saturn", "jpl"])
     args = parser.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     if "kernel" in args.inputs:
@@ -88,6 +105,8 @@ def main():
         archive_astrometry()
     if "saturn" in args.inputs:
         archive_saturn()
+    if "jpl" in args.inputs:
+        archive_jpl_reference()
 
 
 if __name__ == "__main__":

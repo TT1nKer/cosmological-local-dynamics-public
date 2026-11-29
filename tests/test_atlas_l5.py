@@ -109,3 +109,15 @@ def test_aperture_sign_and_irsa_status():
     small = aperture(core + eastward_coma, xx, yy, 2.5)[0]
     large = aperture(core + eastward_coma, xx, yy, 6)[0]
     assert (large-small)[0] > 0.2 and abs((large-small)[1]) < 1e-10
+
+
+def test_background_stars_do_not_become_outer_tail_detections():
+    result = read("baa_tail_test.json")
+    assert result["april_within_20_of_99"] is None
+    march, _, april = result["images"].values()
+    assert march["status"] == "saturated_neighbour"
+    assert april["gaia"]["registration_stars"] >= 6
+    assert april["gaia"]["registration_rms_px"] < 1
+    assert april["status"] == "insufficient_consistent_uncontaminated_annuli"
+    inner = april["gaia_mask_annuli"][0]["two_mask_widths"]
+    assert all(100 < x["pa_deg"] < 115 for x in inner)

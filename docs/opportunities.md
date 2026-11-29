@@ -1,5 +1,9 @@
 # Opportunities and next decision
 
+## Short-arc comet recovery and the measured photocentre
+
+C/2024 L5 now supports an observational case study with a direct later-position test, identification of five high-influence early positions, three projected sunward tail reports and a photographed inner-coma shift. Dust-trail directions and a single constant astrometric offset have different predictive performance on this object. A multi-object comparison with fixed early cutoffs and unopened later positions would test how often the pointing gain generalizes. Independent calibrated images at epochs where the two dust directions strongly diverge could distinguish inner-coma morphology from a population-wide viewing bias. The present individual-object result and its failed predictions can already be reproduced. [Comet data and study](atlas_l5_observed_escape.md)
+
 ## 2026-11-28 — Testing Tucana's earlier environment
 
 The HST velocity supplies a sharp present-day component. The timed passage calculation now tests the two published M31 halos, including uncertainty in Tucana's radial velocity, without fixing M31's transverse motion. These results have the substance of a short, reproducible methods and application note. The HST team already published the astrometry and their own recent non-encounter result. Journal-level originality of the finite-time comparison requires a focused review of orbital time-of-flight bounds, and independent scientific review remains outstanding. [Derivation, observed inputs and checks](tucana_passage.md) · [Published HST result](https://arxiv.org/html/2509.11299v2#S4.SS6)
