@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "derivation": "In RomeoJuliet all five preselected luminous distance matches had a helpful signed exterior contribution from the observer-mass halo larger than either other particle mask in absolute magnitude.",
+  "targets": [
+    "RomulusRemus",
+    "ThelmaLouise"
+  ],
+  "status": "Their older dark-halo orbits have been inspected. Their stellar selections and particle-force budgets have not been opened in this project. This is a prospective force test on two independent initial conditions, conditional on the archived halo preselection.",
+  "sample": "From each earlier dark-halo candidate list take all objects passing both registered current distances and the 1e5 to 1e7 Msun star-mass cut, in either assigned role. Require at least 1 Gyr of exterior exposure based on the base time grid. No present B cut for the force test; report B and observed passage separately.",
+  "prediction": "With at least four eligible tracks combined, at least 75 percent have a positive time-integrated companion contribution greater than the absolute signed contribution of each of the other two source masks. Score by point estimates, then assess sampling errors and cadence sensitivity. Positive accumulated at any exterior epochs, not a claim of Tucana passage.",
+  "method": "Same five species, stratified blocks, 1-Gyr sampling, midpoint radius 5 Mpc with 30-kpc softening, dwarf and primary spheres excised. The other two source masks are additional >=1e10 Msun catalog halo spheres and the remaining material. Report all masks even if the prediction fails."
+}
