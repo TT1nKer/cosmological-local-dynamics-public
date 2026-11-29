@@ -1,0 +1,2125 @@
+{
+  "source": "https://zenodo.org/api/records/22214967/files/FIREbox_z0_catalog.txt.gz/content",
+  "md5": "71ba62a9aa9f3b786d96b138fe8dc454",
+  "halo_count": 199492,
+  "host_mass_candidates": 40,
+  "pairs": [
+    {
+      "primary": 14,
+      "observer": 24,
+      "distance_kpc": 590.6600268875284,
+      "isolated": false,
+      "approaching": false,
+      "radial_kms": 9.717546675650382,
+      "mass_msun": [
+        2028405631846.051,
+        1028382807958.0288
+      ]
+    },
+    {
+      "primary": 27,
+      "observer": 40,
+      "distance_kpc": 641.8661464083666,
+      "isolated": false,
+      "approaching": false,
+      "radial_kms": 17.328408655457956,
+      "mass_msun": [
+        986631115395.0598,
+        807522826829.0094
+      ]
+    },
+    {
+      "primary": 28,
+      "observer": 29,
+      "distance_kpc": 939.9185923843061,
+      "isolated": false,
+      "approaching": false,
+      "radial_kms": 11.742046688146232,
+      "mass_msun": [
+        1066976385595.1731,
+        946574515183.2924
+      ]
+    },
+    {
+      "primary": 29,
+      "observer": 37,
+      "distance_kpc": 1092.3281030634796,
+      "isolated": false,
+      "approaching": false,
+      "radial_kms": 12.53384023888416,
+      "mass_msun": [
+        946574515183.2924,
+        769404651764.2177
+      ]
+    },
+    {
+      "primary": 43,
+      "observer": 52,
+      "distance_kpc": 581.0554920057924,
+      "isolated": true,
+      "approaching": true,
+      "radial_kms": -2.7136868659964435,
+      "mass_msun": [
+        663979709024.636,
+        538461687224.1029
+      ]
+    }
+  ],
+  "tracers": [
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 1274,
+      "r_primary_kpc": 1111.6476573948257,
+      "r_observer_kpc": 1102.8673216641869,
+      "mstar_msun": [
+        3421013.655105521,
+        1426115853.2474346
+      ],
+      "peculiar_B_kms": -217.3010498256117,
+      "B_kms": -238.4216856626967,
+      "companion_kms_per_gyr": 12.025249044616233,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 21.674466453784948,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -265.2894780412146
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 1362,
+      "r_primary_kpc": 1097.931866055345,
+      "r_observer_kpc": 1097.7442436864458,
+      "mstar_msun": [
+        5206607.117110814,
+        1252722297.7573388
+      ],
+      "peculiar_B_kms": -373.5884733167202,
+      "B_kms": -393.61775118031187,
+      "companion_kms_per_gyr": 11.956929738689684,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 21.674153655511386,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -420.4855435588298
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 2026,
+      "r_primary_kpc": 1101.3443869753473,
+      "r_observer_kpc": 1096.1509402659374,
+      "mstar_msun": [
+        2089078.7318149253,
+        552910462.1141132
+      ],
+      "peculiar_B_kms": -343.3421959440311,
+      "B_kms": -364.00227812521103,
+      "companion_kms_per_gyr": 11.984506897526126,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 23.940065318357217,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -390.870070503729
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 2365,
+      "r_primary_kpc": 1145.5738957102274,
+      "r_observer_kpc": 696.463307439129,
+      "mstar_msun": [
+        2778784.1158892396,
+        2961111.8186240746
+      ],
+      "peculiar_B_kms": 92.5341070691398,
+      "B_kms": 25.09013120480222,
+      "companion_kms_per_gyr": 18.388088011513695,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 2760,
+      "r_primary_kpc": 1104.4765999030783,
+      "r_observer_kpc": 1100.7327535510979,
+      "mstar_msun": [
+        1440306.1254368993,
+        340921827.4164853
+      ],
+      "peculiar_B_kms": -368.095022470348,
+      "B_kms": -388.57409633563094,
+      "companion_kms_per_gyr": 11.987644616115448,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 18.481629198635357,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -415.44188871414883
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 3740,
+      "r_primary_kpc": 1098.2365467652785,
+      "r_observer_kpc": 898.4261760714375,
+      "mstar_msun": [
+        453163.38030464493,
+        507054.694221701
+      ],
+      "peculiar_B_kms": -21.116937019196044,
+      "B_kms": -63.999659503099444,
+      "companion_kms_per_gyr": 13.230030258777527,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 3922,
+      "r_primary_kpc": 1301.5992840997803,
+      "r_observer_kpc": 1022.7442890436048,
+      "mstar_msun": [
+        0.0,
+        155222.54783114584
+      ],
+      "peculiar_B_kms": -37.369964960600655,
+      "B_kms": -94.542522527804,
+      "companion_kms_per_gyr": 14.036825194537665,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 4157,
+      "r_primary_kpc": 1099.6063445533825,
+      "r_observer_kpc": 1101.271540758664,
+      "mstar_msun": [
+        358141.63150022604,
+        186017930.18722165
+      ],
+      "peculiar_B_kms": -373.6949986960796,
+      "B_kms": -393.4904991707716,
+      "companion_kms_per_gyr": 11.95490299727892,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 18.792396346495185,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -420.35829154928956
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 4501,
+      "r_primary_kpc": 1194.5935929557302,
+      "r_observer_kpc": 836.2908211364,
+      "mstar_msun": [
+        182748.91521333097,
+        230014.28449558493
+      ],
+      "peculiar_B_kms": 69.6270838317285,
+      "B_kms": 7.894829518763643,
+      "companion_kms_per_gyr": 15.445500750786703,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 4701,
+      "r_primary_kpc": 1104.0133020049211,
+      "r_observer_kpc": 1103.826552800647,
+      "mstar_msun": [
+        791871.6732215771,
+        202280867.60027194
+      ],
+      "peculiar_B_kms": -392.0957732752369,
+      "B_kms": -412.1250714600825,
+      "companion_kms_per_gyr": 11.97351336966191,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 14.978100146246915,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -438.99286383860056
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 6494,
+      "r_primary_kpc": 1153.5286388463414,
+      "r_observer_kpc": 880.1140198005313,
+      "mstar_msun": [
+        95621.33609324408,
+        193577.4692118295
+      ],
+      "peculiar_B_kms": -42.550538899650014,
+      "B_kms": -94.44028141304514,
+      "companion_kms_per_gyr": 14.129122147644065,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 6851,
+      "r_primary_kpc": 1107.3864714518822,
+      "r_observer_kpc": 1102.323429992891,
+      "mstar_msun": [
+        416346.39412482124,
+        105573472.78702125
+      ],
+      "peculiar_B_kms": -336.61049257041356,
+      "B_kms": -357.2576885989743,
+      "companion_kms_per_gyr": 12.000253735831924,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 17.867897930453573,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -384.1254809774923
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 7026,
+      "r_primary_kpc": 1290.2386140452859,
+      "r_observer_kpc": 805.0184407083088,
+      "mstar_msun": [
+        100381.76040793056,
+        100381.76040793056
+      ],
+      "peculiar_B_kms": 65.81658447150981,
+      "B_kms": -12.487086769612148,
+      "companion_kms_per_gyr": 17.867000325585657,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 7244,
+      "r_primary_kpc": 1215.0243779546472,
+      "r_observer_kpc": 1092.6169588615453,
+      "mstar_msun": [
+        176544.75017627337,
+        222410.25482532356
+      ],
+      "peculiar_B_kms": 173.11609181700936,
+      "B_kms": 136.912724930097,
+      "companion_kms_per_gyr": 12.770679904188174,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 9661,
+      "r_primary_kpc": 1092.4636211737554,
+      "r_observer_kpc": 1093.4989772340891,
+      "mstar_msun": [
+        151340.3756754586,
+        251509.73966833047
+      ],
+      "peculiar_B_kms": 252.94309878902305,
+      "B_kms": 233.06722436650963,
+      "companion_kms_per_gyr": 11.937301620559303,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 403.8362428549106,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": 206.19943198799174
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 11129,
+      "r_primary_kpc": 1091.2651225429634,
+      "r_observer_kpc": 1063.45512236414,
+      "mstar_msun": [
+        2987134.7057749657,
+        6251076.412300083
+      ],
+      "peculiar_B_kms": 119.7280506560986,
+      "B_kms": 96.2862662308722,
+      "companion_kms_per_gyr": 12.04564910720435,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 233.4071294950609,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": 69.41847385235427
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 12063,
+      "r_primary_kpc": 1109.5297824482868,
+      "r_observer_kpc": 1102.8350213496326,
+      "mstar_msun": [
+        66889.01608777061,
+        2236942.43238663
+      ],
+      "peculiar_B_kms": -274.1826208216283,
+      "B_kms": -295.0375921958103,
+      "companion_kms_per_gyr": 12.011940516640221,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 19.020964219973386,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -321.9053845743282
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 13352,
+      "r_primary_kpc": 1262.5110302840371,
+      "r_observer_kpc": 765.9373134347982,
+      "mstar_msun": [
+        142775.86753026553,
+        142775.86753026553
+      ],
+      "peculiar_B_kms": -144.81433991898123,
+      "B_kms": -222.5797440356111,
+      "companion_kms_per_gyr": 18.57620402362165,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 15124,
+      "r_primary_kpc": 1148.5752403810327,
+      "r_observer_kpc": 886.5688571398894,
+      "mstar_msun": [
+        0.0,
+        265494.0592673369
+      ],
+      "peculiar_B_kms": -151.68073548263675,
+      "B_kms": -202.2626710076952,
+      "companion_kms_per_gyr": 13.978570831578962,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 25991,
+      "r_primary_kpc": 1293.9746370496923,
+      "r_observer_kpc": 1012.9927514796703,
+      "mstar_msun": [
+        53512.44662842597,
+        304757.7844809551
+      ],
+      "peculiar_B_kms": -49.00432750520626,
+      "B_kms": -106.18039622936057,
+      "companion_kms_per_gyr": 14.068285144417219,
+      "host_id": 3922,
+      "assigned_host": {
+        "id": 3922,
+        "mass_msun": 3584716440.8605886,
+        "distance_kpc": 10.119330203045987,
+        "radius_kpc": 40.256864481842335,
+        "bulk_B_kms": -94.542522527804,
+        "internal_B_kms": -11.63787370155657
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 40049,
+      "r_primary_kpc": 1159.8454008743452,
+      "r_observer_kpc": 1029.0597885702925,
+      "mstar_msun": [
+        0.0,
+        143997.45208743733
+      ],
+      "peculiar_B_kms": -98.58404726506885,
+      "B_kms": -135.00559628277608,
+      "companion_kms_per_gyr": 12.745652127051326,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 384.04723710716974,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -161.87338866129403
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 44675,
+      "r_primary_kpc": 1108.7385847584471,
+      "r_observer_kpc": 1103.4140847997496,
+      "mstar_msun": [
+        0.0,
+        1640041.386762192
+      ],
+      "peculiar_B_kms": -330.80387279928783,
+      "B_kms": -351.48494421389563,
+      "companion_kms_per_gyr": 12.004797335041932,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 16.901438396459515,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -378.35273659241363
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 53478,
+      "r_primary_kpc": 1118.5966900927272,
+      "r_observer_kpc": 988.6962604628001,
+      "mstar_msun": [
+        0.0,
+        144130.1397376207
+      ],
+      "peculiar_B_kms": 27.35830633748156,
+      "B_kms": -8.34422080064137,
+      "companion_kms_per_gyr": 12.667916780168406,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 253.59741207757574,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -35.2120131791593
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": false,
+      "id": 58140,
+      "r_primary_kpc": 1107.6076506763081,
+      "r_observer_kpc": 1052.8938177330378,
+      "mstar_msun": [
+        0.0,
+        144462.39402391668
+      ],
+      "peculiar_B_kms": 35.271553847955616,
+      "B_kms": 8.48746551890455,
+      "companion_kms_per_gyr": 12.208898600297609,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 227.79885187400706,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": 26.867792378517944,
+        "internal_B_kms": -18.380326859613376
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 1362,
+      "r_primary_kpc": 1097.7442436864458,
+      "r_observer_kpc": 1097.931866055345,
+      "mstar_msun": [
+        5206607.117110814,
+        1252722297.7573388
+      ],
+      "peculiar_B_kms": 403.88223686243106,
+      "B_kms": 383.9002045046616,
+      "companion_kms_per_gyr": 23.580438142175765,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 21.674153655511386,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 420.4855435588298
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 2026,
+      "r_primary_kpc": 1096.1509402659374,
+      "r_observer_kpc": 1101.3443869753473,
+      "mstar_msun": [
+        2089078.7318149253,
+        552910462.1141132
+      ],
+      "peculiar_B_kms": 373.63595948974194,
+      "B_kms": 354.28473144956064,
+      "companion_kms_per_gyr": 23.536715088485014,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 23.940065318357217,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 390.870070503729
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 2685,
+      "r_primary_kpc": 1294.8399019613194,
+      "r_observer_kpc": 751.1488722983294,
+      "mstar_msun": [
+        1135415.4713413194,
+        1353177.6238847938
+      ],
+      "peculiar_B_kms": -51.058092991649744,
+      "B_kms": -134.85087337303528,
+      "companion_kms_per_gyr": 39.17985468543612,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 2760,
+      "r_primary_kpc": 1100.7327535510979,
+      "r_observer_kpc": 1104.4765999030783,
+      "mstar_msun": [
+        1440306.1254368993,
+        340921827.4164853
+      ],
+      "peculiar_B_kms": 398.3887860160588,
+      "B_kms": 378.85654965998054,
+      "companion_kms_per_gyr": 23.57169119915321,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 18.481629198635357,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 415.44188871414883
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 4157,
+      "r_primary_kpc": 1101.271540758664,
+      "r_observer_kpc": 1099.6063445533825,
+      "mstar_msun": [
+        358141.63150022604,
+        186017930.18722165
+      ],
+      "peculiar_B_kms": 403.98876224179037,
+      "B_kms": 383.7729524951212,
+      "companion_kms_per_gyr": 23.612688950785806,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 18.792396346495185,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 420.35829154928956
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 4425,
+      "r_primary_kpc": 1202.9277102166295,
+      "r_observer_kpc": 1086.4026432641217,
+      "mstar_msun": [
+        138852.85303026182,
+        224313.18798448416
+      ],
+      "peculiar_B_kms": 18.189151266819913,
+      "B_kms": -17.113474846780825,
+      "companion_kms_per_gyr": 25.09002002980248,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 4701,
+      "r_primary_kpc": 1103.826552800647,
+      "r_observer_kpc": 1104.0133020049211,
+      "mstar_msun": [
+        791871.6732215771,
+        202280867.60027194
+      ],
+      "peculiar_B_kms": 422.38953682094774,
+      "B_kms": 402.40752478443216,
+      "companion_kms_per_gyr": 23.613194433779867,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 14.978100146246915,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 438.99286383860056
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 6324,
+      "r_primary_kpc": 1179.669809237002,
+      "r_observer_kpc": 961.4081235209197,
+      "mstar_msun": [
+        0.0,
+        150957.53921027353
+      ],
+      "peculiar_B_kms": 211.26446602808673,
+      "B_kms": 164.46172329635158,
+      "companion_kms_per_gyr": 26.58030195372459,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 7947,
+      "r_primary_kpc": 1111.7119616444588,
+      "r_observer_kpc": 1104.4211090720553,
+      "mstar_msun": [
+        165712.3238692306,
+        33732987.67917802
+      ],
+      "peculiar_B_kms": 218.49006944873253,
+      "B_kms": 197.55790080550568,
+      "companion_kms_per_gyr": 23.708265108092863,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 17.310990967781173,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 234.14323985967405
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 8680,
+      "r_primary_kpc": 1103.1564450531002,
+      "r_observer_kpc": 944.2963082548301,
+      "mstar_msun": [
+        178753.60439428364,
+        315831.03802735166
+      ],
+      "peculiar_B_kms": 142.38639253454036,
+      "B_kms": 103.72955212334463,
+      "companion_kms_per_gyr": 25.36182233081172,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 476.6931203304719,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 140.31489117751295
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 8738,
+      "r_primary_kpc": 1108.182603222951,
+      "r_observer_kpc": 1102.892276990768,
+      "mstar_msun": [
+        0.0,
+        1143285.795397873
+      ],
+      "peculiar_B_kms": 326.04388526210545,
+      "B_kms": 305.36747576656427,
+      "companion_kms_per_gyr": 23.675386277533008,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 16.186078466174205,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 341.9528148207326
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 9661,
+      "r_primary_kpc": 1093.4989772340891,
+      "r_observer_kpc": 1092.4636211737554,
+      "mstar_msun": [
+        151340.3756754586,
+        251509.73966833047
+      ],
+      "peculiar_B_kms": -222.64933524331232,
+      "B_kms": -242.7847710421601,
+      "companion_kms_per_gyr": 23.565853471479574,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 403.8362428549106,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": -206.19943198799174
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 11347,
+      "r_primary_kpc": 1151.9301672938,
+      "r_observer_kpc": 1103.6490985970627,
+      "mstar_msun": [
+        44010.348511547796,
+        226701.7161023413
+      ],
+      "peculiar_B_kms": -71.57677124682247,
+      "B_kms": -97.82714080505961,
+      "companion_kms_per_gyr": 24.225416560198184,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 258.5286916639726,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": -61.24180175089128
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 15741,
+      "r_primary_kpc": 1084.7012469541091,
+      "r_observer_kpc": 789.3102176186594,
+      "mstar_msun": [
+        132847.93487895664,
+        220219.01089602237
+      ],
+      "peculiar_B_kms": 89.50168860224264,
+      "B_kms": 37.753092525661586,
+      "companion_kms_per_gyr": 28.717440793915284,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 18011,
+      "r_primary_kpc": 1109.433077059163,
+      "r_observer_kpc": 1098.3733073762767,
+      "mstar_msun": [
+        210840.8739325631,
+        9778107.502850724
+      ],
+      "peculiar_B_kms": 201.11272841307704,
+      "B_kms": 179.7068906789069,
+      "companion_kms_per_gyr": 23.724362519460133,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 25.722759222331224,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 216.29222973307523
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 38131,
+      "r_primary_kpc": 1074.021626113366,
+      "r_observer_kpc": 965.3216295042661,
+      "mstar_msun": [
+        95709.44716888938,
+        190965.45312258985
+      ],
+      "peculiar_B_kms": -312.66302384972056,
+      "B_kms": -345.3801987324647,
+      "companion_kms_per_gyr": 24.50566733097264,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 228.01613656049673,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": -308.79485967829635
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 54138,
+      "r_primary_kpc": 1205.905163646679,
+      "r_observer_kpc": 1090.7761564344312,
+      "mstar_msun": [
+        46446.694067936085,
+        241131.9774573609
+      ],
+      "peculiar_B_kms": 46.87564215276981,
+      "B_kms": 11.70775588023335,
+      "companion_kms_per_gyr": 25.082140104682804,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 226.3981186574298,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 48.293094934401694
+      }
+    },
+    {
+      "pair": 0,
+      "reverse": true,
+      "id": 115069,
+      "r_primary_kpc": 1122.1687113239532,
+      "r_observer_kpc": 1088.159333064842,
+      "mstar_msun": [
+        0.0,
+        144395.88194906796
+      ],
+      "peculiar_B_kms": -7.8390012790074195,
+      "B_kms": -32.155209915698656,
+      "companion_kms_per_gyr": 23.969301161442015,
+      "host_id": 3,
+      "assigned_host": {
+        "id": 3,
+        "mass_msun": 7147510593210.805,
+        "distance_kpc": 141.56434979285453,
+        "radius_kpc": 506.84971951579564,
+        "bulk_B_kms": -36.58533905416833,
+        "internal_B_kms": 4.430129138469681
+      }
+    },
+    {
+      "pair": 1,
+      "reverse": false,
+      "id": 7822,
+      "r_primary_kpc": 1308.3091422285224,
+      "r_observer_kpc": 986.0107016255034,
+      "mstar_msun": [
+        47539.521673568706,
+        147759.29411268022
+      ],
+      "peculiar_B_kms": 70.77870986720845,
+      "B_kms": 10.019096413967809,
+      "companion_kms_per_gyr": 9.566611648147228,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": false,
+      "id": 9206,
+      "r_primary_kpc": 1523.049867294709,
+      "r_observer_kpc": 1068.249906346771,
+      "mstar_msun": [
+        137833.5074196584,
+        182034.96209461315
+      ],
+      "peculiar_B_kms": 223.34231901253577,
+      "B_kms": 139.41399588288073,
+      "companion_kms_per_gyr": 10.361260161130508,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": false,
+      "id": 11951,
+      "r_primary_kpc": 1526.4961049247954,
+      "r_observer_kpc": 932.8542971846746,
+      "mstar_msun": [
+        216598.18230111495,
+        267519.10800989455
+      ],
+      "peculiar_B_kms": -47.17912132251175,
+      "B_kms": -145.959010844948,
+      "companion_kms_per_gyr": 12.193392731470126,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": false,
+      "id": 16077,
+      "r_primary_kpc": 1460.7457631068996,
+      "r_observer_kpc": 924.4971489638534,
+      "mstar_msun": [
+        45619.950288066015,
+        179248.20185300495
+      ],
+      "peculiar_B_kms": 83.50151494278929,
+      "B_kms": -5.733168370468007,
+      "companion_kms_per_gyr": 11.657718623601806,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": false,
+      "id": 81590,
+      "r_primary_kpc": 1497.0057748906813,
+      "r_observer_kpc": 935.9409486751362,
+      "mstar_msun": [
+        48056.79546377862,
+        197858.54346299238
+      ],
+      "peculiar_B_kms": 349.295584470808,
+      "B_kms": 255.52508825728734,
+      "companion_kms_per_gyr": 11.837790792037532,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": true,
+      "id": 3159,
+      "r_primary_kpc": 1077.130237974098,
+      "r_observer_kpc": 1072.780600110521,
+      "mstar_msun": [
+        223642.74166524096,
+        356906.7878544099
+      ],
+      "peculiar_B_kms": 2.9472133026753013,
+      "B_kms": -19.28624435146816,
+      "companion_kms_per_gyr": 9.431166930231345,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 1,
+      "reverse": true,
+      "id": 3283,
+      "r_primary_kpc": 1100.0470923153428,
+      "r_observer_kpc": 891.0641273339893,
+      "mstar_msun": [
+        722361.8601741033,
+        816873.5004661015
+      ],
+      "peculiar_B_kms": -27.293613702764006,
+      "B_kms": -70.99082890202612,
+      "companion_kms_per_gyr": 10.553336458879588,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 2,
+      "reverse": false,
+      "id": 3223,
+      "r_primary_kpc": 1528.7714848592927,
+      "r_observer_kpc": 1005.9720315352239,
+      "mstar_msun": [
+        91233.59907564458,
+        135629.70204695332
+      ],
+      "peculiar_B_kms": -16.63046064015292,
+      "B_kms": -96.21778220499613,
+      "companion_kms_per_gyr": 5.673920685899737,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 2,
+      "reverse": false,
+      "id": 6449,
+      "r_primary_kpc": 1571.5050616534083,
+      "r_observer_kpc": 888.7442173436164,
+      "mstar_msun": [
+        5032164.245796561,
+        27800640.879674572
+      ],
+      "peculiar_B_kms": 94.19791867387478,
+      "B_kms": 1.8325968754207622,
+      "companion_kms_per_gyr": 7.225379960103434,
+      "host_id": 37,
+      "assigned_host": {
+        "id": 37,
+        "mass_msun": 769404651764.2177,
+        "distance_kpc": 244.587572877323,
+        "radius_kpc": 240.98021848243283,
+        "bulk_B_kms": -22.52861981674196,
+        "internal_B_kms": 24.36121669216273
+      }
+    },
+    {
+      "pair": 2,
+      "reverse": false,
+      "id": 12215,
+      "r_primary_kpc": 1565.8988131779054,
+      "r_observer_kpc": 878.4400448085238,
+      "mstar_msun": [
+        97063.24527236461,
+        196858.7883323478
+      ],
+      "peculiar_B_kms": 62.563420528879774,
+      "B_kms": -29.824254012938354,
+      "companion_kms_per_gyr": 7.31686278443086,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 2,
+      "reverse": true,
+      "id": 12395,
+      "r_primary_kpc": 1168.0158034256688,
+      "r_observer_kpc": 681.816412421754,
+      "mstar_msun": [
+        246578.2736662302,
+        344472.6988900213
+      ],
+      "peculiar_B_kms": -10.004312064558002,
+      "B_kms": -74.24880810679205,
+      "companion_kms_per_gyr": 5.437925143283756,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": false,
+      "id": 2136,
+      "r_primary_kpc": 1538.0348458060773,
+      "r_observer_kpc": 725.5043280140884,
+      "mstar_msun": [
+        727201.5697513686,
+        770645.7855082811
+      ],
+      "peculiar_B_kms": 104.73544114680163,
+      "B_kms": 10.710072271868171,
+      "companion_kms_per_gyr": 5.457006672935471,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": false,
+      "id": 2799,
+      "r_primary_kpc": 1217.4598733288276,
+      "r_observer_kpc": 768.9089454263276,
+      "mstar_msun": [
+        92375.07578305888,
+        138852.85303026182
+      ],
+      "peculiar_B_kms": 58.975286984959965,
+      "B_kms": -5.6488665278662324,
+      "companion_kms_per_gyr": 1.8065846475862104,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": false,
+      "id": 10930,
+      "r_primary_kpc": 1541.9267135808084,
+      "r_observer_kpc": 711.1290098363138,
+      "mstar_msun": [
+        45128.90621475725,
+        224416.5118144119
+      ],
+      "peculiar_B_kms": 62.62919886962062,
+      "B_kms": -32.40820872950971,
+      "companion_kms_per_gyr": 5.759764766410857,
+      "host_id": 723,
+      "assigned_host": {
+        "id": 723,
+        "mass_msun": 29795783343.39474,
+        "distance_kpc": 44.432393246787264,
+        "radius_kpc": 81.57661647475642,
+        "bulk_B_kms": -31.227992834353145,
+        "internal_B_kms": -1.1802158951565698
+      }
+    },
+    {
+      "pair": 3,
+      "reverse": false,
+      "id": 20881,
+      "r_primary_kpc": 1548.5673769321475,
+      "r_observer_kpc": 850.6758104570224,
+      "mstar_msun": [
+        0.0,
+        103670.40799169823
+      ],
+      "peculiar_B_kms": 64.0733464156635,
+      "B_kms": -24.84256625861194,
+      "companion_kms_per_gyr": 4.047373883055051,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": true,
+      "id": 2627,
+      "r_primary_kpc": 1168.0520616006277,
+      "r_observer_kpc": 854.9648305443623,
+      "mstar_msun": [
+        5694489.646774073,
+        6370225.521520003
+      ],
+      "peculiar_B_kms": 201.1583772411048,
+      "B_kms": 144.52188142715855,
+      "companion_kms_per_gyr": 1.7823358930352322,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": true,
+      "id": 6723,
+      "r_primary_kpc": 1416.450204254486,
+      "r_observer_kpc": 899.1024874791686,
+      "mstar_msun": [
+        187221.10651839228,
+        367836.4882276198
+      ],
+      "peculiar_B_kms": 40.55557160175309,
+      "B_kms": -33.58648986781368,
+      "companion_kms_per_gyr": 3.501988423092508,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": true,
+      "id": 12432,
+      "r_primary_kpc": 1339.3145058105065,
+      "r_observer_kpc": 1053.5952847132412,
+      "mstar_msun": [
+        235914.59395823604,
+        421846.8472652715
+      ],
+      "peculiar_B_kms": 138.9446100686745,
+      "B_kms": 80.74784711504182,
+      "companion_kms_per_gyr": 2.6592765872715023,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 3,
+      "reverse": true,
+      "id": 17995,
+      "r_primary_kpc": 1250.9171983655447,
+      "r_observer_kpc": 1075.8674448227118,
+      "mstar_msun": [
+        191097.41295634562,
+        341471.7715624229
+      ],
+      "peculiar_B_kms": 161.9729940888381,
+      "B_kms": 112.34652663507873,
+      "companion_kms_per_gyr": 2.2867745171044858,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 2752,
+      "r_primary_kpc": 1565.3951380987671,
+      "r_observer_kpc": 1014.7562271257273,
+      "mstar_msun": [
+        793149.0487252873,
+        379625002.41699684
+      ],
+      "peculiar_B_kms": 119.38988346219803,
+      "B_kms": 16.89440763993953,
+      "companion_kms_per_gyr": 9.127641243145277,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 8.47429166095863,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 92.35941049574053
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 2822,
+      "r_primary_kpc": 1561.9480761992977,
+      "r_observer_kpc": 1009.7849840111294,
+      "mstar_msun": [
+        1559031.2040508343,
+        412814371.03605014
+      ],
+      "peculiar_B_kms": -50.677406988048816,
+      "B_kms": -153.13116670311086,
+      "companion_kms_per_gyr": 9.157579211783448,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 7.547666890615122,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": -77.66616384730989
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 4697,
+      "r_primary_kpc": 1555.273978469307,
+      "r_observer_kpc": 1005.6488446619009,
+      "mstar_msun": [
+        314814.55830324785,
+        119331419.75052679
+      ],
+      "peculiar_B_kms": 71.46009081203967,
+      "B_kms": -30.266872410935022,
+      "companion_kms_per_gyr": 9.159137612849982,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 12.02289642501137,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 45.198130444865974
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 6580,
+      "r_primary_kpc": 1560.107480828885,
+      "r_observer_kpc": 1009.1829455659605,
+      "mstar_msun": [
+        788051.87682911,
+        245558407.19961172
+      ],
+      "peculiar_B_kms": 21.561080365623326,
+      "B_kms": -80.62856843610147,
+      "companion_kms_per_gyr": 9.152431241535023,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 2.737005409408111,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": -5.163565580300496
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 9645,
+      "r_primary_kpc": 1564.7310610559266,
+      "r_observer_kpc": 1012.3529193087376,
+      "mstar_msun": [
+        259629.96075222487,
+        24235657.57273577
+      ],
+      "peculiar_B_kms": -37.48463280422754,
+      "B_kms": -140.14292104949106,
+      "companion_kms_per_gyr": 9.148209202128776,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 8.723386646923208,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": -64.67791819369009
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 18646,
+      "r_primary_kpc": 1569.2513803362165,
+      "r_observer_kpc": 1019.8285254307958,
+      "mstar_msun": [
+        0.0,
+        3022419.9532648977
+      ],
+      "peculiar_B_kms": 125.3368000764249,
+      "B_kms": 22.738270455323388,
+      "companion_kms_per_gyr": 9.099673423384381,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 17.731301110383942,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 98.20327331112435
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 26080,
+      "r_primary_kpc": 1565.2438497391154,
+      "r_observer_kpc": 1015.1935761705352,
+      "mstar_msun": [
+        0.0,
+        1126561.2469812557
+      ],
+      "peculiar_B_kms": 143.23142782402894,
+      "B_kms": 40.815310159453134,
+      "companion_kms_per_gyr": 9.122260168941615,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 11.635582435851497,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 116.28031301525411
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 49909,
+      "r_primary_kpc": 1562.8706329416034,
+      "r_observer_kpc": 1012.8998090523529,
+      "mstar_msun": [
+        103289.17478278119,
+        936385.7753295474
+      ],
+      "peculiar_B_kms": 148.53854231020452,
+      "B_kms": 46.28398951304629,
+      "companion_kms_per_gyr": 9.131172113154758,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 10.099053138450772,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 121.7489923688473
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": false,
+      "id": 86125,
+      "r_primary_kpc": 1566.6384946415608,
+      "r_observer_kpc": 1017.3341186392959,
+      "mstar_msun": [
+        0.0,
+        343522.19941661676
+      ],
+      "peculiar_B_kms": 131.9616960370219,
+      "B_kms": 29.544578580242828,
+      "companion_kms_per_gyr": 9.109020445211696,
+      "host_id": 68,
+      "assigned_host": {
+        "id": 68,
+        "mass_msun": 395507576737.38367,
+        "distance_kpc": 15.971346895892417,
+        "radius_kpc": 193.032181871863,
+        "bulk_B_kms": -75.46500285580099,
+        "internal_B_kms": 105.00958143604382
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 1146,
+      "r_primary_kpc": 1154.7618335361908,
+      "r_observer_kpc": 648.3282092381171,
+      "mstar_msun": [
+        7000915.046652566,
+        7672816.425426061
+      ],
+      "peculiar_B_kms": 55.04108441856815,
+      "B_kms": -17.866944689708703,
+      "companion_kms_per_gyr": 13.95792430414313,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 2299,
+      "r_primary_kpc": 1311.6363249059384,
+      "r_observer_kpc": 990.7100184871853,
+      "mstar_msun": [
+        1521439.9216575418,
+        1657886.5478905858
+      ],
+      "peculiar_B_kms": -11.615586391625838,
+      "B_kms": -74.36580576001997,
+      "companion_kms_per_gyr": 9.687406469553268,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 2852,
+      "r_primary_kpc": 1100.13526995805,
+      "r_observer_kpc": 1051.5517109185869,
+      "mstar_msun": [
+        666430.4122629918,
+        1187284.526152461
+      ],
+      "peculiar_B_kms": 36.52144942751523,
+      "B_kms": 10.747611289220028,
+      "companion_kms_per_gyr": 8.14655245340223,
+      "host_id": 1057,
+      "assigned_host": {
+        "id": 1057,
+        "mass_msun": 15745440230.738987,
+        "distance_kpc": 47.722261765528515,
+        "radius_kpc": 65.91378801299085,
+        "bulk_B_kms": 10.9915148233786,
+        "internal_B_kms": -0.24390353415856136
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 5829,
+      "r_primary_kpc": 1122.6710972390335,
+      "r_observer_kpc": 621.1637816763383,
+      "mstar_msun": [
+        318020.2741960789,
+        993012.7109995557
+      ],
+      "peculiar_B_kms": 53.50177570466118,
+      "B_kms": -17.156271632053652,
+      "companion_kms_per_gyr": 14.280397685754124,
+      "host_id": 1146,
+      "assigned_host": {
+        "id": 1146,
+        "mass_msun": 15709226723.12244,
+        "distance_kpc": 37.063744145815456,
+        "radius_kpc": 65.89902568644818,
+        "bulk_B_kms": -17.866944689708706,
+        "internal_B_kms": 0.7106730576550451
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 13629,
+      "r_primary_kpc": 1341.335138569524,
+      "r_observer_kpc": 966.5790348547913,
+      "mstar_msun": [
+        176179.27062456403,
+        365052.063505613
+      ],
+      "peculiar_B_kms": 75.2168181225233,
+      "B_kms": 5.120750735249857,
+      "companion_kms_per_gyr": 10.117747709603828,
+      "host_id": 291,
+      "assigned_host": {
+        "id": 291,
+        "mass_msun": 82633244980.087,
+        "distance_kpc": 67.14190681226374,
+        "radius_kpc": 114.58517862415117,
+        "bulk_B_kms": -23.791188788913562,
+        "internal_B_kms": 28.911939524163422
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 22509,
+      "r_primary_kpc": 1327.9210264519595,
+      "r_observer_kpc": 965.2059813668745,
+      "mstar_msun": [
+        93746.44501093021,
+        341393.1538328826
+      ],
+      "peculiar_B_kms": 5.881084323033827,
+      "B_kms": -62.28246398359595,
+      "companion_kms_per_gyr": 10.031360081673887,
+      "host_id": 291,
+      "assigned_host": {
+        "id": 291,
+        "mass_msun": 82633244980.087,
+        "distance_kpc": 49.562388162601174,
+        "radius_kpc": 114.58517862415117,
+        "bulk_B_kms": -23.791188788913562,
+        "internal_B_kms": -38.49127519468239
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 33511,
+      "r_primary_kpc": 1312.6792646863776,
+      "r_observer_kpc": 962.0314030961587,
+      "mstar_msun": [
+        85301.13457753485,
+        7434552.073163337
+      ],
+      "peculiar_B_kms": 89.43798494161595,
+      "B_kms": 23.263845896070762,
+      "companion_kms_per_gyr": 9.948742726235073,
+      "host_id": 291,
+      "assigned_host": {
+        "id": 291,
+        "mass_msun": 82633244980.087,
+        "distance_kpc": 4.436379766259491,
+        "radius_kpc": 114.58517862415117,
+        "bulk_B_kms": -23.791188788913562,
+        "internal_B_kms": 47.05503468498434
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 37636,
+      "r_primary_kpc": 1314.7404952056413,
+      "r_observer_kpc": 963.6102197192895,
+      "mstar_msun": [
+        0.0,
+        2185016.9368479815
+      ],
+      "peculiar_B_kms": 82.53066018086078,
+      "B_kms": 16.21805311760947,
+      "companion_kms_per_gyr": 9.949043328220235,
+      "host_id": 291,
+      "assigned_host": {
+        "id": 291,
+        "mass_msun": 82633244980.087,
+        "distance_kpc": 2.880373162577548,
+        "radius_kpc": 114.58517862415117,
+        "bulk_B_kms": -23.791188788913562,
+        "internal_B_kms": 40.009241906523016
+      }
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 44451,
+      "r_primary_kpc": 1566.3225587726456,
+      "r_observer_kpc": 994.0525050298595,
+      "mstar_msun": [
+        0.0,
+        144962.21211477515
+      ],
+      "peculiar_B_kms": -52.437898867267606,
+      "B_kms": -157.52696487821018,
+      "companion_kms_per_gyr": 11.535359939975955,
+      "host_id": -1,
+      "assigned_host": null
+    },
+    {
+      "pair": 4,
+      "reverse": true,
+      "id": 170016,
+      "r_primary_kpc": 1317.8940399865414,
+      "r_observer_kpc": 966.5614952601665,
+      "mstar_msun": [
+        68352.56360500574,
+        454940.7169488507
+      ],
+      "peculiar_B_kms": 79.62484258048566,
+      "B_kms": 13.160350225367992,
+      "companion_kms_per_gyr": 9.944435241231075,
+      "host_id": 291,
+      "assigned_host": {
+        "id": 291,
+        "mass_msun": 82633244980.087,
+        "distance_kpc": 1.002774971412464,
+        "radius_kpc": 114.58517862415117,
+        "bulk_B_kms": -23.791188788913562,
+        "internal_B_kms": 36.95153901428154
+      }
+    }
+  ],
+  "counts": [
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 25,
+      "distinct": 25,
+      "fast": 3,
+      "nominal_fast": 1,
+      "max_B_kms": 233.06722436650963
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 12,
+      "distinct": 12,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 96.2862662308722
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 32,
+      "distinct": 32,
+      "fast": 4,
+      "nominal_fast": 2,
+      "max_B_kms": 255.52508825728734
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 8,
+      "distinct": 8,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 96.2862662308722
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 24,
+      "distinct": 24,
+      "fast": 8,
+      "nominal_fast": 6,
+      "max_B_kms": 402.40752478443216
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 10,
+      "distinct": 10,
+      "fast": 5,
+      "nominal_fast": 4,
+      "max_B_kms": 402.40752478443216
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 29,
+      "distinct": 29,
+      "fast": 4,
+      "nominal_fast": 1,
+      "max_B_kms": 305.36747576656427
+    },
+    {
+      "hosts": "all",
+      "pairs": 5,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 11,
+      "distinct": 11,
+      "fast": 3,
+      "nominal_fast": 1,
+      "max_B_kms": 305.36747576656427
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 6,
+      "distinct": 6,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 16.89440763993953
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 4,
+      "distinct": 4,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 5,
+      "distinct": 5,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 10.747611289220028
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 10.747611289220028
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 10,
+      "distinct": 10,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 23.263845896070762
+    },
+    {
+      "hosts": "isolated",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 6,
+      "distinct": 6,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 23.263845896070762
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 6,
+      "distinct": 6,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 16.89440763993953
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 4,
+      "distinct": 4,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": false,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 46.28398951304629
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 100000.0,
+      "n": 5,
+      "distinct": 5,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 10.747611289220028
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_0p1Rhalo",
+      "min_mass": 626000.0,
+      "n": 3,
+      "distinct": 3,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 10.747611289220028
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 100000.0,
+      "n": 10,
+      "distinct": 10,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 23.263845896070762
+    },
+    {
+      "hosts": "isolated_approaching",
+      "pairs": 1,
+      "reverse": true,
+      "aperture": "log10_Mstar_10kpc",
+      "min_mass": 626000.0,
+      "n": 6,
+      "distinct": 6,
+      "fast": 0,
+      "nominal_fast": 0,
+      "max_B_kms": 23.263845896070762
+    }
+  ],
+  "observed_external_group_distances": {
+    "literature": [
+      {
+        "group": "NGC 253",
+        "distance_from_tucana_kpc": 3142.6021198370236,
+        "mass_msun": 1513561248436
+      },
+      {
+        "group": "NGC 5128",
+        "distance_from_tucana_kpc": 3450.0305748417477,
+        "mass_msun": 7762471166287
+      },
+      {
+        "group": "Maffei 2",
+        "distance_from_tucana_kpc": 4101.408336425809,
+        "mass_msun": 3235936569296
+      },
+      {
+        "group": "M 81",
+        "distance_from_tucana_kpc": 4550.5387600389295,
+        "mass_msun": 4897788193684
+      },
+      {
+        "group": "NGC 4826",
+        "distance_from_tucana_kpc": 5020.7922311834445,
+        "mass_msun": 60255958607
+      },
+      {
+        "group": "NGC 4736",
+        "distance_from_tucana_kpc": 5169.760102744569,
+        "mass_msun": 2691534803927
+      },
+      {
+        "group": "M 101",
+        "distance_from_tucana_kpc": 7723.533882722639,
+        "mass_msun": 1479108388168
+      },
+      {
+        "group": "NGC 4258",
+        "distance_from_tucana_kpc": 8460.843257065451,
+        "mass_msun": 3162277660168
+      },
+      {
+        "group": "NGC 6744",
+        "distance_from_tucana_kpc": 8725.957576391052,
+        "mass_msun": 524807460250
+      },
+      {
+        "group": "NGC 4594",
+        "distance_from_tucana_kpc": 9496.459295416946,
+        "mass_msun": 28183829312644
+      },
+      {
+        "group": "NGC 5055",
+        "distance_from_tucana_kpc": 9780.979754444223,
+        "mass_msun": 3090295432514
+      },
+      {
+        "group": "NGC 3115",
+        "distance_from_tucana_kpc": 9970.964549961383,
+        "mass_msun": 3467368504525
+      },
+      {
+        "group": "NGC 2683",
+        "distance_from_tucana_kpc": 10530.132653711658,
+        "mass_msun": 1348962882592
+      },
+      {
+        "group": "NGC 3379",
+        "distance_from_tucana_kpc": 11867.21775774169,
+        "mass_msun": 16982436524617
+      }
+    ],
+    "updated": [
+      {
+        "group": "NGC 253",
+        "distance_from_tucana_kpc": 3142.6021198370236,
+        "mass_msun": 1513561248436
+      },
+      {
+        "group": "NGC 5128",
+        "distance_from_tucana_kpc": 3450.0305748417477,
+        "mass_msun": 6710000000000
+      },
+      {
+        "group": "IC 342",
+        "distance_from_tucana_kpc": 3996.0268849723593,
+        "mass_msun": 1810000000000
+      },
+      {
+        "group": "M 81",
+        "distance_from_tucana_kpc": 4550.5387600389295,
+        "mass_msun": 4897788193684
+      },
+      {
+        "group": "NGC 5236",
+        "distance_from_tucana_kpc": 4821.0440029904175,
+        "mass_msun": 1060000000000
+      },
+      {
+        "group": "NGC 4826",
+        "distance_from_tucana_kpc": 5020.7922311834445,
+        "mass_msun": 60255958607
+      },
+      {
+        "group": "NGC 4736",
+        "distance_from_tucana_kpc": 5169.760102744569,
+        "mass_msun": 2691534803927
+      },
+      {
+        "group": "Maffei 2",
+        "distance_from_tucana_kpc": 6333.830376977659,
+        "mass_msun": 1425936569296
+      },
+      {
+        "group": "M 101",
+        "distance_from_tucana_kpc": 7723.533882722639,
+        "mass_msun": 1479108388168
+      },
+      {
+        "group": "NGC 4258",
+        "distance_from_tucana_kpc": 8460.843257065451,
+        "mass_msun": 3162277660168
+      },
+      {
+        "group": "NGC 6744",
+        "distance_from_tucana_kpc": 8725.957576391052,
+        "mass_msun": 524807460250
+      },
+      {
+        "group": "NGC 4594",
+        "distance_from_tucana_kpc": 9496.459295416946,
+        "mass_msun": 28183829312644
+      },
+      {
+        "group": "NGC 5055",
+        "distance_from_tucana_kpc": 9780.979754444223,
+        "mass_msun": 3090295432514
+      },
+      {
+        "group": "NGC 3115",
+        "distance_from_tucana_kpc": 9970.964549961383,
+        "mass_msun": 3467368504525
+      },
+      {
+        "group": "NGC 2683",
+        "distance_from_tucana_kpc": 10530.132653711658,
+        "mass_msun": 1348962882592
+      },
+      {
+        "group": "NGC 3379",
+        "distance_from_tucana_kpc": 11867.21775774169,
+        "mass_msun": 16982436524617
+      }
+    ]
+  }
+}
