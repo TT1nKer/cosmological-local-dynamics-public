@@ -1,6 +1,5 @@
 """Replicate the Tucana tail with new astrometric draws; independently check entry times."""
 import json
-from itertools import combinations
 import numpy as np
 from scipy.integrate import solve_ivp
 from check_dwarf_clocks import OUT,MEASUREMENTS,SKY,UNIT,G,ages,integrate_entries

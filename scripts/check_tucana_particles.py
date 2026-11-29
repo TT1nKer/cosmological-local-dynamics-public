@@ -18,6 +18,18 @@ def wrap(x,box):
     return x-box*np.rint(x/box)
 
 
+def verify_coverage(cache,design,headers):
+    by_snap={s["snap"]:s for s in headers}
+    for snap in design["snapshots"]:
+        head=by_snap[snap];nfiles=head["nfiles"];total=np.zeros(6,dtype=np.int64)
+        if nfiles!=design["nfiles"]:raise ValueError("Incomplete snapshot file set")
+        for i in range(nfiles):
+            with np.load(cache/f"particle_{snap:03}_{i}.npz") as f:
+                total[:5]+=[int(f[f"n{s}"]) if f"n{s}" in f else 0 for s in range(5)]
+                if not np.isclose(f["a"],head["a"]) or not np.isclose(f["box"],head["box_raw"]):raise ValueError("Unexpected source metadata")
+        if total.tolist()!=head["particle_counts"]:raise ValueError(f"Species count does not close at snapshot {snap}")
+
+
 def norm(x):
     return np.sqrt(np.einsum("ij,ij->i",x,x))
 
@@ -194,20 +206,28 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache",type=Path)
     parser.add_argument("--pair",choices=("RomeoJuliet","RomulusRemus","ThelmaLouise"),default="RomeoJuliet")
+    parser.add_argument("--half-gyr",action="store_true",help="Retain the primary result and evaluate the denser follow-up grid")
     args=parser.parse_args();dest=OUT if args.pair=="RomeoJuliet" else OUT/args.pair
     geo=json.loads((dest/"fire_geometry.json").read_text())
-    design=json.loads((dest/"sampling.json").read_text())
+    design=json.loads((dest/("sampling_half_gyr.json" if args.half_gyr else "sampling.json")).read_text())
+    verify_coverage(args.cache,design,json.loads((dest/"snapshot_headers.json").read_text()))
     for name,expected in design["sample_sha256"].items():
         with (args.cache/name).open("rb") as stream:
             if hashlib.file_digest(stream,"sha256").hexdigest()!=expected:raise ValueError(f"Sample checksum mismatch for {name}")
     info={r["i"]:r for r in geo["tracks"]}
     epochs=[]
-    for e in geo["snapshots"][::2]:
-        epochs.append(snapshot(args.cache,e,info,geo["hubble"],geo["omega_m"]))
+    existing={}
+    if args.half_gyr:
+        prior=json.loads((dest/"particle_forces.json").read_text())
+        existing={row["snap"]:row for row in prior["epochs"]}
+    for e in geo["snapshots"][::(1 if args.half_gyr else 2)]:
+        row=existing.get(e["snap"])
+        epochs.append(row if row is not None else snapshot(args.cache,e,info,geo["hubble"],geo["omega_m"]))
         print(e["snap"],epochs[-1]["particle_rows"],flush=True)
     answer=dict(source_labels=LABELS,settings_radius_softening_kpc=SETTINGS,epochs=epochs,integrals=integrations(epochs,info))
     if [e["snap"] for e in epochs]!=design["snapshots"] or any(e["snapshot_files"]!=design["nfiles"] for e in epochs):raise ValueError("Incomplete sampling")
-    (dest/"particle_forces.json").write_text(json.dumps(answer,separators=(",",":"),allow_nan=False)+"\n")
+    output=dest/("particle_forces_half_gyr.json" if args.half_gyr else "particle_forces.json")
+    output.write_text(json.dumps(answer,separators=(",",":"),allow_nan=False)+"\n")
 
 
 if __name__=="__main__":

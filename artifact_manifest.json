@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "7313501524a6d7e85aba1f82e5fabd5f198289cc37b92553bfbad96d2d555058",
-    "bytes": 35200
+    "sha256": "a6cbc246a662ba01a90b59d982da0fa63bb945b02d176de88b193f7e1a9ea6cb",
+    "bytes": 35492
   },
   "docs/classical_comparison.md": {
     "sha256": "7a40f4d432f9f050f3388f8b733559188d10cc5fee028a51956de8d5adbe9cf2",
@@ -108,8 +108,8 @@
     "bytes": 19718
   },
   "docs/opportunities.md": {
-    "sha256": "19a699d9556ca6a4551d2114323f165ca43996acd217120332027ed87f6f2c73",
-    "bytes": 36467
+    "sha256": "860db6651cfa8aede173e8bc523d7fdec86cdcfa77a0cd648bdb5585cf9ea674",
+    "bytes": 37491
   },
   "docs/outreach/radvp_impact_inputs.md": {
     "sha256": "06d4a64188e39e45f0f5281e5910a812e0716372698ffbb23742b2eec238f0f7",
@@ -148,20 +148,40 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "828f4571d4398b256ae33a11c7489baa0956b6bac69ff4cdebd64104ce09cc9b",
-    "bytes": 122220
+    "sha256": "346440959353cc688a5472c62a1910f686f12537a8f3358e88d013d0355c5083",
+    "bytes": 125280
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
     "bytes": 23158
   },
+  "docs/tucana_analogues.md": {
+    "sha256": "52f99a07d152885e43ca486fa1f96959e2453b1a823f4223e3290b103f04037d",
+    "bytes": 5038
+  },
+  "docs/tucana_followup.md": {
+    "sha256": "0d7386306bc8e7091834965877656cb8bf07f589999b2ca01429537597456fd2",
+    "bytes": 7326
+  },
   "docs/tucana_forcing.md": {
     "sha256": "5ecdb69e2db05a63145a1ceae305406a717186ab48b284290828773a99dc4d9a",
     "bytes": 27073
   },
+  "docs/tucana_particle_sources.md": {
+    "sha256": "48719c23e9bc49430b93daf6bdda584e6e65ebdf8a494ac3c1d0be47edc3fe38",
+    "bytes": 13200
+  },
   "docs/tucana_passage.md": {
     "sha256": "703f91fa65723c7191fb2bc5fe3e2d3daf297b1740e80621277c55cd329fc1dc",
     "bytes": 24738
+  },
+  "docs/tucana_quenching_clocks.md": {
+    "sha256": "3aeb78861a123ebe3f5e057963387549d3a86710443955b992e1a7f0806ed40c",
+    "bytes": 6696
+  },
+  "docs/tucana_vector_bound.md": {
+    "sha256": "0edf015698abbd606e1dd34a9ee1dcd11d03aa826c8f237cd0f4a03386ef08a1",
+    "bytes": 9073
   },
   "docs/uncertainty_derivations.md": {
     "sha256": "9df69b9c35a0732ab46cb9945d2433de372a1a2b0094969a5facb55f7d4bb071",
@@ -395,6 +415,10 @@
     "sha256": "91f601b2d892916c541e484cf6699785e8101ba74dcbc8e482587dd0bec44077",
     "bytes": 80303
   },
+  "figures/tucana_followup.png": {
+    "sha256": "e3aa484c289c86c04d6d8e0223b2ea53053b8c64c002cc63345b463ad8b180ca",
+    "bytes": 119448
+  },
   "figures/tucana_forcing.png": {
     "sha256": "6776ada9fbad88cf7c1f36b63d01bb1af2d7c0b0c9185264b4ec77ce4e60f533",
     "bytes": 158053
@@ -472,12 +496,12 @@
     "bytes": 557
   },
   "references/references.bib": {
-    "sha256": "9e25ffc77e50e8a883596e361251e95483de6029462a8f7123643edfe71b6209",
-    "bytes": 15249
+    "sha256": "94827e83acdb0e72e4029da611cbc241b1347b8287ceadf6993b38f65e4a262b",
+    "bytes": 16403
   },
   "references/related_work.md": {
-    "sha256": "f6d7edd46213c36455efa455d66e2df509d3e6e3f0fd77e698397df059afce8e",
-    "bytes": 43996
+    "sha256": "35d99bc9594b8cdea34ea85fff0e5cd3a0ec3f218cdf754b9c0c9fbe00884b7b",
+    "bytes": 45676
   },
   "references/source_manifest.json": {
     "sha256": "f462bc408a7094028bbdef0ad1696d4c48a6b5eb6164e3253faa00c943118cd9",
@@ -2787,6 +2811,130 @@
     "sha256": "960f3d9fe46a7c3cb80c0761733b9adc499553ba3cf3883adf33a5a643c49f74",
     "bytes": 702
   },
+  "results/tucana_followup/RomulusRemus/fire_geometry.json": {
+    "sha256": "3b461859e474ea4d240cd53118551f6bc2f23ebbc8f77237efee4a8e4aaad85a",
+    "bytes": 64298
+  },
+  "results/tucana_followup/RomulusRemus/particle_forces.json": {
+    "sha256": "776c7a8192de85c0a49f578a0ad5002f77d1db51cc29d88c6e6dc6f085593dbd",
+    "bytes": 111358
+  },
+  "results/tucana_followup/RomulusRemus/particle_forces_half_gyr.json": {
+    "sha256": "6cb88f92fff5ea46129e365c6f8b22d07198120aa1a4c77a504da04c056fdeca",
+    "bytes": 195628
+  },
+  "results/tucana_followup/RomulusRemus/sampling.json": {
+    "sha256": "6214f3b5cb571113ff7d706598c1d766ca0fd2b2d8d68dc806a75922e9c862a8",
+    "bytes": 9287
+  },
+  "results/tucana_followup/RomulusRemus/sampling_half_gyr.json": {
+    "sha256": "26db6ea0249d821a1b1c6afa22afb1354ff7a5c00199e55733a6ba6f2ef9bdb1",
+    "bytes": 17658
+  },
+  "results/tucana_followup/RomulusRemus/snapshot_headers.json": {
+    "sha256": "cc17f35d5541e8727b1123ca3ea35173b832e81b603e3480bd0f67fbbba62c47",
+    "bytes": 5150
+  },
+  "results/tucana_followup/ThelmaLouise/fire_geometry.json": {
+    "sha256": "c952d94e892d7b133f2620b584c8bd3f108b077e3b427da626484cf35bdcaf77",
+    "bytes": 82322
+  },
+  "results/tucana_followup/ThelmaLouise/particle_forces.json": {
+    "sha256": "00803b5d5ff52672db7b764e6911d3dacb05e2b7c775dde2162256bce7054276",
+    "bytes": 24446
+  },
+  "results/tucana_followup/ThelmaLouise/particle_forces_half_gyr.json": {
+    "sha256": "f08df3f51c9061146653738485200e3775f625c80bb8b785ab6501bf172cd626",
+    "bytes": 42985
+  },
+  "results/tucana_followup/ThelmaLouise/sampling.json": {
+    "sha256": "2b1bed8c80c721e1b94d06ea69b3725701839bfb1d15216cc816a05565b2127e",
+    "bytes": 9287
+  },
+  "results/tucana_followup/ThelmaLouise/sampling_half_gyr.json": {
+    "sha256": "2195f63db3348c496db80315bcf073472ba85b447befcd2fedb64f6b7b0296f4",
+    "bytes": 17658
+  },
+  "results/tucana_followup/ThelmaLouise/snapshot_headers.json": {
+    "sha256": "b91fd2b98126fe90d7db6616630531fc2855ffa0c479fe2a647d7874f2d95964",
+    "bytes": 5291
+  },
+  "results/tucana_followup/cadence_protocol.json": {
+    "sha256": "2c6dcdeb3473fbd89516e153964c2654955a526ede4f6d41ace6d5602419f2e2",
+    "bytes": 1236
+  },
+  "results/tucana_followup/cadence_score.json": {
+    "sha256": "ac6c52c134530704815b2f0a31633b8c709fd823ba375d9afe31e97856d5bb72",
+    "bytes": 11981
+  },
+  "results/tucana_followup/clock_stress.json": {
+    "sha256": "716145c8317957b4ddf36b2056313e60eb4d386e7073e6f0cd1565b7952076cb",
+    "bytes": 3170
+  },
+  "results/tucana_followup/fire_geometry.json": {
+    "sha256": "5e0da6e927851964b6a0d6282dc84f1dbd7f16983dc8dd0f8040f22356d6b343",
+    "bytes": 82949
+  },
+  "results/tucana_followup/firebox.json": {
+    "sha256": "990fe037642bd376e4b9c25af560ebe86ef193784727f2a95a0975b36d5b61f2",
+    "bytes": 56715
+  },
+  "results/tucana_followup/firebox_selection.json": {
+    "sha256": "e4a3f98bfd9152981ff29673a9086e895edad68edce40debb8f9a8d0879231dd",
+    "bytes": 1079
+  },
+  "results/tucana_followup/impulse_enclosure.json": {
+    "sha256": "aad21f992ddb30b0c274658e22ab6ff43ef02e938f6d971cc701525c13c2dbca",
+    "bytes": 2066
+  },
+  "results/tucana_followup/measurement_enclosure.json": {
+    "sha256": "9d94d06277a784baa0c2aefb6e9aa5e70e7f71d92c396da84f2934fdd9ee9ca6",
+    "bytes": 7754
+  },
+  "results/tucana_followup/particle_forces.json": {
+    "sha256": "dd8e384c3ceb1e12a42ebf033d77cbed409e57fcbe16bf0b524f0ea60523e16b",
+    "bytes": 190129
+  },
+  "results/tucana_followup/pm_prediction.json": {
+    "sha256": "9ea658794a3cedfcccbd89bcb19e4340191603acb3658ff2b64e739ba9e717fb",
+    "bytes": 1006
+  },
+  "results/tucana_followup/pm_score.json": {
+    "sha256": "6a608f03ba95796e2ec6faeeb5c8dbe9414343728a259d96350fd5f4b32ddf27",
+    "bytes": 380
+  },
+  "results/tucana_followup/protocol.json": {
+    "sha256": "ffc96c842e93e7ad084449be11ff389ce5d9f5ee62e0b6fe75a3081c7334e5a2",
+    "bytes": 3087
+  },
+  "results/tucana_followup/quenching.json": {
+    "sha256": "3f70807754c55d2f9705821af848c9f40d5aa22f4486820f78346565c5fef41f",
+    "bytes": 37336
+  },
+  "results/tucana_followup/sampling.json": {
+    "sha256": "19f4950e02696fadadab8d8d4d933090febb723aa21d6593bf2c12f5a7c2f37e",
+    "bytes": 9286
+  },
+  "results/tucana_followup/snapshot_headers.json": {
+    "sha256": "6159b08da3056868095958a29122ced4845cb903fe527cf573fe76298027dcc2",
+    "bytes": 2763
+  },
+  "results/tucana_followup/source_prediction.json": {
+    "sha256": "5ba8fb163473cd074bf5ce844d6522b5548914b336d5a37d3b9be4aa171c0ab5",
+    "bytes": 1585
+  },
+  "results/tucana_followup/source_score.json": {
+    "sha256": "a1a4bff2954669e45a9899281b7f17811ac0fb1f6ff225a86b78dc6a8a75065a",
+    "bytes": 19153
+  },
+  "results/tucana_followup/thelma_resolution.json": {
+    "sha256": "23c50fde14a2b26ac01d7a7ae82f047df34ffceb9d3b6d490dbe0070a5226276",
+    "bytes": 1583
+  },
+  "results/tucana_followup/transfer.json": {
+    "sha256": "50b2f72340670a0f6c7929b3bd86d7c863ad2a92aee127931ef995264c567d24",
+    "bytes": 28529
+  },
   "results/tucana_forcing/RomulusRemus/fire_checks.json": {
     "sha256": "df30d5a607bf3bef2f73714d5802d67fdba8aa214aec003229d1762e31062746",
     "bytes": 234419
@@ -3447,6 +3595,10 @@
     "sha256": "2aa895775d4beefc2c5aff16cbc384858673f1cad576959cb70056a655a2ac9f",
     "bytes": 5774
   },
+  "scripts/check_dwarf_clocks.py": {
+    "sha256": "2f7c32968d7223e7a5018d2a9ea52b7334feb2f8a58701af73978f9ca43e2373",
+    "bytes": 5064
+  },
   "scripts/check_edge_common_past.py": {
     "sha256": "67e30849ca50347030787e3ed845ec945560d8e070ce21e7aec6f1aba121312f",
     "bytes": 21779
@@ -3466,6 +3618,10 @@
   "scripts/check_fire_passage_forcing.py": {
     "sha256": "e8547bb7963241e8e0d454214641ddd657163e4f75ffbebc3305c2c90dcf208d",
     "bytes": 6414
+  },
+  "scripts/check_firebox_tucana.py": {
+    "sha256": "3c450acd1aa8c415ff78973a74652bf05d5d7690f4950fdde581bdead4d21210",
+    "bytes": 6572
   },
   "scripts/check_forcing_errors.py": {
     "sha256": "d3432d091b2402fd29300f3b603e25cab61d19206d5a40634af50873b0b9e360",
@@ -3531,9 +3687,25 @@
     "sha256": "514ee569804e29cc3ca3fc67af101136918a6e3f7c74c53c0e0b0dbfe5e8e763",
     "bytes": 1254
   },
+  "scripts/check_thelma_force_resolution.py": {
+    "sha256": "6212a4278b0cecf2f6c9ae537b49e44542602cf0c788362f81cb7dbaa049c280",
+    "bytes": 3722
+  },
   "scripts/check_tucana_external_groups.py": {
     "sha256": "8a651d8a121389d660eca94c275401ce9d7bf0ab8e6224d768e2d73d68fc15e0",
     "bytes": 3448
+  },
+  "scripts/check_tucana_particles.py": {
+    "sha256": "1fc92ba30f5495f882c8ceb2365beb667c295a31d156ca6848dc4fbcb175e77a",
+    "bytes": 13127
+  },
+  "scripts/check_tucana_source_cadence.py": {
+    "sha256": "f885a066c25993f30015c5b86b4ea133ddf24812867940a83f67e223a867379e",
+    "bytes": 3393
+  },
+  "scripts/check_tucana_transfer.py": {
+    "sha256": "1374580864b920bc6c955c31f492cddf4e6f154ade00e80c1218e5845733265a",
+    "bytes": 8726
   },
   "scripts/check_warm_escape_windows.py": {
     "sha256": "de9ba5c130f092f91eda2d8a559d325e4412c8821ae6fa084d8040142ff70a19",
@@ -3554,6 +3726,14 @@
   "scripts/design_escape_reversal.py": {
     "sha256": "f6b764de276f5197fa0fe5c544588091fea1495146f5512d73d9d0f30ec372ff",
     "bytes": 7037
+  },
+  "scripts/enclose_tucana_impulse.py": {
+    "sha256": "4c135599c602fc6a34defd236442525d438d9f88342b91ee33ad173b4703a8af",
+    "bytes": 7568
+  },
+  "scripts/enclose_tucana_measurement_errors.py": {
+    "sha256": "ab16b2beb7d386ad4587fba9a2cee79b72a145123ff2a6af2bc603457d6720a5",
+    "bytes": 2761
   },
   "scripts/escape_edge_future.cpp": {
     "sha256": "a0970104eb35adfd5d50a97251e6f75426c90fce909e8835c8312b14ef897bcf",
@@ -3590,6 +3770,10 @@
   "scripts/fetch_fire_passage_tracks.py": {
     "sha256": "c35ded945334701072d08c71f5a399ae8fd1197ca9ea569fb19ed3ec387c870e",
     "bytes": 6195
+  },
+  "scripts/fetch_tucana_particles.py": {
+    "sha256": "dd28332d592c651c78dca6923c9c092604e8ee034d5a0e3d569947da18ce8017",
+    "bytes": 8424
   },
   "scripts/find_edge_conditional_pair.py": {
     "sha256": "935ac6f3f9c195b5a4a0981ccfb2372302e19def2680a03fe640ce051b1d9bb0",
@@ -3698,6 +3882,10 @@
   "scripts/plot_recession.py": {
     "sha256": "b12b15577d2154352e6a7205eb9aec5dad96fc673c5c81861df8ae539faaafc0",
     "bytes": 1685
+  },
+  "scripts/plot_tucana_followup.py": {
+    "sha256": "8067d91c095cd1857d0decba003a4074a44890edd0bbf39cd185a5a242a40535",
+    "bytes": 3467
   },
   "scripts/plot_tucana_passage.py": {
     "sha256": "ff3c0f5095020efa3eadc63e01450c13e7d226e2465e61372565e28fed811b4c",
@@ -3891,6 +4079,14 @@
     "sha256": "a1e04f7b9b98208a62530a5e9a09d39f5e24458fcf739b186fd10fc1f49e4e02",
     "bytes": 7357
   },
+  "scripts/score_dwarf_pm.py": {
+    "sha256": "1b60f0b7b293a88a7934f7ac90aef6dee711198002a7aa3cedbedbcafd8a8225",
+    "bytes": 1379
+  },
+  "scripts/score_tucana_sources.py": {
+    "sha256": "ef79c96e0cc000aac53c24f6ad67254b8e9762d163f1fc5549b1d7987cb6b3a4",
+    "bytes": 5106
+  },
   "scripts/screen_escape_edge.py": {
     "sha256": "d365fb060b7c303f6de798b82f7e57a19278f28f9c02a039cb3a86e81fff7411",
     "bytes": 9829
@@ -3902,6 +4098,10 @@
   "scripts/simulate_escape_counts.cpp": {
     "sha256": "71b8bdd2211314e7dce913a478c491bc99cf518580b3a17fb9cc77dba6ea41b0",
     "bytes": 3189
+  },
+  "scripts/stress_dwarf_clocks.py": {
+    "sha256": "0e77ba3403bd48a2ddf3ea5595aae46c91af362e6616493ede5a235048996a83",
+    "bytes": 3956
   },
   "scripts/summarize_fire_holdout.py": {
     "sha256": "021c91793daa6ec2aa43a3bd4b085c169279750228cc29420a04c8ab5a2183eb",
@@ -3915,9 +4115,17 @@
     "sha256": "85a88f752bfd56263b4f27a55111322e877d30263b4229535765688f5ce381a4",
     "bytes": 9363
   },
+  "scripts/tucana_budget_enclosure.cpp": {
+    "sha256": "d0d78292fe0ca633aa6f7092baba75c2b84eaf6c619d21926a6b70d859cb2521",
+    "bytes": 4316
+  },
   "scripts/tucana_extended_halo.py": {
     "sha256": "353236db3a124e23f295492501ce793c33fd6c0533cf4aa6341656bc415022e9",
     "bytes": 6429
+  },
+  "scripts/tucana_fire_geometry.py": {
+    "sha256": "c61e6ebb1fb40b4c8a1015673f059ecad1e27efc87f56466160428ad65a92171",
+    "bytes": 5857
   },
   "scripts/tucana_flow_frames.py": {
     "sha256": "4eae0de4bb865ea9f46b9b36cffd179a0c9f27b4959d9c2b55a3b430ae7398ae",
@@ -3928,8 +4136,8 @@
     "bytes": 2170
   },
   "scripts/tucana_moving_hosts.py": {
-    "sha256": "d06c74ae90c037ac4ea129888817e0cc1f1d15637b0f0fa251712122b06eaeb1",
-    "bytes": 9948
+    "sha256": "6b158a363a0852b1baabb026723772972c0861af802abbf5c43f6eea48ea6989",
+    "bytes": 9962
   },
   "scripts/tucana_passage.py": {
     "sha256": "3e76c538626b73cc4e62d13d3ebb775997ceddc57c4a76e2861c64285e51dca7",
@@ -3938,6 +4146,10 @@
   "scripts/tucana_return_bound.py": {
     "sha256": "af745696251dd5662570cf9b64d7b9e7aa3fd3e09e738f8ef8294c4871860602",
     "bytes": 6868
+  },
+  "scripts/tucana_transfer.cpp": {
+    "sha256": "198d8585afb94f79cc4c80bcc7ff3fe615c5a53ff9a20a10b8ddb0a50fc1e577",
+    "bytes": 1484
   },
   "scripts/update_manifest.py": {
     "sha256": "6300500e629897682a49655b01ea3ab76d7ac2d3feccbcc4e135ce22aa3d5320",
@@ -4190,6 +4402,10 @@
   "tests/test_static.py": {
     "sha256": "aea144bfcf32147e592af1d459afdcf5ceee2cf4de6cbd781bb73e42b99e45d0",
     "bytes": 1506
+  },
+  "tests/test_tucana_followup.py": {
+    "sha256": "1d92160ab484b88bcbdf213f57158eb8180f158e2161f18c0042a97dfddb6745",
+    "bytes": 5949
   },
   "tests/test_tucana_passage.py": {
     "sha256": "b01608aa3713e941073063b57cbf3699b2a6ef3abbab51dd5571e8e08b632847",

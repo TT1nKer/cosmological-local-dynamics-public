@@ -1,0 +1,370 @@
+{
+  "protocol_commit": "92fb0d3",
+  "original_passing": 2,
+  "original_eligible": 4,
+  "new_particle_rows": 3233309,
+  "full_grid_passing": 3,
+  "thelma_outside_beats_companion_by_two_se_at_all_settings": true,
+  "measurements": [
+    {
+      "pair": "RomulusRemus",
+      "i": 7,
+      "exterior_gyr": 9.052808332028567,
+      "settings": [
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            43.31935758579188,
+            13.119514212025026,
+            36.319192869468154
+          ],
+          "source_se_kms": [
+            2.740267423658111,
+            7.768555633703922,
+            27.631847654334422
+          ],
+          "outside_minus_companion_kms": -7.000164716323724,
+          "contrast_se_kms": 27.863883184117512,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -27.77506019449323,
+          "change_sampling_se_kms": 27.37989987894604,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 3.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            43.31935758579188,
+            13.119514212025026,
+            48.93977983490392
+          ],
+          "source_se_kms": [
+            2.740267423658111,
+            7.768555633703922,
+            24.241816780848705
+          ],
+          "outside_minus_companion_kms": 5.620422249112046,
+          "contrast_se_kms": 24.505969295957243,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -16.834454414910063,
+          "change_sampling_se_kms": 24.117455613480974,
+          "companion_ranks_first": false
+        },
+        {
+          "aperture_mpc": 8.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            43.31935758579188,
+            13.119514212025026,
+            25.55297485470096
+          ],
+          "source_se_kms": [
+            2.740267423658111,
+            7.768555633703922,
+            30.90115916295563
+          ],
+          "outside_minus_companion_kms": -17.766382731090918,
+          "contrast_se_kms": 31.108818989485815,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -31.55747863580225,
+          "change_sampling_se_kms": 30.65897175228638,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 60.0,
+          "signed_kms": [
+            43.099983709366235,
+            12.532741794296648,
+            25.85467217092549
+          ],
+          "source_se_kms": [
+            2.724946271149654,
+            7.26333413267433,
+            22.275810025918357
+          ],
+          "outside_minus_companion_kms": -17.245311538440745,
+          "contrast_se_kms": 22.469678918931134,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -18.23459958382172,
+          "change_sampling_se_kms": 21.917977108421393,
+          "companion_ranks_first": true
+        }
+      ],
+      "catalog_change_kms": 189.47923505225867,
+      "physical_force_kms": 96.13071905951685,
+      "physical_force_se_kms": 29.146951560458742
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 21,
+      "exterior_gyr": 7.7192679046095884,
+      "settings": [
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            39.17684085599516,
+            -14.674590626991074,
+            -22.326132076682768
+          ],
+          "source_se_kms": [
+            2.498633984445966,
+            9.587614123767091,
+            20.400138695199423
+          ],
+          "outside_minus_companion_kms": -61.50297293267793,
+          "contrast_se_kms": 20.492477778240044,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -3.5772447738986344,
+          "change_sampling_se_kms": 20.27797972154757,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 3.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            39.17684085599516,
+            -14.674590626991074,
+            -16.698036890002424
+          ],
+          "source_se_kms": [
+            2.498633984445966,
+            9.587614123767091,
+            19.702303515285337
+          ],
+          "outside_minus_companion_kms": -55.87487774599758,
+          "contrast_se_kms": 19.79789031259109,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": 3.036514520879699,
+          "change_sampling_se_kms": 19.574863046715297,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 8.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            39.17684085599516,
+            -14.674590626991074,
+            -28.20183844253553
+          ],
+          "source_se_kms": [
+            2.498633984445966,
+            9.587614123767091,
+            21.117800013137586
+          ],
+          "outside_minus_companion_kms": -67.37867929853068,
+          "contrast_se_kms": 21.207014502355374,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -9.417845357108362,
+          "change_sampling_se_kms": 21.00344635130652,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 60.0,
+          "signed_kms": [
+            38.993406549252214,
+            -12.669612898977224,
+            -19.618241760166345
+          ],
+          "source_se_kms": [
+            2.4864773280185015,
+            8.21073179172356,
+            17.87470247877797
+          ],
+          "outside_minus_companion_kms": -58.611648309418555,
+          "contrast_se_kms": 17.987106521572773,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": -6.832195734859518,
+          "change_sampling_se_kms": 17.82435275904158,
+          "companion_ranks_first": true
+        }
+      ],
+      "catalog_change_kms": 0.019406849318126973,
+      "physical_force_kms": 1.9279975815263157,
+      "physical_force_se_kms": 23.09227748792893
+    },
+    {
+      "pair": "RomulusRemus",
+      "i": 22,
+      "exterior_gyr": 8.271927686500264,
+      "settings": [
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            35.988705559107615,
+            -10.440644499103048,
+            14.680422473993408
+          ],
+          "source_se_kms": [
+            2.254421253836046,
+            6.814868558984482,
+            48.66579255846284
+          ],
+          "outside_minus_companion_kms": -21.308283085114205,
+          "contrast_se_kms": 48.688867632432846,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": 32.708322726727424,
+          "change_sampling_se_kms": 48.64419663170038,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 3.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            35.988705559107615,
+            -10.440644499103048,
+            19.547110988049837
+          ],
+          "source_se_kms": [
+            2.254421253836046,
+            6.814868558984482,
+            48.43298941296721
+          ],
+          "outside_minus_companion_kms": -16.441594571057777,
+          "contrast_se_kms": 48.45617091495684,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": 38.643532167999666,
+          "change_sampling_se_kms": 48.41194530455159,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 8.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            35.988705559107615,
+            -10.440644499103048,
+            9.023848753130178
+          ],
+          "source_se_kms": [
+            2.254421253836046,
+            6.814868558984482,
+            48.90272163797416
+          ],
+          "outside_minus_companion_kms": -26.964856805977437,
+          "contrast_se_kms": 48.925684967985426,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": 26.98269142041512,
+          "change_sampling_se_kms": 48.879750843606296,
+          "companion_ranks_first": true
+        },
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 60.0,
+          "signed_kms": [
+            35.819220825350364,
+            -9.639258224431005,
+            -13.89187009355585
+          ],
+          "source_se_kms": [
+            2.24328708592803,
+            6.29575970253336,
+            21.709036679752458
+          ],
+          "outside_minus_companion_kms": -49.711090918906216,
+          "contrast_se_kms": 21.764355173586463,
+          "contrast_above_two_se": false,
+          "change_from_original_contrast_kms": 3.5643300971862075,
+          "change_sampling_se_kms": 21.67917376930304,
+          "companion_ranks_first": true
+        }
+      ],
+      "catalog_change_kms": -9.52872916682783,
+      "physical_force_kms": 41.695941038332194,
+      "physical_force_se_kms": 49.41109374335104
+    },
+    {
+      "pair": "ThelmaLouise",
+      "i": 84,
+      "exterior_gyr": 10.998792337,
+      "settings": [
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            84.86339235768135,
+            45.5562563972495,
+            321.0090940892841
+          ],
+          "source_se_kms": [
+            4.519209432916498,
+            5.41359318231783,
+            45.84584346174745
+          ],
+          "outside_minus_companion_kms": 236.14570173160274,
+          "contrast_se_kms": 46.19502069619878,
+          "contrast_above_two_se": true,
+          "change_from_original_contrast_kms": 144.24810593248907,
+          "change_sampling_se_kms": 46.12653834370051,
+          "companion_ranks_first": false
+        },
+        {
+          "aperture_mpc": 3.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            84.86339235768135,
+            45.5562563972495,
+            337.610277206235
+          ],
+          "source_se_kms": [
+            4.519209432916498,
+            5.41359318231783,
+            40.543211283537325
+          ],
+          "outside_minus_companion_kms": 252.7468848485537,
+          "contrast_se_kms": 40.9376346823586,
+          "contrast_above_two_se": true,
+          "change_from_original_contrast_kms": 72.9961820638928,
+          "change_sampling_se_kms": 40.86891916882881,
+          "companion_ranks_first": false
+        },
+        {
+          "aperture_mpc": 8.0,
+          "softening_kpc": 30.0,
+          "signed_kms": [
+            84.86339235768135,
+            45.5562563972495,
+            307.6699254934655
+          ],
+          "source_se_kms": [
+            4.519209432916498,
+            5.41359318231783,
+            50.147894708777955
+          ],
+          "outside_minus_companion_kms": 222.80653313578415,
+          "contrast_se_kms": 50.46731551189256,
+          "contrast_above_two_se": true,
+          "change_from_original_contrast_kms": 171.22966885792582,
+          "change_sampling_se_kms": 50.38303234932653,
+          "companion_ranks_first": false
+        },
+        {
+          "aperture_mpc": 5.0,
+          "softening_kpc": 60.0,
+          "signed_kms": [
+            84.39780969113674,
+            44.902202229560984,
+            282.41968897009383
+          ],
+          "source_se_kms": [
+            4.493706074476224,
+            5.229268009076271,
+            36.888899124309525
+          ],
+          "outside_minus_companion_kms": 198.0218792789571,
+          "contrast_se_kms": 37.3154986066745,
+          "contrast_above_two_se": true,
+          "change_from_original_contrast_kms": 141.83955550616434,
+          "change_sampling_se_kms": 37.27067086170089,
+          "companion_ranks_first": false
+        }
+      ],
+      "catalog_change_kms": 265.49846779043344,
+      "physical_force_kms": 414.36991827131646,
+      "physical_force_se_kms": 46.13738768344835
+    }
+  ]
+}

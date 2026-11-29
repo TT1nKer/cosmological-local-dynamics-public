@@ -1,6 +1,6 @@
 # Cosmological expansion and local dynamics
 
-Autonomous research, recorded through **2026-11-28**. The project studies
+Autonomous research, recorded through **2026-11-29**. The project studies
 local orbital confinement in an expanding background: weak-field McVittie and
 exact geodesic comparisons, extended profiles, uncertain evolving masses and
 tides, full differential companion forces, and all-future retention under
@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[Three tests of an ancient Tucana encounter, with a Chinese summary](docs/tucana_followup.md)** reports a full-vector impulse enclosure, a pre-specified proper-motion prediction, an independently selected third-host counterpart and direct particle forces in three simulated Local Groups.
 - **[How much extra gravity would an encounter require?](docs/tucana_forcing.md)** derives a force bound for arbitrary tidal histories, brackets the cost of a Tucana passage, and tests two frozen forecasts on previously unopened FIRE-2 simulations.
 - **[Could Tucana have passed close to Andromeda?](docs/tucana_passage.md)** uses Hubble measurements to test the published near-rest forecast, derive a lower bound on the relative speed and constrain a past passage in spherical and moving-host models.
 - **[Physical and observational audit of Andromeda XVIII](docs/physical_history_audit.md)** withdraws the astrophysical interpretation of the tuned fate switch. It reconstructs the required dark energy, tests the early orbit, fits DESI DR2 and Pantheon+, and checks transverse-velocity predictions against nine measured galaxies.

@@ -70,6 +70,22 @@ def test_interval_classification_contains_a_known_passage():
     assert proof["premise"]["scalar_tube_lower_kpc"]>300
 
 
+def test_transverse_recentering_encloses_a_nonplanar_multikick_passage():
+    pytest.importorskip("flint")
+    from enclose_tucana_impulse import classify
+    row=json.loads((DATA/"transfer.json").read_text())["cases"]["today"]["best"]
+    impulses=np.array([[-166.,2.,-1.],[3.,-4.,2.],[-2.,1.,-3.]])
+    row=dict(row,velocity_kms=[row["velocity_kms"][0],-50.,3.],
+             times_gyr=[0.,1.,3.],kicks_kms=impulses.tolist())
+    assert replay(row)["min_sampled_radius_kpc"]<295.
+    center=row["velocity_kms"][1]+.5*impulses[:,1].sum()
+    variation=abs(impulses[:,0]).sum()
+    budget=np.linalg.norm(impulses,axis=1).sum()+.05
+    cells=np.array([[variation-.01,variation+.01,center-.01,center+.01]])
+    remaining,_=classify(cells,budget,600)
+    assert len(remaining)==1
+
+
 def test_force_labels_and_holdout_margins():
     for v in ([20,-18,10],[20,22,-1],[-10,-20,0]):
         x=np.array(v)
@@ -89,3 +105,27 @@ def test_third_host_can_explain_apparent_analogue_motion():
     assert third["radius_kpc"]>third["distance_kpc"]
     assert third["bulk_B_kms"]+third["internal_B_kms"]==pytest.approx(r["B_kms"])
     assert sum(p["isolated"] for p in d["pairs"])==1
+
+
+def test_interleaved_orbit_data_preserve_original_score_and_covariance():
+    first=json.loads((DATA/"source_score.json").read_text())
+    dense=json.loads((DATA/"cadence_score.json").read_text())
+    assert (first["heldout_passing"],first["heldout_eligible"])==(2,4)
+    assert (dense["original_passing"],dense["original_eligible"])==(2,4)
+    contrast=np.array([-1.,0.,1.])
+    for row in dense["measurements"]:
+        cube=json.loads((DATA/row["pair"]/"particle_forces_half_gyr.json").read_text())
+        assert len(cube["epochs"])==23
+        val=next(q["base"] for q in cube["integrals"] if q["i"]==row["i"])
+        for k,s in enumerate(row["settings"]):
+            expected=contrast@np.array(val["source_sampling_covariance"][k])@contrast
+            assert s["contrast_se_kms"]**2==pytest.approx(expected)
+    # Difference between an interpolated midpoint rule and the original grid
+    # uses shared endpoint measurements, so their variances must not be added.
+    t=np.array([0.,.5,1.]);r=np.full(3,1200.)
+    w=shell_weights(t,r);base=np.array([.5,0.,.5])
+    assert (w-base)@(w-base)==pytest.approx(.375)
+    resolution=json.loads((DATA/"thelma_resolution.json").read_text())
+    target=next(r for r in dense["measurements"] if r["pair"]=="ThelmaLouise")
+    assert resolution["sum_kms"]==pytest.approx(target["settings"][0]["signed_kms"][2])
+    assert resolution["sum_se_kms"]==pytest.approx(target["settings"][0]["source_se_kms"][2])

@@ -1,8 +1,7 @@
 """A simultaneous error-propagated impulse floor for the declared Gaussian errors."""
 import json
 from flint import arb as A
-import numpy as np
-from enclose_tucana_impulse import OUT,MEASUREMENTS,geometry,preliminary,run,lo,hi
+from enclose_tucana_impulse import OUT,MEASUREMENTS,preliminary,run,lo,hi
 
 
 def box(a,b):

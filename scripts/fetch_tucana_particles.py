@@ -16,6 +16,23 @@ ROWS=512
 TYPES=range(5)
 
 
+def inventory(pair,snaps):
+    rows=[]
+    for s in snaps:
+        url=f"{release(pair)}/output/snapdir_{s:03}/snapshot_{s:03}.0.hdf5"
+        header=Metadata(url)
+        with h5py.File(header,"r") as f:
+            h=f["Header"].attrs
+            count=np.asarray(h["NumPart_Total"],dtype=np.uint64)
+            if "NumPart_Total_HighWord" in h:
+                count=count+(np.asarray(h["NumPart_Total_HighWord"],dtype=np.uint64)<<32)
+            if np.any(count[5:]):raise ValueError("Additional populated species requires force integration")
+            rows.append(dict(snap=s,nfiles=int(h["NumFilesPerSnapshot"]),particle_counts=count.tolist(),
+                             a=float(h["Time"]),h=float(h["HubbleParam"]),box_raw=float(h["BoxSize"])))
+        header.page.cache_clear()
+    return rows
+
+
 def read_blocks(file,url,ptype,indices,verify):
     coords=file[f"PartType{ptype}/Coordinates"]
     masses=file[f"PartType{ptype}/Masses"]
@@ -76,6 +93,7 @@ def fetch(task):
     with h5py.File(handle,"r") as file:
         head=file["Header"].attrs
         if head["NumFilesPerSnapshot"]!=nfiles:raise ValueError("Unexpected file count")
+        if np.any(head["NumPart_ThisFile"][5:]):raise ValueError("Unaccounted particle species")
         output["a"]=head["Time"];output["h"]=head["HubbleParam"];output["box"]=head["BoxSize"]
         for ptype in TYPES:
             total=int(head["NumPart_ThisFile"][ptype])
@@ -113,11 +131,16 @@ def main():
     parser.add_argument("cache",type=Path)
     parser.add_argument("--workers",type=int,default=5)
     parser.add_argument("--pair",choices=PAIRS,default="RomeoJuliet")
-    parser.add_argument("--stride",type=int,default=2,help="Stride in the grid of half-Gyr catalog snapshots")
+    parser.add_argument("--stride",type=int,choices=(1,2),default=2,help="Stride in the grid of half-Gyr catalog snapshots")
+    parser.add_argument("--headers-only",action="store_true",help="Verify global species counts and units directly from the released snapshot headers")
     args=parser.parse_args()
     args.cache.mkdir(exist_ok=True,parents=True)
     series=json.loads((directory(OUT,args.pair)/"fire_geometry.json").read_text())["snapshots"]
     snaps=[s["snap"] for s in series[::args.stride]]
+    if args.headers_only:
+        rows=inventory(args.pair,snaps)
+        (directory(OUT,args.pair)/"snapshot_headers.json").write_text(json.dumps(rows,indent=2)+"\n")
+        return
     first=snaps[0]
     url=f"{release(args.pair)}/output/snapdir_{first:03}/snapshot_{first:03}.0.hdf5"
     with h5py.File(Metadata(url),"r") as file:nfiles=int(file["Header"].attrs["NumFilesPerSnapshot"])
@@ -129,9 +152,11 @@ def main():
         name=f"particle_{s:03}_{i}.npz"
         with (args.cache/name).open("rb") as stream:hashes[name]=hashlib.file_digest(stream,"sha256").hexdigest()
     design=dict(pair=args.pair,nfiles=nfiles,snapshots=snaps,strata=STRATA,replicate_blocks=REPS,rows_per_block=ROWS,sample_sha256=hashes)
-    manifest=directory(OUT,args.pair)/"sampling.json"
-    if manifest.exists():
-        prior=json.loads(manifest.read_text())
+    dest=directory(OUT,args.pair)
+    manifest=dest/("sampling.json" if args.stride==2 else "sampling_half_gyr.json")
+    for previous in {manifest,dest/"sampling.json"}:
+        if not previous.exists():continue
+        prior=json.loads(previous.read_text())
         for name,digest in hashes.items():
             known=prior["sample_sha256"].get(name)
             if known is not None and digest!=known:raise ValueError(f"Different extraction for {args.pair}/{name}")
