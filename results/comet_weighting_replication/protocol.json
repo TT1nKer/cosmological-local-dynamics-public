@@ -1,0 +1,493 @@
+{
+ "title": "Independent replication of the comet down-weighting incidence and the short-arc harm rate",
+ "date": "2026-12-06",
+ "parent": "781533a",
+ "inherits": "results/comet_weighting/protocol.json (617924a) and results/comet_weighting/same_rows_protocol.json (76859cb). Every rule not restated here is taken from those files unchanged. docs/comet_weighting_replication_prereg.md lists each rule as identical or changed, with the reason.",
+ "status_at_registration": "The first cohort is fully scored and published: 96 comets, 40 practical gains, 9 practical harms, 47 smaller changes; matched arcs 22/88 harms at 34 days against 9/88 at 82 days; same-row displacement larger on the short arc in 87/88 with median paired ratio 12.93. For the candidates below only the designation, catalogue arc length and catalogue observation count have been read, from the JPL catalogue response already archived on 2026-11-29 (SHA256 in catalogue.response_sha256). No MPC observation of any candidate has been requested or cached, and no orbit, residual or score exists for any of them. C/2024 L5 was the development pilot and stays excluded.",
+ "release_condition": "No observation may be requested until this file is on the public main branch. The registering commit is local until pushed; the public push time is the registration time.",
+ "catalogue": {
+  "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api",
+  "params": {
+   "fields": "pdes,prefix,full_name,data_arc,n_obs_used",
+   "sb-kind": "c",
+   "sb-xfrag": "1"
+  },
+  "response_sha256": "87c8fb2e1a79791c4bdb3a733e41dafd036fe997b57e90a59a18b396c711061c",
+  "rule": "Reuse the archived 2026-11-29 response byte for byte. No new catalogue query. If the archived bytes are unavailable or their SHA256 differs, stop and register an amendment before any observation request."
+ },
+ "population": "Two sources, both taken from that one catalogue response under the first cohort's filters (prefix C, valid half-month letter, no fragment, data_arc >=180 days, n_obs_used >=40, metadata only). (A) The 37 designations with a 2018-2023 discovery year that the first cohort left unscreened after its 48-per-era cap. (B) Every designation with a 2024 discovery year, except C/2024 L5. The 72 candidates are listed in 'candidates' in processing order. 2025 designations are excluded because their 180-540 day window is incomplete at the data cutoff.",
+ "sampling": "Screen all 72 candidates in ascending order of the first cohort's key, SHA256('comet-weighting-20261129|' + full designation). No cap: every candidate meeting the MPC coverage rules is selected. No candidate is added, replaced or dropped for any reason other than the coverage rules. Report all 72 with status and reason.",
+ "inputs": "Unchanged: fixed terrestrial MPC observatories, CCD/CMOS rows (MPC80 C or B), packed-designation identity match, exact duplicates collapsed, observation dates through 2026-11-28 inclusive, day zero the earliest retained date in the 30 days from the nominal discovery half-month. The MPC feed is retrieved after this registration, so rows submitted or revised since 2026-11-29 may appear. Archive the SHA256 of every raw response.",
+ "coverage": "Unchanged. Training days 0-82: >=40 exposures, >=10 UTC dates, >=14 station-nights, >=3 stations, >=50 days spanned. Test days 180-540: >=8 UTC dates, >=10 station-nights, >=15 days spanned. Matched short arc days 0-34: >=25 exposures, >=6 dates, >=8 station-nights, >=2 stations, >=20 days spanned, applied within the selected cohort.",
+ "estimators": "Unchanged. Gravity-only six-state orbit with DE440s. Equal weight per exposure (E0). Pilot from station-night mean residuals with componentwise soft-L1, scale 0.65 arcsec. Rank exposures by 2D residual about the pilot, k=min(5,max(1,floor(N/20))), top k get objective weight 0.10 (Ew). The 34-day arc ranks its own records with the same formula. Deletion, robust-loss and station-night variants are produced by the unchanged code and reported descriptively only.",
+ "controls": "Unchanged. 39 random k-subsets per comet on the 82-day arc, PCG64 seeded by the first 16 hex digits of SHA256('control|' + full designation).",
+ "same_rows": "Unchanged from same_rows_protocol.json, except that it is registered before any outcome here. For each matched comet take the k line numbers chosen by the 34-day pilot, refit the 82-day data with those lines at weight 0.10, and compare the targeted-minus-ordinary sky displacement on each arc at the same later station-nights.",
+ "endpoints": "Unchanged. Per comet and method: station-night mean 2D offset, norm, median over station-nights in days 180-540. Practical gain: E0/Ew >=1.25 and E0-Ew >=1 arcsec. Practical harm: Ew/E0 >=1.25 and Ew-E0 >=1 arcsec. Otherwise smaller change. Strong gain or harm: factor >=2, >=5 arcsec, and more extreme than at least 38 of the 39 random controls. One vote per comet. Wilson 95% intervals.",
+ "failures": "A comet whose equal-weight or targeted fit fails stays in the denominator and is counted as a smaller change in every count below; it is also listed separately. A comet whose short or same-row fit fails is excluded from the matched comparisons only, and listed.",
+ "confirmatory_tests": {
+  "R1_primary": "Among selected comets with a practical gain or harm on the 82-day arc, gains outnumber harms: one-sided exact binomial test against 0.5, p<0.05.",
+  "R2_rates": "New practical-gain fraction against 40/96 and new practical-harm fraction against 9/96, each by two-sided Fisher exact test on the 2x2 table. A rate is compatible when p>=0.05.",
+  "R3_short_arc_harm": "On matched comets, practical harms with the 34-day arc against the 82-day arc, each arc choosing its own records. Discordant pairs by one-sided exact McNemar (binomial) test, p<0.05, in the direction short-only > long-only.",
+  "R4_same_row_displacement": "On matched comets, the fraction whose median displacement is larger on the 34-day arc is >=2/3 and the median paired short/long ratio is >=2. Bootstrap 95% interval of the median ratio from 10,000 resamples of comets, numpy default_rng(20261206)."
+ },
+ "informative_minimum": "R1 and R2 need >=30 selected comets and >=12 with a practical change. R3 needs >=8 discordant pairs. R4 needs >=20 matched comets. Below a minimum the corresponding verdict is 'undetermined', whatever the counts.",
+ "verdicts": {
+  "incidence_replicated": "R1 passes and both R2 rates are compatible.",
+  "incidence_failed": "Practical gains <= practical harms, or either R2 rate differs at p<0.05 (state which rate and in which direction).",
+  "incidence_undetermined": "Gains exceed harms but R1 has p>=0.05 with both rates compatible, or the informative minimum is not met.",
+  "short_arc_harm_replicated": "R3 passes.",
+  "short_arc_harm_failed": "Short-arc practical harms <= long-arc practical harms on the matched comets.",
+  "short_arc_harm_direction_only": "Short-arc harms exceed long-arc harms but R3 has p>=0.05, or fewer than 8 discordant pairs.",
+  "same_row_sensitivity_replicated": "Both R4 thresholds met.",
+  "same_row_sensitivity_failed": "Either R4 threshold missed."
+ },
+ "expected_size": "If the first cohort's pass rate holds (96 of 164 screened), about 42 of 72 will be selected, about 21 will show a practical change and about 38 will be matched with about 12 discordant pairs. At the first cohort's proportions R1 then has power near 0.85 and R3 near 0.4. R3 is therefore unlikely to reach p<0.05 on this sample alone even if the effect is real; a 'direction only' outcome is the most likely result under the original effect and is not a confirmation.",
+ "reporting": "Report pooled results and the three strata separately (2018-2020 remainder, 2021-2023 remainder, 2024). The 2024 stratum is the only one outside the first cohort's discovery years. Strong gains and harms, deletion and robust variants, the 55-day replay, the direction-agreement gate, the 2 and 3 arcsec splits and leverage groups are reported descriptively with no verdict. An estimate pooled over both cohorts may be shown as description; it is not independent evidence. The fixed-count control is not part of this batch.",
+ "integrity": "Order of public commits: (1) this registration; (2) roster, raw-response hashes and the early/later split; (3) all fitted states, selected line numbers, random controls and same-row states; (4) scores and verdicts. Nothing in a later step is computed before the earlier commit exists. Model construction reads only early sky coordinates.",
+ "code_freeze": {
+  "scripts_sha256_at_781533a": {
+   "comet_cohort_data.py": "b5eee060287e7dc0e9601ab321909ccf493c4332476d7be893518ed42fd6b9a0",
+   "comet_cohort_orbit.py": "0745c696239a2e7c5c4db9ca0f7477e5dc7ac8221059ee3882679c77b5f929fa",
+   "comet_cohort_fit.py": "785004b25647cb4b7fa0233488795728f9f743f7bae92bc02af9044c28aa8cad",
+   "comet_cohort_score.py": "9efdce0157ad03b2a7cdca301707ff3e5f76d38ec12715f4e7f95b9a03e2767f",
+   "comet_cohort_summary.py": "fc92dd47e4a6bfe4f2c5bfe62b32ca60523804ce70fe33faddb8dca21c98912f",
+   "comet_same_rows.py": "42f04f9c1c70fd2843d359ac9b0b982029a465e93b2b269fd2b0d41b22e37368"
+  },
+  "rule": "Orbit, fitting, scoring and same-row numerics are used unchanged. Permitted edits: the candidate list and year filter, removal of the 48 cap, the output directory results/comet_weighting_replication, the R1-R4 summary, and the bootstrap seed above. Before fitting any new comet, refit the four first-cohort comets of numerical_audit.json (C/2018 R3, C/2021 S4, C/2020 J1, C/2021 A6) with the edited scripts; their equal-weight and targeted medians must match the archived values within 0.0001 arcsec, or work stops."
+ },
+ "scope": "Same limits as the first cohort: C-prefix comets with enough later astrometry to be scored, this force model, horizon and weighting rule. Not an estimate for comets that were lost.",
+ "candidates": [
+  {
+   "designation": "C/2024 J3",
+   "catalog_arc": 931,
+   "catalog_positions": 3951,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 G3",
+   "catalog_arc": 271,
+   "catalog_positions": 299,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 R4",
+   "catalog_arc": 873,
+   "catalog_positions": 2483,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 C1",
+   "catalog_arc": 565,
+   "catalog_positions": 188,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 U1",
+   "catalog_arc": 680,
+   "catalog_positions": 119,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 M1",
+   "catalog_arc": 1366,
+   "catalog_positions": 1565,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 D1",
+   "catalog_arc": 1039,
+   "catalog_positions": 87,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 G4",
+   "catalog_arc": 2122,
+   "catalog_positions": 817,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 E1",
+   "catalog_arc": 783,
+   "catalog_positions": 2233,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 N1",
+   "catalog_arc": 631,
+   "catalog_positions": 57,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 N3",
+   "catalog_arc": 1060,
+   "catalog_positions": 736,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 C4",
+   "catalog_arc": 181,
+   "catalog_positions": 545,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 G7",
+   "catalog_arc": 727,
+   "catalog_positions": 87,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 N4",
+   "catalog_arc": 613,
+   "catalog_positions": 469,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 X4",
+   "catalog_arc": 470,
+   "catalog_positions": 57,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 G2",
+   "catalog_arc": 769,
+   "catalog_positions": 691,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 PN7",
+   "catalog_arc": 254,
+   "catalog_positions": 361,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 Q3",
+   "catalog_arc": 319,
+   "catalog_positions": 78,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 T5",
+   "catalog_arc": 782,
+   "catalog_positions": 2154,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 A2",
+   "catalog_arc": 373,
+   "catalog_positions": 497,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 A1",
+   "catalog_arc": 1011,
+   "catalog_positions": 1940,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 C3",
+   "catalog_arc": 768,
+   "catalog_positions": 68,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 L1",
+   "catalog_arc": 415,
+   "catalog_positions": 100,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 F2",
+   "catalog_arc": 521,
+   "catalog_positions": 223,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 X1",
+   "catalog_arc": 637,
+   "catalog_positions": 179,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 B1",
+   "catalog_arc": 674,
+   "catalog_positions": 763,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 B2",
+   "catalog_arc": 591,
+   "catalog_positions": 92,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 X2",
+   "catalog_arc": 462,
+   "catalog_positions": 505,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 G6",
+   "catalog_arc": 920,
+   "catalog_positions": 1611,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2021 Q6",
+   "catalog_arc": 1718,
+   "catalog_positions": 388,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2022 A3",
+   "catalog_arc": 1278,
+   "catalog_positions": 1015,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2021 P2",
+   "catalog_arc": 1432,
+   "catalog_positions": 408,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2023 R1",
+   "catalog_arc": 1154,
+   "catalog_positions": 4914,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2019 T4",
+   "catalog_arc": 2390,
+   "catalog_positions": 5476,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2024 J2",
+   "catalog_arc": 614,
+   "catalog_positions": 451,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2023 C2",
+   "catalog_arc": 1389,
+   "catalog_positions": 2030,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2019 J3",
+   "catalog_arc": 284,
+   "catalog_positions": 270,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2021 Y1",
+   "catalog_arc": 585,
+   "catalog_positions": 1857,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2019 K6",
+   "catalog_arc": 676,
+   "catalog_positions": 360,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2018 X2",
+   "catalog_arc": 392,
+   "catalog_positions": 390,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2020 K5",
+   "catalog_arc": 410,
+   "catalog_positions": 95,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2019 E3",
+   "catalog_arc": 5306,
+   "catalog_positions": 978,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2021 T1",
+   "catalog_arc": 308,
+   "catalog_positions": 114,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2021 O3",
+   "catalog_arc": 351,
+   "catalog_positions": 760,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2022 J2",
+   "catalog_arc": 263,
+   "catalog_positions": 135,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2019 A9",
+   "catalog_arc": 546,
+   "catalog_positions": 199,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2019 Y5",
+   "catalog_arc": 668,
+   "catalog_positions": 70,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2020 Y2",
+   "catalog_arc": 1679,
+   "catalog_positions": 1775,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2020 B3",
+   "catalog_arc": 194,
+   "catalog_positions": 185,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2018 P5",
+   "catalog_arc": 597,
+   "catalog_positions": 93,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2023 Q2",
+   "catalog_arc": 361,
+   "catalog_positions": 136,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2021 P1",
+   "catalog_arc": 204,
+   "catalog_positions": 104,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2021 K1",
+   "catalog_arc": 651,
+   "catalog_positions": 676,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2023 F3",
+   "catalog_arc": 1165,
+   "catalog_positions": 1332,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2020 X4",
+   "catalog_arc": 273,
+   "catalog_positions": 113,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2024 V1",
+   "catalog_arc": 212,
+   "catalog_positions": 422,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2024 T3",
+   "catalog_arc": 505,
+   "catalog_positions": 111,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2021 QM45",
+   "catalog_arc": 591,
+   "catalog_positions": 382,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2018 A4",
+   "catalog_arc": 182,
+   "catalog_positions": 79,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2022 W2",
+   "catalog_arc": 483,
+   "catalog_positions": 250,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2024 G1",
+   "catalog_arc": 392,
+   "catalog_positions": 112,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2019 N1",
+   "catalog_arc": 1179,
+   "catalog_positions": 1998,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2024 XK14",
+   "catalog_arc": 223,
+   "catalog_positions": 50,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2022 U1",
+   "catalog_arc": 1060,
+   "catalog_positions": 1325,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2022 R3",
+   "catalog_arc": 917,
+   "catalog_positions": 355,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2020 V2",
+   "catalog_arc": 1990,
+   "catalog_positions": 5767,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2023 TD22",
+   "catalog_arc": 658,
+   "catalog_positions": 638,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2024 J4",
+   "catalog_arc": 813,
+   "catalog_positions": 879,
+   "stratum": "2024"
+  },
+  {
+   "designation": "C/2019 Q4",
+   "catalog_arc": 584,
+   "catalog_positions": 964,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2020 R2",
+   "catalog_arc": 827,
+   "catalog_positions": 386,
+   "stratum": "2018-2020 remainder"
+  },
+  {
+   "designation": "C/2023 H3",
+   "catalog_arc": 859,
+   "catalog_positions": 82,
+   "stratum": "2021-2023 remainder"
+  },
+  {
+   "designation": "C/2018 V2",
+   "catalog_arc": 297,
+   "catalog_positions": 173,
+   "stratum": "2018-2020 remainder"
+  }
+ ]
+}

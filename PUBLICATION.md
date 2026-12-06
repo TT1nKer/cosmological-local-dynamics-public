@@ -10,3 +10,19 @@ This edition publishes the scientific files from the recorded research checkpoin
 | 2026-11-28T04:49:28-05:00 | `81aa67d7dcb71264c72eadcd3588302676d70a80` | Publish the transverse-motion results, figures and reproducible report |
 
 The release was tested from its own checkout. All 188 tests passed. A byte comparison with the final source revision covered 272 files, including the latest report and its data, all scripts, tests, package source and figures. [Read the report, with a Chinese summary](docs/physical_history_audit.md).
+
+## Work recorded directly in this edition
+
+The table above ends at the 2026-11-28 source revision. Later work was committed to this repository directly, so its checkpoints are public commits here and have no separate source revision. The comet checkpoints are listed below; each registration was public before the data it governs were opened.
+
+| Public commit time | Public commit | Scientific checkpoint |
+| --- | --- | --- |
+| 2026-11-29T04:16:04-05:00 | `f318038` | Register the later-position test of the Saturn-ejected comet C/2024 L5 |
+| 2026-11-29 | `a6bf043` to `49a8180` | Score C/2024 L5 forecasts, early-measurement influence, tail-angle and image checks |
+| 2026-11-29T17:29:42-05:00 | `617924a` | Register the 96-comet down-weighting cohort, thresholds and random controls |
+| 2026-11-29 | `6f65d50`, `048ef55` | Freeze the sample, the early and later observation split, all orbits and 3,744 random controls before scoring |
+| 2026-11-29 | `4b58ee0`, `4378dfa` | Record first-era and two-era outcomes: 40 practical gains, 9 practical harms and 47 smaller changes in 96 comets |
+| 2026-11-29 | `76859cb`, `ca4fe8b`, `781533a` | Same-record and fixed-count follow-ups on the short-arc sensitivity |
+| 2026-12-06 | this commit | Register an independent replication on 72 unscreened candidates before requesting any observation ([protocol](docs/comet_weighting_replication_prereg.md)) |
+
+The research log records that all 257 repository tests passed on 2026-11-29 with the comet and validation dependencies installed. On 2026-12-06 the suite was collected, not rerun: 242 tests were collected and three modules were skipped because the optional Arb dependency was absent on that machine. [Comet cohort report](docs/comet_weighting_cohort.md).

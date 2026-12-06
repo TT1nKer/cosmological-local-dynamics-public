@@ -27,6 +27,10 @@
     "sha256": "c29756a535b0494af250bf7dc97fe4550da7181930d4d29c4c1f649dac3d6608",
     "bytes": 12843
   },
+  "docs/comet_weighting_replication_prereg.md": {
+    "sha256": "9e1175ff3eb8a984047051a07718649ac1aa6979aff7616ebc78f9e34ae3c91c",
+    "bytes": 8675
+  },
   "docs/comparison_followup.md": {
     "sha256": "138aac1c791f067d7731856a458c57ace23e6b51a6a8e176e51a9d9dca5f21e4",
     "bytes": 10450
@@ -156,8 +160,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "b422404c0cdf984425896f363445fa26df403fa59e84dd7799c42b99e13b0404",
-    "bytes": 138374
+    "sha256": "9a85bd7172d5342da038e4e4a9bf92c6f6606c2a3889a17a225269161e6f520c",
+    "bytes": 139436
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -1774,6 +1778,10 @@
   "results/comet_weighting/training.json.gz": {
     "sha256": "00bee120c28f447d2f9659518794f30c81afde72099340620629d87f4f02660b",
     "bytes": 401346
+  },
+  "results/comet_weighting_replication/protocol.json": {
+    "sha256": "16f3bc34a81dc203b89cdd76154cf9e51f2bdf5cf81ad8b0be14b26a2acff4de",
+    "bytes": 18601
   },
   "results/companion/ball_validation.jsonl": {
     "sha256": "79736716798f20c8e10aab1f8aa1afba38e6ce5f5e127bf6b96a19cbe217495e",
