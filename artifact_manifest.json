@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "2adf149d69f46cbb832a673da3d076b398fbf53b8254de8f434b13eaf6830a2f",
-    "bytes": 38346
+    "sha256": "e20da0c03eb24550409a1fb0f98d5a61c9af1139203b5e790bad0849e646bed7",
+    "bytes": 38657
   },
   "docs/atlas_l5_observed_escape.md": {
     "sha256": "dfc8829daf286e50061c6f607cdb9b0c2cc011d45022cc8b2f931fd85bc156eb",
@@ -36,8 +36,8 @@
     "bytes": 10484
   },
   "docs/comet_weighting_replication_results.md": {
-    "sha256": "b6e486baabd75b92a934795861d8e168362b342384ab0bf498fd8b29a5382061",
-    "bytes": 11411
+    "sha256": "74eb0f74dd401ddd3afdef7610cb8c5fc05d3ad857c2866a370a650fddaf3751",
+    "bytes": 15769
   },
   "docs/comparison_followup.md": {
     "sha256": "138aac1c791f067d7731856a458c57ace23e6b51a6a8e176e51a9d9dca5f21e4",
@@ -168,8 +168,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "5379176d5f0c4bb3e8659eda0375806c817a67268bbc5caa078c7301f694e891",
-    "bytes": 143971
+    "sha256": "8446de54de3328b88e4439e5b19e8cf98ca6109c2e5a52040a597e6e345ffc53",
+    "bytes": 146321
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -288,8 +288,8 @@
     "bytes": 189710
   },
   "figures/comet_weighting_replication.png": {
-    "sha256": "7a167f43f70285f43c43c65bee3be6bce464eae103ae8d4c4d701fa0c16b2aa3",
-    "bytes": 139418
+    "sha256": "1550e8537b5d3feed519a650456344861abc7911b20571856ea539e84032a693",
+    "bytes": 141811
   },
   "figures/companion_coverage.pdf": {
     "sha256": "6c75bc9d8a90934ed89dcccd6eca3c616acbf90b3acfd14226ce6833d092ac34",
@@ -3031,6 +3031,26 @@
     "sha256": "d5714b8ca1b5763d940620a36a673e2e73576ce49809b27f71d86055d4150d9f",
     "bytes": 101212
   },
+  "results/comet_weighting_twins/extension_gaussian/by_comet.json": {
+    "sha256": "8ef00a2d3e83c46001d2bbbdc1321da751aec071d47fa5ea02687411c5c0e5fa",
+    "bytes": 224192
+  },
+  "results/comet_weighting_twins/extension_gaussian/summary.json": {
+    "sha256": "5c79c8ba7c1a4649f0781fe941278caa3953f901d0f8820343baf43283dc8a93",
+    "bytes": 23760
+  },
+  "results/comet_weighting_twins/extension_permute/by_comet.json": {
+    "sha256": "f14dd1e467360870cea264944037948c227d7f0b37d71cf45b0573c6790d7868",
+    "bytes": 223396
+  },
+  "results/comet_weighting_twins/extension_permute/summary.json": {
+    "sha256": "08f92efe5db6731742e5b5b71a39db25e56281735d7978d4a2b0b2b6bf1c2ada",
+    "bytes": 24369
+  },
+  "results/comet_weighting_twins/extension_verdicts.json": {
+    "sha256": "4e5ba509b7b23485afcf4d9749902de86b0977b54f37fc0f1749cb415ac85518",
+    "bytes": 2785
+  },
   "results/comet_weighting_twins/gaussian/by_comet.json": {
     "sha256": "30d6a6b25b3827f2f75a1c78032e4309e8241a46ea3757077cd463ac4d2123c3",
     "bytes": 195127
@@ -3062,6 +3082,18 @@
   "results/comet_weighting_twins/replication_gaussian/summary.json": {
     "sha256": "d74a887377050e0f047028984f48e30d5c87a89b14a815b51c0baeb52eb268d1",
     "bytes": 22538
+  },
+  "results/comet_weighting_twins/replication_permute/by_comet.json": {
+    "sha256": "956a71ad9c19ad40dbef2b81e50b26debcc1a8d83f33eb4b5bdb8ff436298744",
+    "bytes": 76659
+  },
+  "results/comet_weighting_twins/replication_permute/summary.json": {
+    "sha256": "d4656f50ca43312a64e5319ab08f17e6ac92da8be01786ead9c1cafeacc56062",
+    "bytes": 24200
+  },
+  "results/comet_weighting_twins/replication_verdicts.json": {
+    "sha256": "3cecc08a23b89d0178c43769b84cc70f9f5dbdabf2feea79c3dbdd786cb28c3b",
+    "bytes": 2749
   },
   "results/companion/ball_validation.jsonl": {
     "sha256": "79736716798f20c8e10aab1f8aa1afba38e6ce5f5e127bf6b96a19cbe217495e",
