@@ -24,6 +24,8 @@ The table above ends at the 2026-11-28 source revision. Later work was committed
 | 2026-11-29 | `4b58ee0`, `4378dfa` | Record first-era and two-era outcomes: 40 practical gains, 9 practical harms and 47 smaller changes in 96 comets |
 | 2026-11-29 | `76859cb`, `ca4fe8b`, `781533a` | Same-record and fixed-count follow-ups on the short-arc sensitivity |
 | 2026-12-06 | `0f04be7` | Register an independent replication on 72 unscreened candidates before requesting any observation ([protocol](docs/comet_weighting_replication_prereg.md)) |
-| 2026-12-07 | this commit | Compare the first cohort with noise-only twins ([report](docs/comet_noise_twins.md)) and register its predictions for 221 unused 2010-2017 candidates ([protocol](results/comet_weighting_extension/protocol.json)) |
+| 2026-12-07 | `5f83a2c` | Compare the first cohort with noise-only twins ([report](docs/comet_noise_twins.md)) and register its predictions for 221 unused 2010-2017 candidates ([protocol](results/comet_weighting_extension/protocol.json)) |
+| 2026-12-07 | `256e04a`, `78098d5`, `7bcd36b` | Execute both registrations in the registered public order: rosters and early/later splits, then every frozen fit, then scores and R1-R4 verdicts for 37 and 106 new comets |
+| 2026-12-07 | this commit | Report the registered outcome: incidence undetermined (37 comets) and failed (106 comets), short-arc harm failed in both, same-row sensitivity replicated in both ([report](docs/comet_weighting_replication_results.md)) |
 
 The research log records that all 257 repository tests passed on 2026-11-29 with the comet and validation dependencies installed. On 2026-12-07 the suite was rerun in a fresh environment without the optional Arb dependency: 210 tests passed and 38 were skipped for that dependency, including three new tests of the twin simulation. [Comet cohort report](docs/comet_weighting_cohort.md).

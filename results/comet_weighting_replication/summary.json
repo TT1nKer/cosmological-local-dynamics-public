@@ -1,0 +1,4559 @@
+{
+  "catalog_candidates": 72,
+  "screening": {
+    "selected": 37,
+    "insufficient_early_coverage": 16,
+    "insufficient_later_coverage": 19
+  },
+  "selected": 37,
+  "completed": 37,
+  "training_exposures": 5339,
+  "test_exposures": 17762,
+  "test_station_nights": 5249,
+  "all": {
+    "primary": {
+      "n": 37,
+      "median_ratio": 1.1100870590683407,
+      "median_log_ratio": 0.10443844384174593,
+      "practical_gain": {
+        "count": 11,
+        "denominator": 37,
+        "fraction": 0.2972972972972973,
+        "wilson95": [
+          0.1748947864983228,
+          0.457831359111352
+        ]
+      },
+      "practical_harm": {
+        "count": 6,
+        "denominator": 37,
+        "fraction": 0.16216216216216217,
+        "wilson95": [
+          0.07651207234011304,
+          0.3113648370093449
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 3,
+        "denominator": 37,
+        "fraction": 0.08108108108108109,
+        "wilson95": [
+          0.027960574100448707,
+          0.21300679349287915
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 1,
+        "denominator": 37,
+        "fraction": 0.02702702702702703,
+        "wilson95": [
+          0.004786974451940623,
+          0.1382406986373005
+        ]
+      },
+      "strong_gain": {
+        "count": 3,
+        "denominator": 37,
+        "fraction": 0.08108108108108109,
+        "wilson95": [
+          0.027960574100448707,
+          0.21300679349287915
+        ]
+      },
+      "strong_harm": {
+        "count": 0,
+        "denominator": 37,
+        "fraction": 0.0,
+        "wilson95": [
+          0.0,
+          0.09405782583719778
+        ]
+      }
+    },
+    "large_residual_split": {
+      "low": {
+        "n": 27,
+        "median_ratio": 1.078385403705539,
+        "median_log_ratio": 0.0754649259447822,
+        "practical_gain": {
+          "count": 9,
+          "denominator": 27,
+          "fraction": 0.3333333333333333,
+          "wilson95": [
+            0.18643261498715957,
+            0.5217523949267941
+          ]
+        },
+        "practical_harm": {
+          "count": 4,
+          "denominator": 27,
+          "fraction": 0.14814814814814814,
+          "wilson95": [
+            0.059159277762444756,
+            0.32478685427812415
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 3,
+          "denominator": 27,
+          "fraction": 0.1111111111111111,
+          "wilson95": [
+            0.038520348283099456,
+            0.2805780081827925
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 27,
+          "fraction": 0.037037037037037035,
+          "wilson95": [
+            0.006568145980785381,
+            0.18283465933575266
+          ]
+        },
+        "strong_gain": {
+          "count": 3,
+          "denominator": 27,
+          "fraction": 0.1111111111111111,
+          "wilson95": [
+            0.038520348283099456,
+            0.2805780081827925
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 27,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.12455502974186107
+          ]
+        }
+      },
+      "high": {
+        "n": 10,
+        "median_ratio": 1.142907938815631,
+        "median_log_ratio": 0.13348119757361324,
+        "practical_gain": {
+          "count": 2,
+          "denominator": 10,
+          "fraction": 0.2,
+          "wilson95": [
+            0.05668215145437705,
+            0.5098375284633498
+          ]
+        },
+        "practical_harm": {
+          "count": 2,
+          "denominator": 10,
+          "fraction": 0.2,
+          "wilson95": [
+            0.05668215145437705,
+            0.5098375284633498
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 0,
+          "denominator": 10,
+          "fraction": 0.0,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 10,
+          "fraction": 0.0,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ]
+        },
+        "strong_gain": {
+          "count": 0,
+          "denominator": 10,
+          "fraction": 0.0,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 10,
+          "fraction": 0.0,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ]
+        }
+      }
+    },
+    "relative_leverage_split": {
+      "low": {
+        "n": 37,
+        "median_ratio": 1.1100870590683407,
+        "median_log_ratio": 0.10443844384174593,
+        "practical_gain": {
+          "count": 11,
+          "denominator": 37,
+          "fraction": 0.2972972972972973,
+          "wilson95": [
+            0.1748947864983228,
+            0.457831359111352
+          ]
+        },
+        "practical_harm": {
+          "count": 6,
+          "denominator": 37,
+          "fraction": 0.16216216216216217,
+          "wilson95": [
+            0.07651207234011304,
+            0.3113648370093449
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 3,
+          "denominator": 37,
+          "fraction": 0.08108108108108109,
+          "wilson95": [
+            0.027960574100448707,
+            0.21300679349287915
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 37,
+          "fraction": 0.02702702702702703,
+          "wilson95": [
+            0.004786974451940623,
+            0.1382406986373005
+          ]
+        },
+        "strong_gain": {
+          "count": 3,
+          "denominator": 37,
+          "fraction": 0.08108108108108109,
+          "wilson95": [
+            0.027960574100448707,
+            0.21300679349287915
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 37,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.09405782583719778
+          ]
+        }
+      },
+      "high": {
+        "n": 0,
+        "median_ratio": null,
+        "median_log_ratio": null,
+        "practical_gain": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "practical_harm": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "twofold_5arcsec_gain": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "strong_gain": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        }
+      }
+    },
+    "large_residual_median_log_ratio_high_minus_low_bootstrap95": [
+      -0.3509415739263437,
+      0.31116821395563776
+    ],
+    "leverage_harm_fisher_two_sided_p": 1.0,
+    "large_residual_prediction": "observed_in_predicted_direction",
+    "leverage_prediction": "small_group",
+    "matched_34day": {
+      "n": 35,
+      "median_ratio": 1.0912733042757832,
+      "median_log_ratio": 0.08734518352283052,
+      "practical_gain": {
+        "count": 13,
+        "denominator": 35,
+        "fraction": 0.37142857142857144,
+        "wilson95": [
+          0.23165819503366034,
+          0.5366306315640423
+        ]
+      },
+      "practical_harm": {
+        "count": 2,
+        "denominator": 35,
+        "fraction": 0.05714285714285714,
+        "wilson95": [
+          0.01581316185710914,
+          0.1860705742016444
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 5,
+        "denominator": 35,
+        "fraction": 0.14285714285714285,
+        "wilson95": [
+          0.06260231079433852,
+          0.2937555408659466
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 0,
+        "denominator": 35,
+        "fraction": 0.0,
+        "wilson95": [
+          0.0,
+          0.09890099232439913
+        ]
+      },
+      "strong_gain": {
+        "count": 0,
+        "denominator": 0,
+        "fraction": null,
+        "wilson95": null
+      },
+      "strong_harm": {
+        "count": 0,
+        "denominator": 0,
+        "fraction": null,
+        "wilson95": null
+      }
+    },
+    "matched_82day": {
+      "n": 35,
+      "median_ratio": 1.1100870590683407,
+      "median_log_ratio": 0.10443844384174593,
+      "practical_gain": {
+        "count": 11,
+        "denominator": 35,
+        "fraction": 0.3142857142857143,
+        "wilson95": [
+          0.185508446742661,
+          0.4797976361206874
+        ]
+      },
+      "practical_harm": {
+        "count": 6,
+        "denominator": 35,
+        "fraction": 0.17142857142857143,
+        "wilson95": [
+          0.08102640053701754,
+          0.3268228229904448
+        ]
+      },
+      "twofold_5arcsec_gain": {
+        "count": 3,
+        "denominator": 35,
+        "fraction": 0.08571428571428572,
+        "wilson95": [
+          0.02958236826697061,
+          0.2237927396589601
+        ]
+      },
+      "twofold_5arcsec_harm": {
+        "count": 1,
+        "denominator": 35,
+        "fraction": 0.02857142857142857,
+        "wilson95": [
+          0.005061491855444369,
+          0.14533087233613196
+        ]
+      },
+      "strong_gain": {
+        "count": 3,
+        "denominator": 35,
+        "fraction": 0.08571428571428572,
+        "wilson95": [
+          0.02958236826697061,
+          0.2237927396589601
+        ]
+      },
+      "strong_harm": {
+        "count": 0,
+        "denominator": 35,
+        "fraction": 0.0,
+        "wilson95": [
+          0.0,
+          0.09890099232439913
+        ]
+      }
+    },
+    "paired_harm_34_first_82_second": {
+      "first_only": 2,
+      "second_only": 6,
+      "mcnemar_exact_two_sided_p": 0.2890625
+    },
+    "early_replay": {
+      "selected": 2,
+      "selected_practical_gains": 1,
+      "selected_practical_harms": 0,
+      "fraction_of_all_gains_retained": {
+        "count": 1,
+        "denominator": 11,
+        "fraction": 0.09090909090909091,
+        "wilson95": [
+          0.016232172885885465,
+          0.37735843645158634
+        ]
+      },
+      "fraction_of_all_harms_avoided": {
+        "count": 6,
+        "denominator": 6,
+        "fraction": 1.0,
+        "wilson95": [
+          0.6096657120978477,
+          1.0
+        ]
+      },
+      "median_error_per_comet": 12.300077794822442
+    },
+    "direction_agreement": {
+      "selected": 13,
+      "selected_practical_gains": 4,
+      "selected_practical_harms": 2,
+      "fraction_of_all_gains_retained": {
+        "count": 4,
+        "denominator": 11,
+        "fraction": 0.36363636363636365,
+        "wilson95": [
+          0.1516647109536795,
+          0.6461988254921446
+        ]
+      },
+      "fraction_of_all_harms_avoided": {
+        "count": 4,
+        "denominator": 6,
+        "fraction": 0.6666666666666666,
+        "wilson95": [
+          0.29999331513839955,
+          0.9032285888942164
+        ]
+      },
+      "median_error_per_comet": 12.300077794822442
+    },
+    "three_arcsec": {
+      "higher": {
+        "n": 2,
+        "gains": 1,
+        "harms": 0,
+        "smaller_changes": 1,
+        "harm_among_practical_changes": {
+          "count": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934506856227534
+          ]
+        }
+      },
+      "lower": {
+        "n": 35,
+        "gains": 10,
+        "harms": 6,
+        "smaller_changes": 19,
+        "harm_among_practical_changes": {
+          "count": 6,
+          "denominator": 16,
+          "fraction": 0.375,
+          "wilson95": [
+            0.18481232558864005,
+            0.613589594544967
+          ]
+        }
+      },
+      "informative": false,
+      "registered_directions_met": true,
+      "fisher_two_sided_p": 1.0,
+      "gains_retained": {
+        "count": 1,
+        "denominator": 11,
+        "fraction": 0.09090909090909091,
+        "wilson95": [
+          0.016232172885885465,
+          0.37735843645158634
+        ]
+      },
+      "harms_avoided": {
+        "count": 6,
+        "denominator": 6,
+        "fraction": 1.0,
+        "wilson95": [
+          0.6096657120978477,
+          1.0
+        ]
+      }
+    },
+    "replay_coverage": {
+      "evaluated": 29,
+      "insufficient_internal_coverage": 8
+    },
+    "estimators": {
+      "ordinary": {
+        "median_error_per_comet": 12.651487220314639,
+        "median_paired_ratio": 1.0,
+        "practical_gain": 0,
+        "practical_harm": 0
+      },
+      "downweight": {
+        "median_error_per_comet": 12.261715755310878,
+        "median_paired_ratio": 1.1100870590683407,
+        "practical_gain": 11,
+        "practical_harm": 6
+      },
+      "delete": {
+        "median_error_per_comet": 10.609557591855983,
+        "median_paired_ratio": 1.1003686953760687,
+        "practical_gain": 13,
+        "practical_harm": 7
+      },
+      "soft_exposure": {
+        "median_error_per_comet": 11.426686525441456,
+        "median_paired_ratio": 1.107187739170596,
+        "practical_gain": 10,
+        "practical_harm": 2
+      },
+      "ordinary_night": {
+        "median_error_per_comet": 14.651412010607736,
+        "median_paired_ratio": 0.9157590654241511,
+        "practical_gain": 5,
+        "practical_harm": 11
+      },
+      "soft_night": {
+        "median_error_per_comet": 13.101830506665571,
+        "median_paired_ratio": 0.9522235633460754,
+        "practical_gain": 9,
+        "practical_harm": 8
+      }
+    }
+  },
+  "by_discovery_era": {
+    "2018\u20132020": {
+      "primary": {
+        "n": 7,
+        "median_ratio": 0.9956449208770661,
+        "median_log_ratio": -0.004364590104112882,
+        "practical_gain": {
+          "count": 3,
+          "denominator": 7,
+          "fraction": 0.42857142857142855,
+          "wilson95": [
+            0.15821985525147414,
+            0.7495416354723365
+          ]
+        },
+        "practical_harm": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 7,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.35433043506667483
+          ]
+        },
+        "strong_gain": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 7,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.35433043506667483
+          ]
+        }
+      },
+      "large_residual_split": {
+        "low": {
+          "n": 5,
+          "median_ratio": 0.9956449208770661,
+          "median_log_ratio": -0.004364590104112882,
+          "practical_gain": {
+            "count": 2,
+            "denominator": 5,
+            "fraction": 0.4,
+            "wilson95": [
+              0.11762077423265177,
+              0.7692757187239805
+            ]
+          },
+          "practical_harm": {
+            "count": 0,
+            "denominator": 5,
+            "fraction": 0.0,
+            "wilson95": [
+              5.551115123125783e-17,
+              0.4344824647831612
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 1,
+            "denominator": 5,
+            "fraction": 0.2,
+            "wilson95": [
+              0.036224108632431695,
+              0.6244653702374652
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 5,
+            "fraction": 0.0,
+            "wilson95": [
+              5.551115123125783e-17,
+              0.4344824647831612
+            ]
+          },
+          "strong_gain": {
+            "count": 1,
+            "denominator": 5,
+            "fraction": 0.2,
+            "wilson95": [
+              0.036224108632431695,
+              0.6244653702374652
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 5,
+            "fraction": 0.0,
+            "wilson95": [
+              5.551115123125783e-17,
+              0.4344824647831612
+            ]
+          }
+        },
+        "high": {
+          "n": 2,
+          "median_ratio": 1.0180869500161662,
+          "median_log_ratio": -0.032301107869831314,
+          "practical_gain": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5,
+            "wilson95": [
+              0.09453120573423457,
+              0.9054687942657654
+            ]
+          },
+          "practical_harm": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5,
+            "wilson95": [
+              0.09453120573423457,
+              0.9054687942657654
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576197724933345
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576197724933345
+            ]
+          },
+          "strong_gain": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576197724933345
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576197724933345
+            ]
+          }
+        }
+      },
+      "relative_leverage_split": {
+        "low": {
+          "n": 7,
+          "median_ratio": 0.9956449208770661,
+          "median_log_ratio": -0.004364590104112882,
+          "practical_gain": {
+            "count": 3,
+            "denominator": 7,
+            "fraction": 0.42857142857142855,
+            "wilson95": [
+              0.15821985525147414,
+              0.7495416354723365
+            ]
+          },
+          "practical_harm": {
+            "count": 1,
+            "denominator": 7,
+            "fraction": 0.14285714285714285,
+            "wilson95": [
+              0.025679624344744578,
+              0.5131278292743089
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 1,
+            "denominator": 7,
+            "fraction": 0.14285714285714285,
+            "wilson95": [
+              0.025679624344744578,
+              0.5131278292743089
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 7,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.35433043506667483
+            ]
+          },
+          "strong_gain": {
+            "count": 1,
+            "denominator": 7,
+            "fraction": 0.14285714285714285,
+            "wilson95": [
+              0.025679624344744578,
+              0.5131278292743089
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 7,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.35433043506667483
+            ]
+          }
+        },
+        "high": {
+          "n": 0,
+          "median_ratio": null,
+          "median_log_ratio": null,
+          "practical_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "practical_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "twofold_5arcsec_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "strong_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          }
+        }
+      },
+      "large_residual_median_log_ratio_high_minus_low_bootstrap95": [
+        -2.0096466881004442,
+        0.422256131573081
+      ],
+      "leverage_harm_fisher_two_sided_p": 1.0,
+      "large_residual_prediction": "small_group",
+      "leverage_prediction": "small_group",
+      "matched_34day": {
+        "n": 7,
+        "median_ratio": 1.8478070420404373,
+        "median_log_ratio": 0.6139995532876382,
+        "practical_gain": {
+          "count": 5,
+          "denominator": 7,
+          "fraction": 0.7142857142857143,
+          "wilson95": [
+            0.3589344518326274,
+            0.9177810759959406
+          ]
+        },
+        "practical_harm": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 3,
+          "denominator": 7,
+          "fraction": 0.42857142857142855,
+          "wilson95": [
+            0.15821985525147414,
+            0.7495416354723365
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 7,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.35433043506667483
+          ]
+        },
+        "strong_gain": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        }
+      },
+      "matched_82day": {
+        "n": 7,
+        "median_ratio": 0.9956449208770661,
+        "median_log_ratio": -0.004364590104112882,
+        "practical_gain": {
+          "count": 3,
+          "denominator": 7,
+          "fraction": 0.42857142857142855,
+          "wilson95": [
+            0.15821985525147414,
+            0.7495416354723365
+          ]
+        },
+        "practical_harm": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 7,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.35433043506667483
+          ]
+        },
+        "strong_gain": {
+          "count": 1,
+          "denominator": 7,
+          "fraction": 0.14285714285714285,
+          "wilson95": [
+            0.025679624344744578,
+            0.5131278292743089
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 7,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.35433043506667483
+          ]
+        }
+      },
+      "paired_harm_34_first_82_second": {
+        "first_only": 1,
+        "second_only": 1,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "early_replay": {
+        "selected": 0,
+        "selected_practical_gains": 0,
+        "selected_practical_harms": 0,
+        "fraction_of_all_gains_retained": {
+          "count": 0,
+          "denominator": 3,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.561497031755032
+          ]
+        },
+        "fraction_of_all_harms_avoided": {
+          "count": 1,
+          "denominator": 1,
+          "fraction": 1.0,
+          "wilson95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ]
+        },
+        "median_error_per_comet": 16.195472481303895
+      },
+      "direction_agreement": {
+        "selected": 3,
+        "selected_practical_gains": 2,
+        "selected_practical_harms": 0,
+        "fraction_of_all_gains_retained": {
+          "count": 2,
+          "denominator": 3,
+          "fraction": 0.6666666666666666,
+          "wilson95": [
+            0.20765960080205476,
+            0.9385080552796012
+          ]
+        },
+        "fraction_of_all_harms_avoided": {
+          "count": 1,
+          "denominator": 1,
+          "fraction": 1.0,
+          "wilson95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ]
+        },
+        "median_error_per_comet": 16.195472481303895
+      },
+      "three_arcsec": {
+        "higher": {
+          "n": 1,
+          "gains": 1,
+          "harms": 0,
+          "smaller_changes": 0,
+          "harm_among_practical_changes": {
+            "count": 0,
+            "denominator": 1,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.7934506856227534
+            ]
+          }
+        },
+        "lower": {
+          "n": 6,
+          "gains": 2,
+          "harms": 1,
+          "smaller_changes": 3,
+          "harm_among_practical_changes": {
+            "count": 1,
+            "denominator": 3,
+            "fraction": 0.3333333333333333,
+            "wilson95": [
+              0.061491944720398706,
+              0.7923403991979452
+            ]
+          }
+        },
+        "informative": false,
+        "registered_directions_met": true,
+        "fisher_two_sided_p": 1.0,
+        "gains_retained": {
+          "count": 1,
+          "denominator": 3,
+          "fraction": 0.3333333333333333,
+          "wilson95": [
+            0.061491944720398706,
+            0.7923403991979452
+          ]
+        },
+        "harms_avoided": {
+          "count": 1,
+          "denominator": 1,
+          "fraction": 1.0,
+          "wilson95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ]
+        }
+      },
+      "replay_coverage": {
+        "evaluated": 5,
+        "insufficient_internal_coverage": 2
+      },
+      "estimators": {
+        "ordinary": {
+          "median_error_per_comet": 16.195472481303895,
+          "median_paired_ratio": 1.0,
+          "practical_gain": 0,
+          "practical_harm": 0
+        },
+        "downweight": {
+          "median_error_per_comet": 9.01283797380134,
+          "median_paired_ratio": 0.9956449208770661,
+          "practical_gain": 3,
+          "practical_harm": 1
+        },
+        "delete": {
+          "median_error_per_comet": 9.142528560668966,
+          "median_paired_ratio": 0.995508671057815,
+          "practical_gain": 3,
+          "practical_harm": 1
+        },
+        "soft_exposure": {
+          "median_error_per_comet": 8.711096030327989,
+          "median_paired_ratio": 1.0089242330388049,
+          "practical_gain": 2,
+          "practical_harm": 0
+        },
+        "ordinary_night": {
+          "median_error_per_comet": 14.651412010607736,
+          "median_paired_ratio": 0.9457565419511379,
+          "practical_gain": 1,
+          "practical_harm": 2
+        },
+        "soft_night": {
+          "median_error_per_comet": 13.101830506665571,
+          "median_paired_ratio": 1.0598087551856041,
+          "practical_gain": 0,
+          "practical_harm": 2
+        }
+      }
+    },
+    "2021\u20132023": {
+      "primary": {
+        "n": 30,
+        "median_ratio": 1.1186358386148112,
+        "median_log_ratio": 0.11208073964553594,
+        "practical_gain": {
+          "count": 8,
+          "denominator": 30,
+          "fraction": 0.26666666666666666,
+          "wilson95": [
+            0.1418266331959657,
+            0.44447961695188376
+          ]
+        },
+        "practical_harm": {
+          "count": 5,
+          "denominator": 30,
+          "fraction": 0.16666666666666666,
+          "wilson95": [
+            0.07336542371848712,
+            0.33564350506415497
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 2,
+          "denominator": 30,
+          "fraction": 0.06666666666666667,
+          "wilson95": [
+            0.01847702379127096,
+            0.21323458362616382
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 30,
+          "fraction": 0.03333333333333333,
+          "wilson95": [
+            0.005908590381612663,
+            0.1667039099140863
+          ]
+        },
+        "strong_gain": {
+          "count": 2,
+          "denominator": 30,
+          "fraction": 0.06666666666666667,
+          "wilson95": [
+            0.01847702379127096,
+            0.21323458362616382
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 30,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.11351339317396321
+          ]
+        }
+      },
+      "large_residual_split": {
+        "low": {
+          "n": 22,
+          "median_ratio": 1.0942362313869398,
+          "median_log_ratio": 0.08995168489326406,
+          "practical_gain": {
+            "count": 7,
+            "denominator": 22,
+            "fraction": 0.3181818181818182,
+            "wilson95": [
+              0.16360593181356556,
+              0.5268140225895669
+            ]
+          },
+          "practical_harm": {
+            "count": 4,
+            "denominator": 22,
+            "fraction": 0.18181818181818182,
+            "wilson95": [
+              0.07306884583422235,
+              0.3851660743712593
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 2,
+            "denominator": 22,
+            "fraction": 0.09090909090909091,
+            "wilson95": [
+              0.02529542899099607,
+              0.2781494684160517
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 1,
+            "denominator": 22,
+            "fraction": 0.045454545454545456,
+            "wilson95": [
+              0.008069427621264141,
+              0.21798045838656666
+            ]
+          },
+          "strong_gain": {
+            "count": 2,
+            "denominator": 22,
+            "fraction": 0.09090909090909091,
+            "wilson95": [
+              0.02529542899099607,
+              0.2781494684160517
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 22,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.1486548746086139
+            ]
+          }
+        },
+        "high": {
+          "n": 8,
+          "median_ratio": 1.142907938815631,
+          "median_log_ratio": 0.13348119757361324,
+          "practical_gain": {
+            "count": 1,
+            "denominator": 8,
+            "fraction": 0.125,
+            "wilson95": [
+              0.02241749145005756,
+              0.47088818221284356
+            ]
+          },
+          "practical_harm": {
+            "count": 1,
+            "denominator": 8,
+            "fraction": 0.125,
+            "wilson95": [
+              0.02241749145005756,
+              0.47088818221284356
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 0,
+            "denominator": 8,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244075648838681
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 8,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244075648838681
+            ]
+          },
+          "strong_gain": {
+            "count": 0,
+            "denominator": 8,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244075648838681
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 8,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244075648838681
+            ]
+          }
+        }
+      },
+      "relative_leverage_split": {
+        "low": {
+          "n": 30,
+          "median_ratio": 1.1186358386148112,
+          "median_log_ratio": 0.11208073964553594,
+          "practical_gain": {
+            "count": 8,
+            "denominator": 30,
+            "fraction": 0.26666666666666666,
+            "wilson95": [
+              0.1418266331959657,
+              0.44447961695188376
+            ]
+          },
+          "practical_harm": {
+            "count": 5,
+            "denominator": 30,
+            "fraction": 0.16666666666666666,
+            "wilson95": [
+              0.07336542371848712,
+              0.33564350506415497
+            ]
+          },
+          "twofold_5arcsec_gain": {
+            "count": 2,
+            "denominator": 30,
+            "fraction": 0.06666666666666667,
+            "wilson95": [
+              0.01847702379127096,
+              0.21323458362616382
+            ]
+          },
+          "twofold_5arcsec_harm": {
+            "count": 1,
+            "denominator": 30,
+            "fraction": 0.03333333333333333,
+            "wilson95": [
+              0.005908590381612663,
+              0.1667039099140863
+            ]
+          },
+          "strong_gain": {
+            "count": 2,
+            "denominator": 30,
+            "fraction": 0.06666666666666667,
+            "wilson95": [
+              0.01847702379127096,
+              0.21323458362616382
+            ]
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 30,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.11351339317396321
+            ]
+          }
+        },
+        "high": {
+          "n": 0,
+          "median_ratio": null,
+          "median_log_ratio": null,
+          "practical_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "practical_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "twofold_5arcsec_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "twofold_5arcsec_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "strong_gain": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          },
+          "strong_harm": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          }
+        }
+      },
+      "large_residual_median_log_ratio_high_minus_low_bootstrap95": [
+        -0.3336058631692863,
+        0.3282539302006472
+      ],
+      "leverage_harm_fisher_two_sided_p": 1.0,
+      "large_residual_prediction": "observed_in_predicted_direction",
+      "leverage_prediction": "small_group",
+      "matched_34day": {
+        "n": 28,
+        "median_ratio": 1.004948086854977,
+        "median_log_ratio": 0.0048561095818098554,
+        "practical_gain": {
+          "count": 8,
+          "denominator": 28,
+          "fraction": 0.2857142857142857,
+          "wilson95": [
+            0.15253996056669367,
+            0.47059288433295204
+          ]
+        },
+        "practical_harm": {
+          "count": 1,
+          "denominator": 28,
+          "fraction": 0.03571428571428571,
+          "wilson95": [
+            0.006332519849038015,
+            0.17712197743352753
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 2,
+          "denominator": 28,
+          "fraction": 0.07142857142857142,
+          "wilson95": [
+            0.019812064115306352,
+            0.22645362568398492
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 0,
+          "denominator": 28,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.1206433047658398
+          ]
+        },
+        "strong_gain": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 0,
+          "fraction": null,
+          "wilson95": null
+        }
+      },
+      "matched_82day": {
+        "n": 28,
+        "median_ratio": 1.1186358386148112,
+        "median_log_ratio": 0.11208073964553594,
+        "practical_gain": {
+          "count": 8,
+          "denominator": 28,
+          "fraction": 0.2857142857142857,
+          "wilson95": [
+            0.15253996056669367,
+            0.47059288433295204
+          ]
+        },
+        "practical_harm": {
+          "count": 5,
+          "denominator": 28,
+          "fraction": 0.17857142857142858,
+          "wilson95": [
+            0.07878501945604446,
+            0.3559142478934241
+          ]
+        },
+        "twofold_5arcsec_gain": {
+          "count": 2,
+          "denominator": 28,
+          "fraction": 0.07142857142857142,
+          "wilson95": [
+            0.019812064115306352,
+            0.22645362568398492
+          ]
+        },
+        "twofold_5arcsec_harm": {
+          "count": 1,
+          "denominator": 28,
+          "fraction": 0.03571428571428571,
+          "wilson95": [
+            0.006332519849038015,
+            0.17712197743352753
+          ]
+        },
+        "strong_gain": {
+          "count": 2,
+          "denominator": 28,
+          "fraction": 0.07142857142857142,
+          "wilson95": [
+            0.019812064115306352,
+            0.22645362568398492
+          ]
+        },
+        "strong_harm": {
+          "count": 0,
+          "denominator": 28,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.1206433047658398
+          ]
+        }
+      },
+      "paired_harm_34_first_82_second": {
+        "first_only": 1,
+        "second_only": 5,
+        "mcnemar_exact_two_sided_p": 0.21875
+      },
+      "early_replay": {
+        "selected": 2,
+        "selected_practical_gains": 1,
+        "selected_practical_harms": 0,
+        "fraction_of_all_gains_retained": {
+          "count": 1,
+          "denominator": 8,
+          "fraction": 0.125,
+          "wilson95": [
+            0.02241749145005756,
+            0.47088818221284356
+          ]
+        },
+        "fraction_of_all_harms_avoided": {
+          "count": 5,
+          "denominator": 5,
+          "fraction": 1.0,
+          "wilson95": [
+            0.5655175352168389,
+            1.0
+          ]
+        },
+        "median_error_per_comet": 12.285875349926043
+      },
+      "direction_agreement": {
+        "selected": 10,
+        "selected_practical_gains": 2,
+        "selected_practical_harms": 2,
+        "fraction_of_all_gains_retained": {
+          "count": 2,
+          "denominator": 8,
+          "fraction": 0.25,
+          "wilson95": [
+            0.07147921275211133,
+            0.5907245696898228
+          ]
+        },
+        "fraction_of_all_harms_avoided": {
+          "count": 3,
+          "denominator": 5,
+          "fraction": 0.6,
+          "wilson95": [
+            0.23072428127601946,
+            0.8823792257673482
+          ]
+        },
+        "median_error_per_comet": 12.285875349926043
+      },
+      "three_arcsec": {
+        "higher": {
+          "n": 1,
+          "gains": 0,
+          "harms": 0,
+          "smaller_changes": 1,
+          "harm_among_practical_changes": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null,
+            "wilson95": null
+          }
+        },
+        "lower": {
+          "n": 29,
+          "gains": 8,
+          "harms": 5,
+          "smaller_changes": 16,
+          "harm_among_practical_changes": {
+            "count": 5,
+            "denominator": 13,
+            "fraction": 0.38461538461538464,
+            "wilson95": [
+              0.17709707797762958,
+              0.644771084873337
+            ]
+          }
+        },
+        "informative": false,
+        "registered_directions_met": false,
+        "fisher_two_sided_p": 1.0,
+        "gains_retained": {
+          "count": 0,
+          "denominator": 8,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.3244075648838681
+          ]
+        },
+        "harms_avoided": {
+          "count": 5,
+          "denominator": 5,
+          "fraction": 1.0,
+          "wilson95": [
+            0.5655175352168389,
+            1.0
+          ]
+        }
+      },
+      "replay_coverage": {
+        "evaluated": 24,
+        "insufficient_internal_coverage": 6
+      },
+      "estimators": {
+        "ordinary": {
+          "median_error_per_comet": 12.47578250756854,
+          "median_paired_ratio": 1.0,
+          "practical_gain": 0,
+          "practical_harm": 0
+        },
+        "downweight": {
+          "median_error_per_comet": 12.412464905400093,
+          "median_paired_ratio": 1.1186358386148112,
+          "practical_gain": 8,
+          "practical_harm": 5
+        },
+        "delete": {
+          "median_error_per_comet": 11.40142360560191,
+          "median_paired_ratio": 1.1194467590889188,
+          "practical_gain": 10,
+          "practical_harm": 6
+        },
+        "soft_exposure": {
+          "median_error_per_comet": 11.887534109793208,
+          "median_paired_ratio": 1.127640578847274,
+          "practical_gain": 8,
+          "practical_harm": 2
+        },
+        "ordinary_night": {
+          "median_error_per_comet": 15.924074113027038,
+          "median_paired_ratio": 0.9084523409146996,
+          "practical_gain": 4,
+          "practical_harm": 9
+        },
+        "soft_night": {
+          "median_error_per_comet": 12.175846725819317,
+          "median_paired_ratio": 0.9413064211873579,
+          "practical_gain": 9,
+          "practical_harm": 6
+        }
+      }
+    }
+  },
+  "comets": [
+    {
+      "designation": "C/2018 P5",
+      "era": "2018\u20132020",
+      "ordinary": 265.36855631672427,
+      "downweight": 377.29351897161195,
+      "ratio": 0.7033477729488667,
+      "signed_improvement_arcsec": -111.92496265488768,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 0,
+      "controls_better_than_target": 39,
+      "n": 41,
+      "k": 2,
+      "test_groups": 10,
+      "later_exposures": 38,
+      "outlier": 2.2281519440909374,
+      "leverage": 1.2193691709896053,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 1,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 265.36855631672427,
+          "p90": 267.0431797977982,
+          "days180_364": 185.52996488247038,
+          "days365_540": 265.41213509896784
+        },
+        "downweight": {
+          "median": 377.29351897161195,
+          "p90": 379.65969261940813,
+          "days180_364": 260.64633874958207,
+          "days365_540": 377.7466422448405
+        },
+        "delete": {
+          "median": 391.62420205781075,
+          "p90": 394.0637987524643,
+          "days180_364": 270.2188319115516,
+          "days365_540": 392.08473829425475
+        },
+        "soft_exposure": {
+          "median": 282.1336530752858,
+          "p90": 283.85006658931565,
+          "days180_364": 195.8339970998981,
+          "days365_540": 282.390046454152
+        },
+        "ordinary_night": {
+          "median": 212.07650520580876,
+          "p90": 213.3541923813326,
+          "days180_364": 149.0600069069162,
+          "days365_540": 212.16578815013864
+        },
+        "soft_night": {
+          "median": 276.0413590897665,
+          "p90": 277.72289402007476,
+          "days180_364": 191.919074341433,
+          "days365_540": 276.25938102295396
+        }
+      },
+      "short": {
+        "ordinary": 161.7222375763281,
+        "downweight": 56.77050205716381,
+        "ratio": 2.8487019088449395,
+        "signed_improvement_arcsec": 104.95173551916429,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2019 K6",
+      "era": "2018\u20132020",
+      "ordinary": 2.2218948139362467,
+      "downweight": 2.946529965573623,
+      "ratio": 0.7540716842849735,
+      "signed_improvement_arcsec": -0.7246351516373761,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 0,
+      "controls_better_than_target": 39,
+      "n": 174,
+      "k": 5,
+      "test_groups": 53,
+      "later_exposures": 183,
+      "outlier": 1.1168531967574538,
+      "leverage": 0.5933720020682628,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 4,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 2.2218948139362467,
+          "p90": 3.3773906429535208,
+          "days180_364": 2.2218948139362467,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 2.946529965573623,
+          "p90": 4.163858229338205,
+          "days180_364": 2.946529965573623,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 3.029151192065565,
+          "p90": 4.253981499822127,
+          "days180_364": 3.029151192065565,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 2.8573006921741317,
+          "p90": 4.087302889945275,
+          "days180_364": 2.8573006921741317,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 3.5905351112676205,
+          "p90": 4.876319498923482,
+          "days180_364": 3.5905351112676205,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 3.542772948064053,
+          "p90": 4.772797601344841,
+          "days180_364": 3.542772948064053,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 84.74044586582966,
+        "downweight": 64.01703695238415,
+        "ratio": 1.3237170900124537,
+        "signed_improvement_arcsec": 20.72340891344551,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2019 N1",
+      "era": "2018\u20132020",
+      "ordinary": 11.061847570557818,
+      "downweight": 8.299542862926705,
+      "ratio": 1.3328261270834656,
+      "signed_improvement_arcsec": 2.762304707631113,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 272,
+      "k": 5,
+      "test_groups": 303,
+      "later_exposures": 998,
+      "outlier": 3.2624268737401216,
+      "leverage": 0.8314745345123042,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 4,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 11.061847570557818,
+          "p90": 31.421096591510928,
+          "days180_364": 7.856210134283505,
+          "days365_540": 32.130437852288104
+        },
+        "downweight": {
+          "median": 8.299542862926705,
+          "p90": 27.91993318312996,
+          "days180_364": 5.0267416170678665,
+          "days365_540": 28.652421515509957
+        },
+        "delete": {
+          "median": 8.062642845303449,
+          "p90": 27.558999088637123,
+          "days180_364": 4.780260753359206,
+          "days365_540": 28.290023972796426
+        },
+        "soft_exposure": {
+          "median": 7.417571367165684,
+          "p90": 27.015037027445185,
+          "days180_364": 4.118372847549501,
+          "days365_540": 27.6341379732856
+        },
+        "ordinary_night": {
+          "median": 12.887734324443967,
+          "p90": 25.120388467916428,
+          "days180_364": 10.659764733110885,
+          "days365_540": 25.560466635058035
+        },
+        "soft_night": {
+          "median": 9.64156399310184,
+          "p90": 22.904945274258786,
+          "days180_364": 7.429797203459485,
+          "days365_540": 23.43002690278557
+        }
+      },
+      "short": {
+        "ordinary": 71.27345168696198,
+        "downweight": 34.949750185375564,
+        "ratio": 2.0393121927602724,
+        "signed_improvement_arcsec": 36.32370150158641,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2019 T4",
+      "era": "2018\u20132020",
+      "ordinary": 16.195472481303895,
+      "downweight": 2.242039956908351,
+      "ratio": 7.223543198416747,
+      "signed_improvement_arcsec": 13.953432524395545,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": true,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": true,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 94,
+      "k": 4,
+      "test_groups": 82,
+      "later_exposures": 288,
+      "outlier": 1.3190456682943372,
+      "leverage": 1.2649615274142405,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 3,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 16.195472481303895,
+          "p90": 17.28824291763193,
+          "days180_364": 2.202145850101435,
+          "days365_540": 16.633818998392066
+        },
+        "downweight": {
+          "median": 2.242039956908351,
+          "p90": 2.899398189738349,
+          "days180_364": 0.6467660120067353,
+          "days365_540": 2.395172857816097
+        },
+        "delete": {
+          "median": 4.44063889067134,
+          "p90": 5.250376711883026,
+          "days180_364": 0.6170589635104226,
+          "days365_540": 4.777839797442892
+        },
+        "soft_exposure": {
+          "median": 8.711096030327989,
+          "p90": 9.317270856113538,
+          "days180_364": 1.7005192041292347,
+          "days365_540": 8.863200538602605
+        },
+        "ordinary_night": {
+          "median": 14.651412010607736,
+          "p90": 15.52630233276118,
+          "days180_364": 2.271896595840537,
+          "days365_540": 15.038051410628542
+        },
+        "soft_night": {
+          "median": 13.101830506665571,
+          "p90": 13.930740686284034,
+          "days180_364": 2.087061584120028,
+          "days365_540": 13.489165132873048
+        }
+      },
+      "short": {
+        "ordinary": 263.5362978729588,
+        "downweight": 142.62111350217032,
+        "ratio": 1.8478070420404373,
+        "signed_improvement_arcsec": 120.9151843707885,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2020 R2",
+      "era": "2018\u20132020",
+      "ordinary": 7.875017967429964,
+      "downweight": 9.01283797380134,
+      "ratio": 0.8737556350531532,
+      "signed_improvement_arcsec": -1.137820006371375,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 15,
+      "controls_better_than_target": 24,
+      "n": 80,
+      "k": 4,
+      "test_groups": 73,
+      "later_exposures": 279,
+      "outlier": 1.1214079700226232,
+      "leverage": 0.48968030079333036,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 3,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 7.875017967429964,
+          "p90": 10.039253545511045,
+          "days180_364": 5.0411274760543145,
+          "days365_540": 8.603656401866466
+        },
+        "downweight": {
+          "median": 9.01283797380134,
+          "p90": 11.124928467182128,
+          "days180_364": 5.954674148000795,
+          "days365_540": 9.75027076699405
+        },
+        "delete": {
+          "median": 9.142528560668966,
+          "p90": 11.242300516611488,
+          "days180_364": 6.057476199994907,
+          "days365_540": 9.876715280739111
+        },
+        "soft_exposure": {
+          "median": 7.80536110596828,
+          "p90": 9.681126256926724,
+          "days180_364": 5.239320990454551,
+          "days365_540": 8.406821199847275
+        },
+        "ordinary_night": {
+          "median": 8.326686222210476,
+          "p90": 10.583934291161162,
+          "days180_364": 5.171764557662076,
+          "days365_540": 9.018382477871711
+        },
+        "soft_night": {
+          "median": 7.430602860089426,
+          "p90": 9.571188864340565,
+          "days180_364": 4.727525285915097,
+          "days365_540": 8.147646740805468
+        }
+      },
+      "short": {
+        "ordinary": 142.6386458255821,
+        "downweight": 67.53230650438184,
+        "ratio": 2.1121542149064165,
+        "signed_improvement_arcsec": 75.10633932120027,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2020 V2",
+      "era": "2018\u20132020",
+      "ordinary": 56.54795846615092,
+      "downweight": 41.34293772688791,
+      "ratio": 1.3677779464949398,
+      "signed_improvement_arcsec": 15.205020739263006,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 187,
+      "k": 5,
+      "test_groups": 368,
+      "later_exposures": 1349,
+      "outlier": 1.9736137695132352,
+      "leverage": 0.9835254036458774,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 56.54795846615092,
+          "p90": 102.78030760513754,
+          "days180_364": 9.64138938071355,
+          "days365_540": 70.70048553560696
+        },
+        "downweight": {
+          "median": 41.34293772688791,
+          "p90": 76.43339213799673,
+          "days180_364": 7.8159945426725645,
+          "days365_540": 52.28540352224151
+        },
+        "delete": {
+          "median": 39.568589392541924,
+          "p90": 73.39344806732264,
+          "days180_364": 7.6113151015870155,
+          "days365_540": 50.108732808780765
+        },
+        "soft_exposure": {
+          "median": 45.702810855420736,
+          "p90": 82.68263661644501,
+          "days180_364": 7.79627819737724,
+          "days365_540": 57.26844224449836
+        },
+        "ordinary_night": {
+          "median": 55.29051030737489,
+          "p90": 100.67535853111829,
+          "days180_364": 9.349579145493681,
+          "days365_540": 69.1770553870814
+        },
+        "soft_night": {
+          "median": 46.09114548107483,
+          "p90": 83.80864305163794,
+          "days180_364": 7.805465887830703,
+          "days365_540": 57.85717365214485
+        }
+      },
+      "short": {
+        "ordinary": 197.74692287550755,
+        "downweight": 170.5650097755921,
+        "ratio": 1.1593639465425996,
+        "signed_improvement_arcsec": 27.181913099915448,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2020 Y2",
+      "era": "2018\u20132020",
+      "ordinary": 38.92230999212924,
+      "downweight": 39.09256118922646,
+      "ratio": 0.9956449208770661,
+      "signed_improvement_arcsec": -0.17025119709721537,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 17,
+      "controls_better_than_target": 22,
+      "n": 175,
+      "k": 5,
+      "test_groups": 52,
+      "later_exposures": 172,
+      "outlier": 1.6151116397422205,
+      "leverage": 1.1809559245901327,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 3,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 38.92230999212924,
+          "p90": 42.24410400093545,
+          "days180_364": 3.5048171454351897,
+          "days365_540": 40.34283041763185
+        },
+        "downweight": {
+          "median": 39.09256118922646,
+          "p90": 42.45892706016853,
+          "days180_364": 3.3826985783516412,
+          "days365_540": 40.52450011933477
+        },
+        "delete": {
+          "median": 39.09791157396036,
+          "p90": 42.4691202299651,
+          "days180_364": 3.3670499283655535,
+          "days365_540": 40.53091169851726
+        },
+        "soft_exposure": {
+          "median": 39.857062246955124,
+          "p90": 43.29968393847968,
+          "days180_364": 3.5250925620020155,
+          "days365_540": 41.32026027971054
+        },
+        "ordinary_night": {
+          "median": 55.211597624725734,
+          "p90": 60.15777746137879,
+          "days180_364": 5.09534189342656,
+          "days365_540": 57.286365438319855
+        },
+        "soft_night": {
+          "median": 56.5520466943038,
+          "p90": 61.66636014396548,
+          "days180_364": 5.178951803680867,
+          "days365_540": 58.69036614501342
+        }
+      },
+      "short": {
+        "ordinary": 268.0571417126401,
+        "downweight": 356.26321070962433,
+        "ratio": 0.7524131980361075,
+        "signed_improvement_arcsec": -88.20606899698424,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2021 K1",
+      "era": "2021\u20132023",
+      "ordinary": 1.0829230033206216,
+      "downweight": 1.54459285275579,
+      "ratio": 0.7011057971610586,
+      "signed_improvement_arcsec": -0.4616698494351683,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 2,
+      "controls_better_than_target": 37,
+      "n": 156,
+      "k": 5,
+      "test_groups": 26,
+      "later_exposures": 82,
+      "outlier": 1.0284197337672638,
+      "leverage": 0.6907880593111648,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 5,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 1.0829230033206216,
+          "p90": 2.145391750937478,
+          "days180_364": 1.0829230033206216,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 1.54459285275579,
+          "p90": 2.54573612873636,
+          "days180_364": 1.54459285275579,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 1.591317932519933,
+          "p90": 2.594477046016861,
+          "days180_364": 1.591317932519933,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 1.7042922683614963,
+          "p90": 2.7190374968789146,
+          "days180_364": 1.7042922683614963,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 0.7086997779256561,
+          "p90": 1.7884423813466168,
+          "days180_364": 0.7086997779256561,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 1.244481186910916,
+          "p90": 2.2423193536934534,
+          "days180_364": 1.244481186910916,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 44.03659340074104,
+        "downweight": 50.99513823030861,
+        "ratio": 0.8635449364184328,
+        "signed_improvement_arcsec": -6.958544829567572,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2021 O3",
+      "era": "2021\u20132023",
+      "ordinary": 47.77846019369933,
+      "downweight": 42.38743097083589,
+      "ratio": 1.1271846181612817,
+      "signed_improvement_arcsec": 5.391029222863445,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 436,
+      "k": 5,
+      "test_groups": 35,
+      "later_exposures": 88,
+      "outlier": 2.6599203469091863,
+      "leverage": 0.76279600929305,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 47.77846019369933,
+          "p90": 51.13625331081001,
+          "days180_364": 47.77846019369933,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 42.38743097083589,
+          "p90": 48.68832159718318,
+          "days180_364": 42.38743097083589,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 41.96523363989769,
+          "p90": 48.57208574538328,
+          "days180_364": 41.96523363989769,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 40.309016372832005,
+          "p90": 46.260543176130355,
+          "days180_364": 40.309016372832005,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 38.94720912847424,
+          "p90": 45.2452732905083,
+          "days180_364": 38.94720912847424,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 37.0918561728234,
+          "p90": 43.870427863132804,
+          "days180_364": 37.0918561728234,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 770.4138251806571,
+        "downweight": 417.4013715449709,
+        "ratio": 1.8457386048566267,
+        "signed_improvement_arcsec": 353.0124536356862,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2021 P2",
+      "era": "2021\u20132023",
+      "ordinary": 12.300077794822442,
+      "downweight": 0.8124057109857681,
+      "ratio": 15.14031428939317,
+      "signed_improvement_arcsec": 11.487672083836674,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": true,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": true,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 71,
+      "k": 3,
+      "test_groups": 60,
+      "later_exposures": 245,
+      "outlier": 1.317912753612983,
+      "leverage": 1.3419220606086741,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 3,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 12.300077794822442,
+          "p90": 13.449388229314577,
+          "days180_364": 10.997552299132867,
+          "days365_540": 12.746368189448617
+        },
+        "downweight": {
+          "median": 0.8124057109857681,
+          "p90": 1.4462968672574152,
+          "days180_364": 0.5315768784718472,
+          "days365_540": 1.0279893376420737
+        },
+        "delete": {
+          "median": 2.4160262085750577,
+          "p90": 3.119754372908246,
+          "days180_364": 1.7392083219155487,
+          "days365_540": 2.678526169881757
+        },
+        "soft_exposure": {
+          "median": 5.158996741174378,
+          "p90": 6.202034583316771,
+          "days180_364": 4.485496604387506,
+          "days365_540": 5.486920038351523
+        },
+        "ordinary_night": {
+          "median": 12.424391602029983,
+          "p90": 13.625712873487256,
+          "days180_364": 11.06511305405356,
+          "days365_540": 12.896702153939257
+        },
+        "soft_night": {
+          "median": 9.30604827443423,
+          "p90": 10.601171612313056,
+          "days180_364": 7.8714705778708876,
+          "days365_540": 9.697809215677115
+        }
+      },
+      "short": {
+        "ordinary": 103.57161647481313,
+        "downweight": 38.400027914707195,
+        "ratio": 2.6971755516652953,
+        "signed_improvement_arcsec": 65.17158856010593,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2021 Q6",
+      "era": "2021\u20132023",
+      "ordinary": 24.22517406016518,
+      "downweight": 27.32104186165165,
+      "ratio": 0.8866855877179453,
+      "signed_improvement_arcsec": -3.0958678014864702,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 2,
+      "controls_better_than_target": 37,
+      "n": 97,
+      "k": 4,
+      "test_groups": 30,
+      "later_exposures": 104,
+      "outlier": 1.2025148782955504,
+      "leverage": 1.4309370555487722,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 3,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 24.22517406016518,
+          "p90": 28.8398061726819,
+          "days180_364": 10.456726840398138,
+          "days365_540": 24.241838866315327
+        },
+        "downweight": {
+          "median": 27.32104186165165,
+          "p90": 31.94419025935941,
+          "days180_364": 12.553460285513705,
+          "days365_540": 27.337314467212135
+        },
+        "delete": {
+          "median": 27.684814587797746,
+          "p90": 32.30981027474886,
+          "days180_364": 12.799314124268468,
+          "days365_540": 27.70102670253373
+        },
+        "soft_exposure": {
+          "median": 27.121053248898193,
+          "p90": 32.00739026626333,
+          "days180_364": 12.09643926002752,
+          "days365_540": 27.133581883235927
+        },
+        "ordinary_night": {
+          "median": 25.26670292868528,
+          "p90": 30.273660884938504,
+          "days180_364": 10.699073488163613,
+          "days365_540": 25.27417361220531
+        },
+        "soft_night": {
+          "median": 25.659719929410915,
+          "p90": 30.56885918277048,
+          "days180_364": 11.077641429517811,
+          "days365_540": 25.671758446120293
+        }
+      },
+      "short": {
+        "ordinary": 155.0922783569269,
+        "downweight": 190.64368192457437,
+        "ratio": 0.8135191095306641,
+        "signed_improvement_arcsec": -35.55140356764747,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2021 QM45",
+      "era": "2021\u20132023",
+      "ordinary": 132.33183332795917,
+      "downweight": 111.70973899148183,
+      "ratio": 1.184604265685822,
+      "signed_improvement_arcsec": 20.622094336477346,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 50,
+      "k": 2,
+      "test_groups": 95,
+      "later_exposures": 306,
+      "outlier": 0.9426404821926531,
+      "leverage": 0.7707942030766124,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 2,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 132.33183332795917,
+          "p90": 169.148350167477,
+          "days180_364": 72.66651929958,
+          "days365_540": 139.79305631617262
+        },
+        "downweight": {
+          "median": 111.70973899148183,
+          "p90": 143.81415151747967,
+          "days180_364": 60.376288300339894,
+          "days365_540": 118.02663864183225
+        },
+        "delete": {
+          "median": 109.14961297115426,
+          "p90": 140.6732307407574,
+          "days180_364": 58.850153782468276,
+          "days365_540": 115.36466755603277
+        },
+        "soft_exposure": {
+          "median": 126.33273568322404,
+          "p90": 161.71615514117343,
+          "days180_364": 69.13765122741124,
+          "days365_540": 133.4557025017744
+        },
+        "ordinary_night": {
+          "median": 129.6314589326235,
+          "p90": 166.25002111251106,
+          "days180_364": 70.66420650663684,
+          "days365_540": 136.9860735052539
+        },
+        "soft_night": {
+          "median": 129.12576174867635,
+          "p90": 165.58091206037994,
+          "days180_364": 70.41167089216155,
+          "days365_540": 136.4462955447034
+        }
+      }
+    },
+    {
+      "designation": "C/2021 Y1",
+      "era": "2021\u20132023",
+      "ordinary": 56.652242170438676,
+      "downweight": 61.61752088256421,
+      "ratio": 0.9194177461052226,
+      "signed_improvement_arcsec": -4.9652787121255315,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 5,
+      "controls_better_than_target": 34,
+      "n": 261,
+      "k": 5,
+      "test_groups": 460,
+      "later_exposures": 1592,
+      "outlier": 3.0636263299464823,
+      "leverage": 0.6193844599324695,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 56.652242170438676,
+          "p90": 72.429057102846,
+          "days180_364": 43.724106339648614,
+          "days365_540": 71.84152970094425
+        },
+        "downweight": {
+          "median": 61.61752088256421,
+          "p90": 79.30999712313388,
+          "days180_364": 47.444272779675956,
+          "days365_540": 78.6785362914168
+        },
+        "delete": {
+          "median": 62.178401357206894,
+          "p90": 80.08906557961821,
+          "days180_364": 47.8637237216116,
+          "days365_540": 79.45131303564403
+        },
+        "soft_exposure": {
+          "median": 46.97049826825839,
+          "p90": 63.04558467496768,
+          "days180_364": 37.49550962460848,
+          "days365_540": 61.82021054002421
+        },
+        "ordinary_night": {
+          "median": 50.78588625472622,
+          "p90": 63.7949906826679,
+          "days180_364": 38.73443668662272,
+          "days365_540": 63.501576227788036
+        },
+        "soft_night": {
+          "median": 40.188242522354884,
+          "p90": 51.366486181388,
+          "days180_364": 31.345085649159024,
+          "days365_540": 50.77612637343965
+        }
+      },
+      "short": {
+        "ordinary": 157.2477642999964,
+        "downweight": 164.77039335862503,
+        "ratio": 0.9543447769633253,
+        "signed_improvement_arcsec": -7.522629058628638,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2022 A3",
+      "era": "2021\u20132023",
+      "ordinary": 36.55115758997019,
+      "downweight": 34.49541929549798,
+      "ratio": 1.0595945298377776,
+      "signed_improvement_arcsec": 2.0557382944722065,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 34,
+      "controls_better_than_target": 5,
+      "n": 121,
+      "k": 5,
+      "test_groups": 207,
+      "later_exposures": 705,
+      "outlier": 1.3783948395583132,
+      "leverage": 0.424074042035256,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 36.55115758997019,
+          "p90": 41.52368214419159,
+          "days180_364": 20.215810943342458,
+          "days365_540": 37.377162458237635
+        },
+        "downweight": {
+          "median": 34.49541929549798,
+          "p90": 39.38356203130805,
+          "days180_364": 18.84173318793499,
+          "days365_540": 35.30394386471491
+        },
+        "delete": {
+          "median": 34.25979220717864,
+          "p90": 39.13756198556674,
+          "days180_364": 18.684971845263664,
+          "days365_540": 35.06623667988347
+        },
+        "soft_exposure": {
+          "median": 33.736535574630686,
+          "p90": 38.44850474653577,
+          "days180_364": 18.592368984940975,
+          "days365_540": 34.52280134246641
+        },
+        "ordinary_night": {
+          "median": 37.45379217922769,
+          "p90": 42.999528784812625,
+          "days180_364": 19.775054445464978,
+          "days365_540": 38.34616344356496
+        },
+        "soft_night": {
+          "median": 37.01047044438003,
+          "p90": 42.546589293455575,
+          "days180_364": 19.46216921113254,
+          "days365_540": 37.89975750951087
+        }
+      }
+    },
+    {
+      "designation": "C/2022 R3",
+      "era": "2021\u20132023",
+      "ordinary": 42.89864203853343,
+      "downweight": 37.02527589162195,
+      "ratio": 1.1586312594699801,
+      "signed_improvement_arcsec": 5.873366146911479,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 35,
+      "controls_better_than_target": 4,
+      "n": 126,
+      "k": 5,
+      "test_groups": 31,
+      "later_exposures": 126,
+      "outlier": 2.355511934149816,
+      "leverage": 0.7820881402501273,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 5,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 42.89864203853343,
+          "p90": 43.41524576342562,
+          "days180_364": 18.294265456980884,
+          "days365_540": 42.992856809849485
+        },
+        "downweight": {
+          "median": 37.02527589162195,
+          "p90": 37.422177273281065,
+          "days180_364": 15.011821698335591,
+          "days365_540": 37.07081779944373
+        },
+        "delete": {
+          "median": 36.357453961879344,
+          "p90": 36.76344411188022,
+          "days180_364": 14.65651232111344,
+          "days365_540": 36.39656098897513
+        },
+        "soft_exposure": {
+          "median": 11.335949718878426,
+          "p90": 12.6565548509668,
+          "days180_364": 6.790106580139154,
+          "days365_540": 11.385766421799545
+        },
+        "ordinary_night": {
+          "median": 64.08457050435943,
+          "p90": 64.66072084218418,
+          "days180_364": 28.177842470985805,
+          "days365_540": 64.08482363175352
+        },
+        "soft_night": {
+          "median": 65.69422198468513,
+          "p90": 66.16146843538,
+          "days180_364": 28.61220333823203,
+          "days365_540": 65.69525505672206
+        }
+      },
+      "short": {
+        "ordinary": 160.00666337531317,
+        "downweight": 146.62382260097584,
+        "ratio": 1.0912733042757832,
+        "signed_improvement_arcsec": 13.382840774337325,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2022 U1",
+      "era": "2021\u20132023",
+      "ordinary": 9.517784943218413,
+      "downweight": 12.261715755310878,
+      "ratio": 0.7762196688580066,
+      "signed_improvement_arcsec": -2.743930812092465,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 11,
+      "controls_better_than_target": 28,
+      "n": 115,
+      "k": 5,
+      "test_groups": 107,
+      "later_exposures": 355,
+      "outlier": 2.55063449000907,
+      "leverage": 1.249877256995983,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 5,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 9.517784943218413,
+          "p90": 10.444714343349126,
+          "days180_364": 9.10639307955353,
+          "days365_540": 9.798035918920435
+        },
+        "downweight": {
+          "median": 12.261715755310878,
+          "p90": 13.20387763347563,
+          "days180_364": 11.693154905316804,
+          "days365_540": 12.543226903038693
+        },
+        "delete": {
+          "median": 13.917152615533594,
+          "p90": 15.24219990643966,
+          "days180_364": 13.917152615533594,
+          "days365_540": 13.936466626497971
+        },
+        "soft_exposure": {
+          "median": 13.877857094298975,
+          "p90": 14.950682316180515,
+          "days180_364": 13.490296570344894,
+          "days365_540": 13.918991879892296
+        },
+        "ordinary_night": {
+          "median": 18.23029037752737,
+          "p90": 20.522966443200094,
+          "days180_364": 15.913165404543923,
+          "days365_540": 19.779256958726748
+        },
+        "soft_night": {
+          "median": 16.1782902883281,
+          "p90": 21.34709058731678,
+          "days180_364": 11.567174786936652,
+          "days365_540": 20.3183265435294
+        }
+      },
+      "short": {
+        "ordinary": 123.87728784475223,
+        "downweight": 108.66278312734048,
+        "ratio": 1.1400157835050302,
+        "signed_improvement_arcsec": 15.214504717411756,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2023 C2",
+      "era": "2021\u20132023",
+      "ordinary": 1.7673458265701336,
+      "downweight": 18.556718898996365,
+      "ratio": 0.09524021117039823,
+      "signed_improvement_arcsec": -16.789373072426233,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": true,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 3,
+      "controls_better_than_target": 36,
+      "n": 102,
+      "k": 5,
+      "test_groups": 69,
+      "later_exposures": 255,
+      "outlier": 1.376063016111009,
+      "leverage": 1.0558530191851714,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 5,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 1.7673458265701336,
+          "p90": 2.147763957188389,
+          "days180_364": 0.7549267165457789,
+          "days365_540": 1.7709527096162714
+        },
+        "downweight": {
+          "median": 18.556718898996365,
+          "p90": 23.20953581526542,
+          "days180_364": 4.738534147668615,
+          "days365_540": 18.767149327280126
+        },
+        "delete": {
+          "median": 20.849595566333345,
+          "p90": 26.024729899492634,
+          "days180_364": 5.243047498545524,
+          "days365_540": 21.086101095693422
+        },
+        "soft_exposure": {
+          "median": 7.328749329579625,
+          "p90": 9.54703259540509,
+          "days180_364": 2.336788379785387,
+          "days365_540": 7.413563880618632
+        },
+        "ordinary_night": {
+          "median": 20.728001112466863,
+          "p90": 25.782919822038185,
+          "days180_364": 4.538082387692337,
+          "days365_540": 20.979676125822678
+        },
+        "soft_night": {
+          "median": 7.788049742831838,
+          "p90": 10.233199580523387,
+          "days180_364": 2.466996173178346,
+          "days365_540": 7.878256707557467
+        }
+      },
+      "short": {
+        "ordinary": 495.37160914640054,
+        "downweight": 602.899197721763,
+        "ratio": 0.8216491430380269,
+        "signed_improvement_arcsec": -107.52758857536247,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2023 F3",
+      "era": "2021\u20132023",
+      "ordinary": 58.77471608178997,
+      "downweight": 16.140528821961464,
+      "ratio": 3.641436828378181,
+      "signed_improvement_arcsec": 42.63418725982851,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": true,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": true,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 74,
+      "k": 3,
+      "test_groups": 51,
+      "later_exposures": 177,
+      "outlier": 1.5008831206427882,
+      "leverage": 1.3534865615779532,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 2,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 58.77471608178997,
+          "p90": 71.55144504495672,
+          "days180_364": 26.35811211664567,
+          "days365_540": 62.754109100771345
+        },
+        "downweight": {
+          "median": 16.140528821961464,
+          "p90": 18.79638144559593,
+          "days180_364": 8.430254744393196,
+          "days365_540": 16.972895861922012
+        },
+        "delete": {
+          "median": 10.609557591855983,
+          "p90": 12.02999214428938,
+          "days180_364": 6.125478877880558,
+          "days365_540": 11.111889782687491
+        },
+        "soft_exposure": {
+          "median": 25.227166241031206,
+          "p90": 30.49945384566421,
+          "days180_364": 11.732619558368683,
+          "days365_540": 26.689247726072395
+        },
+        "ordinary_night": {
+          "median": 86.97900748656059,
+          "p90": 105.53330124946787,
+          "days180_364": 39.115487098201456,
+          "days365_540": 92.95231182851931
+        },
+        "soft_night": {
+          "median": 71.47501696925123,
+          "p90": 86.92952258817459,
+          "days180_364": 32.04263875998941,
+          "days365_540": 76.3701134338715
+        }
+      },
+      "short": {
+        "ordinary": 1312.297529213854,
+        "downweight": 1014.8193564331447,
+        "ratio": 1.2931341138646353,
+        "signed_improvement_arcsec": 297.4781727807093,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2023 R1",
+      "era": "2021\u20132023",
+      "ordinary": 6.955704280599607,
+      "downweight": 6.265908807582443,
+      "ratio": 1.1100870590683407,
+      "signed_improvement_arcsec": 0.6897954730171643,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 27,
+      "controls_better_than_target": 12,
+      "n": 149,
+      "k": 5,
+      "test_groups": 336,
+      "later_exposures": 1144,
+      "outlier": 1.7022638104918628,
+      "leverage": 0.558560886547282,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 6.955704280599607,
+          "p90": 8.253450167060215,
+          "days180_364": 4.8572306704793045,
+          "days365_540": 7.518776384779329
+        },
+        "downweight": {
+          "median": 6.265908807582443,
+          "p90": 7.15848143801788,
+          "days180_364": 6.81281974916091,
+          "days365_540": 5.440729455794365
+        },
+        "delete": {
+          "median": 6.321248786728146,
+          "p90": 7.311371333359886,
+          "days180_364": 7.042224765019929,
+          "days365_540": 5.2951408928873915
+        },
+        "soft_exposure": {
+          "median": 6.0584828450129224,
+          "p90": 6.826585323727585,
+          "days180_364": 6.23053244659255,
+          "days365_540": 5.914565769872688
+        },
+        "ordinary_night": {
+          "median": 4.763802685791213,
+          "p90": 5.265492542536107,
+          "days180_364": 3.635681059520892,
+          "days365_540": 4.959050123890666
+        },
+        "soft_night": {
+          "median": 4.596106914436784,
+          "p90": 5.323400210610482,
+          "days180_364": 4.97855522679321,
+          "days365_540": 4.275755666771433
+        }
+      },
+      "short": {
+        "ordinary": 134.71879707594937,
+        "downweight": 90.30547606856281,
+        "ratio": 1.4918120466323277,
+        "signed_improvement_arcsec": 44.41332100738656,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2023 TD22",
+      "era": "2021\u20132023",
+      "ordinary": 7.962636927020405,
+      "downweight": 6.60624715956685,
+      "ratio": 1.2053192583764136,
+      "signed_improvement_arcsec": 1.356389767453555,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 37,
+      "controls_better_than_target": 2,
+      "n": 54,
+      "k": 2,
+      "test_groups": 156,
+      "later_exposures": 560,
+      "outlier": 0.6385296997821274,
+      "leverage": 0.575656337312105,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 2,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 7.962636927020405,
+          "p90": 21.037754369481494,
+          "days180_364": 7.456041770467124,
+          "days365_540": 21.119761597315012
+        },
+        "downweight": {
+          "median": 6.60624715956685,
+          "p90": 15.610796864434569,
+          "days180_364": 5.422634057670139,
+          "days365_540": 15.408967664659372
+        },
+        "delete": {
+          "median": 6.460206027944697,
+          "p90": 14.928786888388188,
+          "days180_364": 5.276445623591641,
+          "days365_540": 14.725695920916774
+        },
+        "soft_exposure": {
+          "median": 8.335340451660352,
+          "p90": 21.21857476266842,
+          "days180_364": 7.7948047451528435,
+          "days365_540": 21.38952728634925
+        },
+        "ordinary_night": {
+          "median": 10.247081047678137,
+          "p90": 25.828680545978543,
+          "days180_364": 9.819701516054312,
+          "days365_540": 26.03523471470354
+        },
+        "soft_night": {
+          "median": 9.878320037215396,
+          "p90": 24.910814103479538,
+          "days180_364": 9.651866993750298,
+          "days365_540": 25.150549907843814
+        }
+      },
+      "short": {
+        "ordinary": 70.32210965886583,
+        "downweight": 69.10303202306497,
+        "ratio": 1.0176414492984036,
+        "signed_improvement_arcsec": 1.2190776358008577,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 A1",
+      "era": "2021\u20132023",
+      "ordinary": 6.799915952519554,
+      "downweight": 8.400088610912997,
+      "ratio": 0.8095052644665469,
+      "signed_improvement_arcsec": -1.6001726583934426,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 3,
+      "controls_better_than_target": 36,
+      "n": 168,
+      "k": 5,
+      "test_groups": 288,
+      "later_exposures": 936,
+      "outlier": 1.5717210992622939,
+      "leverage": 0.7624629202525884,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 5,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 6.799915952519554,
+          "p90": 8.673497275709085,
+          "days180_364": 4.082937023614409,
+          "days365_540": 7.744169776245997
+        },
+        "downweight": {
+          "median": 8.400088610912997,
+          "p90": 10.053847348466324,
+          "days180_364": 4.672754904314071,
+          "days365_540": 9.278747147975281
+        },
+        "delete": {
+          "median": 8.598100729085111,
+          "p90": 10.22061509629812,
+          "days180_364": 4.765963116124526,
+          "days365_540": 9.460531036687648
+        },
+        "soft_exposure": {
+          "median": 5.075067857702702,
+          "p90": 6.428300350602075,
+          "days180_364": 2.8982076867305304,
+          "days365_540": 5.708058359836753
+        },
+        "ordinary_night": {
+          "median": 8.131942432591599,
+          "p90": 10.041859806071788,
+          "days180_364": 4.5871491021300965,
+          "days365_540": 9.128141084205861
+        },
+        "soft_night": {
+          "median": 9.072080059846167,
+          "p90": 11.206372441217729,
+          "days180_364": 5.000788821894258,
+          "days365_540": 10.224685674846373
+        }
+      },
+      "short": {
+        "ordinary": 167.75713360511847,
+        "downweight": 107.6648252287406,
+        "ratio": 1.5581424411241838,
+        "signed_improvement_arcsec": 60.09230837637787,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 A2",
+      "era": "2021\u20132023",
+      "ordinary": 0.6170485956354117,
+      "downweight": 1.7672325296196165,
+      "ratio": 0.34916095380398343,
+      "signed_improvement_arcsec": -1.1501839339842048,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 0,
+      "controls_better_than_target": 39,
+      "n": 226,
+      "k": 5,
+      "test_groups": 66,
+      "later_exposures": 239,
+      "outlier": 1.2020893666438164,
+      "leverage": 0.9135062605529951,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 5,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 0.6170485956354117,
+          "p90": 1.2132159661648707,
+          "days180_364": 0.5767586117460722,
+          "days365_540": 1.1312519947090613
+        },
+        "downweight": {
+          "median": 1.7672325296196165,
+          "p90": 2.6737687973460385,
+          "days180_364": 1.6485909122492393,
+          "days365_540": 2.4987613316256567
+        },
+        "delete": {
+          "median": 1.918828339820275,
+          "p90": 2.854621034732403,
+          "days180_364": 1.791788476884542,
+          "days365_540": 2.6721717212828295
+        },
+        "soft_exposure": {
+          "median": 0.44755486439256775,
+          "p90": 0.8704175209988387,
+          "days180_364": 0.4409141279381394,
+          "days365_540": 0.8216676933091468
+        },
+        "ordinary_night": {
+          "median": 1.1389088511435808,
+          "p90": 1.8262309409589466,
+          "days180_364": 1.0763535539386184,
+          "days365_540": 1.6606923623316874
+        },
+        "soft_night": {
+          "median": 0.7919065456293806,
+          "p90": 1.3171937959243953,
+          "days180_364": 0.7716328647996249,
+          "days365_540": 1.164987402262763
+        }
+      },
+      "short": {
+        "ordinary": 32.92142518813141,
+        "downweight": 37.848267779452904,
+        "ratio": 0.8698264707903968,
+        "signed_improvement_arcsec": -4.9268425913214955,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 E1",
+      "era": "2021\u20132023",
+      "ordinary": 10.429981720279956,
+      "downweight": 10.519625216548132,
+      "ratio": 0.991478451520577,
+      "signed_improvement_arcsec": -0.08964349626817558,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 13,
+      "controls_better_than_target": 26,
+      "n": 224,
+      "k": 5,
+      "test_groups": 632,
+      "later_exposures": 2024,
+      "outlier": 1.2853574028238592,
+      "leverage": 0.8521013912780223,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 10.429981720279956,
+          "p90": 12.118188841513764,
+          "days180_364": 2.5623565419326635,
+          "days365_540": 10.717313156355026
+        },
+        "downweight": {
+          "median": 10.519625216548132,
+          "p90": 12.624551327249309,
+          "days180_364": 2.803026710348523,
+          "days365_540": 10.918322077162484
+        },
+        "delete": {
+          "median": 10.53218711864686,
+          "p90": 12.684416922975517,
+          "days180_364": 2.844883302421767,
+          "days365_540": 10.937927922430715
+        },
+        "soft_exposure": {
+          "median": 10.599572911875708,
+          "p90": 12.394052937249096,
+          "days180_364": 3.053708267269646,
+          "days365_540": 10.950426579069727
+        },
+        "ordinary_night": {
+          "median": 7.448365335173557,
+          "p90": 8.536461684708902,
+          "days180_364": 1.4043748340632054,
+          "days365_540": 7.630193414618423
+        },
+        "soft_night": {
+          "median": 7.801080082809573,
+          "p90": 9.059335326250842,
+          "days180_364": 1.5001694214213677,
+          "days365_540": 7.9945051826663605
+        }
+      },
+      "short": {
+        "ordinary": 37.55186599426682,
+        "downweight": 31.69927989123474,
+        "ratio": 1.184628361373294,
+        "signed_improvement_arcsec": 5.852586103032078,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 F2",
+      "era": "2021\u20132023",
+      "ordinary": 21.34707550184011,
+      "downweight": 36.744621569524924,
+      "ratio": 0.5809578270237199,
+      "signed_improvement_arcsec": -15.397546067684814,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 0,
+      "controls_better_than_target": 39,
+      "n": 144,
+      "k": 5,
+      "test_groups": 15,
+      "later_exposures": 49,
+      "outlier": 1.815951392261899,
+      "leverage": 1.0398199716490415,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 21.34707550184011,
+          "p90": 21.81192171782042,
+          "days180_364": null,
+          "days365_540": 21.34707550184011
+        },
+        "downweight": {
+          "median": 36.744621569524924,
+          "p90": 37.529459373032374,
+          "days180_364": null,
+          "days365_540": 36.744621569524924
+        },
+        "delete": {
+          "median": 38.55609439230916,
+          "p90": 39.37895074135938,
+          "days180_364": null,
+          "days365_540": 38.55609439230916
+        },
+        "soft_exposure": {
+          "median": 23.941063609384685,
+          "p90": 24.498014400176842,
+          "days180_364": null,
+          "days365_540": 23.941063609384685
+        },
+        "ordinary_night": {
+          "median": 36.468745086998325,
+          "p90": 37.223627469685894,
+          "days180_364": null,
+          "days365_540": 36.468745086998325
+        },
+        "soft_night": {
+          "median": 34.71619516858534,
+          "p90": 35.49780312275894,
+          "days180_364": null,
+          "days365_540": 34.71619516858534
+        }
+      },
+      "short": {
+        "ordinary": 542.4589147043997,
+        "downweight": 611.3602941216293,
+        "ratio": 0.8872982428205883,
+        "signed_improvement_arcsec": -68.90137941722958,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 G3",
+      "era": "2021\u20132023",
+      "ordinary": 6.028019686679028,
+      "downweight": 7.336974691644222,
+      "ratio": 0.8215947226237663,
+      "signed_improvement_arcsec": -1.3089550049651937,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 1,
+      "controls_better_than_target": 38,
+      "n": 184,
+      "k": 5,
+      "test_groups": 21,
+      "later_exposures": 66,
+      "outlier": 1.864756689879227,
+      "leverage": 0.6302384467003362,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 6.028019686679028,
+          "p90": 9.282528892834863,
+          "days180_364": 6.028019686679028,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 7.336974691644222,
+          "p90": 11.337155873759661,
+          "days180_364": 7.336974691644222,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 7.4977091190483405,
+          "p90": 11.58407394244974,
+          "days180_364": 7.4977091190483405,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 6.559791970799625,
+          "p90": 9.852181993243098,
+          "days180_364": 6.559791970799625,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 5.552582979837397,
+          "p90": 8.744841160187718,
+          "days180_364": 5.552582979837397,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 6.330466834381633,
+          "p90": 9.864453102558944,
+          "days180_364": 6.330466834381633,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 42.40982350276961,
+        "downweight": 78.30204634413212,
+        "ratio": 0.5416183290584942,
+        "signed_improvement_arcsec": -35.89222284136251,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 G4",
+      "era": "2021\u20132023",
+      "ordinary": 33.62883044826778,
+      "downweight": 27.448737247115098,
+      "ratio": 1.2251503646785142,
+      "signed_improvement_arcsec": 6.18009320115268,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 33,
+      "controls_better_than_target": 6,
+      "n": 78,
+      "k": 3,
+      "test_groups": 134,
+      "later_exposures": 458,
+      "outlier": 1.3258210328303768,
+      "leverage": 0.4559836146742606,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 2,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 33.62883044826778,
+          "p90": 34.78952188118493,
+          "days180_364": 24.540443073108023,
+          "days365_540": 33.67873890512061
+        },
+        "downweight": {
+          "median": 27.448737247115098,
+          "p90": 28.348819454991055,
+          "days180_364": 20.321370653080656,
+          "days365_540": 27.48737923069538
+        },
+        "delete": {
+          "median": 26.710497460964575,
+          "p90": 27.600430994433612,
+          "days180_364": 19.82127754090701,
+          "days365_540": 26.760812904307116
+        },
+        "soft_exposure": {
+          "median": 24.774954304436783,
+          "p90": 25.667467307096395,
+          "days180_364": 18.389075902765615,
+          "days365_540": 24.818048354092898
+        },
+        "ordinary_night": {
+          "median": 36.52674274365693,
+          "p90": 37.82399760997708,
+          "days180_364": 26.426606046861057,
+          "days365_540": 36.580820160905695
+        },
+        "soft_night": {
+          "median": 36.488442988236855,
+          "p90": 37.771953141058916,
+          "days180_364": 26.330428513113223,
+          "days365_540": 36.54309383306825
+        }
+      },
+      "short": {
+        "ordinary": 362.87194576610796,
+        "downweight": 383.01027050231687,
+        "ratio": 0.9474209276169081,
+        "signed_improvement_arcsec": -20.138324736208915,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 G6",
+      "era": "2021\u20132023",
+      "ordinary": 88.75147656979671,
+      "downweight": 82.30033183389688,
+      "ratio": 1.078385403705539,
+      "signed_improvement_arcsec": 6.451144735899831,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 35,
+      "controls_better_than_target": 4,
+      "n": 61,
+      "k": 3,
+      "test_groups": 154,
+      "later_exposures": 491,
+      "outlier": 1.9078048170778061,
+      "leverage": 0.4669015569662484,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 2,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 88.75147656979671,
+          "p90": 96.26168027425065,
+          "days180_364": 54.92723298023719,
+          "days365_540": 89.07136674294554
+        },
+        "downweight": {
+          "median": 82.30033183389688,
+          "p90": 89.06868446981949,
+          "days180_364": 51.29774486027784,
+          "days365_540": 82.53303217068809
+        },
+        "delete": {
+          "median": 81.51319270431746,
+          "p90": 88.19151539380303,
+          "days180_364": 50.853963770145654,
+          "days365_540": 81.73559907548358
+        },
+        "soft_exposure": {
+          "median": 74.27689320977797,
+          "p90": 80.03121178456142,
+          "days180_364": 46.77459239388027,
+          "days365_540": 74.45870544539781
+        },
+        "ordinary_night": {
+          "median": 102.73622285278762,
+          "p90": 111.17200987466117,
+          "days180_364": 63.86768752217483,
+          "days365_540": 103.19752789006236
+        },
+        "soft_night": {
+          "median": 94.5654179370161,
+          "p90": 101.73727707700552,
+          "days180_364": 59.768254274242416,
+          "days365_540": 94.90379804611797
+        }
+      },
+      "short": {
+        "ordinary": 713.2017410898402,
+        "downweight": 718.7688035577755,
+        "ratio": 0.9922547244115502,
+        "signed_improvement_arcsec": -5.5670624679353296,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 J2",
+      "era": "2021\u20132023",
+      "ordinary": 115.18772907851107,
+      "downweight": 93.81973499834892,
+      "ratio": 1.227755856276275,
+      "signed_improvement_arcsec": 21.36799408016215,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 38,
+      "controls_better_than_target": 1,
+      "n": 80,
+      "k": 4,
+      "test_groups": 95,
+      "later_exposures": 302,
+      "outlier": 2.0714634569416597,
+      "leverage": 0.5559153253918256,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 115.18772907851107,
+          "p90": 131.49158621506126,
+          "days180_364": 19.196868948599054,
+          "days365_540": 127.32166661653073
+        },
+        "downweight": {
+          "median": 93.81973499834892,
+          "p90": 113.40260784925898,
+          "days180_364": 12.38227962075068,
+          "days365_540": 109.82824956524429
+        },
+        "delete": {
+          "median": 91.47363487354954,
+          "p90": 111.4284726861045,
+          "days180_364": 11.64768745055052,
+          "days365_540": 107.8523531478947
+        },
+        "soft_exposure": {
+          "median": 93.08742826191404,
+          "p90": 112.84488757664768,
+          "days180_364": 11.315800560438841,
+          "days365_540": 109.26401268240654
+        },
+        "ordinary_night": {
+          "median": 66.62995542258865,
+          "p90": 92.37508040858549,
+          "days180_364": 3.490425736869906,
+          "days365_540": 87.2479736510462
+        },
+        "soft_night": {
+          "median": 53.504308628894755,
+          "p90": 81.72871948676689,
+          "days180_364": 7.6163147020104605,
+          "days365_540": 74.71024101749279
+        }
+      },
+      "short": {
+        "ordinary": 283.3184652541602,
+        "downweight": 108.44727371672992,
+        "ratio": 2.612499655770076,
+        "signed_improvement_arcsec": 174.87119153743026,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 J3",
+      "era": "2021\u20132023",
+      "ordinary": 51.606259984359326,
+      "downweight": 37.37533761601791,
+      "ratio": 1.380757025248716,
+      "signed_improvement_arcsec": 14.230922368341417,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 37,
+      "controls_better_than_target": 2,
+      "n": 118,
+      "k": 5,
+      "test_groups": 286,
+      "later_exposures": 892,
+      "outlier": 1.4191247228640484,
+      "leverage": 0.6589917774768053,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 51.606259984359326,
+          "p90": 69.1461717362919,
+          "days180_364": 20.59705149055257,
+          "days365_540": 54.754219484462645
+        },
+        "downweight": {
+          "median": 37.37533761601791,
+          "p90": 49.15010504843336,
+          "days180_364": 15.886585045405806,
+          "days365_540": 39.67407611381244
+        },
+        "delete": {
+          "median": 35.735070279577364,
+          "p90": 46.83658194812057,
+          "days180_364": 15.362401316026746,
+          "days365_540": 37.97153621144895
+        },
+        "soft_exposure": {
+          "median": 39.71118481603244,
+          "p90": 53.06579286237185,
+          "days180_364": 15.906745638221684,
+          "days365_540": 42.24611915547782
+        },
+        "ordinary_night": {
+          "median": 62.42950377806174,
+          "p90": 83.58619702842654,
+          "days180_364": 24.980230927138475,
+          "days365_540": 66.11647386987849
+        },
+        "soft_night": {
+          "median": 61.67433842192319,
+          "p90": 82.90597553210216,
+          "days180_364": 24.28778436860488,
+          "days365_540": 65.3679405122793
+        }
+      },
+      "short": {
+        "ordinary": 385.23329792298114,
+        "downweight": 463.92565148698714,
+        "ratio": 0.8303772311106766,
+        "signed_improvement_arcsec": -78.692353564006,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 J4",
+      "era": "2021\u20132023",
+      "ordinary": 12.271672905029643,
+      "downweight": 8.885315505884272,
+      "ratio": 1.381118419138045,
+      "signed_improvement_arcsec": 3.3863573991453713,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 166,
+      "k": 5,
+      "test_groups": 112,
+      "later_exposures": 424,
+      "outlier": 1.6624250901152675,
+      "leverage": 1.0778611425827798,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 12.271672905029643,
+          "p90": 13.542049493585163,
+          "days180_364": 10.079651984359648,
+          "days365_540": 12.82035002601657
+        },
+        "downweight": {
+          "median": 8.885315505884272,
+          "p90": 9.984569529252548,
+          "days180_364": 7.101728564680739,
+          "days365_540": 9.406321535759652
+        },
+        "delete": {
+          "median": 8.49033344851479,
+          "p90": 9.580110440181192,
+          "days180_364": 6.758713300299369,
+          "days365_540": 9.005452919141218
+        },
+        "soft_exposure": {
+          "median": 12.348381694144958,
+          "p90": 14.20060364980432,
+          "days180_364": 9.307296236385108,
+          "days365_540": 13.412952628442309
+        },
+        "ordinary_night": {
+          "median": 13.617857848526704,
+          "p90": 15.0552607390489,
+          "days180_364": 10.670771718862682,
+          "days365_540": 14.351391647073259
+        },
+        "soft_night": {
+          "median": 14.47337341442324,
+          "p90": 16.001950012327768,
+          "days180_364": 11.279126613466536,
+          "days365_540": 15.317230039463233
+        }
+      },
+      "short": {
+        "ordinary": 110.2781327261341,
+        "downweight": 114.7673824072559,
+        "ratio": 0.9608839237511618,
+        "signed_improvement_arcsec": -4.489249681121791,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 M1",
+      "era": "2021\u20132023",
+      "ordinary": 15.809990565914045,
+      "downweight": 12.563214055489308,
+      "ratio": 1.2584351819593576,
+      "signed_improvement_arcsec": 3.2467765104247377,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 225,
+      "k": 5,
+      "test_groups": 187,
+      "later_exposures": 596,
+      "outlier": 1.360041286491845,
+      "leverage": 1.1434564027670227,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 3,
+      "scores": {
+        "ordinary": {
+          "median": 15.809990565914045,
+          "p90": 18.55143789727322,
+          "days180_364": 15.809990565914045,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 12.563214055489308,
+          "p90": 14.801401754417972,
+          "days180_364": 12.563214055489308,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 12.193289619347834,
+          "p90": 14.378216532954536,
+          "days180_364": 12.193289619347834,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 14.815643090963897,
+          "p90": 17.407891173439904,
+          "days180_364": 14.815643090963897,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 1.3571612272491873,
+          "p90": 1.7924460957772423,
+          "days180_364": 1.3571612272491873,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 0.68200904806974,
+          "p90": 0.9400239170514717,
+          "days180_364": 0.68200904806974,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 132.18875869875922,
+        "downweight": 126.53107215862936,
+        "ratio": 1.0447138117429127,
+        "signed_improvement_arcsec": 5.657686540129859,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 N3",
+      "era": "2021\u20132023",
+      "ordinary": 12.651487220314639,
+      "downweight": 9.531032120387986,
+      "ratio": 1.327399494672947,
+      "signed_improvement_arcsec": 3.1204550999266534,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 35,
+      "controls_better_than_target": 4,
+      "n": 137,
+      "k": 5,
+      "test_groups": 130,
+      "later_exposures": 421,
+      "outlier": 2.3863604275595653,
+      "leverage": 1.3574346557481072,
+      "early_gate": true,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 12.651487220314639,
+          "p90": 13.354257787276039,
+          "days180_364": 11.737090511965585,
+          "days365_540": 13.102773238271668
+        },
+        "downweight": {
+          "median": 9.531032120387986,
+          "p90": 10.420196636381934,
+          "days180_364": 10.174057592127705,
+          "days365_540": 8.232012395755525
+        },
+        "delete": {
+          "median": 9.252108238787184,
+          "p90": 10.214848377071819,
+          "days180_364": 9.938781489020855,
+          "days365_540": 7.680908462409872
+        },
+        "soft_exposure": {
+          "median": 11.426686525441456,
+          "p90": 12.235465332232529,
+          "days180_364": 11.235357092637873,
+          "days365_540": 11.697665346349602
+        },
+        "ordinary_night": {
+          "median": 12.630775955353045,
+          "p90": 13.883792218849647,
+          "days180_364": 11.271375369476397,
+          "days365_540": 13.670455573193232
+        },
+        "soft_night": {
+          "median": 9.540459332624035,
+          "p90": 10.328926406825662,
+          "days180_364": 8.748760631461499,
+          "days365_540": 10.067407100359725
+        }
+      },
+      "short": {
+        "ordinary": 42.67087610603653,
+        "downweight": 46.3659560761961,
+        "ratio": 0.9203061840440169,
+        "signed_improvement_arcsec": -3.6950799701595685,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 N4",
+      "era": "2021\u20132023",
+      "ordinary": 1.7959682303270854,
+      "downweight": 3.581324912398354,
+      "ratio": 0.5014815115237213,
+      "signed_improvement_arcsec": -1.7853566820712687,
+      "practical_gain": false,
+      "practical_harm": true,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 1,
+      "controls_better_than_target": 38,
+      "n": 113,
+      "k": 5,
+      "test_groups": 77,
+      "later_exposures": 228,
+      "outlier": 1.754699852565942,
+      "leverage": 1.7902570145357446,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 5,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 1.7959682303270854,
+          "p90": 2.5825272059501367,
+          "days180_364": 1.7887299282796074,
+          "days365_540": 6.880219508835097
+        },
+        "downweight": {
+          "median": 3.581324912398354,
+          "p90": 4.607566382672327,
+          "days180_364": 3.546617095425029,
+          "days365_540": 13.57642519942387
+        },
+        "delete": {
+          "median": 3.812952974856147,
+          "p90": 4.8865286797544245,
+          "days180_364": 3.7756777192007136,
+          "days365_540": 14.440159575959596
+        },
+        "soft_exposure": {
+          "median": 2.2419899538271317,
+          "p90": 3.806399498362465,
+          "days180_364": 2.2403060081111263,
+          "days365_540": 16.335080164332467
+        },
+        "ordinary_night": {
+          "median": 2.166043458536736,
+          "p90": 2.939331114151842,
+          "days180_364": 2.147574410822652,
+          "days365_540": 7.42009297701393
+        },
+        "soft_night": {
+          "median": 2.8526232433128533,
+          "p90": 5.28732963887108,
+          "days180_364": 2.81946741655774,
+          "days365_540": 24.09495301684009
+        }
+      },
+      "short": {
+        "ordinary": 159.5751097175224,
+        "downweight": 82.90631067898897,
+        "ratio": 1.9247643323002632,
+        "signed_improvement_arcsec": 76.66879903853342,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 PN7",
+      "era": "2021\u20132023",
+      "ordinary": 1.044622682529675,
+      "downweight": 1.3338043220736926,
+      "ratio": 0.7831903565176479,
+      "signed_improvement_arcsec": -0.28918163954401765,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 1,
+      "controls_better_than_target": 38,
+      "n": 183,
+      "k": 5,
+      "test_groups": 37,
+      "later_exposures": 117,
+      "outlier": 2.452283430111485,
+      "leverage": 0.866797867184506,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 2,
+      "scores": {
+        "ordinary": {
+          "median": 1.044622682529675,
+          "p90": 1.351662880364771,
+          "days180_364": 1.044622682529675,
+          "days365_540": null
+        },
+        "downweight": {
+          "median": 1.3338043220736926,
+          "p90": 2.0508941486366687,
+          "days180_364": 1.3338043220736926,
+          "days365_540": null
+        },
+        "delete": {
+          "median": 1.3008856148843924,
+          "p90": 2.117893310821386,
+          "days180_364": 1.3008856148843924,
+          "days365_540": null
+        },
+        "soft_exposure": {
+          "median": 1.1031638079939123,
+          "p90": 1.496311150730479,
+          "days180_364": 1.1031638079939123,
+          "days365_540": null
+        },
+        "ordinary_night": {
+          "median": 1.1407178175690111,
+          "p90": 1.8883812370062858,
+          "days180_364": 1.1407178175690111,
+          "days365_540": null
+        },
+        "soft_night": {
+          "median": 1.0831114079712747,
+          "p90": 1.4418444260067285,
+          "days180_364": 1.0831114079712747,
+          "days365_540": null
+        }
+      },
+      "short": {
+        "ordinary": 4.200637161476853,
+        "downweight": 3.0020826642100316,
+        "ratio": 1.3992410041054646,
+        "signed_improvement_arcsec": 1.1985544972668212,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 T5",
+      "era": "2021\u20132023",
+      "ordinary": 10.160729642121117,
+      "downweight": 7.286848554797686,
+      "ratio": 1.394392866231762,
+      "signed_improvement_arcsec": 2.873881087323431,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 164,
+      "k": 5,
+      "test_groups": 323,
+      "later_exposures": 1178,
+      "outlier": 1.3735684228657092,
+      "leverage": 0.701603471829544,
+      "early_gate": false,
+      "early_gate_status": "evaluated",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 0,
+      "scores": {
+        "ordinary": {
+          "median": 10.160729642121117,
+          "p90": 15.944783244870022,
+          "days180_364": 8.13904191735714,
+          "days365_540": 10.744450587832711
+        },
+        "downweight": {
+          "median": 7.286848554797686,
+          "p90": 12.316018415159451,
+          "days180_364": 5.412235384072855,
+          "days365_540": 7.924242715073526
+        },
+        "delete": {
+          "median": 6.980191381424728,
+          "p90": 11.887092497819513,
+          "days180_364": 5.088659540075811,
+          "days365_540": 7.6074890261793735
+        },
+        "soft_exposure": {
+          "median": 8.236119556093742,
+          "p90": 13.21382869082271,
+          "days180_364": 6.476134998950988,
+          "days365_540": 8.790724268869129
+        },
+        "ordinary_night": {
+          "median": 13.414569786857125,
+          "p90": 20.630452435621013,
+          "days180_364": 11.221419381446683,
+          "days365_540": 14.02830786038654
+        },
+        "soft_night": {
+          "median": 9.095312574631153,
+          "p90": 14.755240707366625,
+          "days180_364": 7.132045489426405,
+          "days365_540": 9.684958168444256
+        }
+      },
+      "short": {
+        "ordinary": 74.32855260679187,
+        "downweight": 89.23970124834798,
+        "ratio": 0.8329090255461591,
+        "signed_improvement_arcsec": -14.91114864155611,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 X1",
+      "era": "2021\u20132023",
+      "ordinary": 222.80877023940945,
+      "downweight": 117.07215557516432,
+      "ratio": 1.9031747484683377,
+      "signed_improvement_arcsec": 105.73661466424514,
+      "practical_gain": true,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 39,
+      "controls_better_than_target": 0,
+      "n": 82,
+      "k": 4,
+      "test_groups": 29,
+      "later_exposures": 92,
+      "outlier": 1.6829153787774453,
+      "leverage": 0.8334028161188098,
+      "early_gate": false,
+      "early_gate_status": "insufficient_internal_coverage",
+      "direction_gate": false,
+      "top_nights": 4,
+      "top_edge": 1,
+      "scores": {
+        "ordinary": {
+          "median": 222.80877023940945,
+          "p90": 229.47088132569522,
+          "days180_364": 125.53486607105167,
+          "days365_540": 223.0509550772312
+        },
+        "downweight": {
+          "median": 117.07215557516432,
+          "p90": 120.76021862188053,
+          "days180_364": 66.07144029205409,
+          "days365_540": 117.23909908213568
+        },
+        "delete": {
+          "median": 104.60762235027521,
+          "p90": 107.9301247743918,
+          "days180_364": 59.044283114312684,
+          "days365_540": 104.75243493792937
+        },
+        "soft_exposure": {
+          "median": 166.21557187882547,
+          "p90": 171.26761333259404,
+          "days180_364": 93.88755438058453,
+          "days365_540": 166.3912322090505
+        },
+        "ordinary_night": {
+          "median": 337.39401656902,
+          "p90": 347.3204578185803,
+          "days180_364": 189.70842241428932,
+          "days365_540": 337.7881382511066
+        },
+        "soft_night": {
+          "median": 265.2759928266197,
+          "p90": 273.14421489560544,
+          "days180_364": 149.33775162020603,
+          "days365_540": 265.58379761774347
+        }
+      },
+      "short": {
+        "ordinary": 762.6443629105339,
+        "downweight": 843.4491232026894,
+        "ratio": 0.9041972324479643,
+        "signed_improvement_arcsec": -80.80476029215549,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    {
+      "designation": "C/2024 X2",
+      "era": "2021\u20132023",
+      "ordinary": 2.3873803153247146,
+      "downweight": 1.5365635051104918,
+      "ratio": 1.553714055673242,
+      "signed_improvement_arcsec": 0.8508168102142228,
+      "practical_gain": false,
+      "practical_harm": false,
+      "twofold_5arcsec_gain": false,
+      "twofold_5arcsec_harm": false,
+      "strong_gain": false,
+      "strong_harm": false,
+      "controls_beaten": 36,
+      "controls_better_than_target": 3,
+      "n": 151,
+      "k": 5,
+      "test_groups": 59,
+      "later_exposures": 203,
+      "outlier": 2.5853305687031627,
+      "leverage": 0.8815061203508873,
+      "early_gate": true,
+      "early_gate_status": "evaluated",
+      "direction_gate": true,
+      "top_nights": 3,
+      "top_edge": 3,
+      "scores": {
+        "ordinary": {
+          "median": 2.3873803153247146,
+          "p90": 3.410230090087656,
+          "days180_364": 1.0062540425629911,
+          "days365_540": 2.54104191822871
+        },
+        "downweight": {
+          "median": 1.5365635051104918,
+          "p90": 2.371343018803873,
+          "days180_364": 1.2853112358373426,
+          "days365_540": 1.537417379210252
+        },
+        "delete": {
+          "median": 1.7839079415372237,
+          "p90": 2.6963511064160692,
+          "days180_364": 1.5590640668588138,
+          "days365_540": 1.7839079415372237
+        },
+        "soft_exposure": {
+          "median": 0.7660698956177114,
+          "p90": 1.64809184283334,
+          "days180_364": 0.833651708130118,
+          "days365_540": 0.7660022153937457
+        },
+        "ordinary_night": {
+          "median": 3.5880299928109234,
+          "p90": 4.859321443204916,
+          "days180_364": 1.814653195245265,
+          "days365_540": 3.9134394599384903
+        },
+        "soft_night": {
+          "median": 0.9770000173889614,
+          "p90": 1.8965149084519712,
+          "days180_364": 0.9913522118346818,
+          "days365_540": 0.9770000173889614
+        }
+      },
+      "short": {
+        "ordinary": 186.07835201920972,
+        "downweight": 154.50804072301023,
+        "ratio": 1.20432795049674,
+        "signed_improvement_arcsec": 31.570311296199492,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    }
+  ]
+}

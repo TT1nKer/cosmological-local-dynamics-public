@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "0b2feb8a4047be43a0872c446d30ea960cdcd3aecd8e14784bcfe33c6ded2a7b",
-    "bytes": 37693
+    "sha256": "2adf149d69f46cbb832a673da3d076b398fbf53b8254de8f434b13eaf6830a2f",
+    "bytes": 38346
   },
   "docs/atlas_l5_observed_escape.md": {
     "sha256": "dfc8829daf286e50061c6f607cdb9b0c2cc011d45022cc8b2f931fd85bc156eb",
@@ -34,6 +34,10 @@
   "docs/comet_weighting_replication_prereg.md": {
     "sha256": "ad0739f4f500d02d4d09cc9a5ba695837d2037f8ffa0fd4a28565822f4e5eaa7",
     "bytes": 10484
+  },
+  "docs/comet_weighting_replication_results.md": {
+    "sha256": "b6e486baabd75b92a934795861d8e168362b342384ab0bf498fd8b29a5382061",
+    "bytes": 11411
   },
   "docs/comparison_followup.md": {
     "sha256": "138aac1c791f067d7731856a458c57ace23e6b51a6a8e176e51a9d9dca5f21e4",
@@ -164,8 +168,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "eb7b2e8d11303368e7078eafcb4367edf9c13bc0e4e2d28e54b8f3fec128f068",
-    "bytes": 141748
+    "sha256": "5379176d5f0c4bb3e8659eda0375806c817a67268bbc5caa078c7301f694e891",
+    "bytes": 143971
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -282,6 +286,10 @@
   "figures/comet_weighting_cohort.png": {
     "sha256": "3cfac3e4f30eb3cff6276bc19a36fd5b9cd612095319f5ead347952e86d58c89",
     "bytes": 189710
+  },
+  "figures/comet_weighting_replication.png": {
+    "sha256": "7a167f43f70285f43c43c65bee3be6bce464eae103ae8d4c4d701fa0c16b2aa3",
+    "bytes": 139418
   },
   "figures/companion_coverage.pdf": {
     "sha256": "6c75bc9d8a90934ed89dcccd6eca3c616acbf90b3acfd14226ce6833d092ac34",
@@ -1791,6 +1799,10 @@
     "sha256": "00bee120c28f447d2f9659518794f30c81afde72099340620629d87f4f02660b",
     "bytes": 401346
   },
+  "results/comet_weighting_extension/by_comet.md": {
+    "sha256": "02d069a42e4e86633d7072b96a5a467319c9d3e8d483927b982ff35911c11017",
+    "bytes": 9096
+  },
   "results/comet_weighting_extension/fits/C2010_A4.json.gz": {
     "sha256": "34f28e831f83139824e06a77c8dd4f8397e397addd0cf620d1807ec1f628e2dd",
     "bytes": 4536
@@ -2671,9 +2683,17 @@
     "sha256": "adc0359bed1ea98e482ced7b7e64476415a0af16b8ea40ef6b20e9cc0d894b69",
     "bytes": 27343
   },
+  "results/comet_weighting_extension/summary.json": {
+    "sha256": "c7a52379f08b1a0ae5b201bc2b6833ae34df223bcc2027d788f6cd477c6914dc",
+    "bytes": 293017
+  },
   "results/comet_weighting_extension/training.json.gz": {
     "sha256": "a4bc29c8955e56d753c4dcb7735545362391aff5ef2fc540d1fcb0f1df76639c",
     "bytes": 517503
+  },
+  "results/comet_weighting_replication/by_comet.md": {
+    "sha256": "5ca44d396c8a36374c70a50609059a7fd3f834d7fb8343560b3e44553750b365",
+    "bytes": 3555
   },
   "results/comet_weighting_replication/fits/C2018_P5.json.gz": {
     "sha256": "e179c51982e9247c1279a7c869753af4ffa6dc9beeeb5cfebf499337d5ff55a4",
@@ -3002,6 +3022,10 @@
   "results/comet_weighting_replication/stations.json": {
     "sha256": "ba89eba18aa2101c2d2cef8a041196dfeb94aa016d571f20456ebb03647a1833",
     "bytes": 18259
+  },
+  "results/comet_weighting_replication/summary.json": {
+    "sha256": "55cdfefbc8058f1874eb5c75e4dfa75827d3d1b40f7269c9b6299f7b988dcf9f",
+    "bytes": 134377
   },
   "results/comet_weighting_replication/training.json.gz": {
     "sha256": "d5714b8ca1b5763d940620a36a673e2e73576ce49809b27f71d86055d4150d9f",
@@ -6199,6 +6223,10 @@
     "sha256": "d5beab7dd0ff457e1202a0ef6cb65e8c91d572ced33f250a09560f0494b77156",
     "bytes": 7001
   },
+  "scripts/comet_twin_verdicts.py": {
+    "sha256": "5c8c2ecc333c2081fe12323ea103e10b7947511a089116f95f53d6f6ccbcbc02",
+    "bytes": 3903
+  },
   "scripts/compare_pal5_external.py": {
     "sha256": "b058bf5e723b53e20659b6ba902d839755a3a025fe06f6c28493b401757b7d6c",
     "bytes": 9939
@@ -6350,6 +6378,10 @@
   "scripts/plot_comet_cohort.py": {
     "sha256": "c41eaa3b1e6aa287c64116ab50129ba3d3275e903fb5bde03253e43b03b8ff1d",
     "bytes": 5222
+  },
+  "scripts/plot_comet_replication.py": {
+    "sha256": "4833a4273706ff1a7a5116abb6da28ce01e9e15df5c6099a92dbec0cdadd0237",
+    "bytes": 3724
   },
   "scripts/plot_comet_twins.py": {
     "sha256": "4f7c8b6c9a2451fe584a2cde7df1c0ea5d68ab30b58fdf46c94ae614118283d9",
