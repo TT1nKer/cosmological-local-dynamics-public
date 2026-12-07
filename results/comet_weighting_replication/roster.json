@@ -1,0 +1,2469 @@
+{
+  "protocol_sha256": "16f3bc34a81dc203b89cdd76154cf9e51f2bdf5cf81ad8b0be14b26a2acff4de",
+  "station_table_sha256": "fc7a5c9e7259ef93a5b93eb4c69984980ba775803cfb93e6f8376fee81c0d45f",
+  "candidates": {
+    "C/2024 J3": {
+      "catalog_arc": 931,
+      "catalog_positions": 3951,
+      "stratum": "2024",
+      "source_rows": 4125,
+      "usable_terrestrial_rows": 4090,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 6,
+        "after_snapshot_cutoff": 29
+      },
+      "anchor": "2024-05-06",
+      "train": {
+        "n": 118,
+        "dates": 27,
+        "groups": 40,
+        "stations": 18,
+        "span": 69
+      },
+      "test": {
+        "n": 892,
+        "dates": 158,
+        "groups": 286,
+        "stations": 61,
+        "span": 243
+      },
+      "short": {
+        "n": 81,
+        "dates": 18,
+        "groups": 29,
+        "stations": 16,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "c253ace17304ae5131ca794aa53720be92529abfffc42118524c73c2b94b54aa"
+    },
+    "C/2024 G3": {
+      "catalog_arc": 271,
+      "catalog_positions": 299,
+      "stratum": "2024",
+      "source_rows": 327,
+      "usable_terrestrial_rows": 327,
+      "filter_counts": {},
+      "anchor": "2024-04-05",
+      "train": {
+        "n": 184,
+        "dates": 30,
+        "groups": 52,
+        "stations": 20,
+        "span": 81
+      },
+      "test": {
+        "n": 66,
+        "dates": 20,
+        "groups": 21,
+        "stations": 3,
+        "span": 84
+      },
+      "short": {
+        "n": 110,
+        "dates": 14,
+        "groups": 32,
+        "stations": 17,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "83294a3d26019860040a48fe3d6ebafd751da1de0c66a04536a94c4bfc013faa"
+    },
+    "C/2024 R4": {
+      "catalog_arc": 873,
+      "catalog_positions": 2483,
+      "stratum": "2024",
+      "source_rows": 2584,
+      "usable_terrestrial_rows": 2560,
+      "filter_counts": {
+        "after_snapshot_cutoff": 24
+      },
+      "anchor": "2024-09-06",
+      "train": {
+        "n": 39,
+        "dates": 11,
+        "groups": 13,
+        "stations": 7,
+        "span": 57
+      },
+      "test": {
+        "n": 901,
+        "dates": 172,
+        "groups": 253,
+        "stations": 43,
+        "span": 291
+      },
+      "short": {
+        "n": 36,
+        "dates": 10,
+        "groups": 12,
+        "stations": 6,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "a5e031c810f77996caced830b37134b6ab7e74169463c3942443d44581040d42"
+    },
+    "C/2024 C1": {
+      "catalog_arc": 565,
+      "catalog_positions": 188,
+      "stratum": "2024",
+      "source_rows": 190,
+      "usable_terrestrial_rows": 190,
+      "filter_counts": {},
+      "anchor": "2024-02-04",
+      "train": {
+        "n": 44,
+        "dates": 11,
+        "groups": 12,
+        "stations": 8,
+        "span": 82
+      },
+      "test": {
+        "n": 121,
+        "dates": 38,
+        "groups": 42,
+        "stations": 9,
+        "span": 103
+      },
+      "short": {
+        "n": 29,
+        "dates": 7,
+        "groups": 8,
+        "stations": 5,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "8cea9cfde518a99b04150d366d9b9f02553fd173ec732e64318bb4ab3b6614e5"
+    },
+    "C/2024 U1": {
+      "catalog_arc": 680,
+      "catalog_positions": 119,
+      "stratum": "2024",
+      "source_rows": 119,
+      "usable_terrestrial_rows": 119,
+      "filter_counts": {},
+      "anchor": "2024-10-24",
+      "train": {
+        "n": 90,
+        "dates": 19,
+        "groups": 32,
+        "stations": 22,
+        "span": 74
+      },
+      "test": {
+        "n": 4,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 59,
+        "dates": 11,
+        "groups": 23,
+        "stations": 19,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "289e1eff04d4179cb999109c9d9cf616c3ec57b37dbd6deb222b89aac1a54e7b"
+    },
+    "C/2024 M1": {
+      "catalog_arc": 1366,
+      "catalog_positions": 1565,
+      "stratum": "2024",
+      "source_rows": 1590,
+      "usable_terrestrial_rows": 1576,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 14
+      },
+      "anchor": "2024-06-29",
+      "train": {
+        "n": 225,
+        "dates": 39,
+        "groups": 61,
+        "stations": 18,
+        "span": 81
+      },
+      "test": {
+        "n": 596,
+        "dates": 75,
+        "groups": 187,
+        "stations": 50,
+        "span": 181
+      },
+      "short": {
+        "n": 136,
+        "dates": 20,
+        "groups": 39,
+        "stations": 17,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "4fbe411cb10adfc43d12d66274e9e779820e2831fb73d4f363227e972ffff44f"
+    },
+    "C/2024 D1": {
+      "catalog_arc": 1039,
+      "catalog_positions": 87,
+      "stratum": "2024",
+      "source_rows": 94,
+      "usable_terrestrial_rows": 91,
+      "filter_counts": {
+        "after_snapshot_cutoff": 3
+      },
+      "anchor": "2024-02-16",
+      "train": {
+        "n": 27,
+        "dates": 7,
+        "groups": 10,
+        "stations": 9,
+        "span": 25
+      },
+      "test": {
+        "n": 24,
+        "dates": 6,
+        "groups": 6,
+        "stations": 4,
+        "span": 82
+      },
+      "short": {
+        "n": 27,
+        "dates": 7,
+        "groups": 10,
+        "stations": 9,
+        "span": 25
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "e986813986af951bdf28f1f7770970459569614f35cb4d5d1c340eed21b4ca9a"
+    },
+    "C/2024 G4": {
+      "catalog_arc": 2122,
+      "catalog_positions": 817,
+      "stratum": "2024",
+      "source_rows": 830,
+      "usable_terrestrial_rows": 830,
+      "filter_counts": {},
+      "anchor": "2024-04-06",
+      "train": {
+        "n": 78,
+        "dates": 20,
+        "groups": 24,
+        "stations": 18,
+        "span": 66
+      },
+      "test": {
+        "n": 458,
+        "dates": 89,
+        "groups": 134,
+        "stations": 31,
+        "span": 239
+      },
+      "short": {
+        "n": 71,
+        "dates": 18,
+        "groups": 22,
+        "stations": 17,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a4b0d006b5484b394cf51286e14bd411658e35e0a12c67665e3e91afa2705321"
+    },
+    "C/2024 E1": {
+      "catalog_arc": 783,
+      "catalog_positions": 2233,
+      "stratum": "2024",
+      "source_rows": 3725,
+      "usable_terrestrial_rows": 3685,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 40
+      },
+      "anchor": "2024-03-03",
+      "train": {
+        "n": 224,
+        "dates": 44,
+        "groups": 64,
+        "stations": 22,
+        "span": 82
+      },
+      "test": {
+        "n": 2024,
+        "dates": 205,
+        "groups": 632,
+        "stations": 100,
+        "span": 360
+      },
+      "short": {
+        "n": 122,
+        "dates": 23,
+        "groups": 32,
+        "stations": 16,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "98171c25115729e0433062b53c5c9a06d0effceac6a3509d9b791256bb937e4d"
+    },
+    "C/2024 N1": {
+      "catalog_arc": 631,
+      "catalog_positions": 57,
+      "stratum": "2024",
+      "source_rows": 58,
+      "usable_terrestrial_rows": 58,
+      "filter_counts": {},
+      "anchor": "2024-07-01",
+      "train": {
+        "n": 20,
+        "dates": 6,
+        "groups": 6,
+        "stations": 4,
+        "span": 64
+      },
+      "test": {
+        "n": 28,
+        "dates": 12,
+        "groups": 12,
+        "stations": 7,
+        "span": 156
+      },
+      "short": {
+        "n": 18,
+        "dates": 5,
+        "groups": 5,
+        "stations": 3,
+        "span": 8
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "89ef1c9a825fc8c0590d387475b87bc952a7873661cf97843f651c247746b5c2"
+    },
+    "C/2024 N3": {
+      "catalog_arc": 1060,
+      "catalog_positions": 736,
+      "stratum": "2024",
+      "source_rows": 746,
+      "usable_terrestrial_rows": 746,
+      "filter_counts": {},
+      "anchor": "2024-07-08",
+      "train": {
+        "n": 137,
+        "dates": 26,
+        "groups": 48,
+        "stations": 21,
+        "span": 81
+      },
+      "test": {
+        "n": 421,
+        "dates": 102,
+        "groups": 130,
+        "stations": 27,
+        "span": 288
+      },
+      "short": {
+        "n": 118,
+        "dates": 18,
+        "groups": 39,
+        "stations": 19,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "2eb1b29bb04806f6ca1585f611bcaebc4298a5a9c9775afa9c027fd5acefc769"
+    },
+    "C/2024 C4": {
+      "catalog_arc": 181,
+      "catalog_positions": 545,
+      "stratum": "2024",
+      "source_rows": 560,
+      "usable_terrestrial_rows": 554,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 6
+      },
+      "anchor": "2024-02-14",
+      "train": {
+        "n": 365,
+        "dates": 53,
+        "groups": 109,
+        "stations": 48,
+        "span": 82
+      },
+      "test": {
+        "n": 4,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 1
+      },
+      "short": {
+        "n": 106,
+        "dates": 15,
+        "groups": 28,
+        "stations": 13,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "62df00185176933243b9bee2b8aa930f1397db4387dce31f5b9f425325470d8f"
+    },
+    "C/2024 G7": {
+      "catalog_arc": 727,
+      "catalog_positions": 87,
+      "stratum": "2024",
+      "source_rows": 87,
+      "usable_terrestrial_rows": 87,
+      "filter_counts": {},
+      "anchor": "2024-04-03",
+      "train": {
+        "n": 58,
+        "dates": 18,
+        "groups": 20,
+        "stations": 8,
+        "span": 56
+      },
+      "test": {
+        "n": 4,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 41,
+        "dates": 12,
+        "groups": 14,
+        "stations": 8,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b0ee2f4959015112e8bb87307a4c3f605baddc3d0aa7a21c0baea31dac9c3504"
+    },
+    "C/2024 N4": {
+      "catalog_arc": 613,
+      "catalog_positions": 469,
+      "stratum": "2024",
+      "source_rows": 482,
+      "usable_terrestrial_rows": 482,
+      "filter_counts": {},
+      "anchor": "2024-07-14",
+      "train": {
+        "n": 113,
+        "dates": 23,
+        "groups": 39,
+        "stations": 20,
+        "span": 80
+      },
+      "test": {
+        "n": 228,
+        "dates": 50,
+        "groups": 77,
+        "stations": 26,
+        "span": 312
+      },
+      "short": {
+        "n": 95,
+        "dates": 15,
+        "groups": 31,
+        "stations": 19,
+        "span": 25
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "7732de55dc0e9c38517bc45d5f325cc693a5920ce10be3303e01974c48483801"
+    },
+    "C/2024 X4": {
+      "catalog_arc": 470,
+      "catalog_positions": 57,
+      "stratum": "2024",
+      "source_rows": 57,
+      "usable_terrestrial_rows": 57,
+      "filter_counts": {},
+      "anchor": "2024-12-08",
+      "train": {
+        "n": 27,
+        "dates": 8,
+        "groups": 9,
+        "stations": 7,
+        "span": 22
+      },
+      "test": {
+        "n": 23,
+        "dates": 7,
+        "groups": 7,
+        "stations": 4,
+        "span": 59
+      },
+      "short": {
+        "n": 27,
+        "dates": 8,
+        "groups": 9,
+        "stations": 7,
+        "span": 22
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "ddb6ccce23a189e4d46ccddc302618695a57d0c2f2db4eafb3f6934439d00836"
+    },
+    "C/2024 G2": {
+      "catalog_arc": 769,
+      "catalog_positions": 691,
+      "stratum": "2024",
+      "source_rows": 706,
+      "usable_terrestrial_rows": 706,
+      "filter_counts": {},
+      "anchor": "2024-04-08",
+      "train": {
+        "n": 66,
+        "dates": 12,
+        "groups": 21,
+        "stations": 14,
+        "span": 39
+      },
+      "test": {
+        "n": 301,
+        "dates": 71,
+        "groups": 78,
+        "stations": 8,
+        "span": 227
+      },
+      "short": {
+        "n": 61,
+        "dates": 11,
+        "groups": 20,
+        "stations": 13,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "e663703b2eea3552ff2882aae608faec4169650c5f47f6af63c71b7514d5d89f"
+    },
+    "C/2024 PN7": {
+      "catalog_arc": 254,
+      "catalog_positions": 361,
+      "stratum": "2024",
+      "source_rows": 366,
+      "usable_terrestrial_rows": 366,
+      "filter_counts": {},
+      "anchor": "2024-08-15",
+      "train": {
+        "n": 183,
+        "dates": 28,
+        "groups": 57,
+        "stations": 30,
+        "span": 81
+      },
+      "test": {
+        "n": 117,
+        "dates": 30,
+        "groups": 37,
+        "stations": 16,
+        "span": 72
+      },
+      "short": {
+        "n": 159,
+        "dates": 22,
+        "groups": 47,
+        "stations": 25,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "583fc8c4b7c3c67b8dccc4ad80e2f4cf7aaba34161e2f44ff116a9b5ecd4c027"
+    },
+    "C/2024 Q3": {
+      "catalog_arc": 319,
+      "catalog_positions": 78,
+      "stratum": "2024",
+      "source_rows": 78,
+      "usable_terrestrial_rows": 78,
+      "filter_counts": {},
+      "anchor": "2024-08-27",
+      "train": {
+        "n": 61,
+        "dates": 11,
+        "groups": 21,
+        "stations": 14,
+        "span": 34
+      },
+      "test": {
+        "n": 13,
+        "dates": 4,
+        "groups": 4,
+        "stations": 3,
+        "span": 54
+      },
+      "short": {
+        "n": 61,
+        "dates": 11,
+        "groups": 21,
+        "stations": 14,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "046d407aee8625954ad867a8c21a8ace8107f8146fb35b7d1709749da47ba216"
+    },
+    "C/2024 T5": {
+      "catalog_arc": 782,
+      "catalog_positions": 2154,
+      "stratum": "2024",
+      "source_rows": 2347,
+      "usable_terrestrial_rows": 2257,
+      "filter_counts": {
+        "after_snapshot_cutoff": 90
+      },
+      "anchor": "2024-10-02",
+      "train": {
+        "n": 164,
+        "dates": 37,
+        "groups": 51,
+        "stations": 19,
+        "span": 80
+      },
+      "test": {
+        "n": 1178,
+        "dates": 194,
+        "groups": 323,
+        "stations": 24,
+        "span": 311
+      },
+      "short": {
+        "n": 104,
+        "dates": 22,
+        "groups": 35,
+        "stations": 18,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6637232b79eb1749a013dd6825645d1b0901387f04370796da4a679d75e10235"
+    },
+    "C/2024 A2": {
+      "catalog_arc": 373,
+      "catalog_positions": 497,
+      "stratum": "2024",
+      "source_rows": 497,
+      "usable_terrestrial_rows": 497,
+      "filter_counts": {},
+      "anchor": "2024-01-15",
+      "train": {
+        "n": 226,
+        "dates": 46,
+        "groups": 63,
+        "stations": 15,
+        "span": 80
+      },
+      "test": {
+        "n": 239,
+        "dates": 53,
+        "groups": 66,
+        "stations": 17,
+        "span": 151
+      },
+      "short": {
+        "n": 133,
+        "dates": 25,
+        "groups": 40,
+        "stations": 15,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "3fe88dea23480cfabe7abc1674102fa46a49d432a3a7e131d19dd1f00b4afc8d"
+    },
+    "C/2024 A1": {
+      "catalog_arc": 1011,
+      "catalog_positions": 1940,
+      "stratum": "2024",
+      "source_rows": 1969,
+      "usable_terrestrial_rows": 1967,
+      "filter_counts": {
+        "after_snapshot_cutoff": 2
+      },
+      "anchor": "2024-01-03",
+      "train": {
+        "n": 168,
+        "dates": 33,
+        "groups": 50,
+        "stations": 15,
+        "span": 80
+      },
+      "test": {
+        "n": 936,
+        "dates": 170,
+        "groups": 288,
+        "stations": 53,
+        "span": 246
+      },
+      "short": {
+        "n": 108,
+        "dates": 18,
+        "groups": 35,
+        "stations": 15,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "f363b6102003148936ffb3fb2cb06e9def8ca572697b2f7f1b61fb02ff8c9cec"
+    },
+    "C/2024 C3": {
+      "catalog_arc": 768,
+      "catalog_positions": 68,
+      "stratum": "2024",
+      "source_rows": 68,
+      "usable_terrestrial_rows": 68,
+      "filter_counts": {},
+      "anchor": "2024-02-09",
+      "train": {
+        "n": 43,
+        "dates": 11,
+        "groups": 15,
+        "stations": 10,
+        "span": 56
+      },
+      "test": {
+        "n": 13,
+        "dates": 4,
+        "groups": 4,
+        "stations": 2,
+        "span": 89
+      },
+      "short": {
+        "n": 36,
+        "dates": 9,
+        "groups": 13,
+        "stations": 9,
+        "span": 25
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "2cd69d3e8b3975d83bf13211d78cef534c39ca253a659d24d7440fc8fbc0b9f3"
+    },
+    "C/2024 L1": {
+      "catalog_arc": 415,
+      "catalog_positions": 100,
+      "stratum": "2024",
+      "source_rows": 101,
+      "usable_terrestrial_rows": 101,
+      "filter_counts": {},
+      "anchor": "2024-06-01",
+      "train": {
+        "n": 57,
+        "dates": 12,
+        "groups": 18,
+        "stations": 15,
+        "span": 37
+      },
+      "test": {
+        "n": 19,
+        "dates": 6,
+        "groups": 6,
+        "stations": 3,
+        "span": 84
+      },
+      "short": {
+        "n": 47,
+        "dates": 10,
+        "groups": 15,
+        "stations": 12,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "f99a856769ba065e56021ad69c3c0e60db5af7ddba5258832eba698510310547"
+    },
+    "C/2024 F2": {
+      "catalog_arc": 521,
+      "catalog_positions": 223,
+      "stratum": "2024",
+      "source_rows": 225,
+      "usable_terrestrial_rows": 225,
+      "filter_counts": {},
+      "anchor": "2024-03-21",
+      "train": {
+        "n": 144,
+        "dates": 30,
+        "groups": 42,
+        "stations": 26,
+        "span": 80
+      },
+      "test": {
+        "n": 49,
+        "dates": 14,
+        "groups": 15,
+        "stations": 6,
+        "span": 64
+      },
+      "short": {
+        "n": 57,
+        "dates": 11,
+        "groups": 19,
+        "stations": 17,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "cf064ad5a04d8a7ea28bea4f00e0daea6e946d5842dcbd745bc4dde64a540134"
+    },
+    "C/2024 X1": {
+      "catalog_arc": 637,
+      "catalog_positions": 179,
+      "stratum": "2024",
+      "source_rows": 181,
+      "usable_terrestrial_rows": 181,
+      "filter_counts": {},
+      "anchor": "2024-12-11",
+      "train": {
+        "n": 82,
+        "dates": 18,
+        "groups": 26,
+        "stations": 18,
+        "span": 54
+      },
+      "test": {
+        "n": 92,
+        "dates": 27,
+        "groups": 29,
+        "stations": 10,
+        "span": 220
+      },
+      "short": {
+        "n": 71,
+        "dates": 15,
+        "groups": 22,
+        "stations": 15,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "b1a9ded83fe8b67b3a99d334e584dda14d8bdeca65afe19ab9a0bb12f333f70b"
+    },
+    "C/2024 B1": {
+      "catalog_arc": 674,
+      "catalog_positions": 763,
+      "stratum": "2024",
+      "source_rows": 772,
+      "usable_terrestrial_rows": 772,
+      "filter_counts": {},
+      "anchor": "2024-01-16",
+      "train": {
+        "n": 31,
+        "dates": 7,
+        "groups": 9,
+        "stations": 9,
+        "span": 26
+      },
+      "test": {
+        "n": 684,
+        "dates": 142,
+        "groups": 205,
+        "stations": 41,
+        "span": 325
+      },
+      "short": {
+        "n": 31,
+        "dates": 7,
+        "groups": 9,
+        "stations": 9,
+        "span": 26
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "e80b1fb0ea49d6b19b7def0fcf6de06339d3fa6df842b64aaff53049d0baf1a2"
+    },
+    "C/2024 B2": {
+      "catalog_arc": 591,
+      "catalog_positions": 92,
+      "stratum": "2024",
+      "source_rows": 93,
+      "usable_terrestrial_rows": 93,
+      "filter_counts": {},
+      "anchor": "2024-01-23",
+      "train": {
+        "n": 62,
+        "dates": 12,
+        "groups": 20,
+        "stations": 14,
+        "span": 75
+      },
+      "test": {
+        "n": 10,
+        "dates": 3,
+        "groups": 3,
+        "stations": 3,
+        "span": 27
+      },
+      "short": {
+        "n": 56,
+        "dates": 10,
+        "groups": 18,
+        "stations": 14,
+        "span": 23
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "d69af19917873687295bcf77018e137647b14097d2a56afb9949b22be11117e7"
+    },
+    "C/2024 X2": {
+      "catalog_arc": 462,
+      "catalog_positions": 505,
+      "stratum": "2024",
+      "source_rows": 510,
+      "usable_terrestrial_rows": 510,
+      "filter_counts": {},
+      "anchor": "2024-12-12",
+      "train": {
+        "n": 151,
+        "dates": 30,
+        "groups": 38,
+        "stations": 13,
+        "span": 82
+      },
+      "test": {
+        "n": 203,
+        "dates": 46,
+        "groups": 59,
+        "stations": 26,
+        "span": 282
+      },
+      "short": {
+        "n": 66,
+        "dates": 12,
+        "groups": 19,
+        "stations": 12,
+        "span": 26
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e104d40d216c5ab7e0b2e34aa0a2e2c512bfd61500544718478309c30225c284"
+    },
+    "C/2024 G6": {
+      "catalog_arc": 920,
+      "catalog_positions": 1611,
+      "stratum": "2024",
+      "source_rows": 1642,
+      "usable_terrestrial_rows": 1642,
+      "filter_counts": {},
+      "anchor": "2024-04-10",
+      "train": {
+        "n": 61,
+        "dates": 18,
+        "groups": 22,
+        "stations": 12,
+        "span": 82
+      },
+      "test": {
+        "n": 491,
+        "dates": 88,
+        "groups": 154,
+        "stations": 35,
+        "span": 187
+      },
+      "short": {
+        "n": 43,
+        "dates": 12,
+        "groups": 16,
+        "stations": 12,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "90a48daa86b121276c952fb26905105862bf5110604152989d54c21198aca9ac"
+    },
+    "C/2021 Q6": {
+      "catalog_arc": 1718,
+      "catalog_positions": 388,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 389,
+      "usable_terrestrial_rows": 389,
+      "filter_counts": {},
+      "anchor": "2021-08-19",
+      "train": {
+        "n": 97,
+        "dates": 22,
+        "groups": 27,
+        "stations": 11,
+        "span": 81
+      },
+      "test": {
+        "n": 104,
+        "dates": 27,
+        "groups": 30,
+        "stations": 14,
+        "span": 220
+      },
+      "short": {
+        "n": 50,
+        "dates": 11,
+        "groups": 14,
+        "stations": 7,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "d3b61506cc9916c4cd46171ed30006bf335afede4fb9d0ad2f86e6d9e38cd8d0"
+    },
+    "C/2022 A3": {
+      "catalog_arc": 1278,
+      "catalog_positions": 1015,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 1018,
+      "usable_terrestrial_rows": 1018,
+      "filter_counts": {},
+      "anchor": "2022-01-10",
+      "train": {
+        "n": 121,
+        "dates": 16,
+        "groups": 37,
+        "stations": 27,
+        "span": 76
+      },
+      "test": {
+        "n": 705,
+        "dates": 124,
+        "groups": 207,
+        "stations": 47,
+        "span": 231
+      },
+      "short": {
+        "n": 12,
+        "dates": 3,
+        "groups": 3,
+        "stations": 1,
+        "span": 21
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "bd9af45dc9c96c39fa7fddb66e3673620ba518ccd540e7edac4fc2578ecbcf2c"
+    },
+    "C/2021 P2": {
+      "catalog_arc": 1432,
+      "catalog_positions": 408,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 410,
+      "usable_terrestrial_rows": 410,
+      "filter_counts": {},
+      "anchor": "2021-08-07",
+      "train": {
+        "n": 71,
+        "dates": 19,
+        "groups": 21,
+        "stations": 10,
+        "span": 81
+      },
+      "test": {
+        "n": 245,
+        "dates": 45,
+        "groups": 60,
+        "stations": 17,
+        "span": 145
+      },
+      "short": {
+        "n": 40,
+        "dates": 10,
+        "groups": 12,
+        "stations": 8,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "8aa9ecb0abf4105d595b84ccbfc08c28a23f4f4d53d6acbdb379b4926cd936b1"
+    },
+    "C/2023 R1": {
+      "catalog_arc": 1154,
+      "catalog_positions": 4914,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 4982,
+      "usable_terrestrial_rows": 4958,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 24
+      },
+      "anchor": "2023-09-07",
+      "train": {
+        "n": 149,
+        "dates": 23,
+        "groups": 51,
+        "stations": 31,
+        "span": 74
+      },
+      "test": {
+        "n": 1144,
+        "dates": 184,
+        "groups": 336,
+        "stations": 55,
+        "span": 239
+      },
+      "short": {
+        "n": 101,
+        "dates": 12,
+        "groups": 38,
+        "stations": 26,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "7701353a4914596d19ea54c0bae4b8ba3f116597c23b88347ea4b6266237981b"
+    },
+    "C/2019 T4": {
+      "catalog_arc": 2390,
+      "catalog_positions": 5476,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 5573,
+      "usable_terrestrial_rows": 5465,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 108
+      },
+      "anchor": "2019-10-09",
+      "train": {
+        "n": 94,
+        "dates": 21,
+        "groups": 25,
+        "stations": 9,
+        "span": 80
+      },
+      "test": {
+        "n": 288,
+        "dates": 73,
+        "groups": 82,
+        "stations": 17,
+        "span": 360
+      },
+      "short": {
+        "n": 45,
+        "dates": 12,
+        "groups": 13,
+        "stations": 8,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "20c62697b7e7dcf22f7c120bb0ea183413e2a13101da8c7771e3ad8270a887e5"
+    },
+    "C/2024 J2": {
+      "catalog_arc": 614,
+      "catalog_positions": 451,
+      "stratum": "2024",
+      "source_rows": 474,
+      "usable_terrestrial_rows": 474,
+      "filter_counts": {},
+      "anchor": "2024-05-11",
+      "train": {
+        "n": 80,
+        "dates": 15,
+        "groups": 26,
+        "stations": 19,
+        "span": 73
+      },
+      "test": {
+        "n": 302,
+        "dates": 80,
+        "groups": 95,
+        "stations": 34,
+        "span": 358
+      },
+      "short": {
+        "n": 75,
+        "dates": 13,
+        "groups": 24,
+        "stations": 17,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e65971d0159ac1e1653ed7c4d15baba174b53bf09438377fd2111a65db5e5b17"
+    },
+    "C/2023 C2": {
+      "catalog_arc": 1389,
+      "catalog_positions": 2030,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 2060,
+      "usable_terrestrial_rows": 2046,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 14
+      },
+      "anchor": "2023-02-01",
+      "train": {
+        "n": 102,
+        "dates": 24,
+        "groups": 32,
+        "stations": 12,
+        "span": 75
+      },
+      "test": {
+        "n": 255,
+        "dates": 65,
+        "groups": 69,
+        "stations": 12,
+        "span": 218
+      },
+      "short": {
+        "n": 49,
+        "dates": 12,
+        "groups": 16,
+        "stations": 11,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e9785fc3b5977978d673f3d482e2952382cbf16f39a519a603058e0c23a9c17c"
+    },
+    "C/2019 J3": {
+      "catalog_arc": 284,
+      "catalog_positions": 270,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 281,
+      "usable_terrestrial_rows": 273,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 8
+      },
+      "anchor": "2019-05-14",
+      "train": {
+        "n": 254,
+        "dates": 30,
+        "groups": 63,
+        "stations": 31,
+        "span": 82
+      },
+      "test": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 65,
+        "dates": 12,
+        "groups": 19,
+        "stations": 12,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "2d9f2d064051be2be7dd89e1ad5a61fa0a07b7560903d74a0593040e95cc6bf1"
+    },
+    "C/2021 Y1": {
+      "catalog_arc": 585,
+      "catalog_positions": 1857,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 1907,
+      "usable_terrestrial_rows": 1869,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 38
+      },
+      "anchor": "2021-12-26",
+      "train": {
+        "n": 261,
+        "dates": 36,
+        "groups": 86,
+        "stations": 56,
+        "span": 74
+      },
+      "test": {
+        "n": 1592,
+        "dates": 200,
+        "groups": 460,
+        "stations": 96,
+        "span": 335
+      },
+      "short": {
+        "n": 204,
+        "dates": 22,
+        "groups": 68,
+        "stations": 49,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "1670adb9004f763c79063bbcb5e2a99347aebe730d385feee361fba2f6d52849"
+    },
+    "C/2019 K6": {
+      "catalog_arc": 676,
+      "catalog_positions": 360,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 370,
+      "usable_terrestrial_rows": 370,
+      "filter_counts": {},
+      "anchor": "2019-05-31",
+      "train": {
+        "n": 174,
+        "dates": 30,
+        "groups": 55,
+        "stations": 25,
+        "span": 82
+      },
+      "test": {
+        "n": 183,
+        "dates": 40,
+        "groups": 53,
+        "stations": 19,
+        "span": 122
+      },
+      "short": {
+        "n": 156,
+        "dates": 25,
+        "groups": 49,
+        "stations": 22,
+        "span": 30
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "15130df1ebf430c5944a6ad8b0961d71210cf3a03be01744f5f959ed2e06e9ee"
+    },
+    "C/2018 X2": {
+      "catalog_arc": 392,
+      "catalog_positions": 390,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 397,
+      "usable_terrestrial_rows": 397,
+      "filter_counts": {},
+      "anchor": "2018-12-08",
+      "train": {
+        "n": 260,
+        "dates": 46,
+        "groups": 80,
+        "stations": 42,
+        "span": 80
+      },
+      "test": {
+        "n": 3,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 143,
+        "dates": 20,
+        "groups": 46,
+        "stations": 33,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b2bf327b0a0af262e0d43c40132c822ccf26db3a430d4cd50575f57898aac9ab"
+    },
+    "C/2020 K5": {
+      "catalog_arc": 410,
+      "catalog_positions": 95,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 110,
+      "usable_terrestrial_rows": 80,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 30
+      },
+      "anchor": "2020-05-18",
+      "train": {
+        "n": 34,
+        "dates": 7,
+        "groups": 12,
+        "stations": 10,
+        "span": 57
+      },
+      "test": {
+        "n": 20,
+        "dates": 6,
+        "groups": 6,
+        "stations": 4,
+        "span": 57
+      },
+      "short": {
+        "n": 30,
+        "dates": 6,
+        "groups": 11,
+        "stations": 9,
+        "span": 24
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "fc73523f8e40d00a987edb79c21d7dc91bb25f84e0bf5d5d4009a559bfb75930"
+    },
+    "C/2019 E3": {
+      "catalog_arc": 5306,
+      "catalog_positions": 978,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 1069,
+      "usable_terrestrial_rows": 1069,
+      "filter_counts": {},
+      "anchor": "2019-03-01",
+      "train": {
+        "n": 56,
+        "dates": 10,
+        "groups": 15,
+        "stations": 10,
+        "span": 81
+      },
+      "test": {
+        "n": 34,
+        "dates": 9,
+        "groups": 9,
+        "stations": 6,
+        "span": 157
+      },
+      "short": {
+        "n": 46,
+        "dates": 8,
+        "groups": 13,
+        "stations": 9,
+        "span": 20
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b3dd4d91136f1f67f667fb492d2280736243bfcc17eafca316ba7c63892f67b4"
+    },
+    "C/2021 T1": {
+      "catalog_arc": 308,
+      "catalog_positions": 114,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 121,
+      "usable_terrestrial_rows": 121,
+      "filter_counts": {},
+      "anchor": "2021-10-02",
+      "train": {
+        "n": 113,
+        "dates": 16,
+        "groups": 34,
+        "stations": 27,
+        "span": 36
+      },
+      "test": {
+        "n": 4,
+        "dates": 2,
+        "groups": 2,
+        "stations": 1,
+        "span": 110
+      },
+      "short": {
+        "n": 108,
+        "dates": 14,
+        "groups": 32,
+        "stations": 26,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "51fd77d38c27d19f226ae35a36b408db45fdf71840b0c6b9666ca4a15604a28a"
+    },
+    "C/2021 O3": {
+      "catalog_arc": 351,
+      "catalog_positions": 760,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 809,
+      "usable_terrestrial_rows": 785,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 24
+      },
+      "anchor": "2021-07-26",
+      "train": {
+        "n": 436,
+        "dates": 63,
+        "groups": 136,
+        "stations": 53,
+        "span": 82
+      },
+      "test": {
+        "n": 88,
+        "dates": 19,
+        "groups": 35,
+        "stations": 15,
+        "span": 171
+      },
+      "short": {
+        "n": 156,
+        "dates": 23,
+        "groups": 54,
+        "stations": 31,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "34a1c72d725b63ad9e11ed91a87c65b566920361cb01e7e502dd13beb0cb221d"
+    },
+    "C/2022 J2": {
+      "catalog_arc": 263,
+      "catalog_positions": 135,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 141,
+      "usable_terrestrial_rows": 129,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 12
+      },
+      "anchor": "2022-05-09",
+      "train": {
+        "n": 48,
+        "dates": 12,
+        "groups": 16,
+        "stations": 7,
+        "span": 48
+      },
+      "test": {
+        "n": 73,
+        "dates": 20,
+        "groups": 24,
+        "stations": 15,
+        "span": 81
+      },
+      "short": {
+        "n": 44,
+        "dates": 10,
+        "groups": 14,
+        "stations": 7,
+        "span": 16
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "fd75435a57dbfe110370c85f6b9c938cada5f1491d33088bd004944ffbff994d"
+    },
+    "C/2019 A9": {
+      "catalog_arc": 546,
+      "catalog_positions": 199,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 207,
+      "usable_terrestrial_rows": 193,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 14
+      },
+      "anchor": "2019-01-14",
+      "train": {
+        "n": 160,
+        "dates": 29,
+        "groups": 49,
+        "stations": 26,
+        "span": 82
+      },
+      "test": {
+        "n": 25,
+        "dates": 9,
+        "groups": 9,
+        "stations": 5,
+        "span": 316
+      },
+      "short": {
+        "n": 125,
+        "dates": 18,
+        "groups": 38,
+        "stations": 22,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "f891b51ef5714ecaf7371e276104d0bef678f4c4f43a04e5b28ccacd38ad76a8"
+    },
+    "C/2019 Y5": {
+      "catalog_arc": 668,
+      "catalog_positions": 70,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 70,
+      "usable_terrestrial_rows": 70,
+      "filter_counts": {},
+      "anchor": "2019-12-28",
+      "train": {
+        "n": 31,
+        "dates": 8,
+        "groups": 9,
+        "stations": 7,
+        "span": 60
+      },
+      "test": {
+        "n": 21,
+        "dates": 8,
+        "groups": 8,
+        "stations": 3,
+        "span": 208
+      },
+      "short": {
+        "n": 20,
+        "dates": 5,
+        "groups": 6,
+        "stations": 5,
+        "span": 8
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "883f265e36e6831c0cd7b36f41d31695113bfefeae9a511b493bfbb362abedf2"
+    },
+    "C/2020 Y2": {
+      "catalog_arc": 1679,
+      "catalog_positions": 1775,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 1838,
+      "usable_terrestrial_rows": 1728,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 110
+      },
+      "anchor": "2020-12-28",
+      "train": {
+        "n": 175,
+        "dates": 39,
+        "groups": 49,
+        "stations": 18,
+        "span": 82
+      },
+      "test": {
+        "n": 172,
+        "dates": 47,
+        "groups": 52,
+        "stations": 17,
+        "span": 358
+      },
+      "short": {
+        "n": 96,
+        "dates": 20,
+        "groups": 27,
+        "stations": 10,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "3856241da9c95e9e88dcf7b12ea516be5df3495d37a61cc8186735d2b8d2c8c3"
+    },
+    "C/2020 B3": {
+      "catalog_arc": 194,
+      "catalog_positions": 185,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 187,
+      "usable_terrestrial_rows": 187,
+      "filter_counts": {},
+      "anchor": "2020-01-19",
+      "train": {
+        "n": 131,
+        "dates": 27,
+        "groups": 38,
+        "stations": 22,
+        "span": 74
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 73,
+        "dates": 13,
+        "groups": 21,
+        "stations": 15,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "324980a7bd2c549571fccf2ec8b8cc47087ace02090695b24c2be702cabf9be2"
+    },
+    "C/2018 P5": {
+      "catalog_arc": 597,
+      "catalog_positions": 93,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 93,
+      "usable_terrestrial_rows": 93,
+      "filter_counts": {},
+      "anchor": "2018-08-11",
+      "train": {
+        "n": 41,
+        "dates": 10,
+        "groups": 15,
+        "stations": 13,
+        "span": 58
+      },
+      "test": {
+        "n": 38,
+        "dates": 10,
+        "groups": 10,
+        "stations": 5,
+        "span": 108
+      },
+      "short": {
+        "n": 39,
+        "dates": 9,
+        "groups": 14,
+        "stations": 12,
+        "span": 28
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a1e8c04076f60e03a2d54ef2a260b90ce2b3917e049067e33a67b959e36c0be1"
+    },
+    "C/2023 Q2": {
+      "catalog_arc": 361,
+      "catalog_positions": 136,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 137,
+      "usable_terrestrial_rows": 137,
+      "filter_counts": {},
+      "anchor": "2023-08-23",
+      "train": {
+        "n": 124,
+        "dates": 29,
+        "groups": 42,
+        "stations": 28,
+        "span": 69
+      },
+      "test": {
+        "n": 9,
+        "dates": 4,
+        "groups": 4,
+        "stations": 4,
+        "span": 27
+      },
+      "short": {
+        "n": 95,
+        "dates": 19,
+        "groups": 32,
+        "stations": 22,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "6377702b57e76fa456a9d03cfb1ad268f9923e242befce2d12ecd387c9e463b7"
+    },
+    "C/2021 P1": {
+      "catalog_arc": 204,
+      "catalog_positions": 104,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 104,
+      "usable_terrestrial_rows": 104,
+      "filter_counts": {},
+      "anchor": "2021-08-04",
+      "train": {
+        "n": 89,
+        "dates": 20,
+        "groups": 26,
+        "stations": 13,
+        "span": 69
+      },
+      "test": {
+        "n": 1,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 41,
+        "dates": 10,
+        "groups": 14,
+        "stations": 9,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "819cead6c58828c8f8de4daeaa178593c6cbff94794c10c15236084510c67eec"
+    },
+    "C/2021 K1": {
+      "catalog_arc": 651,
+      "catalog_positions": 676,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 700,
+      "usable_terrestrial_rows": 660,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 40
+      },
+      "anchor": "2021-05-22",
+      "train": {
+        "n": 156,
+        "dates": 33,
+        "groups": 41,
+        "stations": 14,
+        "span": 82
+      },
+      "test": {
+        "n": 82,
+        "dates": 19,
+        "groups": 26,
+        "stations": 17,
+        "span": 73
+      },
+      "short": {
+        "n": 75,
+        "dates": 14,
+        "groups": 19,
+        "stations": 11,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6a9914edd0522631f493f550382600f5667f7880fef46762dbb5648bd1da0b9b"
+    },
+    "C/2023 F3": {
+      "catalog_arc": 1165,
+      "catalog_positions": 1332,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 1347,
+      "usable_terrestrial_rows": 1343,
+      "filter_counts": {
+        "after_snapshot_cutoff": 4
+      },
+      "anchor": "2023-03-28",
+      "train": {
+        "n": 74,
+        "dates": 23,
+        "groups": 26,
+        "stations": 12,
+        "span": 77
+      },
+      "test": {
+        "n": 177,
+        "dates": 48,
+        "groups": 51,
+        "stations": 7,
+        "span": 340
+      },
+      "short": {
+        "n": 43,
+        "dates": 13,
+        "groups": 15,
+        "stations": 8,
+        "span": 27
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "e92d3fc608861b226317c8e4d76956e2058e2530126fae9254cef1f56549e703"
+    },
+    "C/2020 X4": {
+      "catalog_arc": 273,
+      "catalog_positions": 113,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 113,
+      "usable_terrestrial_rows": 113,
+      "filter_counts": {},
+      "anchor": "2020-12-14",
+      "train": {
+        "n": 80,
+        "dates": 15,
+        "groups": 24,
+        "stations": 14,
+        "span": 22
+      },
+      "test": {
+        "n": 33,
+        "dates": 9,
+        "groups": 10,
+        "stations": 7,
+        "span": 93
+      },
+      "short": {
+        "n": 80,
+        "dates": 15,
+        "groups": 24,
+        "stations": 14,
+        "span": 22
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "ad7ea8bbc78eb38353d1b46b8a5a7c602cb827abd1b1ffdc29b1e3cb9e17b75a"
+    },
+    "C/2024 V1": {
+      "catalog_arc": 212,
+      "catalog_positions": 422,
+      "stratum": "2024",
+      "source_rows": 424,
+      "usable_terrestrial_rows": 424,
+      "filter_counts": {},
+      "anchor": "2024-11-08",
+      "train": {
+        "n": 136,
+        "dates": 27,
+        "groups": 42,
+        "stations": 27,
+        "span": 81
+      },
+      "test": {
+        "n": 4,
+        "dates": 1,
+        "groups": 1,
+        "stations": 1,
+        "span": 0
+      },
+      "short": {
+        "n": 62,
+        "dates": 11,
+        "groups": 21,
+        "stations": 17,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "9f33cd182636e50915806b96baa8005bff728231b9be29c2257778c6f499442b"
+    },
+    "C/2024 T3": {
+      "catalog_arc": 505,
+      "catalog_positions": 111,
+      "stratum": "2024",
+      "source_rows": 113,
+      "usable_terrestrial_rows": 113,
+      "filter_counts": {},
+      "anchor": "2024-10-10",
+      "train": {
+        "n": 61,
+        "dates": 16,
+        "groups": 17,
+        "stations": 11,
+        "span": 78
+      },
+      "test": {
+        "n": 34,
+        "dates": 9,
+        "groups": 9,
+        "stations": 4,
+        "span": 175
+      },
+      "short": {
+        "n": 18,
+        "dates": 6,
+        "groups": 6,
+        "stations": 6,
+        "span": 25
+      },
+      "short_eligible": false,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "86519cc67d0d7bbc7a15ffd7fb7c60fd35ff826b19c643b134f40df69febf9dc"
+    },
+    "C/2021 QM45": {
+      "catalog_arc": 591,
+      "catalog_positions": 382,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 393,
+      "usable_terrestrial_rows": 393,
+      "filter_counts": {},
+      "anchor": "2021-08-17",
+      "train": {
+        "n": 50,
+        "dates": 15,
+        "groups": 15,
+        "stations": 5,
+        "span": 80
+      },
+      "test": {
+        "n": 306,
+        "dates": 81,
+        "groups": 95,
+        "stations": 28,
+        "span": 351
+      },
+      "short": {
+        "n": 12,
+        "dates": 4,
+        "groups": 4,
+        "stations": 2,
+        "span": 25
+      },
+      "short_eligible": false,
+      "status": "selected",
+      "mpc_raw_sha256": "b16316e05648f0e331cae959dedcde54d9f8997a97e8e8d88565c162c181b307"
+    },
+    "C/2018 A4": {
+      "catalog_arc": 182,
+      "catalog_positions": 79,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 79,
+      "usable_terrestrial_rows": 79,
+      "filter_counts": {},
+      "anchor": "2018-01-12",
+      "train": {
+        "n": 68,
+        "dates": 15,
+        "groups": 22,
+        "stations": 15,
+        "span": 75
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 52,
+        "dates": 9,
+        "groups": 16,
+        "stations": 13,
+        "span": 32
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "5e66d063b274db3f693cb309c4d61de68444af19a49af465f1901af88642e491"
+    },
+    "C/2022 W2": {
+      "catalog_arc": 483,
+      "catalog_positions": 250,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 252,
+      "usable_terrestrial_rows": 252,
+      "filter_counts": {},
+      "anchor": "2022-11-16",
+      "train": {
+        "n": 205,
+        "dates": 36,
+        "groups": 71,
+        "stations": 46,
+        "span": 72
+      },
+      "test": {
+        "n": 18,
+        "dates": 5,
+        "groups": 5,
+        "stations": 3,
+        "span": 291
+      },
+      "short": {
+        "n": 152,
+        "dates": 21,
+        "groups": 52,
+        "stations": 37,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "00322c23f638e9b22d378df523f6b229e06285877c52a47fdd801b906e8e6c31"
+    },
+    "C/2024 G1": {
+      "catalog_arc": 392,
+      "catalog_positions": 112,
+      "stratum": "2024",
+      "source_rows": 115,
+      "usable_terrestrial_rows": 115,
+      "filter_counts": {},
+      "anchor": "2024-04-07",
+      "train": {
+        "n": 84,
+        "dates": 19,
+        "groups": 27,
+        "stations": 19,
+        "span": 72
+      },
+      "test": {
+        "n": 18,
+        "dates": 6,
+        "groups": 6,
+        "stations": 5,
+        "span": 37
+      },
+      "short": {
+        "n": 61,
+        "dates": 12,
+        "groups": 20,
+        "stations": 15,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "b5e303abdf06c6c0b7c34536b3ca94161e75cb01b394357430d8628f3246e57b"
+    },
+    "C/2019 N1": {
+      "catalog_arc": 1179,
+      "catalog_positions": 1998,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 3049,
+      "usable_terrestrial_rows": 1563,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 1486
+      },
+      "anchor": "2019-07-05",
+      "train": {
+        "n": 272,
+        "dates": 38,
+        "groups": 78,
+        "stations": 30,
+        "span": 82
+      },
+      "test": {
+        "n": 998,
+        "dates": 159,
+        "groups": 303,
+        "stations": 69,
+        "span": 352
+      },
+      "short": {
+        "n": 160,
+        "dates": 18,
+        "groups": 47,
+        "stations": 26,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "bd3fdb5382b0353ffebb2cd944aff9fc5d225105b49853099885773337355121"
+    },
+    "C/2024 XK14": {
+      "catalog_arc": 223,
+      "catalog_positions": 50,
+      "stratum": "2024",
+      "source_rows": 50,
+      "usable_terrestrial_rows": 50,
+      "filter_counts": {},
+      "anchor": "2024-12-03",
+      "train": {
+        "n": 18,
+        "dates": 6,
+        "groups": 7,
+        "stations": 3,
+        "span": 5
+      },
+      "test": {
+        "n": 27,
+        "dates": 8,
+        "groups": 8,
+        "stations": 5,
+        "span": 33
+      },
+      "short": {
+        "n": 18,
+        "dates": 6,
+        "groups": 7,
+        "stations": 3,
+        "span": 5
+      },
+      "short_eligible": false,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "85aab6d5135afbf9bbb60823cc66b37ea542d668bfbd94cec870eea9381e14d6"
+    },
+    "C/2022 U1": {
+      "catalog_arc": 1060,
+      "catalog_positions": 1325,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 1337,
+      "usable_terrestrial_rows": 1337,
+      "filter_counts": {},
+      "anchor": "2022-10-19",
+      "train": {
+        "n": 115,
+        "dates": 24,
+        "groups": 35,
+        "stations": 25,
+        "span": 68
+      },
+      "test": {
+        "n": 355,
+        "dates": 81,
+        "groups": 107,
+        "stations": 29,
+        "span": 260
+      },
+      "short": {
+        "n": 83,
+        "dates": 16,
+        "groups": 27,
+        "stations": 22,
+        "span": 33
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "a5c0a45d277aec646a892414b4fbc48ac16d41f4b670b7c66818ffff72247a37"
+    },
+    "C/2022 R3": {
+      "catalog_arc": 917,
+      "catalog_positions": 355,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 355,
+      "usable_terrestrial_rows": 355,
+      "filter_counts": {},
+      "anchor": "2022-09-15",
+      "train": {
+        "n": 126,
+        "dates": 22,
+        "groups": 46,
+        "stations": 29,
+        "span": 59
+      },
+      "test": {
+        "n": 126,
+        "dates": 27,
+        "groups": 31,
+        "stations": 10,
+        "span": 202
+      },
+      "short": {
+        "n": 114,
+        "dates": 18,
+        "groups": 41,
+        "stations": 27,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "211b2289cb301fde78e7ffbd70417a40dca60a5fe97dd89fbdc59364412abbb8"
+    },
+    "C/2020 V2": {
+      "catalog_arc": 1990,
+      "catalog_positions": 5767,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 5917,
+      "usable_terrestrial_rows": 5737,
+      "filter_counts": {
+        "unsupported_observing_mode_or_site": 180
+      },
+      "anchor": "2020-11-02",
+      "train": {
+        "n": 187,
+        "dates": 38,
+        "groups": 59,
+        "stations": 31,
+        "span": 82
+      },
+      "test": {
+        "n": 1349,
+        "dates": 177,
+        "groups": 368,
+        "stations": 73,
+        "span": 360
+      },
+      "short": {
+        "n": 107,
+        "dates": 17,
+        "groups": 32,
+        "stations": 22,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "6645c34e75345a7a59e79bf83df975474ee9fd634dcff3ddec3d01b4434ad961"
+    },
+    "C/2023 TD22": {
+      "catalog_arc": 658,
+      "catalog_positions": 638,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 654,
+      "usable_terrestrial_rows": 654,
+      "filter_counts": {},
+      "anchor": "2023-10-07",
+      "train": {
+        "n": 54,
+        "dates": 12,
+        "groups": 15,
+        "stations": 7,
+        "span": 67
+      },
+      "test": {
+        "n": 560,
+        "dates": 75,
+        "groups": 156,
+        "stations": 54,
+        "span": 124
+      },
+      "short": {
+        "n": 40,
+        "dates": 8,
+        "groups": 11,
+        "stations": 7,
+        "span": 29
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "cce3c79a2eb3ab4f9d5b722f70fddeb9d389eb06d88af077c3ca97b5e2774d10"
+    },
+    "C/2024 J4": {
+      "catalog_arc": 813,
+      "catalog_positions": 879,
+      "stratum": "2024",
+      "source_rows": 885,
+      "usable_terrestrial_rows": 885,
+      "filter_counts": {},
+      "anchor": "2024-05-11",
+      "train": {
+        "n": 166,
+        "dates": 30,
+        "groups": 47,
+        "stations": 24,
+        "span": 79
+      },
+      "test": {
+        "n": 424,
+        "dates": 83,
+        "groups": 112,
+        "stations": 20,
+        "span": 214
+      },
+      "short": {
+        "n": 129,
+        "dates": 21,
+        "groups": 37,
+        "stations": 21,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "3f7fa73b1101a0796a12d8f81110f511327bed100db359fa4cb22ab1830aff6e"
+    },
+    "C/2019 Q4": {
+      "catalog_arc": 584,
+      "catalog_positions": 964,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 4013,
+      "usable_terrestrial_rows": 484,
+      "filter_counts": {
+        "separate_component_or_designation": 3353,
+        "unsupported_observing_mode_or_site": 176
+      },
+      "anchor": "2019-08-30",
+      "train": {
+        "n": 484,
+        "dates": 26,
+        "groups": 143,
+        "stations": 50,
+        "span": 25
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 484,
+        "dates": 26,
+        "groups": 143,
+        "stations": 50,
+        "span": 25
+      },
+      "short_eligible": true,
+      "status": "insufficient_early_coverage",
+      "mpc_raw_sha256": "9c7641bde5f4988783d26fbd767bc866b6c5fb5ee29962c84f309f6e16eb329c"
+    },
+    "C/2020 R2": {
+      "catalog_arc": 827,
+      "catalog_positions": 386,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 389,
+      "usable_terrestrial_rows": 389,
+      "filter_counts": {},
+      "anchor": "2020-09-06",
+      "train": {
+        "n": 80,
+        "dates": 16,
+        "groups": 26,
+        "stations": 15,
+        "span": 69
+      },
+      "test": {
+        "n": 279,
+        "dates": 59,
+        "groups": 73,
+        "stations": 18,
+        "span": 201
+      },
+      "short": {
+        "n": 58,
+        "dates": 10,
+        "groups": 20,
+        "stations": 14,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "selected",
+      "mpc_raw_sha256": "0508fe30bb44c787ed61fc28d89dc5aabc6e4f294a467a423553cd849ae66a9b"
+    },
+    "C/2023 H3": {
+      "catalog_arc": 859,
+      "catalog_positions": 82,
+      "stratum": "2021-2023 remainder",
+      "source_rows": 82,
+      "usable_terrestrial_rows": 82,
+      "filter_counts": {},
+      "anchor": "2023-04-21",
+      "train": {
+        "n": 46,
+        "dates": 11,
+        "groups": 14,
+        "stations": 10,
+        "span": 53
+      },
+      "test": {
+        "n": 0,
+        "dates": 0,
+        "groups": 0,
+        "stations": 0,
+        "span": 0
+      },
+      "short": {
+        "n": 33,
+        "dates": 8,
+        "groups": 10,
+        "stations": 7,
+        "span": 34
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "322a6a254cb4a0523433b6e02ad3b461ad875c73dd3a6724cb09404be2c6b9a2"
+    },
+    "C/2018 V2": {
+      "catalog_arc": 297,
+      "catalog_positions": 173,
+      "stratum": "2018-2020 remainder",
+      "source_rows": 183,
+      "usable_terrestrial_rows": 183,
+      "filter_counts": {},
+      "anchor": "2018-11-02",
+      "train": {
+        "n": 172,
+        "dates": 24,
+        "groups": 55,
+        "stations": 32,
+        "span": 54
+      },
+      "test": {
+        "n": 9,
+        "dates": 3,
+        "groups": 3,
+        "stations": 1,
+        "span": 41
+      },
+      "short": {
+        "n": 158,
+        "dates": 21,
+        "groups": 50,
+        "stations": 27,
+        "span": 31
+      },
+      "short_eligible": true,
+      "status": "insufficient_later_coverage",
+      "mpc_raw_sha256": "02d9e09c8a5783c60476857dd3bab914f3c2c0751166df3ad9fc2209f0facb5f"
+    }
+  },
+  "selected": [
+    "C/2024 J3",
+    "C/2024 G3",
+    "C/2024 M1",
+    "C/2024 G4",
+    "C/2024 E1",
+    "C/2024 N3",
+    "C/2024 N4",
+    "C/2024 PN7",
+    "C/2024 T5",
+    "C/2024 A2",
+    "C/2024 A1",
+    "C/2024 F2",
+    "C/2024 X1",
+    "C/2024 X2",
+    "C/2024 G6",
+    "C/2021 Q6",
+    "C/2022 A3",
+    "C/2021 P2",
+    "C/2023 R1",
+    "C/2019 T4",
+    "C/2024 J2",
+    "C/2023 C2",
+    "C/2021 Y1",
+    "C/2019 K6",
+    "C/2021 O3",
+    "C/2020 Y2",
+    "C/2018 P5",
+    "C/2021 K1",
+    "C/2023 F3",
+    "C/2021 QM45",
+    "C/2019 N1",
+    "C/2022 U1",
+    "C/2022 R3",
+    "C/2020 V2",
+    "C/2023 TD22",
+    "C/2024 J4",
+    "C/2020 R2"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "cohort": "comet_weighting",
+ "ephemeris_start": "2015-01-01",
+ "python": "3.14.10",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "registered_tolerance_arcsec": 0.0001,
+ "largest_median_difference_arcsec": 0.0011756511955418603,
+ "within_registered_tolerance": false,
+ "comets": {
+  "C/2018 R3": {
+   "max_scaled_state_difference": 2.4101531881370875e-09,
+   "ordinary": {
+    "archived_median_arcsec": 22.581082433348794,
+    "refit_median_arcsec": 22.582258084544335,
+    "difference_arcsec": 0.0011756511955418603
+   },
+   "downweight": {
+    "archived_median_arcsec": 105.9923539393282,
+    "refit_median_arcsec": 105.99235393952496,
+    "difference_arcsec": 1.9676349438668694e-10
+   }
+  },
+  "C/2021 S4": {
+   "max_scaled_state_difference": 5.1514348342607263e-14,
+   "ordinary": {
+    "archived_median_arcsec": 36.01119043071617,
+    "refit_median_arcsec": 36.01119043178011,
+    "difference_arcsec": 1.0639382708177436e-09
+   },
+   "downweight": {
+    "archived_median_arcsec": 1.8401225790123503,
+    "refit_median_arcsec": 1.8401225787457565,
+    "difference_arcsec": -2.665938581003502e-10
+   }
+  },
+  "C/2020 J1": {
+   "max_scaled_state_difference": 6.835421118012164e-12,
+   "ordinary": {
+    "archived_median_arcsec": 3.8643560763198286,
+    "refit_median_arcsec": 3.864356075391139,
+    "difference_arcsec": -9.286895696902775e-10
+   },
+   "downweight": {
+    "archived_median_arcsec": 6.220553578158027,
+    "refit_median_arcsec": 6.22055357938187,
+    "difference_arcsec": 1.223843248965295e-09
+   }
+  },
+  "C/2021 A6": {
+   "max_scaled_state_difference": 2.059289627709404e-09,
+   "ordinary": {
+    "archived_median_arcsec": 41.22347744771554,
+    "refit_median_arcsec": 41.2234774478876,
+    "difference_arcsec": 1.7206502889166586e-10
+   },
+   "downweight": {
+    "archived_median_arcsec": 24.78673548685329,
+    "refit_median_arcsec": 24.786735457756095,
+    "difference_arcsec": -2.9097193987581704e-08
+   }
+  }
+ }
+}
