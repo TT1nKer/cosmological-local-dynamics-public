@@ -1,6 +1,6 @@
 # Cosmological expansion and local dynamics
 
-Autonomous research, recorded through **2026-11-29**. The project studies
+Autonomous research, recorded through **2026-12-07**. The project studies
 local orbital confinement in an expanding background: weak-field McVittie and
 exact geodesic comparisons, extended profiles, uncertain evolving masses and
 tides, full differential companion forces, and all-future retention under
@@ -16,6 +16,7 @@ and Centaurus A/M83 to test the sensitivity to a past change in expansion.
 
 ## Read first
 
+- **[How much of that is noise? 纯噪声孪生对照](docs/comet_noise_twins.md)** redraws each comet's early arc 1,000 times with ordinary measurement noise and no wrong record. The same down-weighting then gives about 13 practical gains and 15 practical harms in 96 comets. The real comets had 40 and nine. Short-arc harms match the noise level. A post hoc analysis, with its predictions [registered for unused comets](results/comet_weighting_extension/protocol.json).
 - **[When do a few comet observations spoil a forecast? 96 颗彗星的实测检验](docs/comet_weighting_cohort.md)** follows 21,926 early positions with 49,575 later measurements. Giving two to five records a tenth of their original weight improved 40 forecasts, worsened nine and changed 47 by less than the practical threshold. In a matched comparison, the same early records moved the shorter-arc forecast farther in 87 of 88 comets. [Individual comets](results/comet_weighting/by_comet.md)
 - **[Where did the Saturn-ejected comet actually appear? 观测报告](docs/atlas_l5_observed_escape.md)** compares archived ephemerides to 1,052 later MPC positions. An 82-day refit puts all 219 measured 2026 positions inside 5 arcsec. Five early measurements account for most of the ordinary fit's later miss. An LCO image and 16 nights of reported tail angles test how the comet's light distribution affects the inferred Saturn flyby.
 - **[The minimum tide that can eject a circular orbit](docs/tidal_escape_threshold.md)** gives the exact threshold for a static spherical mass profile. The same pre-specified perturbation ejects a tracer from a point mass and retains it in an extended cluster. Applied to the last 7.95 Gyr of fiducial cosmic expansion, the theorem excludes escape for an initially circular 10-Gyr orbit by a factor of 41 in integrated tidal strength.

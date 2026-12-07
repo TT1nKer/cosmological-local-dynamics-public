@@ -33,17 +33,25 @@ def summarize(rows, draws):
     q = lambda v: [float(x) for x in np.quantile(v, [.025, .5, .975])]
     out = {"n": len(rows), "draws": int(draws),
            "real": {"gain": int((real == 1).sum()), "harm": int((real == -1).sum()), "smaller": int((real == 0).sum())},
+           "real_minus_twin_mean": {"gain": float((real == 1).sum()-gains.mean()),
+                                    "harm": float((real == -1).sum()-harms.mean())},
            "twin_cohorts": {"gain_mean": float(gains.mean()), "gain_q025_q50_q975": q(gains),
                             "harm_mean": float(harms.mean()), "harm_q025_q50_q975": q(harms),
                             "gain_minus_harm_q025_q50_q975": q(gains-harms),
+                            "gain_min_max": [int(gains.min()), int(gains.max())],
+                            "harm_min_max": [int(harms.min()), int(harms.max())],
                             "p_gain_at_least_real": upper((real == 1).sum(), gains),
                             "p_harm_at_least_real": upper((real == -1).sum(), harms),
+                            "p_harm_at_most_real": upper(-(real == -1).sum(), -harms),
                             "p_gain_minus_harm_at_least_real": upper((real == 1).sum()-(real == -1).sum(), gains-harms)},
            "median_error_arcsec": {
                "real_ordinary": float(np.median([r["real"]["ordinary"] for r in rows])),
                "real_downweight": float(np.median([r["real"]["downweight"] for r in rows])),
                "twin_ordinary_q025_q50_q975": q(np.median([r["twin"]["ordinary"][:draws] for r in rows], axis=0)),
                "twin_downweight_q025_q50_q975": q(np.median([r["twin"]["downweight"][:draws] for r in rows], axis=0))},
+           "comets_with_error_above_twin_q975": {
+               key: int(sum(upper(r["real"][key], r["twin"][key][:draws]) <= .025 for r in rows))
+               for key in ("ordinary", "downweight")},
            "median_displacement_arcsec": {
                "real": float(np.median([r["real"]["displacement"] for r in rows])),
                "twin_q025_q50_q975": q(np.median([r["twin"]["displacement"][:draws] for r in rows], axis=0))}}
@@ -65,13 +73,15 @@ def summarize(rows, draws):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--draws-dir", default=str(ROOT/"results/comet_weighting_twins/draws"))
+    parser.add_argument("--variant", default="gaussian", help="gaussian, gaussian_x1.6 or permute")
     parser.add_argument("--source", default=str(ROOT/"results/comet_weighting"))
     parser.add_argument("--out", default=str(ROOT/"results/comet_weighting_twins"))
     args = parser.parse_args()
     names = load(Path(args.source)/"roster.json")["selected"]
-    data = {d: load(Path(args.draws_dir)/(namefile(d)+".json.gz")) for d in names}
-    comets, summary = [], {"comets": len(names), "failures": {}}
+    data = {d: load(ROOT/"tmp/comet_twins"/args.variant/(namefile(d)+".json.gz")) for d in names}
+    first = next(iter(data.values()))
+    comets, summary = [], {"comets": len(names), "model": first.get("model", "gaussian"),
+                           "sigma_scale": first.get("sigma_scale", 1.), "failures": {}}
     for label in ARCS:
         rows = []
         for des, item in data.items():
@@ -98,8 +108,10 @@ def main():
         matched = [r for r in rows if "short" in data[r["designation"]]]
         if label != "short" and len(matched) != len(rows):
             summary[label+"_matched_short"] = dict(arc_days=ARCS[label], **summarize(matched, draws))
-    save(Path(args.out)/"summary.json", summary)
-    save(Path(args.out)/"by_comet.json", comets)
+    out = Path(args.out)/args.variant
+    out.mkdir(parents=True, exist_ok=True)
+    save(out/"summary.json", summary)
+    save(out/"by_comet.json", comets)
     for label in ARCS:
         s = summary[label]
         print(label, s["n"], "real", s["real"], "twin gain", s["twin_cohorts"]["gain_q025_q50_q975"],

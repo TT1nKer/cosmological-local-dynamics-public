@@ -1,0 +1,1140 @@
+{
+ "title": "Extension of the comet down-weighting replication to 2010-2017 discoveries, with noise-only twins as a registered baseline",
+ "date": "2026-12-07",
+ "parent": "registration commit of results/comet_weighting_replication/protocol.json",
+ "inherits": "results/comet_weighting_replication/protocol.json. Its population, sampling, inputs, coverage, estimators, controls, same-row comparison, endpoints, failure handling, tests R1-R4, verdicts, integrity order and release condition apply to this sample unchanged unless stated here. That file's own 72 candidates and verdicts are not altered by this one.",
+ "status_at_registration": "As in the inherited file. In addition the first cohort's 96 comets have been compared with noise-only twins (results/comet_weighting_twins, docs/comet_noise_twins.md); that analysis used only the first cohort's public data. For the 221 candidates below only designation, catalogue arc and catalogue observation count have been read from the archived 2026-11-29 catalogue response. No observation of any of them has been requested or cached.",
+ "release_condition": "No observation of these candidates may be requested until this file is on the public main branch.",
+ "population": "Every designation in the archived catalogue response with a 2010-2017 discovery year under the first cohort's filters (prefix C, valid half-month letter, no fragment, data_arc >=180 days, n_obs_used >=40). The 221 candidates are listed in 'candidates' in the first cohort's hash order. All are screened; every one meeting the unchanged coverage rules is selected. Earlier years are left out because fewer comets then had three or more CCD stations in their first 82 days.",
+ "required_numerical_changes": {
+  "ephemeris_table": "The planetary interpolation table of the first cohort starts on 2015-01-01. Set COMET_EPHEMERIS_START=2008-12-31, an even number of days earlier, so the two-day nodes and every value from 2015 are unchanged.",
+  "time_scale": "TAI-UTC is taken by calendar date from the IAU SOFA table (erfa.dat) in place of the constant 37 s, which is correct only from 2017.",
+  "check": "With both changes the four audit comets of the first cohort reproduce their archived equal-weight, targeted, deletion, robust and station-night orbits to the same last digits as without them (largest scaled state difference 2.4e-9 in both cases, from library versions). Repeat this check before fitting."
+ },
+ "known_difference_of_the_era": "Most 2010-2017 astrometry was reduced against pre-Gaia star catalogues, whose zonal errors of a few tenths of an arcsecond are not corrected here. The 1 arcsec practical threshold is larger than those errors, and the result is reported separately from the 2018-2024 replication for this reason. It is not pooled into the replication verdicts.",
+ "tests": {
+  "R1_to_R4": "Computed on this sample alone with the inherited definitions, informative minimums and verdict rules.",
+  "N1_gains_above_noise": "For the 82-day arc and for the 34-day arc, the number of practical gains among real comets exceeds the 97.5th percentile of the same count over the noise-only twin cohorts.",
+  "N2_short_arc_harms_at_noise_level": "For the 34-day arc, the number of practical harms among real comets is at or below the 97.5th percentile of the twin cohorts.",
+  "N3_cost_and_benefit": "At 34 and at 82 days the median over comets of the real forecast error is smaller with down-weighting than with equal weights, while the median over twin cohorts of the same quantity is larger with down-weighting.",
+  "N4_randomly_timed_residuals": "With the permutation twins, in which each comet's own early station-night and exposure residuals are reassigned to random nights and exposures, predict for the 82-day arc more real practical gains than the twin median and fewer real practical harms than the twin median. Report both one-sided Monte Carlo p-values. For the 34-day arc predict that the real gain and harm counts both lie inside the central 95% of the permutation twin cohorts."
+ },
+ "twins": "scripts/comet_twin.py at the registering commit, Gaussian model, scale 1, 1000 draws per comet and arc, seeds SHA256('twin|' + designation + '|' + arc label). The truth of each twin is the comet's own early-only robust station-night orbit; station-night and exposure error sizes are the robust estimates from its early residuals. Later positions are drawn at the real later times and stations with the same error sizes. The permutation model of N4 uses the same script with --model permute, 1000 draws and seeds SHA256('twin|' + designation + '|' + arc label + '|permute|1'). Twins are run after the real scores are public. A twin cohort is one draw index across all comets. The same twins are also run on the 72-candidate replication sample, where N1-N3 are reported with the same definitions.",
+ "verdicts": {
+  "noise_baseline_replicated": "N1 holds at both arcs and N2 holds.",
+  "noise_baseline_failed": "N1 fails at 82 days, or N2 fails.",
+  "noise_baseline_partial": "N1 holds at 82 days and fails at 34 days, with N2 holding.",
+  "cost_benefit": "N3 is reported as held or not held at each arc; it carries no combined verdict.",
+  "timing": "N4 is reported as held or not held at each arc; it carries no combined verdict."
+ },
+ "first_cohort_values": "Among 1000 twin cohorts of the first sample: 82 days, gains 13 [7, 19] against 40 real, harms 15 [9, 22] against 9 real; 34 days, gains 16 [9, 23] against 32 real, harms 19 [12, 26] against 22 real (median and central 95%). The predictions N1-N3 were formed from these values and are tested here on comets not used to form them. Permutation twins of the first sample: 82 days, gains 29 [22, 38] and harms 17 [10, 25]; 34 days, gains 28 [20, 36] and harms 18 [10, 25]. Gaussian twins with every error multiplied by 1.6 gave 14 [8, 22] and 17 [10, 24] at 82 days.",
+ "expected_size": "At the first cohort's pass rate about 130 of 221 would be selected. Older comets have fewer stations, so the number may be smaller.",
+ "scope": "As inherited. The Gaussian twin says what the weighting rule does when no record is wrong. It is not a model of real comet astrometry.",
+ "candidates": [
+  {
+   "designation": "C/2017 T2",
+   "catalog_arc": 1434,
+   "catalog_positions": 6929
+  },
+  {
+   "designation": "C/2012 A1",
+   "catalog_arc": 1162,
+   "catalog_positions": 322
+  },
+  {
+   "designation": "C/2012 X1",
+   "catalog_arc": 1038,
+   "catalog_positions": 2560
+  },
+  {
+   "designation": "C/2011 Q1",
+   "catalog_arc": 313,
+   "catalog_positions": 59
+  },
+  {
+   "designation": "C/2016 KA",
+   "catalog_arc": 322,
+   "catalog_positions": 79
+  },
+  {
+   "designation": "C/2015 D5",
+   "catalog_arc": 553,
+   "catalog_positions": 114
+  },
+  {
+   "designation": "C/2010 F3",
+   "catalog_arc": 430,
+   "catalog_positions": 135
+  },
+  {
+   "designation": "C/2017 T3",
+   "catalog_arc": 535,
+   "catalog_positions": 542
+  },
+  {
+   "designation": "C/2017 A3",
+   "catalog_arc": 330,
+   "catalog_positions": 186
+  },
+  {
+   "designation": "C/2016 J2",
+   "catalog_arc": 345,
+   "catalog_positions": 85
+  },
+  {
+   "designation": "C/2016 R2",
+   "catalog_arc": 1762,
+   "catalog_positions": 4319
+  },
+  {
+   "designation": "C/2015 W1",
+   "catalog_arc": 228,
+   "catalog_positions": 355
+  },
+  {
+   "designation": "C/2013 J3",
+   "catalog_arc": 324,
+   "catalog_positions": 105
+  },
+  {
+   "designation": "C/2014 Y1",
+   "catalog_arc": 559,
+   "catalog_positions": 305
+  },
+  {
+   "designation": "C/2016 T1",
+   "catalog_arc": 232,
+   "catalog_positions": 130
+  },
+  {
+   "designation": "C/2015 J2",
+   "catalog_arc": 475,
+   "catalog_positions": 99
+  },
+  {
+   "designation": "C/2016 C1",
+   "catalog_arc": 1563,
+   "catalog_positions": 236
+  },
+  {
+   "designation": "C/2016 K1",
+   "catalog_arc": 305,
+   "catalog_positions": 310
+  },
+  {
+   "designation": "C/2013 G7",
+   "catalog_arc": 1013,
+   "catalog_positions": 305
+  },
+  {
+   "designation": "C/2012 F3",
+   "catalog_arc": 2098,
+   "catalog_positions": 1763
+  },
+  {
+   "designation": "C/2010 U3",
+   "catalog_arc": 6370,
+   "catalog_positions": 4354
+  },
+  {
+   "designation": "C/2015 K7",
+   "catalog_arc": 808,
+   "catalog_positions": 59
+  },
+  {
+   "designation": "C/2011 G1",
+   "catalog_arc": 348,
+   "catalog_positions": 487
+  },
+  {
+   "designation": "C/2014 W6",
+   "catalog_arc": 242,
+   "catalog_positions": 139
+  },
+  {
+   "designation": "C/2015 Y1",
+   "catalog_arc": 491,
+   "catalog_positions": 573
+  },
+  {
+   "designation": "C/2012 OP",
+   "catalog_arc": 381,
+   "catalog_positions": 100
+  },
+  {
+   "designation": "C/2017 K6",
+   "catalog_arc": 626,
+   "catalog_positions": 475
+  },
+  {
+   "designation": "C/2015 O1",
+   "catalog_arc": 1740,
+   "catalog_positions": 3677
+  },
+  {
+   "designation": "C/2015 T2",
+   "catalog_arc": 1448,
+   "catalog_positions": 214
+  },
+  {
+   "designation": "C/2011 P2",
+   "catalog_arc": 813,
+   "catalog_positions": 58
+  },
+  {
+   "designation": "C/2012 LP26",
+   "catalog_arc": 2326,
+   "catalog_positions": 439
+  },
+  {
+   "designation": "C/2015 ER61",
+   "catalog_arc": 1421,
+   "catalog_positions": 2826
+  },
+  {
+   "designation": "C/2017 X1",
+   "catalog_arc": 893,
+   "catalog_positions": 127
+  },
+  {
+   "designation": "C/2017 M5",
+   "catalog_arc": 1366,
+   "catalog_positions": 461
+  },
+  {
+   "designation": "C/2012 S3",
+   "catalog_arc": 538,
+   "catalog_positions": 730
+  },
+  {
+   "designation": "C/2015 A1",
+   "catalog_arc": 279,
+   "catalog_positions": 60
+  },
+  {
+   "designation": "C/2012 B3",
+   "catalog_arc": 205,
+   "catalog_positions": 295
+  },
+  {
+   "designation": "C/2017 G3",
+   "catalog_arc": 343,
+   "catalog_positions": 155
+  },
+  {
+   "designation": "C/2013 O3",
+   "catalog_arc": 361,
+   "catalog_positions": 103
+  },
+  {
+   "designation": "C/2010 J2",
+   "catalog_arc": 413,
+   "catalog_positions": 543
+  },
+  {
+   "designation": "C/2012 L2",
+   "catalog_arc": 338,
+   "catalog_positions": 2119
+  },
+  {
+   "designation": "C/2010 S1",
+   "catalog_arc": 1762,
+   "catalog_positions": 8511
+  },
+  {
+   "designation": "C/2016 A5",
+   "catalog_arc": 537,
+   "catalog_positions": 46
+  },
+  {
+   "designation": "C/2014 N2",
+   "catalog_arc": 253,
+   "catalog_positions": 50
+  },
+  {
+   "designation": "C/2013 PE67",
+   "catalog_arc": 304,
+   "catalog_positions": 158
+  },
+  {
+   "designation": "C/2012 J1",
+   "catalog_arc": 677,
+   "catalog_positions": 4401
+  },
+  {
+   "designation": "C/2012 K5",
+   "catalog_arc": 343,
+   "catalog_positions": 4281
+  },
+  {
+   "designation": "C/2014 W11",
+   "catalog_arc": 707,
+   "catalog_positions": 1038
+  },
+  {
+   "designation": "C/2014 UN271",
+   "catalog_arc": 5852,
+   "catalog_positions": 2486
+  },
+  {
+   "designation": "C/2016 E1",
+   "catalog_arc": 1399,
+   "catalog_positions": 166
+  },
+  {
+   "designation": "C/2012 T4",
+   "catalog_arc": 233,
+   "catalog_positions": 49
+  },
+  {
+   "designation": "C/2013 P3",
+   "catalog_arc": 1781,
+   "catalog_positions": 492
+  },
+  {
+   "designation": "C/2017 Y1",
+   "catalog_arc": 480,
+   "catalog_positions": 92
+  },
+  {
+   "designation": "C/2011 A3",
+   "catalog_arc": 995,
+   "catalog_positions": 1747
+  },
+  {
+   "designation": "C/2015 X8",
+   "catalog_arc": 683,
+   "catalog_positions": 116
+  },
+  {
+   "designation": "C/2012 K1",
+   "catalog_arc": 1546,
+   "catalog_positions": 7829
+  },
+  {
+   "designation": "C/2017 E5",
+   "catalog_arc": 645,
+   "catalog_positions": 112
+  },
+  {
+   "designation": "C/2014 S1",
+   "catalog_arc": 607,
+   "catalog_positions": 45
+  },
+  {
+   "designation": "C/2011 S2",
+   "catalog_arc": 180,
+   "catalog_positions": 343
+  },
+  {
+   "designation": "C/2015 T4",
+   "catalog_arc": 317,
+   "catalog_positions": 345
+  },
+  {
+   "designation": "C/2014 M2",
+   "catalog_arc": 511,
+   "catalog_positions": 57
+  },
+  {
+   "designation": "C/2013 U2",
+   "catalog_arc": 1251,
+   "catalog_positions": 471
+  },
+  {
+   "designation": "C/2012 E1",
+   "catalog_arc": 730,
+   "catalog_positions": 98
+  },
+  {
+   "designation": "C/2011 Q2",
+   "catalog_arc": 244,
+   "catalog_positions": 106
+  },
+  {
+   "designation": "C/2013 E2",
+   "catalog_arc": 689,
+   "catalog_positions": 1159
+  },
+  {
+   "designation": "C/2015 X7",
+   "catalog_arc": 870,
+   "catalog_positions": 620
+  },
+  {
+   "designation": "C/2011 J2",
+   "catalog_arc": 2381,
+   "catalog_positions": 6434
+  },
+  {
+   "designation": "C/2013 V5",
+   "catalog_arc": 523,
+   "catalog_positions": 1519
+  },
+  {
+   "designation": "C/2017 U7",
+   "catalog_arc": 1811,
+   "catalog_positions": 915
+  },
+  {
+   "designation": "C/2017 Y2",
+   "catalog_arc": 1680,
+   "catalog_positions": 961
+  },
+  {
+   "designation": "C/2016 T3",
+   "catalog_arc": 555,
+   "catalog_positions": 436
+  },
+  {
+   "designation": "C/2012 F6",
+   "catalog_arc": 995,
+   "catalog_positions": 3201
+  },
+  {
+   "designation": "C/2013 V2",
+   "catalog_arc": 1273,
+   "catalog_positions": 1794
+  },
+  {
+   "designation": "C/2014 A5",
+   "catalog_arc": 854,
+   "catalog_positions": 42
+  },
+  {
+   "designation": "C/2014 U3",
+   "catalog_arc": 301,
+   "catalog_positions": 51
+  },
+  {
+   "designation": "C/2016 Q2",
+   "catalog_arc": 2786,
+   "catalog_positions": 662
+  },
+  {
+   "designation": "C/2016 VZ18",
+   "catalog_arc": 290,
+   "catalog_positions": 351
+  },
+  {
+   "designation": "C/2013 US10",
+   "catalog_arc": 1555,
+   "catalog_positions": 4397
+  },
+  {
+   "designation": "C/2017 A1",
+   "catalog_arc": 421,
+   "catalog_positions": 196
+  },
+  {
+   "designation": "C/2014 R1",
+   "catalog_arc": 335,
+   "catalog_positions": 523
+  },
+  {
+   "designation": "C/2014 W3",
+   "catalog_arc": 442,
+   "catalog_positions": 47
+  },
+  {
+   "designation": "C/2013 V1",
+   "catalog_arc": 302,
+   "catalog_positions": 2087
+  },
+  {
+   "designation": "C/2015 GX",
+   "catalog_arc": 326,
+   "catalog_positions": 318
+  },
+  {
+   "designation": "C/2014 W9",
+   "catalog_arc": 226,
+   "catalog_positions": 120
+  },
+  {
+   "designation": "C/2015 VL62",
+   "catalog_arc": 987,
+   "catalog_positions": 2115
+  },
+  {
+   "designation": "C/2013 G6",
+   "catalog_arc": 298,
+   "catalog_positions": 230
+  },
+  {
+   "designation": "C/2012 CH17",
+   "catalog_arc": 494,
+   "catalog_positions": 627
+  },
+  {
+   "designation": "C/2016 T2",
+   "catalog_arc": 411,
+   "catalog_positions": 178
+  },
+  {
+   "designation": "C/2017 K5",
+   "catalog_arc": 1139,
+   "catalog_positions": 116
+  },
+  {
+   "designation": "C/2013 F2",
+   "catalog_arc": 481,
+   "catalog_positions": 168
+  },
+  {
+   "designation": "C/2010 A4",
+   "catalog_arc": 655,
+   "catalog_positions": 140
+  },
+  {
+   "designation": "C/2012 L3",
+   "catalog_arc": 332,
+   "catalog_positions": 255
+  },
+  {
+   "designation": "C/2017 K4",
+   "catalog_arc": 646,
+   "catalog_positions": 556
+  },
+  {
+   "designation": "C/2012 S1",
+   "catalog_arc": 784,
+   "catalog_positions": 6684
+  },
+  {
+   "designation": "C/2017 M3",
+   "catalog_arc": 356,
+   "catalog_positions": 65
+  },
+  {
+   "designation": "C/2010 L3",
+   "catalog_arc": 1028,
+   "catalog_positions": 123
+  },
+  {
+   "designation": "C/2017 F1",
+   "catalog_arc": 407,
+   "catalog_positions": 89
+  },
+  {
+   "designation": "C/2013 G8",
+   "catalog_arc": 858,
+   "catalog_positions": 147
+  },
+  {
+   "designation": "C/2015 M3",
+   "catalog_arc": 488,
+   "catalog_positions": 150
+  },
+  {
+   "designation": "C/2015 D2",
+   "catalog_arc": 382,
+   "catalog_positions": 68
+  },
+  {
+   "designation": "C/2014 M1",
+   "catalog_arc": 987,
+   "catalog_positions": 86
+  },
+  {
+   "designation": "C/2016 N6",
+   "catalog_arc": 1342,
+   "catalog_positions": 3071
+  },
+  {
+   "designation": "C/2010 R1",
+   "catalog_arc": 1303,
+   "catalog_positions": 1572
+  },
+  {
+   "designation": "C/2015 XY1",
+   "catalog_arc": 1782,
+   "catalog_positions": 741
+  },
+  {
+   "designation": "C/2013 P4",
+   "catalog_arc": 821,
+   "catalog_positions": 229
+  },
+  {
+   "designation": "C/2016 A8",
+   "catalog_arc": 416,
+   "catalog_positions": 1422
+  },
+  {
+   "designation": "C/2017 W2",
+   "catalog_arc": 384,
+   "catalog_positions": 169
+  },
+  {
+   "designation": "C/2013 N4",
+   "catalog_arc": 296,
+   "catalog_positions": 287
+  },
+  {
+   "designation": "C/2017 AB5",
+   "catalog_arc": 842,
+   "catalog_positions": 85
+  },
+  {
+   "designation": "C/2010 G3",
+   "catalog_arc": 1415,
+   "catalog_positions": 271
+  },
+  {
+   "designation": "C/2013 H2",
+   "catalog_arc": 780,
+   "catalog_positions": 221
+  },
+  {
+   "designation": "C/2013 G9",
+   "catalog_arc": 1093,
+   "catalog_positions": 496
+  },
+  {
+   "designation": "C/2014 L5",
+   "catalog_arc": 702,
+   "catalog_positions": 75
+  },
+  {
+   "designation": "C/2014 OE4",
+   "catalog_arc": 2084,
+   "catalog_positions": 1798
+  },
+  {
+   "designation": "C/2016 Q4",
+   "catalog_arc": 466,
+   "catalog_positions": 80
+  },
+  {
+   "designation": "C/2017 S3",
+   "catalog_arc": 351,
+   "catalog_positions": 986
+  },
+  {
+   "designation": "C/2011 F1",
+   "catalog_arc": 1239,
+   "catalog_positions": 4591
+  },
+  {
+   "designation": "C/2015 V3",
+   "catalog_arc": 418,
+   "catalog_positions": 99
+  },
+  {
+   "designation": "C/2017 E3",
+   "catalog_arc": 2380,
+   "catalog_positions": 632
+  },
+  {
+   "designation": "C/2016 B1",
+   "catalog_arc": 638,
+   "catalog_positions": 522
+  },
+  {
+   "designation": "C/2015 G2",
+   "catalog_arc": 314,
+   "catalog_positions": 562
+  },
+  {
+   "designation": "C/2012 V2",
+   "catalog_arc": 397,
+   "catalog_positions": 1054
+  },
+  {
+   "designation": "C/2013 E1",
+   "catalog_arc": 727,
+   "catalog_positions": 172
+  },
+  {
+   "designation": "C/2016 M1",
+   "catalog_arc": 2078,
+   "catalog_positions": 3553
+  },
+  {
+   "designation": "C/2011 O1",
+   "catalog_arc": 1012,
+   "catalog_positions": 281
+  },
+  {
+   "designation": "C/2017 F2",
+   "catalog_arc": 705,
+   "catalog_positions": 73
+  },
+  {
+   "designation": "C/2014 N3",
+   "catalog_arc": 917,
+   "catalog_positions": 1594
+  },
+  {
+   "designation": "C/2017 B3",
+   "catalog_arc": 2129,
+   "catalog_positions": 1591
+  },
+  {
+   "designation": "C/2013 R1",
+   "catalog_arc": 372,
+   "catalog_positions": 3894
+  },
+  {
+   "designation": "C/2013 P2",
+   "catalog_arc": 610,
+   "catalog_positions": 295
+  },
+  {
+   "designation": "C/2014 F2",
+   "catalog_arc": 904,
+   "catalog_positions": 300
+  },
+  {
+   "designation": "C/2014 OG392",
+   "catalog_arc": 5253,
+   "catalog_positions": 369
+  },
+  {
+   "designation": "C/2017 T1",
+   "catalog_arc": 262,
+   "catalog_positions": 1005
+  },
+  {
+   "designation": "C/2014 Q2",
+   "catalog_arc": 802,
+   "catalog_positions": 7892
+  },
+  {
+   "designation": "C/2014 HU195",
+   "catalog_arc": 1155,
+   "catalog_positions": 67
+  },
+  {
+   "designation": "C/2017 D3",
+   "catalog_arc": 788,
+   "catalog_positions": 523
+  },
+  {
+   "designation": "C/2014 E2",
+   "catalog_arc": 452,
+   "catalog_positions": 4812
+  },
+  {
+   "designation": "C/2015 V4",
+   "catalog_arc": 509,
+   "catalog_positions": 79
+  },
+  {
+   "designation": "C/2015 J1",
+   "catalog_arc": 390,
+   "catalog_positions": 54
+  },
+  {
+   "designation": "C/2017 S6",
+   "catalog_arc": 337,
+   "catalog_positions": 247
+  },
+  {
+   "designation": "C/2017 U4",
+   "catalog_arc": 1150,
+   "catalog_positions": 85
+  },
+  {
+   "designation": "C/2015 K1",
+   "catalog_arc": 258,
+   "catalog_positions": 584
+  },
+  {
+   "designation": "C/2013 B2",
+   "catalog_arc": 438,
+   "catalog_positions": 136
+  },
+  {
+   "designation": "C/2015 D4",
+   "catalog_arc": 234,
+   "catalog_positions": 51
+  },
+  {
+   "designation": "C/2011 L6",
+   "catalog_arc": 332,
+   "catalog_positions": 56
+  },
+  {
+   "designation": "C/2014 F3",
+   "catalog_arc": 3897,
+   "catalog_positions": 100
+  },
+  {
+   "designation": "C/2011 C1",
+   "catalog_arc": 308,
+   "catalog_positions": 613
+  },
+  {
+   "designation": "C/2014 S2",
+   "catalog_arc": 942,
+   "catalog_positions": 2941
+  },
+  {
+   "designation": "C/2016 A1",
+   "catalog_arc": 1506,
+   "catalog_positions": 2143
+  },
+  {
+   "designation": "C/2014 XB8",
+   "catalog_arc": 304,
+   "catalog_positions": 58
+  },
+  {
+   "designation": "C/2015 X4",
+   "catalog_arc": 823,
+   "catalog_positions": 607
+  },
+  {
+   "designation": "C/2017 M4",
+   "catalog_arc": 1628,
+   "catalog_positions": 3296
+  },
+  {
+   "designation": "C/2014 G1",
+   "catalog_arc": 482,
+   "catalog_positions": 89
+  },
+  {
+   "designation": "C/2010 KW7",
+   "catalog_arc": 293,
+   "catalog_positions": 146
+  },
+  {
+   "designation": "C/2017 C2",
+   "catalog_arc": 535,
+   "catalog_positions": 97
+  },
+  {
+   "designation": "C/2010 D3",
+   "catalog_arc": 1203,
+   "catalog_positions": 87
+  },
+  {
+   "designation": "C/2017 K2",
+   "catalog_arc": 4929,
+   "catalog_positions": 3125
+  },
+  {
+   "designation": "C/2014 G3",
+   "catalog_arc": 407,
+   "catalog_positions": 270
+  },
+  {
+   "designation": "C/2015 R3",
+   "catalog_arc": 1303,
+   "catalog_positions": 41
+  },
+  {
+   "designation": "C/2011 L2",
+   "catalog_arc": 240,
+   "catalog_positions": 57
+  },
+  {
+   "designation": "C/2012 V1",
+   "catalog_arc": 345,
+   "catalog_positions": 98
+  },
+  {
+   "designation": "C/2015 H2",
+   "catalog_arc": 1982,
+   "catalog_positions": 204
+  },
+  {
+   "designation": "C/2015 F4",
+   "catalog_arc": 590,
+   "catalog_positions": 2837
+  },
+  {
+   "designation": "C/2012 BJ98",
+   "catalog_arc": 390,
+   "catalog_positions": 155
+  },
+  {
+   "designation": "C/2013 V4",
+   "catalog_arc": 1748,
+   "catalog_positions": 2445
+  },
+  {
+   "designation": "C/2012 X2",
+   "catalog_arc": 834,
+   "catalog_positions": 186
+  },
+  {
+   "designation": "C/2016 X1",
+   "catalog_arc": 1213,
+   "catalog_positions": 289
+  },
+  {
+   "designation": "C/2016 S1",
+   "catalog_arc": 264,
+   "catalog_positions": 127
+  },
+  {
+   "designation": "C/2013 Y2",
+   "catalog_arc": 254,
+   "catalog_positions": 436
+  },
+  {
+   "designation": "C/2013 A1",
+   "catalog_arc": 1291,
+   "catalog_positions": 449
+  },
+  {
+   "designation": "C/2011 R1",
+   "catalog_arc": 1246,
+   "catalog_positions": 1454
+  },
+  {
+   "designation": "C/2017 S7",
+   "catalog_arc": 1056,
+   "catalog_positions": 157
+  },
+  {
+   "designation": "C/2017 P2",
+   "catalog_arc": 307,
+   "catalog_positions": 50
+  },
+  {
+   "designation": "C/2012 C1",
+   "catalog_arc": 903,
+   "catalog_positions": 219
+  },
+  {
+   "designation": "C/2017 D2",
+   "catalog_arc": 594,
+   "catalog_positions": 433
+  },
+  {
+   "designation": "C/2010 FB87",
+   "catalog_arc": 755,
+   "catalog_positions": 613
+  },
+  {
+   "designation": "C/2013 C2",
+   "catalog_arc": 4633,
+   "catalog_positions": 550
+  },
+  {
+   "designation": "C/2017 U2",
+   "catalog_arc": 416,
+   "catalog_positions": 59
+  },
+  {
+   "designation": "C/2015 B2",
+   "catalog_arc": 980,
+   "catalog_positions": 242
+  },
+  {
+   "designation": "C/2014 AA52",
+   "catalog_arc": 624,
+   "catalog_positions": 399
+  },
+  {
+   "designation": "C/2011 UF305",
+   "catalog_arc": 637,
+   "catalog_positions": 2274
+  },
+  {
+   "designation": "C/2010 B1",
+   "catalog_arc": 988,
+   "catalog_positions": 2090
+  },
+  {
+   "designation": "C/2010 DG56",
+   "catalog_arc": 210,
+   "catalog_positions": 65
+  },
+  {
+   "designation": "C/2013 UQ4",
+   "catalog_arc": 862,
+   "catalog_positions": 1853
+  },
+  {
+   "designation": "C/2010 D4",
+   "catalog_arc": 1169,
+   "catalog_positions": 113
+  },
+  {
+   "designation": "C/2014 W5",
+   "catalog_arc": 579,
+   "catalog_positions": 76
+  },
+  {
+   "designation": "C/2015 WZ",
+   "catalog_arc": 272,
+   "catalog_positions": 373
+  },
+  {
+   "designation": "C/2015 TQ209",
+   "catalog_arc": 646,
+   "catalog_positions": 406
+  },
+  {
+   "designation": "C/2014 Q6",
+   "catalog_arc": 375,
+   "catalog_positions": 40
+  },
+  {
+   "designation": "C/2014 A4",
+   "catalog_arc": 1344,
+   "catalog_positions": 2742
+  },
+  {
+   "designation": "C/2014 R3",
+   "catalog_arc": 2000,
+   "catalog_positions": 830
+  },
+  {
+   "designation": "C/2013 W2",
+   "catalog_arc": 890,
+   "catalog_positions": 179
+  },
+  {
+   "designation": "C/2011 L4",
+   "catalog_arc": 1194,
+   "catalog_positions": 5413
+  },
+  {
+   "designation": "C/2014 Q3",
+   "catalog_arc": 189,
+   "catalog_positions": 766
+  },
+  {
+   "designation": "C/2013 X1",
+   "catalog_arc": 1565,
+   "catalog_positions": 539
+  },
+  {
+   "designation": "C/2014 B1",
+   "catalog_arc": 3008,
+   "catalog_positions": 1276
+  },
+  {
+   "designation": "C/2015 V2",
+   "catalog_arc": 1750,
+   "catalog_positions": 5890
+  },
+  {
+   "designation": "C/2015 LC2",
+   "catalog_arc": 1167,
+   "catalog_positions": 437
+  },
+  {
+   "designation": "C/2010 X1",
+   "catalog_arc": 271,
+   "catalog_positions": 2235
+  },
+  {
+   "designation": "C/2012 K8",
+   "catalog_arc": 1470,
+   "catalog_positions": 962
+  },
+  {
+   "designation": "C/2017 O1",
+   "catalog_arc": 601,
+   "catalog_positions": 2877
+  },
+  {
+   "designation": "C/2013 J5",
+   "catalog_arc": 415,
+   "catalog_positions": 74
+  },
+  {
+   "designation": "C/2012 A2",
+   "catalog_arc": 1300,
+   "catalog_positions": 2643
+  },
+  {
+   "designation": "C/2015 V1",
+   "catalog_arc": 1317,
+   "catalog_positions": 2145
+  },
+  {
+   "designation": "C/2013 G3",
+   "catalog_arc": 1353,
+   "catalog_positions": 902
+  },
+  {
+   "designation": "C/2012 K6",
+   "catalog_arc": 1084,
+   "catalog_positions": 1091
+  },
+  {
+   "designation": "C/2012 Q1",
+   "catalog_arc": 2322,
+   "catalog_positions": 196
+  },
+  {
+   "designation": "C/2015 D3",
+   "catalog_arc": 2510,
+   "catalog_positions": 313
+  },
+  {
+   "designation": "C/2013 TW5",
+   "catalog_arc": 1222,
+   "catalog_positions": 421
+  },
+  {
+   "designation": "C/2014 W2",
+   "catalog_arc": 1053,
+   "catalog_positions": 3410
+  },
+  {
+   "designation": "C/2010 G2",
+   "catalog_arc": 1061,
+   "catalog_positions": 4103
+  },
+  {
+   "designation": "C/2016 N4",
+   "catalog_arc": 1658,
+   "catalog_positions": 2084
+  },
+  {
+   "designation": "C/2014 Q1",
+   "catalog_arc": 636,
+   "catalog_positions": 704
+  },
+  {
+   "designation": "C/2015 X5",
+   "catalog_arc": 1531,
+   "catalog_positions": 227
+  },
+  {
+   "designation": "C/2011 KP36",
+   "catalog_arc": 3226,
+   "catalog_positions": 3711
+  },
+  {
+   "designation": "C/2012 S4",
+   "catalog_arc": 460,
+   "catalog_positions": 924
+  },
+  {
+   "designation": "C/2012 U1",
+   "catalog_arc": 996,
+   "catalog_positions": 172
+  },
+  {
+   "designation": "C/2016 P4",
+   "catalog_arc": 296,
+   "catalog_positions": 45
+  },
+  {
+   "designation": "C/2012 L1",
+   "catalog_arc": 316,
+   "catalog_positions": 1489
+  },
+  {
+   "designation": "C/2017 K1",
+   "catalog_arc": 1364,
+   "catalog_positions": 138
+  },
+  {
+   "designation": "C/2011 Q4",
+   "catalog_arc": 204,
+   "catalog_positions": 168
+  }
+ ]
+}

@@ -4,8 +4,8 @@
     "bytes": 121
   },
   "README.md": {
-    "sha256": "9ec95e3047693fc246c8939a283a999112ba1fe47deb9ecd1ccce96da92ef69a",
-    "bytes": 37221
+    "sha256": "0b2feb8a4047be43a0872c446d30ea960cdcd3aecd8e14784bcfe33c6ded2a7b",
+    "bytes": 37693
   },
   "docs/atlas_l5_observed_escape.md": {
     "sha256": "dfc8829daf286e50061c6f607cdb9b0c2cc011d45022cc8b2f931fd85bc156eb",
@@ -23,13 +23,17 @@
     "sha256": "7ca17710e83a4d648d3f314a6b64ded5b8eb8248182ab19a1e7fe5f386e1fd2d",
     "bytes": 17770
   },
+  "docs/comet_noise_twins.md": {
+    "sha256": "ff0417a46595fee6ac8b65274799721d8957d4afe0065df95ee38e2e248f8016",
+    "bytes": 9429
+  },
   "docs/comet_weighting_cohort.md": {
     "sha256": "c29756a535b0494af250bf7dc97fe4550da7181930d4d29c4c1f649dac3d6608",
     "bytes": 12843
   },
   "docs/comet_weighting_replication_prereg.md": {
-    "sha256": "9e1175ff3eb8a984047051a07718649ac1aa6979aff7616ebc78f9e34ae3c91c",
-    "bytes": 8675
+    "sha256": "ad0739f4f500d02d4d09cc9a5ba695837d2037f8ffa0fd4a28565822f4e5eaa7",
+    "bytes": 10484
   },
   "docs/comparison_followup.md": {
     "sha256": "138aac1c791f067d7731856a458c57ace23e6b51a6a8e176e51a9d9dca5f21e4",
@@ -160,8 +164,8 @@
     "bytes": 12831
   },
   "docs/research_log.md": {
-    "sha256": "9a85bd7172d5342da038e4e4a9bf92c6f6606c2a3889a17a225269161e6f520c",
-    "bytes": 139436
+    "sha256": "eb7b2e8d11303368e7078eafcb4367edf9c13bc0e4e2d28e54b8f3fec128f068",
+    "bytes": 141748
   },
   "docs/review_summary_zh.md": {
     "sha256": "f14b9704c7537ede393db85efd69fc5c339f0e5f4b412f41c7fe292b63ec7750",
@@ -262,6 +266,14 @@
   "figures/cold_shell_enclosure.svg": {
     "sha256": "ace9921f4a8760b7bb6b199fa4f0aa5ed8e3628feaaf2354352413c1c085ef2f",
     "bytes": 216493
+  },
+  "figures/comet_noise_twins.png": {
+    "sha256": "76e1c9bd9082ef53c8f65b4823fdeb0708f90d5b9f2e96eb5173ef7fc1cd4ac9",
+    "bytes": 70358
+  },
+  "figures/comet_noise_twins_permute.png": {
+    "sha256": "627a52940b36d2c4adc5c3125fedd6c6b28625eed24c462b1b0b53abd1dffaec",
+    "bytes": 73602
   },
   "figures/comet_same_records.png": {
     "sha256": "65bf64937a4db029a65b4a46bab2d0fe0c18761333495a88d6b44aa5756c5df1",
@@ -1779,9 +1791,37 @@
     "sha256": "00bee120c28f447d2f9659518794f30c81afde72099340620629d87f4f02660b",
     "bytes": 401346
   },
+  "results/comet_weighting_extension/protocol.json": {
+    "sha256": "b03303010f956dfcf76c7b32baae99f4260555d02a06607be53575f0fe72b090",
+    "bytes": 26446
+  },
   "results/comet_weighting_replication/protocol.json": {
     "sha256": "16f3bc34a81dc203b89cdd76154cf9e51f2bdf5cf81ad8b0be14b26a2acff4de",
     "bytes": 18601
+  },
+  "results/comet_weighting_twins/gaussian/by_comet.json": {
+    "sha256": "30d6a6b25b3827f2f75a1c78032e4309e8241a46ea3757077cd463ac4d2123c3",
+    "bytes": 195127
+  },
+  "results/comet_weighting_twins/gaussian/summary.json": {
+    "sha256": "3e98996f515ae699b7933757ce8704394f4abd0f4c74f7fb466b4ae3fd0c4cf8",
+    "bytes": 22977
+  },
+  "results/comet_weighting_twins/gaussian_x1.6/by_comet.json": {
+    "sha256": "40ee265b916282cf33ec9ae38288281b78fbe0d9b2878205902fb14cee79fb52",
+    "bytes": 194667
+  },
+  "results/comet_weighting_twins/gaussian_x1.6/summary.json": {
+    "sha256": "b010824caaa55e8557e040325afa340c26fcb6a922a63308292f3326f4e46d92",
+    "bytes": 24281
+  },
+  "results/comet_weighting_twins/permute/by_comet.json": {
+    "sha256": "a4d622b25923bb3b127ad5d2adf8c41f7922a2c75fbb6d8b671f1784a88282aa",
+    "bytes": 194339
+  },
+  "results/comet_weighting_twins/permute/summary.json": {
+    "sha256": "d70a0ea7b24592a710502d2201fa699fb8881e0aea24621c8d25bef3442955ec",
+    "bytes": 24350
   },
   "results/companion/ball_validation.jsonl": {
     "sha256": "79736716798f20c8e10aab1f8aa1afba38e6ce5f5e127bf6b96a19cbe217495e",
@@ -4616,8 +4656,8 @@
     "bytes": 6623
   },
   "scripts/atlas_l5_orbit.py": {
-    "sha256": "55ae95ff28e8d5aab2cf42be96b05f833b78ebd29b4ad5cca732e82bfaf02e99",
-    "bytes": 9681
+    "sha256": "65b9945e4933e129412384da74fb5a1f754a6ba0db8eda9093f6cafee6bf536e",
+    "bytes": 10085
   },
   "scripts/atlas_l5_pointing.py": {
     "sha256": "ff5df73f1397279d7f2077609307bf95204e4a8fcd921ec2f095a85744cf4048",
@@ -4904,8 +4944,8 @@
     "bytes": 3947
   },
   "scripts/comet_cohort_data.py": {
-    "sha256": "b5eee060287e7dc0e9601ab321909ccf493c4332476d7be893518ed42fd6b9a0",
-    "bytes": 8757
+    "sha256": "fc3856947a3dcf9cb1bc47cada3a7ff08f3351053b1ce0bbc6a0e647bf238c66",
+    "bytes": 8906
   },
   "scripts/comet_cohort_fit.py": {
     "sha256": "785004b25647cb4b7fa0233488795728f9f743f7bae92bc02af9044c28aa8cad",
@@ -4927,9 +4967,25 @@
     "sha256": "794c3988c3693114de127aff4ceb3c96725f2ccb4f0f70df91ea682c29586621",
     "bytes": 7676
   },
+  "scripts/comet_registered_sample.py": {
+    "sha256": "5cd990c235112c44ba7e47cfbaee64f117561645fa4fb0e1e92850d98c540306",
+    "bytes": 2545
+  },
+  "scripts/comet_replication_summary.py": {
+    "sha256": "6362e850cf1c17838b686bdbeef9e4396adca55405e0efe794d4b8dc929a8d86",
+    "bytes": 4464
+  },
   "scripts/comet_same_rows.py": {
     "sha256": "42f04f9c1c70fd2843d359ac9b0b982029a465e93b2b269fd2b0d41b22e37368",
     "bytes": 5016
+  },
+  "scripts/comet_twin.py": {
+    "sha256": "f96ad9556167331ded8df048f79a8ccbbb982f4cac9c133500383981b4f90452",
+    "bytes": 11492
+  },
+  "scripts/comet_twin_summary.py": {
+    "sha256": "d5beab7dd0ff457e1202a0ef6cb65e8c91d572ced33f250a09560f0494b77156",
+    "bytes": 7001
   },
   "scripts/compare_pal5_external.py": {
     "sha256": "b058bf5e723b53e20659b6ba902d839755a3a025fe06f6c28493b401757b7d6c",
@@ -5012,8 +5068,8 @@
     "bytes": 3220
   },
   "scripts/fit_atlas_l5.py": {
-    "sha256": "64ee559abaab8070f9f149a26aad8437daf486c1f74fafdef9c25120038ecd41",
-    "bytes": 8916
+    "sha256": "ca3971225ddcaec7ddc2fbf61ed815a7bc7442e41c0236a59ebdcc06b48af714",
+    "bytes": 9216
   },
   "scripts/fit_expansion_geometry.py": {
     "sha256": "56c17d065e4bad46a8d81f208b9192f05bb881839ab5cac2d11261ac712517d9",
@@ -5082,6 +5138,10 @@
   "scripts/plot_comet_cohort.py": {
     "sha256": "c41eaa3b1e6aa287c64116ab50129ba3d3275e903fb5bde03253e43b03b8ff1d",
     "bytes": 5222
+  },
+  "scripts/plot_comet_twins.py": {
+    "sha256": "4f7c8b6c9a2451fe584a2cde7df1c0ea5d68ab30b58fdf46c94ae614118283d9",
+    "bytes": 3063
   },
   "scripts/plot_cosmological_history_pair.py": {
     "sha256": "f780309371b7fc48868f7892ac32b65ebd695557f90c58e5362edd3d998b5849",
@@ -5363,6 +5423,10 @@
     "sha256": "71b8bdd2211314e7dce913a478c491bc99cf518580b3a17fb9cc77dba6ea41b0",
     "bytes": 3189
   },
+  "scripts/slurm/comet_twin.sbatch": {
+    "sha256": "1d63d54735c7e5a575a59fcd076db8d250b878446cbd7f425fd25cc826c610ea",
+    "bytes": 762
+  },
   "scripts/stress_dwarf_clocks.py": {
     "sha256": "0e77ba3403bd48a2ddf3ea5595aae46c91af362e6616493ede5a235048996a83",
     "bytes": 3956
@@ -5578,6 +5642,10 @@
   "tests/test_comet_cohort.py": {
     "sha256": "29c8f1676ac54139267e2313addc4906bea50a471e0e3947f60c1bc7a9519c30",
     "bytes": 7886
+  },
+  "tests/test_comet_twin.py": {
+    "sha256": "debc566b673cffb5d25dbb93fb7c9b698d0b4b03b2ab35c678c7b7416bc0512a",
+    "bytes": 3368
   },
   "tests/test_cosmological_history_pair.py": {
     "sha256": "5dfa1191771f38004c09f01c655260de22eba6b5dbfd9fec469fed296a396eca",

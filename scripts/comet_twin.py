@@ -126,22 +126,34 @@ def classify(e0, ew):
     return np.where(gain, 1, np.where(harm, -1, 0))
 
 
-def twin_arc(planets, obs, late, ix, lines, anchor, des, label, real, draws):
-    times = obs.t[ix]
+def twin_arc(planets, obs, late, ix, lines, anchor, des, label, real, draws, model="gaussian", scale=1.):
     epoch = real["epoch_jd_tdb"]-EPOCH
     arc = Arc(planets, obs, ix, epoch)
     e0_real, ew_real = np.array(real["states"]["ordinary"]), np.array(real["states"]["downweight"])
     truth, pres, order, _ = select(arc, e0_real, lines)
-    sw, sb = scales(arc, pres)
+    sw, sb = (scale*v for v in scales(arc, pres))
     latearc = Arc(planets, late, np.arange(len(late.t)), epoch)
-    seed = int(hashlib.sha256(("twin|"+des+"|"+label).encode()).hexdigest()[:16], 16)
+    # The default model keeps the seed of the first run; every variant has its own stream.
+    variant = "" if (model, scale) == ("gaussian", 1.) else f"|{model}|{scale:g}"
+    seed = int(hashlib.sha256(("twin|"+des+"|"+label+variant).encode()).hexdigest()[:16], 16)
     rng = np.random.Generator(np.random.PCG64(seed))
+    night = arc.means(pres)
+    within = pres-night[arc.inv]
+
+    def errors(target, early):
+        if model == "gaussian":
+            return draw_noise(rng, target.inv, len(target.labels), sw, sb)
+        # The comet's own early residuals, reassigned at random: the same sizes, no timing.
+        if early:
+            return scale*(night[rng.permutation(len(night))][target.inv]+within[rng.permutation(len(within))])
+        return scale*(night[rng.integers(len(night), size=len(target.labels))][target.inv]
+                      + within[rng.integers(len(within), size=len(target.inv))])
     early_model = model_directions(obs, ix, arc.ordinary_data(truth, False)[0])
     states, top, failures = [], [], 0
     late_noise = []
     for _ in range(draws):
-        noise = draw_noise(rng, arc.inv, len(arc.labels), sw, sb)
-        late_noise.append(draw_noise(rng, latearc.inv, len(latearc.labels), sw, sb))
+        noise = errors(arc, True)
+        late_noise.append(errors(latearc, False))
         twin = synthetic(obs, ix, early_model, -noise)
         tarc = Arc(planets, twin, ix, epoch)
         try:
@@ -174,9 +186,9 @@ def twin_arc(planets, obs, late, ix, lines, anchor, des, label, real, draws):
                      "top_median_residual": top}}
 
 
-def init(source, out, draws):
-    global PLANETS, EARLY, LATE, STATIONS, ROSTER, SOURCE, OUT, DRAWS
-    SOURCE, OUT, DRAWS = Path(source), Path(out), draws
+def init(source, out, draws, model="gaussian", scale=1.):
+    global PLANETS, EARLY, LATE, STATIONS, ROSTER, SOURCE, OUT, DRAWS, MODEL, SCALE
+    SOURCE, OUT, DRAWS, MODEL, SCALE = Path(source), Path(out), draws, model, scale
     PLANETS = Planets(last="2026-12-01")
     EARLY, LATE = load(SOURCE/"training.json.gz"), load(SOURCE/"holdout.json.gz")
     STATIONS, ROSTER = load(SOURCE/"stations.json"), load(SOURCE/"roster.json")["candidates"]
@@ -196,13 +208,13 @@ def twin_one(des):
     anchor = date.fromisoformat(ROSTER[des]["anchor"])
     days = np.array([(date.fromisoformat(s)-anchor).days for s in obs.nights])
     frozen = {"primary": fit["primary"], "short": fit.get("short"), "inner": fit["gate"].get("inner_fit")}
-    result = {"designation": des, "draws_requested": DRAWS}
+    result = {"designation": des, "draws_requested": DRAWS, "model": MODEL, "sigma_scale": SCALE}
     for label, last in ARCS.items():
         if frozen[label] is None:
             continue
         try:
             result[label] = twin_arc(PLANETS, obs, late, np.flatnonzero(days <= last), lines, anchor, des, label,
-                                     frozen[label], DRAWS)
+                                     frozen[label], DRAWS, MODEL, SCALE)
         except Exception:
             result[label+"_failure"] = traceback.format_exc()
     save(path, result)
@@ -212,9 +224,13 @@ def twin_one(des):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", default=str(ROOT/"results/comet_weighting"))
-    parser.add_argument("--out", default=str(ROOT/"results/comet_weighting_twins/draws"))
+    parser.add_argument("--out", default=str(ROOT/"tmp/comet_twins/gaussian"),
+                        help="directory for the raw draws, which are regenerated from the seeds and not archived")
     parser.add_argument("--draws", type=int, default=200)
     parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--model", choices=("gaussian", "permute"), default="gaussian",
+                        help="gaussian: robust error sizes; permute: the comet's own early residuals in random order")
+    parser.add_argument("--scale", type=float, default=1., help="multiply every drawn error by this factor")
     parser.add_argument("--shard", default="0/1", help="i/n: process every n-th object starting at i")
     parser.add_argument("objects", nargs="*")
     args = parser.parse_args()
@@ -223,7 +239,7 @@ def main():
     i, n = map(int, args.shard.split("/"))
     names = names[i::n]
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=get_context("spawn"), initializer=init,
-                             initargs=(args.source, args.out, args.draws)) as pool:
+                             initargs=(args.source, args.out, args.draws, args.model, args.scale)) as pool:
         jobs = [pool.submit(twin_one, d) for d in names]
         for j, f in enumerate(as_completed(jobs), 1):
             print(j, len(names), *f.result(), flush=True)

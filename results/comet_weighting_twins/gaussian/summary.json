@@ -1,0 +1,977 @@
+{
+  "comets": 96,
+  "model": "gaussian",
+  "sigma_scale": 1.0,
+  "failures": {},
+  "primary": {
+    "arc_days": 82,
+    "n": 96,
+    "draws": 1000,
+    "real": {
+      "gain": 40,
+      "harm": 9,
+      "smaller": 47
+    },
+    "real_minus_twin_mean": {
+      "gain": 27.285,
+      "harm": -5.9830000000000005
+    },
+    "twin_cohorts": {
+      "gain_mean": 12.715,
+      "gain_q025_q50_q975": [
+        6.975000000000001,
+        13.0,
+        19.0
+      ],
+      "harm_mean": 14.983,
+      "harm_q025_q50_q975": [
+        8.975000000000001,
+        15.0,
+        22.0
+      ],
+      "gain_minus_harm_q025_q50_q975": [
+        -12.0,
+        -2.0,
+        8.0
+      ],
+      "gain_min_max": [
+        4,
+        26
+      ],
+      "harm_min_max": [
+        4,
+        27
+      ],
+      "p_gain_at_least_real": 0.000999000999000999,
+      "p_harm_at_least_real": 0.975024975024975,
+      "p_harm_at_most_real": 0.04295704295704296,
+      "p_gain_minus_harm_at_least_real": 0.000999000999000999
+    },
+    "median_error_arcsec": {
+      "real_ordinary": 14.283612212999593,
+      "real_downweight": 12.623623282014005,
+      "twin_ordinary_q025_q50_q975": [
+        6.795683423924552,
+        8.55890351250472,
+        10.783956772322206
+      ],
+      "twin_downweight_q025_q50_q975": [
+        6.913515670610987,
+        8.772838166726995,
+        10.931745001321865
+      ]
+    },
+    "comets_with_error_above_twin_q975": {
+      "ordinary": 26,
+      "downweight": 18
+    },
+    "median_displacement_arcsec": {
+      "real": 4.223385919726082,
+      "twin_q025_q50_q975": [
+        1.2608446233245765,
+        1.5946937228355524,
+        2.012715289865325
+      ]
+    },
+    "real_outcome_by_twin_p_value": {
+      "displacement_one_year": {
+        "p<=0.05": {
+          "n": 40,
+          "gain": 28,
+          "harm": 6,
+          "smaller": 6,
+          "gain_fraction_wilson95": [
+            0.5456998118185507,
+            0.8192515477025347
+          ],
+          "harm_fraction_wilson95": [
+            0.07061187717320358,
+            0.2907232436648971
+          ]
+        },
+        "p<=0.50": {
+          "n": 39,
+          "gain": 12,
+          "harm": 3,
+          "smaller": 24,
+          "gain_fraction_wilson95": [
+            0.18565932306911137,
+            0.4642125437414931
+          ],
+          "harm_fraction_wilson95": [
+            0.02650739530377974,
+            0.20321071167954996
+          ]
+        },
+        "p>0.50": {
+          "n": 17,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 17,
+          "gain_fraction_wilson95": [
+            0.0,
+            0.1843181350088518
+          ],
+          "harm_fraction_wilson95": [
+            0.0,
+            0.1843181350088518
+          ]
+        }
+      },
+      "displacement": {
+        "p<=0.05": {
+          "n": 44,
+          "gain": 29,
+          "harm": 5,
+          "smaller": 10,
+          "gain_fraction_wilson95": [
+            0.5113914121793823,
+            0.7812418048065555
+          ],
+          "harm_fraction_wilson95": [
+            0.04952780601092492,
+            0.23979152416608285
+          ]
+        },
+        "p<=0.50": {
+          "n": 35,
+          "gain": 10,
+          "harm": 4,
+          "smaller": 21,
+          "gain_fraction_wilson95": [
+            0.16326536236434688,
+            0.45054934863182616
+          ],
+          "harm_fraction_wilson95": [
+            0.04535179333097357,
+            0.2595146864621381
+          ]
+        },
+        "p>0.50": {
+          "n": 17,
+          "gain": 1,
+          "harm": 0,
+          "smaller": 16,
+          "gain_fraction_wilson95": [
+            0.010460400984997592,
+            0.26982030637575405
+          ],
+          "harm_fraction_wilson95": [
+            0.0,
+            0.1843181350088518
+          ]
+        }
+      },
+      "top_median_residual": {
+        "p<=0.05": {
+          "n": 96,
+          "gain": 40,
+          "harm": 9,
+          "smaller": 47,
+          "gain_fraction_wilson95": [
+            0.32311561071330697,
+            0.5166303205963058
+          ],
+          "harm_fraction_wilson95": [
+            0.050108108212146014,
+            0.1686533069222155
+          ]
+        },
+        "p<=0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        },
+        "p>0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        }
+      }
+    }
+  },
+  "primary_matched_short": {
+    "arc_days": 82,
+    "n": 88,
+    "draws": 1000,
+    "real": {
+      "gain": 37,
+      "harm": 9,
+      "smaller": 42
+    },
+    "real_minus_twin_mean": {
+      "gain": 25.387,
+      "harm": -4.598000000000001
+    },
+    "twin_cohorts": {
+      "gain_mean": 11.613,
+      "gain_q025_q50_q975": [
+        6.0,
+        12.0,
+        17.024999999999977
+      ],
+      "harm_mean": 13.598,
+      "harm_q025_q50_q975": [
+        8.0,
+        13.0,
+        20.024999999999977
+      ],
+      "gain_minus_harm_q025_q50_q975": [
+        -12.0,
+        -2.0,
+        8.0
+      ],
+      "gain_min_max": [
+        3,
+        25
+      ],
+      "harm_min_max": [
+        3,
+        25
+      ],
+      "p_gain_at_least_real": 0.000999000999000999,
+      "p_harm_at_least_real": 0.9470529470529471,
+      "p_harm_at_most_real": 0.08891108891108891,
+      "p_gain_minus_harm_at_least_real": 0.000999000999000999
+    },
+    "median_error_arcsec": {
+      "real_ordinary": 14.210223764906207,
+      "real_downweight": 12.10146707493097,
+      "twin_ordinary_q025_q50_q975": [
+        6.560837752344404,
+        8.387558385503528,
+        10.68678783375956
+      ],
+      "twin_downweight_q025_q50_q975": [
+        6.764394905101721,
+        8.526549615853163,
+        10.751392952124382
+      ]
+    },
+    "comets_with_error_above_twin_q975": {
+      "ordinary": 25,
+      "downweight": 17
+    },
+    "median_displacement_arcsec": {
+      "real": 4.305839533407619,
+      "twin_q025_q50_q975": [
+        1.2191878660942306,
+        1.5478531908622837,
+        1.9927428471106319
+      ]
+    },
+    "real_outcome_by_twin_p_value": {
+      "displacement_one_year": {
+        "p<=0.05": {
+          "n": 39,
+          "gain": 27,
+          "harm": 6,
+          "smaller": 6,
+          "gain_fraction_wilson95": [
+            0.5357874562585069,
+            0.8143406769308886
+          ],
+          "harm_fraction_wilson95": [
+            0.07247472376982099,
+            0.29729463648926696
+          ]
+        },
+        "p<=0.50": {
+          "n": 33,
+          "gain": 10,
+          "harm": 3,
+          "smaller": 20,
+          "gain_fraction_wilson95": [
+            0.17375531424053606,
+            0.47338135145800575
+          ],
+          "harm_fraction_wilson95": [
+            0.03140394152458165,
+            0.2357260564646973
+          ]
+        },
+        "p>0.50": {
+          "n": 16,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 16,
+          "gain_fraction_wilson95": [
+            0.0,
+            0.1936076805344365
+          ],
+          "harm_fraction_wilson95": [
+            0.0,
+            0.1936076805344365
+          ]
+        }
+      },
+      "displacement": {
+        "p<=0.05": {
+          "n": 42,
+          "gain": 28,
+          "harm": 5,
+          "smaller": 9,
+          "gain_fraction_wilson95": [
+            0.5155250737683379,
+            0.7898753292764273
+          ],
+          "harm_fraction_wilson95": [
+            0.05193803327758237,
+            0.25000390262009675
+          ]
+        },
+        "p<=0.50": {
+          "n": 31,
+          "gain": 9,
+          "harm": 4,
+          "smaller": 18,
+          "gain_fraction_wilson95": [
+            0.1609580015630062,
+            0.46592329330749926
+          ],
+          "harm_fraction_wilson95": [
+            0.051342843746291486,
+            0.28852406256306423
+          ]
+        },
+        "p>0.50": {
+          "n": 15,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 15,
+          "gain_fraction_wilson95": [
+            0.0,
+            0.20388330103584862
+          ],
+          "harm_fraction_wilson95": [
+            0.0,
+            0.20388330103584862
+          ]
+        }
+      },
+      "top_median_residual": {
+        "p<=0.05": {
+          "n": 88,
+          "gain": 37,
+          "harm": 9,
+          "smaller": 42,
+          "gain_fraction_wilson95": [
+            0.3227709232506629,
+            0.5247924737187518
+          ],
+          "harm_fraction_wilson95": [
+            0.05474450061182731,
+            0.18307248423524602
+          ]
+        },
+        "p<=0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        },
+        "p>0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        }
+      }
+    }
+  },
+  "inner": {
+    "arc_days": 55,
+    "n": 72,
+    "draws": 1000,
+    "real": {
+      "gain": 25,
+      "harm": 14,
+      "smaller": 33
+    },
+    "real_minus_twin_mean": {
+      "gain": 12.695,
+      "harm": -0.2829999999999995
+    },
+    "twin_cohorts": {
+      "gain_mean": 12.305,
+      "gain_q025_q50_q975": [
+        7.0,
+        12.0,
+        18.024999999999977
+      ],
+      "harm_mean": 14.283,
+      "harm_q025_q50_q975": [
+        8.0,
+        14.0,
+        21.0
+      ],
+      "gain_minus_harm_q025_q50_q975": [
+        -12.0,
+        -2.0,
+        8.0
+      ],
+      "gain_min_max": [
+        4,
+        25
+      ],
+      "harm_min_max": [
+        5,
+        26
+      ],
+      "p_gain_at_least_real": 0.001998001998001998,
+      "p_harm_at_least_real": 0.5874125874125874,
+      "p_harm_at_most_real": 0.5284715284715285,
+      "p_gain_minus_harm_at_least_real": 0.006993006993006993
+    },
+    "median_error_arcsec": {
+      "real_ordinary": 48.859261298218286,
+      "real_downweight": 34.50163192308875,
+      "twin_ordinary_q025_q50_q975": [
+        16.637500397314348,
+        21.67549141560342,
+        28.87374184584496
+      ],
+      "twin_downweight_q025_q50_q975": [
+        16.588900916328022,
+        22.00540704987779,
+        29.235839159090492
+      ]
+    },
+    "comets_with_error_above_twin_q975": {
+      "ordinary": 17,
+      "downweight": 16
+    },
+    "median_displacement_arcsec": {
+      "real": 13.554505828184215,
+      "twin_q025_q50_q975": [
+        3.0973293856479738,
+        4.165174484993523,
+        5.581359427972804
+      ]
+    },
+    "real_outcome_by_twin_p_value": {
+      "displacement_one_year": {
+        "p<=0.05": {
+          "n": 34,
+          "gain": 18,
+          "harm": 6,
+          "smaller": 10,
+          "gain_fraction_wilson95": [
+            0.3673671298006892,
+            0.6854849552491152
+          ],
+          "harm_fraction_wilson95": [
+            0.0834896904537232,
+            0.33513737399842747
+          ]
+        },
+        "p<=0.50": {
+          "n": 28,
+          "gain": 6,
+          "harm": 5,
+          "smaller": 17,
+          "gain_fraction_wilson95": [
+            0.1021246033289788,
+            0.3953858565372187
+          ],
+          "harm_fraction_wilson95": [
+            0.07878501945604277,
+            0.35591424789342946
+          ]
+        },
+        "p>0.50": {
+          "n": 10,
+          "gain": 1,
+          "harm": 3,
+          "smaller": 6,
+          "gain_fraction_wilson95": [
+            0.017876213095072896,
+            0.4041500267952385
+          ],
+          "harm_fraction_wilson95": [
+            0.10779126740630099,
+            0.6032218525388546
+          ]
+        }
+      },
+      "displacement": {
+        "p<=0.05": {
+          "n": 34,
+          "gain": 19,
+          "harm": 6,
+          "smaller": 9,
+          "gain_fraction_wilson95": [
+            0.3945389925620307,
+            0.7111651775375785
+          ],
+          "harm_fraction_wilson95": [
+            0.0834896904537232,
+            0.33513737399842747
+          ]
+        },
+        "p<=0.50": {
+          "n": 32,
+          "gain": 6,
+          "harm": 7,
+          "smaller": 19,
+          "gain_fraction_wilson95": [
+            0.08889544689565954,
+            0.3530915520137596
+          ],
+          "harm_fraction_wilson95": [
+            0.11023836252604186,
+            0.3875499364924353
+          ]
+        },
+        "p>0.50": {
+          "n": 6,
+          "gain": 0,
+          "harm": 1,
+          "smaller": 5,
+          "gain_fraction_wilson95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "harm_fraction_wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        }
+      },
+      "top_median_residual": {
+        "p<=0.05": {
+          "n": 72,
+          "gain": 25,
+          "harm": 14,
+          "smaller": 33,
+          "gain_fraction_wilson95": [
+            0.24753423008275116,
+            0.46238696154394426
+          ],
+          "harm_fraction_wilson95": [
+            0.1195147937945056,
+            0.3003275894588853
+          ]
+        },
+        "p<=0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        },
+        "p>0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        }
+      }
+    }
+  },
+  "inner_matched_short": {
+    "arc_days": 55,
+    "n": 69,
+    "draws": 1000,
+    "real": {
+      "gain": 24,
+      "harm": 14,
+      "smaller": 31
+    },
+    "real_minus_twin_mean": {
+      "gain": 12.305,
+      "harm": 0.41000000000000014
+    },
+    "twin_cohorts": {
+      "gain_mean": 11.695,
+      "gain_q025_q50_q975": [
+        6.0,
+        12.0,
+        18.0
+      ],
+      "harm_mean": 13.59,
+      "harm_q025_q50_q975": [
+        8.0,
+        13.0,
+        20.0
+      ],
+      "gain_minus_harm_q025_q50_q975": [
+        -12.0,
+        -2.0,
+        8.0
+      ],
+      "gain_min_max": [
+        4,
+        24
+      ],
+      "harm_min_max": [
+        5,
+        26
+      ],
+      "p_gain_at_least_real": 0.002997002997002997,
+      "p_harm_at_least_real": 0.4985014985014985,
+      "p_harm_at_most_real": 0.6143856143856143,
+      "p_gain_minus_harm_at_least_real": 0.008991008991008992
+    },
+    "median_error_arcsec": {
+      "real_ordinary": 44.12804106695766,
+      "real_downweight": 30.610488166269704,
+      "twin_ordinary_q025_q50_q975": [
+        15.764230315774334,
+        20.586031279174243,
+        27.436090498551415
+      ],
+      "twin_downweight_q025_q50_q975": [
+        15.925663470150354,
+        21.106732045986114,
+        27.82337730091272
+      ]
+    },
+    "comets_with_error_above_twin_q975": {
+      "ordinary": 15,
+      "downweight": 15
+    },
+    "median_displacement_arcsec": {
+      "real": 13.551453760899618,
+      "twin_q025_q50_q975": [
+        2.966854834203734,
+        3.979577401580283,
+        5.29091226388143
+      ]
+    },
+    "real_outcome_by_twin_p_value": {
+      "displacement_one_year": {
+        "p<=0.05": {
+          "n": 33,
+          "gain": 17,
+          "harm": 6,
+          "smaller": 10,
+          "gain_fraction_wilson95": [
+            0.3521837544891414,
+            0.674959578918663
+          ],
+          "harm_fraction_wilson95": [
+            0.08610768208940667,
+            0.3438823163466992
+          ]
+        },
+        "p<=0.50": {
+          "n": 26,
+          "gain": 6,
+          "harm": 5,
+          "smaller": 15,
+          "gain_fraction_wilson95": [
+            0.11033849405783291,
+            0.42051554078943687
+          ],
+          "harm_fraction_wilson95": [
+            0.0850706114894241,
+            0.3787625711931699
+          ]
+        },
+        "p>0.50": {
+          "n": 10,
+          "gain": 1,
+          "harm": 3,
+          "smaller": 6,
+          "gain_fraction_wilson95": [
+            0.017876213095072896,
+            0.4041500267952385
+          ],
+          "harm_fraction_wilson95": [
+            0.10779126740630099,
+            0.6032218525388546
+          ]
+        }
+      },
+      "displacement": {
+        "p<=0.05": {
+          "n": 33,
+          "gain": 18,
+          "harm": 6,
+          "smaller": 9,
+          "gain_fraction_wilson95": [
+            0.37985938536217456,
+            0.7015706148612388
+          ],
+          "harm_fraction_wilson95": [
+            0.08610768208940667,
+            0.3438823163466992
+          ]
+        },
+        "p<=0.50": {
+          "n": 30,
+          "gain": 6,
+          "harm": 7,
+          "smaller": 17,
+          "gain_fraction_wilson95": [
+            0.0950510717728987,
+            0.3730569641314825
+          ],
+          "harm_fraction_wilson95": [
+            0.11792388144489496,
+            0.40928326158122164
+          ]
+        },
+        "p>0.50": {
+          "n": 6,
+          "gain": 0,
+          "harm": 1,
+          "smaller": 5,
+          "gain_fraction_wilson95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "harm_fraction_wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        }
+      },
+      "top_median_residual": {
+        "p<=0.05": {
+          "n": 69,
+          "gain": 24,
+          "harm": 14,
+          "smaller": 31,
+          "gain_fraction_wilson95": [
+            0.24618141928624354,
+            0.4655212245104244
+          ],
+          "harm_fraction_wilson95": [
+            0.12489333067903491,
+            0.31224040244779294
+          ]
+        },
+        "p<=0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        },
+        "p>0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        }
+      }
+    }
+  },
+  "short": {
+    "arc_days": 34,
+    "n": 88,
+    "draws": 1000,
+    "real": {
+      "gain": 32,
+      "harm": 22,
+      "smaller": 34
+    },
+    "real_minus_twin_mean": {
+      "gain": 16.069000000000003,
+      "harm": 3.215
+    },
+    "twin_cohorts": {
+      "gain_mean": 15.931,
+      "gain_q025_q50_q975": [
+        9.0,
+        16.0,
+        23.024999999999977
+      ],
+      "harm_mean": 18.785,
+      "harm_q025_q50_q975": [
+        12.0,
+        19.0,
+        26.0
+      ],
+      "gain_minus_harm_q025_q50_q975": [
+        -15.0,
+        -3.0,
+        8.024999999999977
+      ],
+      "gain_min_max": [
+        6,
+        30
+      ],
+      "harm_min_max": [
+        8,
+        31
+      ],
+      "p_gain_at_least_real": 0.000999000999000999,
+      "p_harm_at_least_real": 0.23776223776223776,
+      "p_harm_at_most_real": 0.8481518481518482,
+      "p_gain_minus_harm_at_least_real": 0.02197802197802198
+    },
+    "median_error_arcsec": {
+      "real_ordinary": 107.91141768651005,
+      "real_downweight": 85.79153209000637,
+      "twin_ordinary_q025_q50_q975": [
+        52.265959311864606,
+        66.79897443153459,
+        85.41979230617409
+      ],
+      "twin_downweight_q025_q50_q975": [
+        52.83217538920298,
+        69.05703874344297,
+        88.54842408088928
+      ]
+    },
+    "comets_with_error_above_twin_q975": {
+      "ordinary": 11,
+      "downweight": 10
+    },
+    "median_displacement_arcsec": {
+      "real": 40.63231946251936,
+      "twin_q025_q50_q975": [
+        10.981525275120587,
+        14.477416119825696,
+        19.022137320055787
+      ]
+    },
+    "real_outcome_by_twin_p_value": {
+      "displacement_one_year": {
+        "p<=0.05": {
+          "n": 47,
+          "gain": 23,
+          "harm": 16,
+          "smaller": 8,
+          "gain_fraction_wilson95": [
+            0.3527555503368215,
+            0.6275754625177314
+          ],
+          "harm_fraction_wilson95": [
+            0.2216744384377161,
+            0.48329075438058056
+          ]
+        },
+        "p<=0.50": {
+          "n": 24,
+          "gain": 8,
+          "harm": 4,
+          "smaller": 12,
+          "gain_fraction_wilson95": [
+            0.1797219032729775,
+            0.5329368316186824
+          ],
+          "harm_fraction_wilson95": [
+            0.06678676328632951,
+            0.3585307064969906
+          ]
+        },
+        "p>0.50": {
+          "n": 17,
+          "gain": 1,
+          "harm": 2,
+          "smaller": 14,
+          "gain_fraction_wilson95": [
+            0.010460400984997592,
+            0.26982030637575405
+          ],
+          "harm_fraction_wilson95": [
+            0.03287977376379267,
+            0.3433635059488588
+          ]
+        }
+      },
+      "displacement": {
+        "p<=0.05": {
+          "n": 45,
+          "gain": 21,
+          "harm": 17,
+          "smaller": 7,
+          "gain_fraction_wilson95": [
+            0.32935132065011297,
+            0.6092254525987463
+          ],
+          "harm_fraction_wilson95": [
+            0.25108084672137915,
+            0.5237006551911048
+          ]
+        },
+        "p<=0.50": {
+          "n": 32,
+          "gain": 10,
+          "harm": 4,
+          "smaller": 18,
+          "gain_fraction_wilson95": [
+            0.17952541633609734,
+            0.4856667830095541
+          ],
+          "harm_fraction_wilson95": [
+            0.04970134387480073,
+            0.2806830548165022
+          ]
+        },
+        "p>0.50": {
+          "n": 11,
+          "gain": 1,
+          "harm": 1,
+          "smaller": 9,
+          "gain_fraction_wilson95": [
+            0.016232172885884855,
+            0.37735843645159567
+          ],
+          "harm_fraction_wilson95": [
+            0.016232172885884855,
+            0.37735843645159567
+          ]
+        }
+      },
+      "top_median_residual": {
+        "p<=0.05": {
+          "n": 87,
+          "gain": 31,
+          "harm": 22,
+          "smaller": 34,
+          "gain_fraction_wilson95": [
+            0.263727303130343,
+            0.46106795748578355
+          ],
+          "harm_fraction_wilson95": [
+            0.17333211159075584,
+            0.3533157366689819
+          ]
+        },
+        "p<=0.50": {
+          "n": 1,
+          "gain": 1,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": [
+            0.20654931437723745,
+            1.0
+          ],
+          "harm_fraction_wilson95": [
+            0.0,
+            0.7934506856227626
+          ]
+        },
+        "p>0.50": {
+          "n": 0,
+          "gain": 0,
+          "harm": 0,
+          "smaller": 0,
+          "gain_fraction_wilson95": null,
+          "harm_fraction_wilson95": null
+        }
+      }
+    }
+  }
+}

@@ -23,6 +23,7 @@ The table above ends at the 2026-11-28 source revision. Later work was committed
 | 2026-11-29 | `6f65d50`, `048ef55` | Freeze the sample, the early and later observation split, all orbits and 3,744 random controls before scoring |
 | 2026-11-29 | `4b58ee0`, `4378dfa` | Record first-era and two-era outcomes: 40 practical gains, 9 practical harms and 47 smaller changes in 96 comets |
 | 2026-11-29 | `76859cb`, `ca4fe8b`, `781533a` | Same-record and fixed-count follow-ups on the short-arc sensitivity |
-| 2026-12-06 | this commit | Register an independent replication on 72 unscreened candidates before requesting any observation ([protocol](docs/comet_weighting_replication_prereg.md)) |
+| 2026-12-06 | `0f04be7` | Register an independent replication on 72 unscreened candidates before requesting any observation ([protocol](docs/comet_weighting_replication_prereg.md)) |
+| 2026-12-07 | this commit | Compare the first cohort with noise-only twins ([report](docs/comet_noise_twins.md)) and register its predictions for 221 unused 2010-2017 candidates ([protocol](results/comet_weighting_extension/protocol.json)) |
 
-The research log records that all 257 repository tests passed on 2026-11-29 with the comet and validation dependencies installed. On 2026-12-06 the suite was collected, not rerun: 242 tests were collected and three modules were skipped because the optional Arb dependency was absent on that machine. [Comet cohort report](docs/comet_weighting_cohort.md).
+The research log records that all 257 repository tests passed on 2026-11-29 with the comet and validation dependencies installed. On 2026-12-07 the suite was rerun in a fresh environment without the optional Arb dependency: 210 tests passed and 38 were skipped for that dependency, including three new tests of the twin simulation. [Comet cohort report](docs/comet_weighting_cohort.md).
