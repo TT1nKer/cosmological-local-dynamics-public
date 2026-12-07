@@ -7,11 +7,13 @@ import gzip
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/comet_weighting"
+# COMET_COHORT_DIR points every cohort script at another frozen sample, such as the replication.
+OUT = Path(os.environ.get("COMET_COHORT_DIR", ROOT / "results/comet_weighting"))
 CACHE = ROOT / "tmp/comet_weighting"
 LETTERS = "ABCDEFGHJKLMNOPQRSTUVWXY"
 CATALOG = "https://ssd-api.jpl.nasa.gov/sbdb_query.api"

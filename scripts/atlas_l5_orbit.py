@@ -1,6 +1,7 @@
 """ICRS barycentric dynamics for C/2024 L5. Distances are au, clocks TDB days."""
 
 from datetime import date, datetime, timedelta
+import os
 from pathlib import Path
 
 import numpy as np
@@ -50,7 +51,12 @@ def utc_stamp(t):
 class Planets:
     def __init__(self, last="2125-01-01", step=2.0):
         self.spk = SPK.open(str(CACHE / "de440s.bsp"))
-        grid = np.arange(clock("2015-01-01"), clock(last) + step, step)
+        # An earlier start must lie a whole number of steps before 2015-01-01, so that the
+        # interpolation nodes, and every value after that date, are unchanged.
+        first = os.environ.get("COMET_EPHEMERIS_START", "2015-01-01")
+        if (clock("2015-01-01") - clock(first)) % step:
+            raise ValueError("The ephemeris table must start a whole number of steps before 2015-01-01")
+        grid = np.arange(clock(first), clock(last) + step, step)
         states = np.array([self.direct(code, grid + EPOCH) for code in IDS])
         pos, vel = states.transpose(1, 3, 0, 2)
         self.spline = CubicHermiteSpline(grid, pos, vel, extrapolate=False)

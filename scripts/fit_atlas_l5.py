@@ -36,7 +36,10 @@ class Astrometry:
             sites.append([rhocos * np.cos(np.deg2rad(lon)), rhocos * np.sin(np.deg2rad(lon)), rhosin])
             codes.append(code)
         utc = np.array(times)
-        tt = utc + 69.184 / DAY
+        # TAI-UTC by calendar date. It is 37 s for every observation from 2017, which keeps
+        # the constant 69.184 s of the first cohort bit for bit.
+        leap = np.array([erfa.dat(n.year, n.month, n.day, 0.) for n in map(date.fromisoformat, nights)])
+        tt = utc + np.where(leap == 37., 69.184, 32.184 + leap) / DAY
         g = np.deg2rad(357.53 + 0.9856003 * (tt - 2451545))
         tdb = tt + (0.001657 * np.sin(g) + 0.000022 * np.sin(2 * g)) / DAY
         self.t = tdb - EPOCH
