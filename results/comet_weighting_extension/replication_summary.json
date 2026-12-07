@@ -1,0 +1,146 @@
+{
+  "all": {
+    "selected": 106,
+    "primary_fit_failures": 0,
+    "practical_gain": {
+      "count": 32,
+      "denominator": 106,
+      "fraction": 0.3018867924528302,
+      "wilson95": [
+        0.2226843277028126,
+        0.3949463879583736
+      ]
+    },
+    "practical_harm": {
+      "count": 24,
+      "denominator": 106,
+      "fraction": 0.22641509433962265,
+      "wilson95": [
+        0.15713470742524233,
+        0.314831518964015
+      ]
+    },
+    "smaller_change": 50,
+    "strong_gain": 9,
+    "strong_harm": 8,
+    "R1_one_sided_binomial_p": 0.17484097649184238,
+    "R2_fisher_two_sided_p": {
+      "gain": 0.10607186281599193,
+      "harm": 0.012981311159708738
+    },
+    "R1_R2_informative": true,
+    "incidence": "incidence_failed",
+    "matched": 102,
+    "short_arc_harm": {
+      "count": 24,
+      "denominator": 102,
+      "fraction": 0.23529411764705882,
+      "wilson95": [
+        0.16352093227113162,
+        0.3262820182769949
+      ]
+    },
+    "long_arc_harm_matched": {
+      "count": 24,
+      "denominator": 102,
+      "fraction": 0.23529411764705882,
+      "wilson95": [
+        0.16352093227113162,
+        0.3262820182769949
+      ]
+    },
+    "short_only": 20,
+    "long_only": 20,
+    "R3_one_sided_mcnemar_p": 0.5626853438097896,
+    "short_arc": "short_arc_harm_failed",
+    "same_row_pairs": 102,
+    "larger_short_displacement": {
+      "count": 100,
+      "denominator": 102,
+      "fraction": 0.9803921568627451,
+      "wilson95": [
+        0.9313069159896531,
+        0.9946062478304135
+      ]
+    },
+    "median_paired_ratio": 13.969417641008562,
+    "median_paired_ratio_bootstrap95": [
+      10.215216165413814,
+      19.93484649429123
+    ],
+    "same_row": "same_row_sensitivity_replicated"
+  },
+  "by_stratum": {
+    "2010-2017": {
+      "selected": 106,
+      "primary_fit_failures": 0,
+      "practical_gain": {
+        "count": 32,
+        "denominator": 106,
+        "fraction": 0.3018867924528302,
+        "wilson95": [
+          0.2226843277028126,
+          0.3949463879583736
+        ]
+      },
+      "practical_harm": {
+        "count": 24,
+        "denominator": 106,
+        "fraction": 0.22641509433962265,
+        "wilson95": [
+          0.15713470742524233,
+          0.314831518964015
+        ]
+      },
+      "smaller_change": 50,
+      "strong_gain": 9,
+      "strong_harm": 8,
+      "R1_one_sided_binomial_p": 0.17484097649184238,
+      "R2_fisher_two_sided_p": {
+        "gain": 0.10607186281599193,
+        "harm": 0.012981311159708738
+      },
+      "R1_R2_informative": true,
+      "incidence": "incidence_failed",
+      "matched": 102,
+      "short_arc_harm": {
+        "count": 24,
+        "denominator": 102,
+        "fraction": 0.23529411764705882,
+        "wilson95": [
+          0.16352093227113162,
+          0.3262820182769949
+        ]
+      },
+      "long_arc_harm_matched": {
+        "count": 24,
+        "denominator": 102,
+        "fraction": 0.23529411764705882,
+        "wilson95": [
+          0.16352093227113162,
+          0.3262820182769949
+        ]
+      },
+      "short_only": 20,
+      "long_only": 20,
+      "R3_one_sided_mcnemar_p": 0.5626853438097896,
+      "short_arc": "short_arc_harm_failed",
+      "same_row_pairs": 102,
+      "larger_short_displacement": {
+        "count": 100,
+        "denominator": 102,
+        "fraction": 0.9803921568627451,
+        "wilson95": [
+          0.9313069159896531,
+          0.9946062478304135
+        ]
+      },
+      "median_paired_ratio": 13.969417641008562,
+      "median_paired_ratio_bootstrap95": [
+        10.215216165413814,
+        19.93484649429123
+      ],
+      "same_row": "same_row_sensitivity_replicated"
+    }
+  }
+}

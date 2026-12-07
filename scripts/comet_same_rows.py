@@ -95,7 +95,9 @@ def main():
     else:
         result={"comets":tab,"all":describe(list(tab.values())),"by_era":{}}
         for older,era in [(True,"2018–2020"),(False,"2021–2023")]:
-            result["by_era"][era]=describe([r for d,r in tab.items() if (int(d[2:6])<=2020)==older])
+            rows=[r for d,r in tab.items() if (int(d[2:6])<=2020)==older]
+            if rows:
+                result["by_era"][era]=describe(rows)
         save(OUT/"same_rows_scores.json",result)
 
 

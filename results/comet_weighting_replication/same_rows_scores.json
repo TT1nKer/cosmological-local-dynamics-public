@@ -1,0 +1,1301 @@
+{
+  "comets": {
+    "C/2024 J3": {
+      "station_nights": 286,
+      "displacement34": 80.98504449880065,
+      "displacement82": 14.015936943846082,
+      "paired_displacement_ratio": 5.778068553194969,
+      "short": {
+        "ordinary": 385.23329792298114,
+        "downweight": 463.92565148698714,
+        "ratio": 0.8303772311106766,
+        "signed_improvement_arcsec": -78.692353564006,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 51.606259984359326,
+        "downweight": 37.657605487440264,
+        "ratio": 1.37040736702102,
+        "signed_improvement_arcsec": 13.948654496919062,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 G3": {
+      "station_nights": 21,
+      "displacement34": 38.144256981118644,
+      "displacement82": 1.4259084240056352,
+      "paired_displacement_ratio": 26.750846224727752,
+      "short": {
+        "ordinary": 42.40982350276961,
+        "downweight": 78.30204634413212,
+        "ratio": 0.5416183290584942,
+        "signed_improvement_arcsec": -35.89222284136251,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 6.028019686679028,
+        "downweight": 7.336974691552039,
+        "ratio": 0.821594722634089,
+        "signed_improvement_arcsec": -1.3089550048730114,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 M1": {
+      "station_nights": 187,
+      "displacement34": 5.987198020298042,
+      "displacement82": 3.260435538777085,
+      "paired_displacement_ratio": 1.836318476194657,
+      "short": {
+        "ordinary": 132.18875869875922,
+        "downweight": 126.53107215862936,
+        "ratio": 1.0447138117429127,
+        "signed_improvement_arcsec": 5.657686540129859,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 15.809990565914045,
+        "downweight": 12.563214055794429,
+        "ratio": 1.258435181928794,
+        "signed_improvement_arcsec": 3.2467765101196164,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 G4": {
+      "station_nights": 134,
+      "displacement34": 21.45679154201152,
+      "displacement82": 14.510980873376354,
+      "paired_displacement_ratio": 1.478658936239025,
+      "short": {
+        "ordinary": 362.87194576610796,
+        "downweight": 383.01027050231687,
+        "ratio": 0.9474209276169081,
+        "signed_improvement_arcsec": -20.138324736208915,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 33.62883044826778,
+        "downweight": 19.212964081930824,
+        "ratio": 1.7503197478984833,
+        "signed_improvement_arcsec": 14.415866366336953,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 E1": {
+      "station_nights": 632,
+      "displacement34": 18.053447870195356,
+      "displacement82": 0.7685037097556779,
+      "paired_displacement_ratio": 23.49168604005164,
+      "short": {
+        "ordinary": 37.55186599426682,
+        "downweight": 31.69927989123474,
+        "ratio": 1.184628361373294,
+        "signed_improvement_arcsec": 5.852586103032078,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 10.429981720279956,
+        "downweight": 10.858136920831338,
+        "ratio": 0.9605682628914021,
+        "signed_improvement_arcsec": -0.428155200551382,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 N3": {
+      "station_nights": 130,
+      "displacement34": 16.194749845726985,
+      "displacement82": 4.697328291625356,
+      "paired_displacement_ratio": 3.447651269041561,
+      "short": {
+        "ordinary": 42.67087610603653,
+        "downweight": 46.3659560761961,
+        "ratio": 0.9203061840440169,
+        "signed_improvement_arcsec": -3.6950799701595685,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 12.651487220314639,
+        "downweight": 17.227131545378363,
+        "ratio": 0.7343931395072407,
+        "signed_improvement_arcsec": -4.575644325063724,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 N4": {
+      "station_nights": 77,
+      "displacement34": 76.69531196918491,
+      "displacement82": 1.7565702274679686,
+      "paired_displacement_ratio": 43.66196737817786,
+      "short": {
+        "ordinary": 159.5751097175224,
+        "downweight": 82.90631067898897,
+        "ratio": 1.9247643323002632,
+        "signed_improvement_arcsec": 76.66879903853342,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 1.7959682303270854,
+        "downweight": 3.4182417094628486,
+        "ratio": 0.5254070317365909,
+        "signed_improvement_arcsec": -1.6222734791357631,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 PN7": {
+      "station_nights": 37,
+      "displacement34": 1.9726981856660333,
+      "displacement82": 0.33225877051858616,
+      "paired_displacement_ratio": 5.937234350765416,
+      "short": {
+        "ordinary": 4.200637161476853,
+        "downweight": 3.0020826642100316,
+        "ratio": 1.3992410041054646,
+        "signed_improvement_arcsec": 1.1985544972668212,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 1.044622682529675,
+        "downweight": 1.333804322006304,
+        "ratio": 0.7831903565572175,
+        "signed_improvement_arcsec": -0.2891816394766291,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 T5": {
+      "station_nights": 323,
+      "displacement34": 15.074478419925379,
+      "displacement82": 1.5731878533166643,
+      "paired_displacement_ratio": 9.582122305447944,
+      "short": {
+        "ordinary": 74.32855260679187,
+        "downweight": 89.23970124834798,
+        "ratio": 0.8329090255461591,
+        "signed_improvement_arcsec": -14.91114864155611,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 10.160729642121117,
+        "downweight": 11.547931227985211,
+        "ratio": 0.8798744503688803,
+        "signed_improvement_arcsec": -1.3872015858640943,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 A2": {
+      "station_nights": 66,
+      "displacement34": 5.001235338291981,
+      "displacement82": 1.2179190193798113,
+      "paired_displacement_ratio": 4.106377565922823,
+      "short": {
+        "ordinary": 32.92142518813141,
+        "downweight": 37.848267779452904,
+        "ratio": 0.8698264707903968,
+        "signed_improvement_arcsec": -4.9268425913214955,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 0.6170485956354117,
+        "downweight": 1.7411188171359013,
+        "ratio": 0.3543977525040145,
+        "signed_improvement_arcsec": -1.1240702215004896,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 A1": {
+      "station_nights": 288,
+      "displacement34": 63.134198803797375,
+      "displacement82": 1.3681516596541734,
+      "paired_displacement_ratio": 46.14561430986076,
+      "short": {
+        "ordinary": 167.75713360511847,
+        "downweight": 107.6648252287406,
+        "ratio": 1.5581424411241838,
+        "signed_improvement_arcsec": 60.09230837637787,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 6.799915952519554,
+        "downweight": 5.895377337607787,
+        "ratio": 1.153431843817958,
+        "signed_improvement_arcsec": 0.9045386149117673,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 F2": {
+      "station_nights": 15,
+      "displacement34": 69.1164812285296,
+      "displacement82": 7.3181027123434355,
+      "paired_displacement_ratio": 9.444590209420115,
+      "short": {
+        "ordinary": 542.4589147043997,
+        "downweight": 611.3602941216293,
+        "ratio": 0.8872982428205883,
+        "signed_improvement_arcsec": -68.90137941722958,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 21.34707550184011,
+        "downweight": 28.527796721013818,
+        "ratio": 0.7482903678332674,
+        "signed_improvement_arcsec": -7.180721219173709,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 X1": {
+      "station_nights": 29,
+      "displacement34": 80.81940100079898,
+      "displacement82": 44.47894379275077,
+      "paired_displacement_ratio": 1.8170260826645577,
+      "short": {
+        "ordinary": 762.6443629105339,
+        "downweight": 843.4491232026894,
+        "ratio": 0.9041972324479643,
+        "signed_improvement_arcsec": -80.80476029215549,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 222.80877023940945,
+        "downweight": 178.37187978656522,
+        "ratio": 1.249124977020011,
+        "signed_improvement_arcsec": 44.43689045284424,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 X2": {
+      "station_nights": 59,
+      "displacement34": 50.235962322168916,
+      "displacement82": 4.118312468799678,
+      "paired_displacement_ratio": 12.19819105586485,
+      "short": {
+        "ordinary": 186.07835201920972,
+        "downweight": 154.50804072301023,
+        "ratio": 1.20432795049674,
+        "signed_improvement_arcsec": 31.570311296199492,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 2.3873803153247146,
+        "downweight": 2.0971719030042197,
+        "ratio": 1.138380841315282,
+        "signed_improvement_arcsec": 0.2902084123204949,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 G6": {
+      "station_nights": 154,
+      "displacement34": 11.858399742059419,
+      "displacement82": 3.523591261661406,
+      "paired_displacement_ratio": 3.3654300006601994,
+      "short": {
+        "ordinary": 713.2017410898402,
+        "downweight": 718.7688035577755,
+        "ratio": 0.9922547244115502,
+        "signed_improvement_arcsec": -5.5670624679353296,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 88.75147656979671,
+        "downweight": 85.25326043711132,
+        "ratio": 1.04103322400515,
+        "signed_improvement_arcsec": 3.4982161326853856,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2021 Q6": {
+      "station_nights": 30,
+      "displacement34": 35.563524851629,
+      "displacement82": 0.5370281985947114,
+      "paired_displacement_ratio": 66.22282581192418,
+      "short": {
+        "ordinary": 155.0922783569269,
+        "downweight": 190.64368192457437,
+        "ratio": 0.8135191095306641,
+        "signed_improvement_arcsec": -35.55140356764747,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 24.22517406016518,
+        "downweight": 23.68773788496692,
+        "ratio": 1.0226883705741836,
+        "signed_improvement_arcsec": 0.537436175198259,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2021 P2": {
+      "station_nights": 60,
+      "displacement34": 66.29641354545578,
+      "displacement82": 7.355060026057714,
+      "paired_displacement_ratio": 9.013714818176735,
+      "short": {
+        "ordinary": 103.57161647481313,
+        "downweight": 38.400027914707195,
+        "ratio": 2.6971755516652953,
+        "signed_improvement_arcsec": 65.17158856010593,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 12.300077794822442,
+        "downweight": 5.048199506922078,
+        "ratio": 2.4365276724813683,
+        "signed_improvement_arcsec": 7.2518782879003645,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2023 R1": {
+      "station_nights": 336,
+      "displacement34": 45.8054056710875,
+      "displacement82": 2.4041173897966934,
+      "paired_displacement_ratio": 19.052898941411957,
+      "short": {
+        "ordinary": 134.71879707594937,
+        "downweight": 90.30547606856281,
+        "ratio": 1.4918120466323277,
+        "signed_improvement_arcsec": 44.41332100738656,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 6.955704280599607,
+        "downweight": 6.265908807584346,
+        "ratio": 1.1100870590680036,
+        "signed_improvement_arcsec": 0.6897954730152618,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2019 T4": {
+      "station_nights": 82,
+      "displacement34": 123.62984095506465,
+      "displacement82": 15.1736206280341,
+      "paired_displacement_ratio": 8.147682348578803,
+      "short": {
+        "ordinary": 263.5362978729588,
+        "downweight": 142.62111350217032,
+        "ratio": 1.8478070420404373,
+        "signed_improvement_arcsec": 120.9151843707885,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 16.195472481303895,
+        "downweight": 1.3253774742804545,
+        "ratio": 12.219516926750542,
+        "signed_improvement_arcsec": 14.87009500702344,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 J2": {
+      "station_nights": 95,
+      "displacement34": 167.49541606490808,
+      "displacement82": 18.904916836064036,
+      "paired_displacement_ratio": 8.859886426233032,
+      "short": {
+        "ordinary": 283.3184652541602,
+        "downweight": 108.44727371672992,
+        "ratio": 2.612499655770076,
+        "signed_improvement_arcsec": 174.87119153743026,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 115.18772907851107,
+        "downweight": 89.85752325413432,
+        "ratio": 1.2818929891127542,
+        "signed_improvement_arcsec": 25.330205824376748,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2023 C2": {
+      "station_nights": 69,
+      "displacement34": 115.62783439782608,
+      "displacement82": 7.461951535199363,
+      "paired_displacement_ratio": 15.49565604284467,
+      "short": {
+        "ordinary": 495.37160914640054,
+        "downweight": 602.899197721763,
+        "ratio": 0.8216491430380269,
+        "signed_improvement_arcsec": -107.52758857536247,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 1.7673458265701336,
+        "downweight": 8.431132429256762,
+        "ratio": 0.2096214051195887,
+        "signed_improvement_arcsec": -6.663786602686628,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": true,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2021 Y1": {
+      "station_nights": 460,
+      "displacement34": 10.915662469400552,
+      "displacement82": 4.985161406708043,
+      "paired_displacement_ratio": 2.189630701768736,
+      "short": {
+        "ordinary": 157.2477642999964,
+        "downweight": 164.77039335862503,
+        "ratio": 0.9543447769633253,
+        "signed_improvement_arcsec": -7.522629058628638,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 56.652242170438676,
+        "downweight": 61.617520882561024,
+        "ratio": 0.9194177461052702,
+        "signed_improvement_arcsec": -4.965278712122348,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2019 K6": {
+      "station_nights": 53,
+      "displacement34": 23.3636469814245,
+      "displacement82": 0.40819531069153,
+      "paired_displacement_ratio": 57.23644140312093,
+      "short": {
+        "ordinary": 84.74044586582966,
+        "downweight": 64.01703695238415,
+        "ratio": 1.3237170900124537,
+        "signed_improvement_arcsec": 20.72340891344551,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 2.2218948139362467,
+        "downweight": 2.458474642696689,
+        "ratio": 0.9037696689436101,
+        "signed_improvement_arcsec": -0.23657982876044237,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2021 O3": {
+      "station_nights": 35,
+      "displacement34": 353.6281187247549,
+      "displacement82": 2.518425891743275,
+      "paired_displacement_ratio": 140.41632905861314,
+      "short": {
+        "ordinary": 770.4138251806571,
+        "downweight": 417.4013715449709,
+        "ratio": 1.8457386048566267,
+        "signed_improvement_arcsec": 353.0124536356862,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 47.77846019369933,
+        "downweight": 48.96939827315998,
+        "ratio": 0.9756799527570793,
+        "signed_improvement_arcsec": -1.1909380794606506,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2020 Y2": {
+      "station_nights": 52,
+      "displacement34": 88.28336438316697,
+      "displacement82": 13.72637347150225,
+      "paired_displacement_ratio": 6.4316597946613365,
+      "short": {
+        "ordinary": 268.0571417126401,
+        "downweight": 356.26321070962433,
+        "ratio": 0.7524131980361075,
+        "signed_improvement_arcsec": -88.20606899698424,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 38.92230999212924,
+        "downweight": 52.64363119755812,
+        "ratio": 0.7393545830086025,
+        "signed_improvement_arcsec": -13.721321205428879,
+        "practical_gain": false,
+        "practical_harm": true,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2018 P5": {
+      "station_nights": 10,
+      "displacement34": 105.04252450241862,
+      "displacement82": 31.786600905122405,
+      "paired_displacement_ratio": 3.3046164582351123,
+      "short": {
+        "ordinary": 161.7222375763281,
+        "downweight": 56.77050205716381,
+        "ratio": 2.8487019088449395,
+        "signed_improvement_arcsec": 104.95173551916429,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 265.36855631672427,
+        "downweight": 296.96697505314864,
+        "ratio": 0.8935961861389834,
+        "signed_improvement_arcsec": -31.598418736424378,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2021 K1": {
+      "station_nights": 26,
+      "displacement34": 7.871553333774117,
+      "displacement82": 0.04602931094374749,
+      "paired_displacement_ratio": 171.01175690841774,
+      "short": {
+        "ordinary": 44.03659340074104,
+        "downweight": 50.99513823030861,
+        "ratio": 0.8635449364184328,
+        "signed_improvement_arcsec": -6.958544829567572,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 1.0829230033206216,
+        "downweight": 1.0818562716023243,
+        "ratio": 1.0009860198127034,
+        "signed_improvement_arcsec": 0.001066731718297298,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2023 F3": {
+      "station_nights": 51,
+      "displacement34": 297.4801134237073,
+      "displacement82": 3.229257728112236,
+      "paired_displacement_ratio": 92.12027607273347,
+      "short": {
+        "ordinary": 1312.297529213854,
+        "downweight": 1014.8193564331447,
+        "ratio": 1.2931341138646353,
+        "signed_improvement_arcsec": 297.4781727807093,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 58.77471608178997,
+        "downweight": 55.58679034363,
+        "ratio": 1.0573504193793641,
+        "signed_improvement_arcsec": 3.1879257381599686,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2019 N1": {
+      "station_nights": 303,
+      "displacement34": 44.38867081338752,
+      "displacement82": 3.105728799575059,
+      "paired_displacement_ratio": 14.292513505835085,
+      "short": {
+        "ordinary": 71.27345168696198,
+        "downweight": 34.949750185375564,
+        "ratio": 2.0393121927602724,
+        "signed_improvement_arcsec": 36.32370150158641,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 11.061847570557818,
+        "downweight": 9.054405643493403,
+        "ratio": 1.221708857113883,
+        "signed_improvement_arcsec": 2.0074419270644146,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2022 U1": {
+      "station_nights": 107,
+      "displacement34": 16.462528804221588,
+      "displacement82": 12.53826038829186,
+      "paired_displacement_ratio": 1.3129834837051384,
+      "short": {
+        "ordinary": 123.87728784475223,
+        "downweight": 108.66278312734048,
+        "ratio": 1.1400157835050302,
+        "signed_improvement_arcsec": 15.214504717411756,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 9.517784943218413,
+        "downweight": 4.0081600883316995,
+        "ratio": 2.3746019952960418,
+        "signed_improvement_arcsec": 5.509624854886713,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2022 R3": {
+      "station_nights": 31,
+      "displacement34": 26.46281580284565,
+      "displacement82": 2.767365463078156,
+      "paired_displacement_ratio": 9.562457924661281,
+      "short": {
+        "ordinary": 160.00666337531317,
+        "downweight": 146.62382260097584,
+        "ratio": 1.0912733042757832,
+        "signed_improvement_arcsec": 13.382840774337325,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 42.89864203853343,
+        "downweight": 45.72956087957874,
+        "ratio": 0.9380943357733071,
+        "signed_improvement_arcsec": -2.8309188410453103,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2020 V2": {
+      "station_nights": 368,
+      "displacement34": 28.48116166729147,
+      "displacement82": 6.761086025811464,
+      "paired_displacement_ratio": 4.212512835742712,
+      "short": {
+        "ordinary": 197.74692287550755,
+        "downweight": 170.5650097755921,
+        "ratio": 1.1593639465425996,
+        "signed_improvement_arcsec": 27.181913099915448,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 56.54795846615092,
+        "downweight": 49.82915588888384,
+        "ratio": 1.1348367729176392,
+        "signed_improvement_arcsec": 6.718802577267077,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2023 TD22": {
+      "station_nights": 156,
+      "displacement34": 4.446849450216598,
+      "displacement82": 0.6785048832470457,
+      "paired_displacement_ratio": 6.553894540796526,
+      "short": {
+        "ordinary": 70.32210965886583,
+        "downweight": 69.10303202306497,
+        "ratio": 1.0176414492984036,
+        "signed_improvement_arcsec": 1.2190776358008577,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 7.962636927020405,
+        "downweight": 7.332338470853845,
+        "ratio": 1.0859614512712426,
+        "signed_improvement_arcsec": 0.6302984561665603,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2024 J4": {
+      "station_nights": 112,
+      "displacement34": 6.3930882625977254,
+      "displacement82": 1.729957147458815,
+      "paired_displacement_ratio": 3.695518280316204,
+      "short": {
+        "ordinary": 110.2781327261341,
+        "downweight": 114.7673824072559,
+        "ratio": 0.9608839237511618,
+        "signed_improvement_arcsec": -4.489249681121791,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 12.271672905029643,
+        "downweight": 10.589675952407331,
+        "ratio": 1.1588336564954045,
+        "signed_improvement_arcsec": 1.6819969526223115,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    },
+    "C/2020 R2": {
+      "station_nights": 73,
+      "displacement34": 83.15096795689136,
+      "displacement82": 1.3960931178248597,
+      "paired_displacement_ratio": 59.55975779498304,
+      "short": {
+        "ordinary": 142.6386458255821,
+        "downweight": 67.53230650438184,
+        "ratio": 2.1121542149064165,
+        "signed_improvement_arcsec": 75.10633932120027,
+        "practical_gain": true,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": true,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      },
+      "extended": {
+        "ordinary": 7.875017967429964,
+        "downweight": 6.524959220618738,
+        "ratio": 1.2069068481753982,
+        "signed_improvement_arcsec": 1.350058746811226,
+        "practical_gain": false,
+        "practical_harm": false,
+        "twofold_5arcsec_gain": false,
+        "twofold_5arcsec_harm": false,
+        "strong_gain": null,
+        "strong_harm": null,
+        "controls_beaten": null,
+        "controls_better_than_target": null
+      }
+    }
+  },
+  "all": {
+    "n": 35,
+    "larger_short_displacement": {
+      "count": 35,
+      "denominator": 35,
+      "fraction": 1.0,
+      "wilson95": [
+        0.9010990076756009,
+        1.0
+      ]
+    },
+    "equal_displacement": 0,
+    "zero_long_displacement": 0,
+    "displacement_paired_sign_p": 5.820766091346741e-11,
+    "median_displacement34_arcsec": 38.144256981118644,
+    "median_displacement82_arcsec": 3.229257728112236,
+    "median_paired_ratio": 9.013714818176735,
+    "median_paired_ratio_bootstrap95": [
+      5.778068553194969,
+      15.49565604284467
+    ],
+    "practical_gains_short_long": [
+      13,
+      7
+    ],
+    "practical_harms_short_long": [
+      2,
+      6
+    ],
+    "matched_harm": {
+      "first_only": 1,
+      "second_only": 5,
+      "mcnemar_exact_two_sided_p": 0.21875
+    }
+  },
+  "by_era": {
+    "2018\u20132020": {
+      "n": 7,
+      "larger_short_displacement": {
+        "count": 7,
+        "denominator": 7,
+        "fraction": 1.0,
+        "wilson95": [
+          0.6456695649333253,
+          1.0
+        ]
+      },
+      "equal_displacement": 0,
+      "zero_long_displacement": 0,
+      "displacement_paired_sign_p": 0.015625,
+      "median_displacement34_arcsec": 83.15096795689136,
+      "median_displacement82_arcsec": 6.761086025811464,
+      "median_paired_ratio": 8.147682348578803,
+      "median_paired_ratio_bootstrap95": [
+        4.212512835742712,
+        57.23644140312093
+      ],
+      "practical_gains_short_long": [
+        5,
+        1
+      ],
+      "practical_harms_short_long": [
+        1,
+        1
+      ],
+      "matched_harm": {
+        "first_only": 0,
+        "second_only": 0,
+        "mcnemar_exact_two_sided_p": 1.0
+      }
+    },
+    "2021\u20132023": {
+      "n": 28,
+      "larger_short_displacement": {
+        "count": 28,
+        "denominator": 28,
+        "fraction": 1.0,
+        "wilson95": [
+          0.8793566952341603,
+          1.0
+        ]
+      },
+      "equal_displacement": 0,
+      "zero_long_displacement": 0,
+      "displacement_paired_sign_p": 7.450580596923828e-09,
+      "median_displacement34_arcsec": 31.013170327237326,
+      "median_displacement82_arcsec": 2.998311595595196,
+      "median_paired_ratio": 9.229152513798425,
+      "median_paired_ratio_bootstrap95": [
+        4.942223059558897,
+        17.274277492128313
+      ],
+      "practical_gains_short_long": [
+        8,
+        6
+      ],
+      "practical_harms_short_long": [
+        1,
+        5
+      ],
+      "matched_harm": {
+        "first_only": 1,
+        "second_only": 5,
+        "mcnemar_exact_two_sided_p": 0.21875
+      }
+    }
+  }
+}
