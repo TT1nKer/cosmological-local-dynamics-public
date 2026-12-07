@@ -3055,6 +3055,14 @@
     "sha256": "d70a0ea7b24592a710502d2201fa699fb8881e0aea24621c8d25bef3442955ec",
     "bytes": 24350
   },
+  "results/comet_weighting_twins/replication_gaussian/by_comet.json": {
+    "sha256": "57aa83682c7c9d31c1b16a7b07c23d5ef1cc428fd86877b932fad8bdbd8e0f97",
+    "bytes": 76947
+  },
+  "results/comet_weighting_twins/replication_gaussian/summary.json": {
+    "sha256": "d74a887377050e0f047028984f48e30d5c87a89b14a815b51c0baeb52eb268d1",
+    "bytes": 22538
+  },
   "results/companion/ball_validation.jsonl": {
     "sha256": "79736716798f20c8e10aab1f8aa1afba38e6ce5f5e127bf6b96a19cbe217495e",
     "bytes": 2802918
@@ -6668,8 +6676,8 @@
     "bytes": 3189
   },
   "scripts/slurm/comet_twin.sbatch": {
-    "sha256": "1d63d54735c7e5a575a59fcd076db8d250b878446cbd7f425fd25cc826c610ea",
-    "bytes": 762
+    "sha256": "623bfad3b2e65446622c4a195a6504d40c0ab866e335a30e1b2e783b8e9b6143",
+    "bytes": 852
   },
   "scripts/stress_dwarf_clocks.py": {
     "sha256": "0e77ba3403bd48a2ddf3ea5595aae46c91af362e6616493ede5a235048996a83",
